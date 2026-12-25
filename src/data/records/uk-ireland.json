@@ -1,0 +1,1844 @@
+[
+  {
+    "programmeId": "edinburgh-informatics",
+    "officialTitle": "Artificial Intelligence and Computer Science BSc (Hons)",
+    "award": "BSc (Hons)",
+    "degreeLevel": "bachelor",
+    "campus": "Edinburgh (multiple campuses)",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 4,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://study.ed.ac.uk/programmes/undergraduate/66-artificial-intelligence-and-computer-science",
+    "admissionsUrl": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-diploma",
+        "type": "academic",
+        "summary": "Offers have recently ranged from A*A*A* to AAB at A level; Edinburgh states AAB as 5.5 overall in the Bulgarian diploma with State Exams at 5.8 and 5.5, and A*A*A* as 5.95 overall with two State Exams at 5.95.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "AAB | 5.5 overall with one State Exam at 5.8 and one State Exam at 5.5"
+          },
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/66-artificial-intelligence-and-computer-science/entry-requirements",
+            "title": "University of Edinburgh: Artificial Intelligence and Computer Science entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "from A*A*A* to AAB in one set of exams"
+          }
+        ]
+      },
+      {
+        "id": "mathematics",
+        "type": "subject",
+        "summary": "You need Mathematics at A-level grade A, which Edinburgh states as 5.8 in the Bulgarian State Exam, taken no more than two academic years before entry.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/66-artificial-intelligence-and-computer-science/entry-requirements",
+            "title": "University of Edinburgh: Artificial Intelligence and Computer Science entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Mathematics at A Your Mathematics qualifications must have been achieved no more than two academic years prior to entry."
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Subject at A | 5.8 in State Exam"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You must prove your English, for example IELTS Academic 6.5 with 5.5 in each part, Cambridge 176 with 162 in each part, or TOEFL iBT 4.5 on the new scale (92 on the old one).",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/66-artificial-intelligence-and-computer-science/entry-requirements",
+            "title": "University of Edinburgh: Artificial Intelligence and Computer Science entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS Academic: total 6.5 with at least 5.5 in each component."
+          },
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/66-artificial-intelligence-and-computer-science/entry-requirements",
+            "title": "University of Edinburgh: Artificial Intelligence and Computer Science entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "C1 Advanced (CAE) / C2 Proficiency (CPE): total 176 with at least 162 in each component."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "at least 5.5 in each component"
+            },
+            {
+              "test": "cambridge",
+              "min": 176,
+              "components": "at least 162 in each component"
+            }
+          ]
+        }
+      },
+      {
+        "id": "personal-statement",
+        "type": "document",
+        "summary": "A personal statement is part of the UCAS application.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must submit a fully completed UCAS application that includes: a personal statement a reference"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "reference",
+        "type": "document",
+        "summary": "A reference is part of the UCAS application.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must submit a fully completed UCAS application that includes: a personal statement a reference"
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      },
+      {
+        "id": "predicted-grades",
+        "type": "document",
+        "summary": "Predicted grades are needed for every qualification you have not finished yet; your referee should add them.",
+        "mandatory": "conditional",
+        "condition": "If you have not finished your diploma when you apply.",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "We need to see predicted grades for all qualifications you have not yet completed."
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Although predicted grades should be added by your referee in the appropriate section of the UCAS application form"
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      },
+      {
+        "id": "one-computing-degree",
+        "type": "other",
+        "summary": "Edinburgh considers only one application to its Computer Science degrees.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/66-artificial-intelligence-and-computer-science",
+            "title": "University of Edinburgh: Artificial Intelligence and Computer Science BSc (Hons), 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Apply for only one Computer Science degree as we are only able to consider one application to this subject area."
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "International/EU fee rate",
+        "appliesToBulgarian": true,
+        "amount": 40900,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "The columns are Scotland, Rest of UK and International/EU. International students pay a fixed annual fee based on their start date.",
+        "evidence": [
+          {
+            "url": "https://www.uwp.is.ed.ac.uk/edweb2-proxies/tuition-fees-single/index.php?env=live&level=ug&programme_code=UTAICSC&year=2027",
+            "title": "University of Edinburgh: Tuition fees, Artificial Intelligence and Computer Science (BSc Hons)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2027/8 | £1,820.00 | £10,050.00 | £40,900.00 | 4 Years"
+          },
+          {
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/policy/undergraduate/rates",
+            "title": "University of Edinburgh: Tuition fee rates policy",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "EU nationals assessed as international fee rate, particularly those joining a programme of study from 2021-22 session onwards, should refer to the international fee rate sections"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "UK, EU and international applicants (not medicine or veterinary medicine)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/66-artificial-intelligence-and-computer-science",
+            "title": "University of Edinburgh: Artificial Intelligence and Computer Science BSc (Hons), 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2027 entry UCAS deadline: 13 January 2027 (6:00pm GMT) This is the deadline for all UK, EU and international applicants to non-medicine and veterinary medicine programmes."
+          },
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "13 Jan (18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "The programme page has a country selector for Bulgaria that could not be read automatically; the grades here come from Edinburgh's Bulgaria page combined with the programme's A-level range. Check the selector.",
+      "The UCAS application fee was not checked.",
+      "Which exact grade in the Bulgarian diploma will this course ask for? The university publishes a range, not one minimum."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "manchester-mechanical",
+    "officialTitle": "BEng Mechanical Engineering",
+    "award": "Bachelor of Engineering (BEng)",
+    "degreeLevel": "bachelor",
+    "campus": "Manchester",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "2027 entry",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03389/beng-mechanical-engineering/",
+    "admissionsUrl": "https://www.manchester.ac.uk/study/international/country-specific-information/bulgaria/entry-requirements/",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-diploma",
+        "type": "academic",
+        "summary": "Bulgarian diploma holders are normally asked for at least 5 overall to be considered; as a guide, offers run from 5.0 to 5.9 with no exam below 5.0, and this course asks for A*A*A, near the top of that range.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.manchester.ac.uk/study/international/country-specific-information/bulgaria/entry-requirements/",
+            "title": "University of Manchester: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "will normally be asked to achieve a minimum grade 5 overall to be considered for entry to the first year of our undergraduate degree programmes."
+          },
+          {
+            "url": "https://www.manchester.ac.uk/study/international/country-specific-information/bulgaria/entry-requirements/",
+            "title": "University of Manchester: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "we may request an overall average of 5.0 – 5.9, with no lower than 5.0 in any exam, for courses requiring ABB – A*A*A*."
+          },
+          {
+            "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03389/beng-mechanical-engineering/",
+            "title": "University of Manchester: BEng Mechanical Engineering (2027 entry)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A*A*A in Mathematics, Physics, and one other subject."
+          }
+        ]
+      },
+      {
+        "id": "subjects",
+        "type": "subject",
+        "summary": "The offer includes Mathematics and Physics; Manchester expects required subjects to be taken as a State Maturity Exam and may ask for 5 or 6 in them.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03389/beng-mechanical-engineering/",
+            "title": "University of Manchester: BEng Mechanical Engineering (2027 entry)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A*A*A in Mathematics, Physics, and one other subject."
+          },
+          {
+            "url": "https://www.manchester.ac.uk/study/international/country-specific-information/bulgaria/entry-requirements/",
+            "title": "University of Manchester: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "We would additionally expect any specific subject required by a course (such as A-level Maths) to be taken as a State Maturity Exam, and may ask for 5 or 6 for courses requiring A or A* in that subject."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics",
+            "Physics"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You must prove your English, for example IELTS 6.5 with 6.5 in each part, Pearson PTE 70 with 70 in each part, or TOEFL iBT 4.5 on the new scale (90 on the old one).",
+        "mandatory": "required",
+        "applicantCategory": "UK and overseas applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03389/beng-mechanical-engineering/",
+            "title": "University of Manchester: BEng Mechanical Engineering (2027 entry)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS 6.5 overall with no subskill below 6.5"
+          },
+          {
+            "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03389/beng-mechanical-engineering/",
+            "title": "University of Manchester: BEng Mechanical Engineering (2027 entry)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Pearson PTE 70 overall with no subskill below 70"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "no subskill below 6.5"
+            },
+            {
+              "test": "pte",
+              "min": 70,
+              "components": "no subskill below 70"
+            }
+          ]
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "International students",
+        "appliesToBulgarian": true,
+        "amount": 37500,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "The course page doesn't name EU students. That they pay the international rate comes from a UK government rule quoted by King's College London, not from Manchester.",
+        "evidence": [
+          {
+            "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/03389/beng-mechanical-engineering/",
+            "title": "University of Manchester: BEng Mechanical Engineering (2027 entry)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Tuition fees for international students will be £37,500 for the 2027/28 academic year. For subsequent academic years, the University reserves the right to increase the tuition fee by up to 7% each year"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/tuition-fees",
+            "title": "King's College London: Undergraduate tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The UK government has confirmed that students from the EU, EEA or Switzerland starting their course in 2021 or later will no longer be eligible for home fee status, and will instead pay the international tuition fee rate."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "2027 entry",
+        "applicantCategory": "Applicants to most undergraduate courses",
+        "status": "confirmed",
+        "note": "From the UCAS calendar for most courses; the Manchester course page doesn't state a deadline.",
+        "evidence": [
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "13 Jan (18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": "https://www.manchester.ac.uk/study/undergraduate/fees-and-funding/scholarships-and-bursaries/",
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Manchester's own fee-status page was not found: confirm that a Bulgarian citizen living in Bulgaria pays the international fee.",
+      "The exact Bulgarian grades for an A*A*A offer on this course are not published; ask admissions.",
+      "The start month is not stated on the course page.",
+      "Which exact grade in the Bulgarian diploma will this course ask for? The university publishes a range, not one minimum."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "glasgow-english-literature",
+    "officialTitle": "English Literature MA (Hons)",
+    "award": "MA (Hons)",
+    "degreeLevel": "bachelor",
+    "campus": "Glasgow: Gilmorehill campus",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 4,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.gla.ac.uk/undergraduate/degrees/englishliterature/",
+    "admissionsUrl": "https://www.gla.ac.uk/undergraduate/degrees/englishliterature/",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "academic",
+        "type": "academic",
+        "summary": "The academic entry requirements are on the programme page, but that section loads separately and could not be read.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": []
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You must prove your English, for example IELTS Academic 6.5 with no part under 6.0, Cambridge 176 with 169 in each part, PTE 59 in every part or Duolingo 120.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from non-English speaking countries",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gla.ac.uk/undergraduate/degrees/englishliterature/",
+            "title": "University of Glasgow: English Literature MA, 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "6.5 with no subtests under 6.0"
+          },
+          {
+            "url": "https://www.gla.ac.uk/undergraduate/degrees/englishliterature/",
+            "title": "University of Glasgow: English Literature MA, 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "176 overall, no subtest less than 169"
+          },
+          {
+            "url": "https://www.gla.ac.uk/undergraduate/degrees/englishliterature/",
+            "title": "University of Glasgow: English Literature MA, 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "59 with minimum 59 in all subtests"
+          },
+          {
+            "url": "https://www.gla.ac.uk/undergraduate/degrees/englishliterature/",
+            "title": "University of Glasgow: English Literature MA, 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "120 overall with writing at 120 and no subtest less than 110."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "no subtest under 6.0"
+            },
+            {
+              "test": "cambridge",
+              "min": 176,
+              "components": "no subtest less than 169"
+            },
+            {
+              "test": "pte",
+              "min": 59,
+              "components": "minimum 59 in all subtests"
+            },
+            {
+              "test": "duolingo",
+              "min": 120,
+              "components": "writing 120, no subtest less than 110"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ucas-code",
+        "type": "other",
+        "summary": "To be considered for English Literature you must apply with a UCAS code for English Literature, alone or in a joint degree.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gla.ac.uk/undergraduate/degrees/englishliterature/",
+            "title": "University of Glasgow: English Literature MA, 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "you must apply using a UCAS code for English Literature, either as a single subject or as part of a Joint Honours combination."
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee, Arts and Social Sciences",
+        "feeCategory": "EU and international students",
+        "appliesToBulgarian": true,
+        "amount": 28275,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "Glasgow calls these expected rates. Its EU scholarship page describes a £5,000 yearly discount for new students with EU fee status, subject to its conditions.",
+        "evidence": [
+          {
+            "url": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
+            "title": "University of Glasgow: Tuition fees for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The below table outlines expected tuition fee rates for 2027/28 for EU and international students."
+          },
+          {
+            "url": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
+            "title": "University of Glasgow: Tuition fees for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Arts and Social Sciences programmes | £28,275"
+          },
+          {
+            "url": "https://www.gla.ac.uk/undergraduate/fees/intlfees/",
+            "title": "University of Glasgow: Tuition fees for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "EU students that meet our criteria for EU Fee Status will have an International tuition fee applied"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Applicants to most undergraduate courses",
+        "status": "confirmed",
+        "note": "The programme page gives 30 June for international students but doesn't say whether EU applicants count as international. 13 January is the safe date.",
+        "evidence": [
+          {
+            "url": "https://www.gla.ac.uk/undergraduate/degrees/englishliterature/",
+            "title": "University of Glasgow: English Literature MA, 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "13 January: all other UK applicants (unless otherwise stated on the UCAS website) 30 June: international students."
+          },
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "13 Jan (18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": "https://www.gla.ac.uk/scholarships/euwelcomeawardug/",
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Academic requirements and any Bulgarian diploma grades could not be read: that part of the programme page loads separately. Open the page and check.",
+      "Does the 30 June deadline for international students cover a Bulgarian applicant?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "kcl-law",
+    "officialTitle": "Law LLB",
+    "award": "LLB",
+    "degreeLevel": "bachelor",
+    "campus": "London (Strand and Waterloo campuses)",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb",
+    "admissionsUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb/entry-requirements",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "academic-a-level",
+        "type": "academic",
+        "summary": "The required level is A*AA at A level, with no required subjects; the Bulgarian diploma equivalent is in the page's country selector and could not be read.",
+        "mandatory": "required",
+        "applicantCategory": "A-level applicants (Bulgarian equivalent not read)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb/entry-requirements",
+            "title": "King's College London: Law LLB entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Required grades: A*AA"
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need King's English band B, for example IELTS Academic 7.0 with 6.5 in each skill, Cambridge 185 with 176 in each skill, or PTE Academic 69 with 62 in each skill.",
+        "mandatory": "required",
+        "applicantCategory": "International applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb/entry-requirements",
+            "title": "King's College London: Law LLB entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "English language band: B"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+            "title": "King's College London: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS (Academic) | 7.0 overall with a minimum of 6.5 in each skill"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+            "title": "King's College London: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "185 overall with a minimum of 176 in each skill"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+            "title": "King's College London: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "69 overall with a minimum of 62 in each communicative skill"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 7.0,
+              "components": "minimum 6.5 in each skill"
+            },
+            {
+              "test": "cambridge",
+              "min": 185,
+              "components": "minimum 176 in each skill"
+            },
+            {
+              "test": "pte",
+              "min": 69,
+              "components": "minimum 62 in each communicative skill"
+            }
+          ]
+        }
+      },
+      {
+        "id": "lnat",
+        "type": "admission_test",
+        "summary": "Every applicant must take the LNAT law test between 1 September and 31 December of the cycle in which they apply.",
+        "mandatory": "required",
+        "applicantCategory": "All Home and Overseas applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb/entry-requirements",
+            "title": "King's College London: Law LLB entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "All applicants are required to take the National Admissions Test for Law (LNAT) by 31 December."
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb/entry-requirements",
+            "title": "King's College London: Law LLB entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "the LNAT must be taken between 1 September and 31 December in the admissions cycle you are submitting your application."
+          }
+        ],
+        "value": {
+          "admissionTest": "LNAT"
+        }
+      },
+      {
+        "id": "no-resits",
+        "type": "other",
+        "summary": "King's does not accept resit students for its Law programmes, apart from significant mitigating circumstances.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb/entry-requirements",
+            "title": "King's College London: Law LLB entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "we do not accept resit students for entry to any of our undergraduate Law programmes."
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "International",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "unverified",
+        "note": "A figure was found in the page's data without an academic year, so it isn't shown. Check the fee on the King's page.",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb/fees",
+            "title": "King's College London: Law LLB fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "\"internationalFee\":\"35,900\""
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/tuition-fees",
+            "title": "King's College London: Undergraduate tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The UK government has confirmed that students from the EU, EEA or Switzerland starting their course in 2021 or later will no longer be eligible for home fee status, and will instead pay the international tuition fee rate."
+          }
+        ]
+      },
+      {
+        "id": "deposit-international",
+        "kind": "deposit",
+        "label": "Deposit for international students",
+        "feeCategory": "International",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": "GBP",
+        "period": "once",
+        "academicYear": null,
+        "status": "unverified",
+        "note": "A figure was found in the page's data without an academic year, so it isn't shown. Check the fee on the King's page.",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb/fees",
+            "title": "King's College London: Law LLB fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "\"internationalFeeDeposit\":\"2,000\""
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "lnat-sit-by",
+        "label": "Last day to sit the LNAT",
+        "type": "test_booking",
+        "date": "2026-12-31",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All LLB Law applicants",
+        "status": "confirmed",
+        "note": "This is the last day to sit the test, not to book it. Slots depend on the test centre, so book earlier.",
+        "evidence": [
+          {
+            "url": "https://lnat.ac.uk/registration/dates-and-deadlines/",
+            "title": "LNAT: Dates and deadlines, 2026-27 cycle",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "31 December 2026: Sit the LNAT before or on 31 December 2026."
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb/entry-requirements",
+            "title": "King's College London: Law LLB entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "we will be unable to consider your application further if you have not sat your LNAT by 31 December."
+          }
+        ]
+      },
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Home and Overseas applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb/entry-requirements",
+            "title": "King's College London: Law LLB entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "ensuring you submit before the UCAS January Equal Consideration deadline"
+          },
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "13 Jan (18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "The Bulgarian diploma grade equal to A*AA is in a country selector on the entry page that could not be read.",
+      "Confirm the fee and its year on the fees page in a browser.",
+      "What are the 2027/28 tuition fee and deposit? The figures found (GBP 35,900 and GBP 2,000) had no year next to them."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "ucl-architecture",
+    "officialTitle": "Architecture BSc",
+    "award": null,
+    "degreeLevel": "bachelor",
+    "campus": "London",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": null,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "2027 entry",
+    "activeForIntake": null,
+    "programmeUrl": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/architecture-bsc",
+    "admissionsUrl": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/architecture-bsc",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "entry-requirements",
+        "type": "academic",
+        "summary": "We couldn't open UCL's website, so we haven't read the entry requirements.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": []
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "Overseas",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "We couldn't open UCL's website, so we haven't read the fee.",
+        "evidence": []
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "2027 entry",
+        "applicantCategory": "Applicants to most undergraduate courses",
+        "status": "confirmed",
+        "note": "From the UCAS calendar for most courses; UCL's own page could not be opened to confirm it.",
+        "evidence": [
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "13 Jan (18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "low",
+    "unresolvedQuestions": [
+      "We couldn't open UCL's website. Still to check: title, degree, start month, length, portfolio, grades, Bulgarian diploma equivalent, English level and fee."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "tcd-computer-science",
+    "officialTitle": "Computer Science",
+    "award": "B.A. (Moderatorship)",
+    "degreeLevel": "bachelor",
+    "campus": "Dublin",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 4,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "2027 entry",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.tcd.ie/courses/undergraduate/courses/computer-science/",
+    "admissionsUrl": "https://www.tcd.ie/study/country/bulgaria/",
+    "applicationPortal": {
+      "name": "CAO",
+      "url": "https://www.cao.ie/"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-diploma",
+        "type": "academic",
+        "summary": "You need a pass in 5 recognised subjects, including examined subjects, with grade 5 or better in English, Mathematics and another language.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma of Completed Secondary Education",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tcd.ie/study/country/bulgaria/",
+            "title": "Trinity College Dublin: Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Pass in 5 distinct recognised subjects which must include examined subjects and 3 subjects at grade 5 or better to include English, Mathematics, and another language."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics",
+            "English"
+          ]
+        }
+      },
+      {
+        "id": "mathematics",
+        "type": "subject",
+        "summary": "The course asks for Leaving Certificate H4 Mathematics, which CAO compares to grade 5 in an examined subject in Bulgaria.",
+        "mandatory": "required",
+        "applicantCategory": "Leaving Certificate level, compared for Bulgarian applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tcd.ie/courses/undergraduate/courses/computer-science/",
+            "title": "Trinity College Dublin: Computer Science",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "H4 Mathematics"
+          },
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "H4 5 in examined subject"
+          }
+        ]
+      },
+      {
+        "id": "points",
+        "type": "other",
+        "summary": "Places go to the highest points: the course needed 498 in 2026, and a Bulgarian diploma average of 6 gives 505 points while 5.5 gives 406.",
+        "mandatory": "conditional",
+        "condition": "When more people apply than there are places. The points needed change every year.",
+        "applicantCategory": "EU applicants through CAO",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tcd.ie/courses/undergraduate/courses/computer-science/",
+            "title": "Trinity College Dublin: Computer Science",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "CAO Points 498 (2026)"
+          },
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "6 505 5.5 406 5 369 4.5 331 4 309 3.5 287 3 284"
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need Trinity Band B English, for example IELTS Academic 6.5 with 6.0 in each band, Cambridge 180, PTE Academic 69 or Duolingo 120.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tcd.ie/courses/undergraduate/courses/computer-science/",
+            "title": "Trinity College Dublin: Computer Science",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applicants to this course are required to meet Band B (Standard Entry) English language requirements."
+          },
+          {
+            "url": "https://www.tcd.ie/study/english-language-requirements/",
+            "title": "Trinity College Dublin: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "6.5 overall 6.0 in each band | 120 overall 100 in each subscore"
+          },
+          {
+            "url": "https://www.tcd.ie/study/english-language-requirements/",
+            "title": "Trinity College Dublin: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "180 overall no score below 170 | 69 overall 59 in each section"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "6.0 in each band"
+            },
+            {
+              "test": "cambridge",
+              "min": 180,
+              "components": "no score below 170"
+            },
+            {
+              "test": "pte",
+              "min": 69,
+              "components": "59 in each section"
+            },
+            {
+              "test": "duolingo",
+              "min": 120,
+              "components": "100 in each subscore"
+            }
+          ]
+        }
+      },
+      {
+        "id": "results",
+        "type": "document",
+        "summary": "Send or upload your official exam results and your final-year school results to CAO.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must send or upload a copy of your official examination results and your results from the final year of school."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "translation",
+        "type": "document",
+        "summary": "Both documents need a translation; CAO asks for English where the original is not in English or Irish.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Both documents should be accompanied by a translation."
+          },
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "An English translation is required in the case of qualifications not issued originally in English or Irish"
+          }
+        ],
+        "value": {
+          "responsible": "translator"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "EU tuition, year 1",
+        "feeCategory": "EU tuition",
+        "appliesToBulgarian": true,
+        "amount": 4982,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "The state may pay this for you under the Free Fees Initiative. A first-degree student who is an EU citizen and has lived in the EU for three of the last five years should check. The student contribution is still due.",
+        "evidence": [
+          {
+            "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+            "title": "Trinity College Dublin: Undergraduate fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Computer Science (Year 5 is postgraduate) | €4,982.00 | €2,350.00 | €7,332.00 | €30,450.00"
+          },
+          {
+            "url": "https://www.tcd.ie/academicregistry/fees-and-payments/eu-eligibility-fees/",
+            "title": "Trinity College Dublin: EU fee eligibility",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "I am an EU citizen and have always lived in the EU, EEA, Untied Kingdom1 or Swiss Confederation."
+          },
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Course fees and the Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Tuition fees may be paid in respect of the full-time students who have been ordinarily resident in an EU/EEA/Swiss State/United Kingdom for at least three of the five years preceding their entry to their third-level course and who meet the criteria of the scheme."
+          }
+        ]
+      },
+      {
+        "id": "student-contribution",
+        "kind": "other",
+        "label": "EU student contribution",
+        "feeCategory": "EU undergraduates",
+        "appliesToBulgarian": true,
+        "amount": 2350,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "Charged as well as tuition.",
+        "evidence": [
+          {
+            "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+            "title": "Trinity College Dublin: Undergraduate fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Computer Science (Year 5 is postgraduate) | €4,982.00 | €2,350.00 | €7,332.00 | €30,450.00"
+          }
+        ]
+      },
+      {
+        "id": "student-levies",
+        "kind": "other",
+        "label": "Student Levies and Charges",
+        "feeCategory": "All students",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "The 2027/28 amount was not found.",
+        "evidence": [
+          {
+            "url": "https://www.tcd.ie/courses/undergraduate/fees/",
+            "title": "Trinity College Dublin: Undergraduate fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "students are required to pay a Student Levies and Charges fee annually."
+          }
+        ]
+      },
+      {
+        "id": "cao-fee",
+        "kind": "application_fee",
+        "label": "CAO application fee",
+        "feeCategory": "All CAO applicants",
+        "appliesToBulgarian": true,
+        "amount": 50,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "Online or paper, until 1 February 2027.",
+        "evidence": [
+          {
+            "url": "https://www.cao.ie/help_files/fees.php",
+            "title": "CAO: 2027 Application Fees",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "€50 | 1 Feb 2027 (17:00)"
+          }
+        ]
+      },
+      {
+        "id": "cao-fee-early",
+        "kind": "application_fee",
+        "label": "CAO application fee, early online rate",
+        "feeCategory": "All CAO applicants",
+        "appliesToBulgarian": true,
+        "amount": 35,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "Paid instead of the €50 fee if you apply online by 20 January 2027, 17:00.",
+        "evidence": [
+          {
+            "url": "https://www.cao.ie/help_files/fees.php",
+            "title": "CAO: 2027 Application Fees",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "€35 | 20 Jan 2027 (17:00)"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "cao-open",
+        "label": "CAO applications open",
+        "type": "application_open",
+        "date": "2026-11-05",
+        "time": "12:00",
+        "timezone": "Europe/Dublin",
+        "academicYear": "2027/28",
+        "intake": "2027 entry",
+        "applicantCategory": "EU applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/CAO_Important_Dates_2027.pdf",
+            "title": "CAO: Application Timeline and Instructions 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "CAO Application Process Opens 5 November 2026 at 12:00pm"
+          }
+        ]
+      },
+      {
+        "id": "cao-close",
+        "label": "CAO normal closing date",
+        "type": "application_close",
+        "date": "2027-02-01",
+        "time": "17:00",
+        "timezone": "Europe/Dublin",
+        "academicYear": "2027/28",
+        "intake": "2027 entry",
+        "applicantCategory": "EU applicants",
+        "status": "confirmed",
+        "note": "CAO also lists a late online application until 1 May 2027, 17:00, for €65. Some courses have restrictions, so treat 1 February as the deadline.",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/CAO_Important_Dates_2027.pdf",
+            "title": "CAO: Application Timeline and Instructions 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Normal Application Closing Date 1 February 2027 at 5:00pm"
+          },
+          {
+            "url": "https://www.cao.ie/help_files/fees.php",
+            "title": "CAO: 2027 Application Fees",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "1 Feb 2027 (17:00)"
+          }
+        ]
+      },
+      {
+        "id": "cao-results",
+        "label": "Exam results should reach CAO for Round 1",
+        "type": "document_upload",
+        "date": "2027-08-01",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027 entry",
+        "applicantCategory": "EU/EFTA/UK applicants waiting for this year's results",
+        "status": "estimated",
+        "note": "The source says \"generally\" and gives the day without a year, in its document for 2027 entry.",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Generally, for Round 1, this means results should arrive with CAO no later than 1 August."
+          },
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "This document is for 2027 entry."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Bonus points for maths: Trinity's Bulgaria page says they don't apply, but CAO's 2027 guidelines give 25 for a grade of at least 5 in the profiled maths matura. Ask Trinity.",
+      "The start month is not stated on the pages read.",
+      "Confirm that a Bulgarian applicant gets the Free Fees Initiative; without it the €4,982 tuition is payable.",
+      "The 2027/28 Student Levies and Charges amount was not found.",
+      "CAO's guidelines say diplomas from professional schools are only accepted with Matriculation; Trinity's page says this without naming a school type."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "ucd-agricultural-science",
+    "officialTitle": "Agricultural Science",
+    "award": null,
+    "degreeLevel": "bachelor",
+    "campus": "Dublin",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": null,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "2027 entry",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.ucd.ie/myucd/courses/agriculture-food-science/agricultural-science/",
+    "admissionsUrl": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+    "applicationPortal": {
+      "name": "CAO",
+      "url": "https://www.cao.ie/"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-minimum",
+        "type": "academic",
+        "summary": "For an honours degree the national minimum is a pass in 5 recognised subjects, with at least 2 examined subjects and 2 or 3 subjects at grade 5 or better, depending on the university.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma of Completed Secondary Education",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2 H5 required Pass in 5 distinct recognised subjects which must include at least 2 examined subjects and 2 subjects at grade 5 or better"
+          },
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The minimum standard may be higher in individual HEIs and/or for individual courses."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "Proof of English is required; the national minimum includes IELTS Academic 6.5 with 6.0 in each band, or Duolingo 120, and a university may ask for more.",
+        "mandatory": "required",
+        "applicantCategory": "EU/EFTA/UK applicants (national minimum)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "An average score of 6.5 over all components"
+          },
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "and a minimum of 6.0 in each band."
+          },
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A score of 120 is required with at least 110 in each subscore."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "minimum 6.0 in each band"
+            },
+            {
+              "test": "duolingo",
+              "min": 120,
+              "components": "at least 110 in each subscore"
+            }
+          ]
+        }
+      },
+      {
+        "id": "points",
+        "type": "other",
+        "summary": "Places are given by points: a Bulgarian diploma average of 6 gives 505 points, 5.5 gives 406 and 5 gives 369.",
+        "mandatory": "conditional",
+        "condition": "When more people apply than there are places. The points needed change every year.",
+        "applicantCategory": "EU applicants through CAO",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "6 505 5.5 406 5 369 4.5 331 4 309 3.5 287 3 284"
+          }
+        ]
+      },
+      {
+        "id": "degree-option",
+        "type": "other",
+        "summary": "You can apply for DN250 only once and must choose one of its degree options on the CAO form.",
+        "mandatory": "required",
+        "applicantCategory": "CAO applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/handbook/handbook2027/hb.pdf",
+            "title": "CAO Handbook 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "NOTE: You can apply for DN250 only once. You must indicate one of the above options on the CAO application form."
+          }
+        ]
+      },
+      {
+        "id": "results",
+        "type": "document",
+        "summary": "Send or upload your official exam results and your final-year school results to CAO.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must send or upload a copy of your official examination results and your results from the final year of school."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "translation",
+        "type": "document",
+        "summary": "Both documents need a translation; CAO asks for English where the original is not in English or Irish.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Both documents should be accompanied by a translation."
+          },
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "An English translation is required in the case of qualifications not issued originally in English or Irish"
+          }
+        ],
+        "value": {
+          "responsible": "translator"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "EU tuition",
+        "feeCategory": "EU undergraduates",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "We couldn't open UCD's website, so we haven't read the tuition fee. The Free Fees Initiative may cover it.",
+        "evidence": []
+      },
+      {
+        "id": "student-contribution",
+        "kind": "other",
+        "label": "Student contribution",
+        "feeCategory": "Students eligible for the Free Fees Initiative",
+        "appliesToBulgarian": true,
+        "amount": 2350,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "A national charge, published here for 2026/27. The 2027/28 figure for UCD was not read.",
+        "evidence": [
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Course fees and the Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "students who are eligible for the Free Fees Initiative are required to pay a student contribution charge of €2,350 per year (2026/27 academic year)."
+          },
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Course fees and the Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Tuition fees may be paid in respect of the full-time students who have been ordinarily resident in an EU/EEA/Swiss State/United Kingdom for at least three of the five years preceding their entry to their third-level course and who meet the criteria of the scheme."
+          }
+        ]
+      },
+      {
+        "id": "cao-fee",
+        "kind": "application_fee",
+        "label": "CAO application fee",
+        "feeCategory": "All CAO applicants",
+        "appliesToBulgarian": true,
+        "amount": 50,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "Online or paper, until 1 February 2027.",
+        "evidence": [
+          {
+            "url": "https://www.cao.ie/help_files/fees.php",
+            "title": "CAO: 2027 Application Fees",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "€50 | 1 Feb 2027 (17:00)"
+          }
+        ]
+      },
+      {
+        "id": "cao-fee-early",
+        "kind": "application_fee",
+        "label": "CAO application fee, early online rate",
+        "feeCategory": "All CAO applicants",
+        "appliesToBulgarian": true,
+        "amount": 35,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "Paid instead of the €50 fee if you apply online by 20 January 2027, 17:00.",
+        "evidence": [
+          {
+            "url": "https://www.cao.ie/help_files/fees.php",
+            "title": "CAO: 2027 Application Fees",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "€35 | 20 Jan 2027 (17:00)"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "cao-open",
+        "label": "CAO applications open",
+        "type": "application_open",
+        "date": "2026-11-05",
+        "time": "12:00",
+        "timezone": "Europe/Dublin",
+        "academicYear": "2027/28",
+        "intake": "2027 entry",
+        "applicantCategory": "EU applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/CAO_Important_Dates_2027.pdf",
+            "title": "CAO: Application Timeline and Instructions 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "CAO Application Process Opens 5 November 2026 at 12:00pm"
+          }
+        ]
+      },
+      {
+        "id": "cao-close",
+        "label": "CAO normal closing date",
+        "type": "application_close",
+        "date": "2027-02-01",
+        "time": "17:00",
+        "timezone": "Europe/Dublin",
+        "academicYear": "2027/28",
+        "intake": "2027 entry",
+        "applicantCategory": "EU applicants",
+        "status": "confirmed",
+        "note": "CAO also lists a late online application until 1 May 2027, 17:00, for €65. Some courses have restrictions, so treat 1 February as the deadline.",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/CAO_Important_Dates_2027.pdf",
+            "title": "CAO: Application Timeline and Instructions 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Normal Application Closing Date 1 February 2027 at 5:00pm"
+          },
+          {
+            "url": "https://www.cao.ie/help_files/fees.php",
+            "title": "CAO: 2027 Application Fees",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "1 Feb 2027 (17:00)"
+          }
+        ]
+      },
+      {
+        "id": "cao-results",
+        "label": "Exam results should reach CAO for Round 1",
+        "type": "document_upload",
+        "date": "2027-08-01",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027 entry",
+        "applicantCategory": "EU/EFTA/UK applicants waiting for this year's results",
+        "status": "estimated",
+        "note": "The source says \"generally\" and gives the day without a year, in its document for 2027 entry.",
+        "evidence": [
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Generally, for Round 1, this means results should arrive with CAO no later than 1 August."
+          },
+          {
+            "url": "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf",
+            "title": "CAO: Guidelines for EU, EFTA and UK applicants, 2027 entry",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "This document is for 2027 entry."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "We couldn't open UCD's website. Still to check: award, length, required subjects (such as maths and a laboratory science), tuition and last year's points.",
+      "Which national minimum does UCD use: 2 or 3 subjects at grade 5 or better?",
+      "CAO's 2027 guidelines give 25 bonus points for a grade of at least 5 in the profiled maths matura; confirm that UCD applies this."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "oxford-ppe",
+    "officialTitle": "Philosophy, Politics and Economics",
+    "award": null,
+    "degreeLevel": "bachelor",
+    "campus": "Oxford",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": null,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "2027 entry",
+    "activeForIntake": null,
+    "programmeUrl": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/philosophy-politics-and-economics",
+    "admissionsUrl": "https://www.ox.ac.uk/admissions/undergraduate/applying-to-oxford/for-international-students/international-qualifications",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "entry-requirements",
+        "type": "academic",
+        "summary": "We couldn't open Oxford's website, so we haven't read the entry requirements.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": []
+      },
+      {
+        "id": "admission-test",
+        "type": "admission_test",
+        "summary": "Whether this course needs an admissions test for 2027 entry has not been confirmed.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": []
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "Overseas",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "We couldn't open Oxford's website, so we haven't read the fee.",
+        "evidence": []
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-oxford-deadline",
+        "label": "UCAS deadline for Oxford and Cambridge",
+        "type": "application_close",
+        "date": "2026-10-15",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "2027 entry",
+        "applicantCategory": "Applicants to the universities of Oxford and Cambridge",
+        "status": "confirmed",
+        "note": "This deadline has passed. The deadline for 2028 entry was not found.",
+        "evidence": [
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "15 Oct (18:00 UK time) Equal consideration date for applications to the universities of Oxford and Cambridge, and for most courses in medicine, dentistry, and veterinary medicine/science"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "low",
+    "unresolvedQuestions": [
+      "We couldn't open Oxford's website. Still to check: title, degree, length, grades, Bulgarian diploma equivalent, admissions test, interview, English level and fee.",
+      "The 2027 entry deadline has passed; dates for 2028 entry are still needed."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  }
+]

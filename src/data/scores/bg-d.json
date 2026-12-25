@@ -1,0 +1,2506 @@
+[
+ {
+  "id": "pu-informatics-2026",
+  "universityId": "uni-plovdiv",
+  "specialties": [
+   "Математика",
+   "Бизнес математика",
+   "Приложна математика",
+   "Математика, информатика и информационни технологии",
+   "Информационни технологии, математика и образователен мениджмънт",
+   "Информатика",
+   "Бизнес информационни технологии",
+   "Софтуерни технологии и дизайн",
+   "Софтуерно инженерство",
+   "Изкуствен интелект",
+   "Информационна и мрежова сигурност"
+  ],
+  "fieldIds": [
+   "computing",
+   "mathematics"
+  ],
+  "programmeIds": [
+   "pu-software-engineering"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 36,
+  "options": [
+   {
+    "id": "main",
+    "label": "Exam or matura in Mathematics, Informatics or IT",
+    "terms": [
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "mathematics",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "informatics",
+        "min": 3
+       },
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "matura",
+        "subject": "informatics"
+       },
+       {
+        "kind": "matura",
+        "subject": "information-technology"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "informatics"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "information-technology"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bulgarian-matura",
+    "label": "Matura in Bulgarian, counted at 80%",
+    "terms": [
+     {
+      "weight": 2.4,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "informatics"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "information-technology"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The university does not publish a maximum here. We worked it out from the best possible grades.",
+   "You need a score of at least 18.00 to be ranked.",
+   "If your diploma shows both a matura grade and a course grade in the same subject, the matura grade counts.",
+   "A state qualification exam in the field of Computer Science (code 481) is also accepted.",
+   "Olympiad and competition results can replace an exam in some cases. Check the rules of the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/1874/",
+    "title": "Приложение 1: Балообразуване, ПУ „Паисий Хилендарски“, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Изкуствен интелект (Р) Информационна и мрежова сигурност (Р) 3xИ+2xO1+O2 И: КСИ (Математика или Информатика"
+   },
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/1874/",
+    "title": "Приложение 1: Балообразуване, ПУ „Паисий Хилендарски“, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "ДЗИ (Математика или Информатика, или Информационни технологии, или 80% от Български език и литература)"
+   },
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/1874/",
+    "title": "Приложение 1: Балообразуване, ПУ „Паисий Хилендарски“, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "О1: Математика О2: Математика или Информатика, или Информационни технологии"
+   },
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/2594/",
+    "title": "Образуване на бала за класиране, ПУ, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Не участват в класирането кандидат-студенти с бал, по-нисък от минималния за прием в университета (18,00)."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "pu-psychology-2026",
+  "universityId": "uni-plovdiv",
+  "specialties": [
+   "Психология"
+  ],
+  "fieldIds": [
+   "psychology"
+  ],
+  "programmeIds": [
+   "pu-psychology"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 36,
+  "options": [
+   {
+    "id": "exam",
+    "label": "Entrance exam",
+    "terms": [
+     {
+      "weight": 6,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "history",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "mathematics",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "biology",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "english",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "german",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "french",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "spanish",
+        "min": 3
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "two-maturas",
+    "label": "Two maturas",
+    "terms": [
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 4,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "philosophy"
+       },
+       {
+        "kind": "matura",
+        "subject": "history"
+       },
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "matura",
+        "subject": "english"
+       },
+       {
+        "kind": "matura",
+        "subject": "german"
+       },
+       {
+        "kind": "matura",
+        "subject": "french"
+       },
+       {
+        "kind": "matura",
+        "subject": "spanish"
+       },
+       {
+        "kind": "matura",
+        "subject": "russian"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The university does not publish a maximum here. We worked it out from the best possible grades.",
+   "You need a score of at least 18.00 to be ranked.",
+   "You must also pass a check of your speaking and communication skills."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/1874/",
+    "title": "Приложение 1: Балообразуване, ПУ „Паисий Хилендарски“, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Психология (Р, З) 6хИ или 2хДЗИ1 + 4хДЗИ2"
+   },
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/1874/",
+    "title": "Приложение 1: Балообразуване, ПУ „Паисий Хилендарски“, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "ДЗИ1: ДЗИ (Български език и литература) ДЗИ2: ДЗИ (Философия/Философски цикъл или История и цивилизации, или Математика, или Биология и здравно образование, или Английски език, или Немски език, или Френски език, или Испански език, или Руски език)"
+   },
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/2594/",
+    "title": "Образуване на бала за класиране, ПУ, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Не участват в класирането кандидат-студенти с бал, по-нисък от минималния за прием в университета (18,00)."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "pu-english-2026",
+  "universityId": "uni-plovdiv",
+  "specialties": [
+   "Английска филология",
+   "Български език и английски език",
+   "Английски език и културно наследство",
+   "Лингвистика с ИТ (англ. език с втори чужд език)",
+   "Приложна лингвистика (англ. език с втори чужд език)",
+   "Лингвистика с маркетинг (англ. език с втори чужд език)",
+   "Лингвистика с бизнес администрация (англ. език с втори чужд език)"
+  ],
+  "fieldIds": [
+   "languages"
+  ],
+  "programmeIds": [
+   "pu-english-philology"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 36,
+  "options": [
+   {
+    "id": "full",
+    "label": "Entrance exam, or matura at level B2",
+    "terms": [
+     {
+      "weight": 6,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "english",
+        "min": 3
+       },
+       {
+        "kind": "matura",
+        "subject": "english",
+        "name": "ДЗИ по английски език на ниво B2 (или положен 2008–2021 г.)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "b2-1",
+    "label": "Matura at level B2.1, counted at 90%",
+    "terms": [
+     {
+      "weight": 5.4,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "english",
+        "name": "ДЗИ по английски език на ниво B2.1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "b1",
+    "label": "Matura at level B1, counted at 80%",
+    "terms": [
+     {
+      "weight": 4.8,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "english",
+        "name": "ДЗИ по английски език на ниво B1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "b1-1",
+    "label": "Matura at level B1.1, counted at 70%",
+    "terms": [
+     {
+      "weight": 4.2,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "english",
+        "name": "ДЗИ по английски език на ниво B1.1"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The university does not publish a maximum here. We worked it out from the best possible grades.",
+   "You need a score of at least 18.00 to be ranked.",
+   "Accepted English certificates can replace the exam. The university converts them with its own table.",
+   "Olympiad and competition results can replace an exam in some cases. Check the rules of the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/1874/",
+    "title": "Приложение 1: Балообразуване, ПУ „Паисий Хилендарски“, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "И: КСИ (Английски език) или ДЗИ* (Английски език) или СЧЕ (Английски език) или ОС (Английски език)"
+   },
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/1874/",
+    "title": "Приложение 1: Балообразуване, ПУ „Паисий Хилендарски“, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Ниво В 2.1: 0.9хДЗИ Ниво В 1: 0.8хДЗИ Ниво В 1.1: 0.7хДЗИ"
+   },
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/2594/",
+    "title": "Образуване на бала за класиране, ПУ, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Не участват в класирането кандидат-студенти с бал, по-нисък от минималния за прием в университета (18,00)."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "pu-law-2026",
+  "universityId": "uni-plovdiv",
+  "specialties": [
+   "Право"
+  ],
+  "fieldIds": [
+   "law"
+  ],
+  "programmeIds": [
+   "pu-law"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 36,
+  "options": [
+   {
+    "id": "matura",
+    "label": "Matura",
+    "terms": [
+     {
+      "weight": 5,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The university does not publish a maximum here. We worked it out from the best possible grades.",
+   "You need a score of at least 18.00 to be ranked.",
+   "If you have no matura grade at all (an older diploma), the score is six times your diploma average."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/1874/",
+    "title": "Приложение 1: Балообразуване, ПУ „Паисий Хилендарски“, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Право (Р) 5xДЗИ + СО Само за кандидатите без оценка от ДЗИ: 6хСО"
+   },
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/2594/",
+    "title": "Образуване на бала за класиране, ПУ, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Не участват в класирането кандидат-студенти с бал, по-нисък от минималния за прием в университета (18,00)."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "pu-economics-2026",
+  "universityId": "uni-plovdiv",
+  "specialties": [
+   "Икономика и бизнес",
+   "Маркетинг",
+   "Финанси",
+   "Счетоводство",
+   "Бизнес мениджмънт",
+   "Публична администрация",
+   "Мениджмънт на туристическия бизнес"
+  ],
+  "fieldIds": [
+   "economics",
+   "business"
+  ],
+  "programmeIds": [],
+  "academicYear": "2026/27",
+  "maxScore": 36,
+  "options": [
+   {
+    "id": "one-grade",
+    "label": "Matura or entrance exam",
+    "terms": [
+     {
+      "weight": 6,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "geography",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "mathematics",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "history",
+        "min": 3
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian",
+        "min": 3
+       },
+       {
+        "kind": "matura",
+        "subject": "geography"
+       },
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "matura",
+        "subject": "history"
+       },
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The university does not publish a maximum here. We worked it out from the best possible grades.",
+   "You need a score of at least 18.00 to be ranked.",
+   "Olympiad and competition results can replace an exam in some cases. Check the rules of the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/1874/",
+    "title": "Приложение 1: Балообразуване, ПУ „Паисий Хилендарски“, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Мениджмънт на туристическия бизнес (Р, З) 6хИ И: КСИ (География на България, или Математика, или История на България, или Български език)"
+   },
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/1874/",
+    "title": "Приложение 1: Балообразуване, ПУ „Паисий Хилендарски“, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "ДЗИ (География и икономика, или Математика, или История и цивилизации, или Български език и литература) или ОС (Математика)"
+   },
+   {
+    "url": "https://uni-plovdiv.bg/pages/index/2594/",
+    "title": "Образуване на бала за класиране, ПУ, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Не участват в класирането кандидат-студенти с бал, по-нисък от минималния за прием в университета (18,00)."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "vtu-law-2027",
+  "universityId": "vtu",
+  "specialties": [
+   "Право"
+  ],
+  "fieldIds": [
+   "law"
+  ],
+  "programmeIds": [
+   "vtu-law"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "main",
+    "label": "Matura or entrance exam",
+    "terms": [
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian",
+        "name": "Български език (тест)"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "The part-time form is for paid places only."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.uni-vt.bg/bul/pages/?zid=1&page=16",
+    "title": "Специалности и балообразуване, ВТУ, прием 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "оценката от ДЗИ по български език и литература с коефициент 2 или оценката по български език (тест) с коефициент 2 + общия успех от дипломата за средно образование с коефициент 2. Максимален бал – 24,00."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "vtu-english-2027",
+  "universityId": "vtu",
+  "specialties": [
+   "Английска филология",
+   "Приложна лингвистика. Английски и втори чужд език с информационни технологии",
+   "Приложна лингвистика с два чужди езика (английски и втори чужд език), преводачески профил",
+   "Приложна лингвистика с два чужди езика (английски и втори чужд език) с международен туризъм",
+   "Приложна лингвистика с два чужди езика (английски и втори чужд език) с бизнес комуникации",
+   "Приложна лингвистика с два чужди езика (английски и втори чужд език) с международни отношения"
+  ],
+  "fieldIds": [
+   "languages"
+  ],
+  "programmeIds": [
+   "vtu-english-philology"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 26.4,
+  "options": [
+   {
+    "id": "main",
+    "label": "Matura or entrance exam",
+    "terms": [
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "english"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "english",
+        "name": "Английски език (тест)"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "profile",
+    "label": "Profile matura (taken since 2022), with the higher coefficient 2.4",
+    "terms": [
+     {
+      "weight": 2.4,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "english",
+        "name": "ДЗИ по профилиращ учебен предмет: Английски език"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "The university does not publish a maximum here. We worked it out from the best possible grades.",
+   "If you have several valid grades, the one that gives the highest score counts.",
+   "Accepted certificates: TOEFL, Cambridge, IELTS, Pearson and ECPE or ALCE. The page we read does not show how they are converted."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.uni-vt.bg/bul/pages/?zid=1&page=16",
+    "title": "Специалности и балообразуване, ВТУ, прием 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Балообразуване: оценката от ДЗИ с коефициент 2 или оценката от ДЗИ по профилиращ учебен предмет с коефициент 2,4 или оценката от изпита с коефициент 2 + общия успех от дипломата с коефициент 2."
+   },
+   {
+    "url": "https://www.uni-vt.bg/bul/pages/?zid=1&page=16",
+    "title": "Специалности и балообразуване, ВТУ, прием 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "По избор: ДЗИ по английски език ДЗИ по профилиращ учебен предмет по английски език Конкурсен изпит: Английски език (тест) Сертификати:"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "vtu-psychology-2027",
+  "universityId": "vtu",
+  "specialties": [
+   "Психология"
+  ],
+  "fieldIds": [
+   "psychology"
+  ],
+  "programmeIds": [
+   "vtu-psychology"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 26.4,
+  "options": [
+   {
+    "id": "main",
+    "label": "Matura or entrance exam",
+    "terms": [
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "matura",
+        "subject": "history"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian",
+        "name": "Български език (тест)"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "history",
+        "name": "История на България (тест)"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "english",
+        "name": "Английски език (тест)"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "profile",
+    "label": "Profile matura (taken since 2022), with the higher coefficient 2.4",
+    "terms": [
+     {
+      "weight": 2.4,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "history",
+        "name": "ДЗИ по профилиращ учебен предмет: История и цивилизации"
+       },
+       {
+        "kind": "matura",
+        "subject": "foreign-language",
+        "name": "ДЗИ по профилиращ учебен предмет: Чужд език"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "The university does not publish a maximum here. We worked it out from the best possible grades.",
+   "If you have several valid grades, the one that gives the highest score counts."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.uni-vt.bg/bul/pages/?zid=1&page=16",
+    "title": "Специалности и балообразуване, ВТУ, прием 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Балообразуване: оценката от ДЗИ с коефициент 2 или оценката от ДЗИ по профилиращ учебен предмет с коефициент 2,4 или оценката от изпита с коефициент 2 + общия успех от дипломата с коефициент 2."
+   },
+   {
+    "url": "https://www.uni-vt.bg/bul/pages/?zid=1&page=16",
+    "title": "Специалности и балообразуване, ВТУ, прием 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Психология (Р, З) | По избор: ДЗИ: Български език и литература История и цивилизации ДЗИ по профилиращ учебен предмет: История и цивилизации Чужд език Конкурсни изпити: Български език (тест) История на България (тест) Английски език (тест)"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "vtu-economics-2027",
+  "universityId": "vtu",
+  "specialties": [
+   "Публична администрация",
+   "Стопанско управление",
+   "Финанси",
+   "Маркетинг",
+   "Счетоводство и контрол",
+   "Международни икономически отношения"
+  ],
+  "fieldIds": [
+   "economics",
+   "business"
+  ],
+  "programmeIds": [],
+  "academicYear": "2027/28",
+  "maxScore": 26.4,
+  "options": [
+   {
+    "id": "main",
+    "label": "Matura or entrance exam",
+    "terms": [
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian",
+        "name": "Български език (тест)"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "history",
+        "name": "История на България (тест)"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "english",
+        "name": "Английски език (тест)"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "mathematics",
+        "name": "Единен приемен изпит по математика"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "profile",
+    "label": "Profile matura (taken since 2022), with the higher coefficient 2.4",
+    "terms": [
+     {
+      "weight": 2.4,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "mathematics",
+        "name": "ДЗИ по профилиращ учебен предмет: Математика"
+       },
+       {
+        "kind": "matura",
+        "subject": "geography",
+        "name": "ДЗИ по профилиращ учебен предмет: География и икономика"
+       },
+       {
+        "kind": "matura",
+        "subject": "other",
+        "name": "ДЗИ по профилиращ учебен предмет: Предприемачество"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "The university does not publish a maximum here. We worked it out from the best possible grades.",
+   "If you have several valid grades, the one that gives the highest score counts.",
+   "The part-time form is for paid places only."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.uni-vt.bg/bul/pages/?zid=1&page=16",
+    "title": "Специалности и балообразуване, ВТУ, прием 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Балообразуване: оценката от ДЗИ с коефициент 2 или оценката от ДЗИ по профилиращ учебен предмет с коефициент 2,4 или оценката от изпита с коефициент 2 + общия успех от дипломата с коефициент 2."
+   },
+   {
+    "url": "https://www.uni-vt.bg/bul/pages/?zid=1&page=16",
+    "title": "Специалности и балообразуване, ВТУ, прием 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "ДЗИ: Български език и литература Математика ДЗИ по профилиращ учебен предмет: Математика География и икономика Предприемачество"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "swu-law-2026",
+  "universityId": "swu",
+  "specialties": [
+   "Право"
+  ],
+  "fieldIds": [
+   "law"
+  ],
+  "programmeIds": [
+   "swu-law"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "main",
+    "label": "Matura or entrance exam",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "history"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The table prints no coefficient for this group, so we count each grade once. That gives exactly the published maximum of 24.",
+   "If your diploma shows both a matura grade and a course grade in the same subject, the matura grade counts.",
+   "If your diploma has no grade in a subject that counts, the grade from the first upper-secondary stage (Grade 10) is used."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.swu.bg/images/documents/regular/Scoring_2026.pdf",
+    "title": "Балообразуване 2026, ЮЗУ „Неофит Рилски“",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Право (Р, З) Максимален бал 24 Български език ЗДЗИ по Български език и литература"
+   },
+   {
+    "url": "https://www.swu.bg/images/documents/regular/Scoring_2026.pdf",
+    "title": "Балообразуване 2026, ЮЗУ „Неофит Рилски“",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Български език и литература*** История"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "swu-psychology-2026",
+  "universityId": "swu",
+  "specialties": [
+   "Философия",
+   "Социология",
+   "Психология",
+   "Политология"
+  ],
+  "fieldIds": [
+   "psychology",
+   "social-sciences",
+   "humanities"
+  ],
+  "programmeIds": [
+   "swu-psychology"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "main",
+    "label": "Matura or entrance exam",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "history"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "geography"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "biology"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "english"
+       },
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "matura",
+        "subject": "history"
+       },
+       {
+        "kind": "matura",
+        "subject": "geography"
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "matura",
+        "subject": "foreign-language"
+       },
+       {
+        "kind": "matura",
+        "subject": "philosophy"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "history"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "foreign-language"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "bulgarian"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The table prints no coefficient for this group, so we count each grade once. That gives exactly the published maximum of 24.",
+   "If your diploma shows both a matura grade and a course grade in the same subject, the matura grade counts.",
+   "If your diploma has no grade in a subject that counts, the grade from the first upper-secondary stage (Grade 10) is used.",
+   "Olympiad and competition results can replace an exam in some cases. Check the rules of the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.swu.bg/images/documents/regular/Scoring_2026.pdf",
+    "title": "Балообразуване 2026, ЮЗУ „Неофит Рилски“",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Психология (Р, З) Политология (Р) Максимален бал 24 Български език, или Математика, или История на България, или География на България, или Биология, или Английски език"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "swu-computer-systems-2026",
+  "universityId": "swu",
+  "specialties": [
+   "Компютърни системи и технологии",
+   "Информационни и комуникационни технологии",
+   "Приложни електронни системи",
+   "Интелигентни бизнес системи и логистика"
+  ],
+  "fieldIds": [
+   "engineering",
+   "computing"
+  ],
+  "programmeIds": [
+   "swu-computer-systems"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "main",
+    "label": "Matura or entrance exam",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "history"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "geography"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "biology"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "english"
+       },
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "matura",
+        "subject": "history"
+       },
+       {
+        "kind": "matura",
+        "subject": "geography"
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "matura",
+        "subject": "foreign-language"
+       },
+       {
+        "kind": "matura",
+        "subject": "other",
+        "name": "Държавен изпит за придобиване на професионална квалификация"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "physics"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The table prints no coefficient for this group, so we count each grade once. That gives exactly the published maximum of 24.",
+   "If your diploma shows both a matura grade and a course grade in the same subject, the matura grade counts.",
+   "If your diploma has no grade in a subject that counts, the grade from the first upper-secondary stage (Grade 10) is used.",
+   "The state exam for a professional qualification counts only if it matches the programme.",
+   "Olympiad and competition results can replace an exam in some cases. Check the rules of the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.swu.bg/images/documents/regular/Scoring_2026.pdf",
+    "title": "Балообразуване 2026, ЮЗУ „Неофит Рилски“",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Компютърни системи и технологии (Р,З) Информационни и комуникационни технологии (Р, З) Приложни електронни системи (Р) Интелигентни бизнес системи и логистика (Р) Максимален бал 24"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "swu-economics-2026",
+  "universityId": "swu",
+  "specialties": [
+   "Финанси",
+   "Счетоводство и контрол",
+   "Бизнес маркетинг и реклама",
+   "Икономика на публичната сфера",
+   "Международен бизнес"
+  ],
+  "fieldIds": [
+   "economics",
+   "business"
+  ],
+  "programmeIds": [],
+  "academicYear": "2026/27",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "main",
+    "label": "Matura or entrance exam",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "history"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "geography"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "biology"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "english"
+       },
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "matura",
+        "subject": "history"
+       },
+       {
+        "kind": "matura",
+        "subject": "geography"
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "matura",
+        "subject": "foreign-language"
+       },
+       {
+        "kind": "matura",
+        "subject": "other",
+        "name": "Държавен изпит за придобиване на професионална квалификация"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The table prints no coefficient for this group, so we count each grade once. That gives exactly the published maximum of 24.",
+   "If your diploma shows both a matura grade and a course grade in the same subject, the matura grade counts.",
+   "If your diploma has no grade in a subject that counts, the grade from the first upper-secondary stage (Grade 10) is used.",
+   "The state exam for a professional qualification counts only if it matches the programme.",
+   "Olympiad and competition results can replace an exam in some cases. Check the rules of the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.swu.bg/images/documents/regular/Scoring_2026.pdf",
+    "title": "Балообразуване 2026, ЮЗУ „Неофит Рилски“",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Финанси (Р, З) Счетоводство и контрол (Р, З) Бизнес маркетинг и реклама (Р, З) Икономика на публичната сфера (Р) Международен бизнес (Р) Максимален бал 24"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "uev-main-2027",
+  "universityId": "ue-varna",
+  "specialties": [
+   "Аграрен бизнес",
+   "Банкиране и застраховане",
+   "Бизнес и мениджмънт (с преподаване на английски език)",
+   "Бизнес икономика",
+   "Дигитални медии и ПР",
+   "Дигитални технологии в бизнеса",
+   "Икономика и търговия",
+   "Индустриален бизнес и предприемачество",
+   "Информатика и киберсигурност",
+   "Логистика",
+   "Маркетинг",
+   "Международен бизнес (с преподаване на английски език)",
+   "Международни икономически отношения",
+   "Мениджмънт",
+   "Мобилни и уеб технологии",
+   "Морски бизнес и международна търговия (с преподаване на английски език)",
+   "Недвижими имоти и инвестиции",
+   "Публична администрация",
+   "Стокознание и митническа дейност",
+   "Строителен бизнес и предприемачество",
+   "Счетоводство (с преподаване на английски език)",
+   "Счетоводство и одит",
+   "Счетоводство и финанси",
+   "Туризъм",
+   "Финанси",
+   "Data Science"
+  ],
+  "fieldIds": [
+   "economics",
+   "business",
+   "computing",
+   "hospitality"
+  ],
+  "programmeIds": [
+   "uev-mobile-web",
+   "uev-finance",
+   "uev-international-business"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 30,
+  "options": [
+   {
+    "id": "maths",
+    "label": "Maths matura or common maths exam",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 0.5,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 0.5,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "mathematics",
+        "name": "Общ конкурсен изпит по математика"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "other",
+    "label": "Another matura or the electronic exam",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 0.5,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 0.5,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "matura",
+        "subject": "foreign-language",
+        "name": "Английски, френски, немски, руски, испански или италиански език"
+       },
+       {
+        "kind": "matura",
+        "subject": "philosophy"
+       },
+       {
+        "kind": "matura",
+        "subject": "history"
+       },
+       {
+        "kind": "matura",
+        "subject": "geography"
+       },
+       {
+        "kind": "matura",
+        "subject": "physics"
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "matura",
+        "subject": "chemistry"
+       },
+       {
+        "kind": "matura",
+        "subject": "informatics"
+       },
+       {
+        "kind": "matura",
+        "subject": "information-technology"
+       },
+       {
+        "kind": "matura",
+        "subject": "other",
+        "name": "Предприемачество"
+       },
+       {
+        "kind": "matura",
+        "subject": "other",
+        "name": "Държавен изпит за придобиване на професионална квалификация"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian",
+        "name": "Електронен кандидатстудентски изпит: Български език и литература"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "geography",
+        "name": "Електронен кандидатстудентски изпит: География на България"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "other",
+        "name": "Електронен кандидатстудентски изпит: Икономика"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "information-technology",
+        "name": "Електронен кандидатстудентски изпит: Информационни технологии"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "International Economic Relations and Tourism also require a foreign language: English, German, French or Russian. The rules list this as a condition, separate from the score.",
+   "The grades in Bulgarian and Mathematics here are your course grades from the diploma, not the matura grades.",
+   "Programmes taught in English also need proof of your English level.",
+   "The state exam for a professional qualification counts only if it matches the programme."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://ue-varna.bg/uploads/filemanager/303/regulations/Pravilnik_priem_bachelors.pdf",
+    "title": "Правилник за приемане на студенти, ИУ – Варна, 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "е 30.00 и се образува като сума от:"
+   },
+   {
+    "url": "https://ue-varna.bg/bg/p/8455/priem/bakalavar/kandidatstvane",
+    "title": "Кандидатстване бакалавър, ИУ – Варна, 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Средния успех от диплома за средно образование, умножен с коефициент 1; Оценката по български език и литература от дипломата за средно образование, умножена с коефициент 0,5; Оценката по математика от дипломата"
+   },
+   {
+    "url": "https://ue-varna.bg/bg/p/8455/priem/bakalavar/kandidatstvane",
+    "title": "Кандидатстване бакалавър, ИУ – Варна, 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Държавен зрелостен изпит по математика, умножена с коефициент 3; - Общ конкурсен изпит по математика, умножена с коефициент 3;"
+   },
+   {
+    "url": "https://ue-varna.bg/bg/p/8455/priem/bakalavar/kandidatstvane",
+    "title": "Кандидатстване бакалавър, ИУ – Варна, 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Електронен кандидатстудентски изпит, умножена с коефициент 2;"
+   },
+   {
+    "url": "https://ue-varna.bg/uploads/filemanager/303/regulations/Pravilnik_priem_bachelors.pdf",
+    "title": "Правилник за приемане на студенти, ИУ – Варна, 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "За кандидатите за специалностите МИО и „Туризъм” се изисква владеене на чужд език (анг- лийски, немски, френски или руски)."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "uev-early-2027",
+  "universityId": "ue-varna",
+  "specialties": [
+   "Информатика и киберсигурност",
+   "Мобилни и уеб технологии",
+   "Data Science"
+  ],
+  "fieldIds": [
+   "computing"
+  ],
+  "programmeIds": [
+   "uev-mobile-web"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "early",
+    "label": "Early admission with the electronic exam",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 0.5,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 0.5,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "bulgarian",
+        "name": "Електронен кандидатстудентски изпит: Български език и литература"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "geography",
+        "name": "Електронен кандидатстудентски изпит: География на България"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "other",
+        "name": "Електронен кандидатстудентски изпит: Икономика"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "information-technology",
+        "name": "Електронен кандидатстудентски изпит: Информационни технологии"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "This is the early admission in February and April 2027. It uses your grades from Grade 11, or your diploma if you already have it.",
+   "The university does not publish a maximum here. We worked it out from the best possible grades."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://ue-varna.bg/bg/p/8455/priem/bakalavar/kandidatstvane",
+    "title": "Кандидатстване бакалавър, ИУ – Варна, 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Икономически университет – Варна дава възможност за ранен прием в специалностите \"Информатика и киберсигурност\", \"Мобилни и уеб технологии\" и \"Data Science\""
+   },
+   {
+    "url": "https://ue-varna.bg/bg/p/8455/priem/bakalavar/kandidatstvane",
+    "title": "Кандидатстване бакалавър, ИУ – Варна, 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "средния успех от диплома за средно образование (от справката с оценките от 11 клас), умножен с коефициент 1;"
+   },
+   {
+    "url": "https://ue-varna.bg/bg/p/8455/priem/bakalavar/kandidatstvane",
+    "title": "Кандидатстване бакалавър, ИУ – Варна, 2027/2028",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "оценка от положен електронен кандидатстудентски изпит, умножена с коефициент 2"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "uburgas-software-2026",
+  "universityId": "uni-burgas",
+  "specialties": [
+   "Компютърни системи и технологии",
+   "Софтуерно инженерство"
+  ],
+  "fieldIds": [
+   "computing",
+   "engineering"
+  ],
+  "programmeIds": [
+   "uburgas-software-engineering"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "regular",
+    "label": "Regular places: matura",
+    "terms": [
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "matura",
+        "subject": "mathematics",
+        "name": "ДЗИ по математика, профилирана подготовка"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "physics"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "conditional",
+    "label": "Conditional places: maths or physics",
+    "terms": [
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "matura",
+        "subject": "physics"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "mathematics"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "physics"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The university does not publish a maximum here. We worked it out from the best possible grades.",
+   "For the diploma subjects, a profile matura grade counts first, then the diploma grade, then the grade from the first upper-secondary stage (Grade 10).",
+   "Conditional places are separate extra places. Ask the university what the condition is before you choose them.",
+   "The rules describe the matura in Mathematics for regular places as a profile matura."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://btu.bg/index.php/bg/priem-bak-m-bg/spec-med-priem-m-bg-2",
+    "title": "Специалности „бакалавър“ 2026/2027, БДУ",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Софтуерно инженерство | редовна задочна | БЕЛ, или математика | математика | физика"
+   },
+   {
+    "url": "https://btu.bg/index.php/bg/priem-bak-m-bg/spec-med-priem-m-bg-2",
+    "title": "Специалности „бакалавър“ 2026/2027, БДУ",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Софтуерно инженерство | редовна задочна | ДЗИ по математика или Физика и астрономия; или изпит по математика | математика или физика"
+   },
+   {
+    "url": "https://btu.bg/images/Priem/2026/pravilnik_za_priem_bak_profbak_2026_2.pdf",
+    "title": "Правилник за прием „бакалавър“, БДУ, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "удвоената оценка от ДЗИ по БЕЛ, или от ДЗИ по предмет от профилирана подготовка"
+   },
+   {
+    "url": "https://btu.bg/index.php/bg/priem-bak-m-bg/spec-med-priem-m-bg-2",
+    "title": "Специалности „бакалавър“ 2026/2027, БДУ",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Утроената оценка от: по избор от кандидат-студента)"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "uburgas-nursing-2026",
+  "universityId": "uni-burgas",
+  "specialties": [
+   "Медицинска сестра",
+   "Акушерка",
+   "Лекарски асистент"
+  ],
+  "fieldIds": [
+   "health"
+  ],
+  "programmeIds": [
+   "uburgas-nursing"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "exam-or-profile",
+    "label": "Biology exam or profile matura",
+    "terms": [
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology"
+       },
+       {
+        "kind": "matura",
+        "subject": "biology",
+        "name": "ДЗИ по биология, профилирана подготовка"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "biology"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "chemistry"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "general-matura",
+    "label": "General Biology matura, counted at 80%",
+    "terms": [
+     {
+      "weight": 1.6,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "biology",
+        "name": "ДЗИ по биология, общозадължителна подготовка"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "biology"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "chemistry"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "The university does not publish a maximum here. We worked it out from the best possible grades.",
+   "For the diploma subjects, a profile matura grade counts first, then the diploma grade, then the grade from the first upper-secondary stage (Grade 10)."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://btu.bg/index.php/bg/priem-bak-m-bg/spec-med-priem-m-bg-2",
+    "title": "Специалности „бакалавър“ 2026/2027, БДУ",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Медицинска сестра (освободена от такса) | редовна | биология | биология* | биология** | химия**"
+   },
+   {
+    "url": "https://btu.bg/images/Priem/2026/pravilnik_za_priem_bak_profbak_2026_2.pdf",
+    "title": "Правилник за прием „бакалавър“, БДУ, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "удвоената оценка от конкурсния изпит по биология или удвоената оценка от ДЗИ по биология от профилираната подготовка, или удвоената оценка от ДЗИ по биология от общозадължителната подготовка, умножена с коефициент 0.8"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "uburgas-medicine-2026",
+  "universityId": "uni-burgas",
+  "specialties": [
+   "Медицина"
+  ],
+  "fieldIds": [
+   "medicine"
+  ],
+  "programmeIds": [
+   "uburgas-medicine"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 42,
+  "options": [
+   {
+    "id": "main",
+    "label": "Matura in Bulgarian and two entrance exams",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology"
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "chemistry"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "These are the 2026/2027 rules. The 2027/2028 rules were not published when we checked.",
+   "You need a score of at least 25 to be ranked.",
+   "This is for Medicine taught in Bulgarian.",
+   "For the first three rankings the results page gives separate scores for women and men and does not name the type of place. Places with a contract had lower scores and are not shown here.",
+   "If your diploma has no matura grade in Bulgarian, the diploma grade in Bulgarian is used."
+  ],
+  "cutoffs": [
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "First ranking",
+    "quota": "unknown",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 41.19,
+    "evidence": [
+     {
+      "url": "https://btu.bg/index.php/bg/priem-medicina-m-bg/taksi-za-medicina-m-bg-2",
+      "title": "Класиране „Медицина“ и „Фармация“ 2026, БДУ",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Първо класиране Дата: 21.07.2026 г. Специалност „Медицина“ Жени 41.19 Мъже 38.70"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "First ranking",
+    "quota": "unknown",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 38.7,
+    "evidence": [
+     {
+      "url": "https://btu.bg/index.php/bg/priem-medicina-m-bg/taksi-za-medicina-m-bg-2",
+      "title": "Класиране „Медицина“ и „Фармация“ 2026, БДУ",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Първо класиране Дата: 21.07.2026 г. Специалност „Медицина“ Жени 41.19 Мъже 38.70"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Second ranking",
+    "quota": "unknown",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 40.66,
+    "evidence": [
+     {
+      "url": "https://btu.bg/index.php/bg/priem-medicina-m-bg/taksi-za-medicina-m-bg-2",
+      "title": "Класиране „Медицина“ и „Фармация“ 2026, БДУ",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Второ класиране Дата: 28.07.2026 г. Специалност „Медицина“ Жени 40.66 Мъже 37.97"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Second ranking",
+    "quota": "unknown",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 37.97,
+    "evidence": [
+     {
+      "url": "https://btu.bg/index.php/bg/priem-medicina-m-bg/taksi-za-medicina-m-bg-2",
+      "title": "Класиране „Медицина“ и „Фармация“ 2026, БДУ",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Второ класиране Дата: 28.07.2026 г. Специалност „Медицина“ Жени 40.66 Мъже 37.97"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Third ranking",
+    "quota": "unknown",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 40.35,
+    "evidence": [
+     {
+      "url": "https://btu.bg/index.php/bg/priem-medicina-m-bg/taksi-za-medicina-m-bg-2",
+      "title": "Класиране „Медицина“ и „Фармация“ 2026, БДУ",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Трето класиране Дата: 30.07.2026 г. Специалност „Медицина“ Жени 40.35 Мъже 37.97"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Third ranking",
+    "quota": "unknown",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 37.97,
+    "evidence": [
+     {
+      "url": "https://btu.bg/index.php/bg/priem-medicina-m-bg/taksi-za-medicina-m-bg-2",
+      "title": "Класиране „Медицина“ и „Фармация“ 2026, БДУ",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Трето класиране Дата: 30.07.2026 г. Специалност „Медицина“ Жени 40.35 Мъже 37.97"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Fourth ranking",
+    "quota": "state",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 40.09,
+    "evidence": [
+     {
+      "url": "https://btu.bg/index.php/bg/priem-medicina-m-bg/taksi-za-medicina-m-bg-2",
+      "title": "Класиране „Медицина“ и „Фармация“ 2026, БДУ",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Четвърто класиране Дата: 05.08.2026 г. Специалност „Медицина“ Държавна поръчка 40.09"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Ranking for paid places",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 36.54,
+    "evidence": [
+     {
+      "url": "https://btu.bg/index.php/bg/priem-medicina-m-bg/taksi-za-medicina-m-bg-2",
+      "title": "Класиране „Медицина“ и „Фармация“ 2026, БДУ",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Платено обучение Дата: 07.08.2026 г. Специалност „Медицина“ Минимален бал 36.54"
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "url": "https://btu.bg/images/Priem/2026/Med/pravilnik_za_priem_medicine_2026.pdf",
+    "title": "Правилник за прием „Медицина“, БДУ, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "се формира като сбор от оценката от ДЗИ по български език и литература (БЕЛ) и утроените оценки от положените"
+   },
+   {
+    "url": "https://btu.bg/images/Priem/2026/Med/pravilnik_za_priem_medicine_2026.pdf",
+    "title": "Правилник за прием „Медицина“, БДУ, 2026/2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Максималният бал е 42, а минималният за участие в класирането е 25."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "svishtov-main-2027",
+  "universityId": "uni-svishtov",
+  "specialties": [
+   "Аграрна икономика",
+   "Бизнес икономика (на английски език)",
+   "Бизнес информатика",
+   "Бизнес статистика и анализи",
+   "Застраховане и социално дело",
+   "Икономика на туризма",
+   "Икономика на търговията",
+   "Индустриален бизнес и предприемачество",
+   "Макроикономика",
+   "Маркетинг",
+   "Международен бизнес (на английски език)",
+   "Международни икономически отношения",
+   "Стопански и финансов контрол",
+   "Счетоводство и контрол",
+   "Туристически бизнес и мениджмънт (на английски език)",
+   "Управление на проекти",
+   "Финанси",
+   "Финанси, банково дело и застраховане (на руски език)",
+   "Публична администрация",
+   "Стопанско управление"
+  ],
+  "fieldIds": [
+   "economics",
+   "business"
+  ],
+  "programmeIds": [
+   "svishtov-finance",
+   "svishtov-accounting"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 30,
+  "options": [
+   {
+    "id": "main",
+    "label": "Matura or entrance exam",
+    "terms": [
+     {
+      "weight": 3.5,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       },
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "matura",
+        "subject": "chemistry"
+       },
+       {
+        "kind": "matura",
+        "subject": "physics"
+       },
+       {
+        "kind": "matura",
+        "subject": "informatics"
+       },
+       {
+        "kind": "matura",
+        "subject": "information-technology"
+       },
+       {
+        "kind": "matura",
+        "subject": "geography"
+       },
+       {
+        "kind": "matura",
+        "subject": "history"
+       },
+       {
+        "kind": "matura",
+        "subject": "philosophy"
+       },
+       {
+        "kind": "matura",
+        "subject": "foreign-language"
+       },
+       {
+        "kind": "matura",
+        "subject": "other",
+        "name": "Друг държавен зрелостен изпит"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "other",
+        "name": "Икономика"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "geography",
+        "name": "Икономическа география на България"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "english"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "german"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "russian"
+       }
+      ]
+     },
+     {
+      "weight": 0.5,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 0.5,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 0.5,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "mathematics"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "The rules do not limit which matura subject you can use.",
+   "If your diploma shows both a matura grade and a course grade in the same subject, the matura grade counts.",
+   "You can also use the common maths exam or an exam passed at another university in the same year.",
+   "Olympiad and competition results can replace an exam in some cases. Check the rules of the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.uni-svishtov.bg/bg/admission/bachelor/bakalavar-obrazuvane-na-bala-za-uchastie-v-klasirane",
+    "title": "Образуване на бала, СА „Д. А. Ценов“, КСК 2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "умножена по 3,5. 2. Общият успех от дипломата за средно образование, умножен по 0,5"
+   },
+   {
+    "url": "https://www.uni-svishtov.bg/bg/admission/bachelor/bakalavar-obrazuvane-na-bala-za-uchastie-v-klasirane",
+    "title": "Образуване на бала, СА „Д. А. Ценов“, КСК 2027",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "4. Оценката от задължителната подготовка по Математика от дипломата, умножена по 0,5. Максималният бал е 30."
+   },
+   {
+    "url": "https://www.uni-svishtov.bg/bg/admission/bachelor/apply-bachelor/usloviya-za-kandidastvane",
+    "title": "Условия за кандидатстване 2027/2028, СА „Д. А. Ценов“",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "с оценка от държавен зрелостен изпит, вписана в дипломата за средно образование"
+   },
+   {
+    "url": "https://www.uni-svishtov.bg/bg/admission/bachelor/apply-bachelor/usloviya-za-kandidastvane",
+    "title": "Условия за кандидатстване 2027/2028, СА „Д. А. Ценов“",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "кандидатстудентски изпит по една от дисциплините: Математика, Икономика, Икономическа география на България или Чужд език – английски, немски или руски език;"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ }
+]

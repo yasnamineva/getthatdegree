@@ -1,0 +1,3688 @@
+[
+ {
+  "programmeId": "univie-economics",
+  "officialTitle": "Volkswirtschaftslehre (Bachelorstudium)",
+  "award": null,
+  "degreeLevel": "bachelor",
+  "campus": "Vienna",
+  "teachingLanguages": [
+   "German",
+   "English"
+  ],
+  "durationYears": 3,
+  "studyMode": "full_time",
+  "academicYear": "2027/28",
+  "intake": "Winter semester 2027/28",
+  "activeForIntake": true,
+  "programmeUrl": "https://aufnahmeverfahren.univie.ac.at/volkswirtschaftslehre",
+  "admissionsUrl": "https://aufnahmeverfahren.univie.ac.at/zulassungs-info/eu",
+  "applicationPortal": {
+   "name": "u:space",
+   "url": "https://aufnahmeverfahren.univie.ac.at/volkswirtschaftslehre"
+  },
+  "requirements": [
+   {
+    "id": "diploma",
+    "type": "academic",
+    "summary": "You need a school-leaving certificate that gives general access to university.",
+    "mandatory": "required",
+    "applicantCategory": "EU/EEA citizens with an EU/EEA school-leaving certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/zulassungs-info/eu",
+      "title": "University of Vienna: admission with an EU/EEA school-leaving certificate (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Matura, Abitur oder Berufsreifeprüfung (allgemeine Hochschulreife)"
+     },
+     {
+      "url": "https://studieren.univie.ac.at/zulassung/bachelor/eu",
+      "title": "University of Vienna: bachelor admission, EU/EEA certificate (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Reifezeugnis aus einem EU/EWR-Land oder der Schweiz"
+     }
+    ]
+   },
+   {
+    "id": "german-a2",
+    "type": "language",
+    "summary": "You need German at A2 level or higher to apply.",
+    "mandatory": "required",
+    "applicantCategory": "EU/EEA citizens with an EU/EEA school-leaving certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/zulassungs-info/eu",
+      "title": "University of Vienna: admission with an EU/EEA school-leaving certificate (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Für Ihren Antrag benötigen Sie Deutschkenntnisse auf mindestens Niveau A2."
+     }
+    ]
+   },
+   {
+    "id": "german-c1",
+    "type": "language",
+    "summary": "You must prove German at C1 level to be admitted, for example Goethe C1, ÖSD C1, TestDaF with TDN 4 in every part, or DSH2.",
+    "mandatory": "required",
+    "applicantCategory": "EU/EEA citizens with an EU/EEA school-leaving certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/zulassungs-info/eu",
+      "title": "University of Vienna: admission with an EU/EEA school-leaving certificate (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Für die Zulassung zum Studium benötigen Sie einen Nachweis der Deutschkenntnisse auf Niveau C1."
+     },
+     {
+      "url": "https://studieren.univie.ac.at/fuers-studium-bewerben/sprachkenntnisse/deutsch",
+      "title": "University of Vienna: proof of German (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Test Deutsch als Fremdsprache (Test DaF), mindestens Niveau TDN 4 in allen Teilen"
+     }
+    ]
+   },
+   {
+    "id": "admission-procedure",
+    "type": "selection",
+    "summary": "You must pass the admission procedure, which has 353 places and runs only once per academic year.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/volkswirtschaftslehre",
+      "title": "University of Vienna: Economics (bachelor), admission procedure (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Nur wer erfolgreich daran teilnimmt und alle Zulassungsvoraussetzungen erfüllt, kann das Studium beginnen."
+     },
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/volkswirtschaftslehre",
+      "title": "University of Vienna: Economics (bachelor), admission procedure (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Das Aufnahmeverfahren findet nur einmal pro Studienjahr statt!"
+     },
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/volkswirtschaftslehre",
+      "title": "University of Vienna: Economics (bachelor), admission procedure (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "353"
+     }
+    ]
+   },
+   {
+    "id": "written-test",
+    "type": "admission_test",
+    "summary": "You take a written test in Vienna in July 2027, in German with some parts in English.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/volkswirtschaftslehre",
+      "title": "University of Vienna: Economics (bachelor), admission procedure (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "13. oder 14. Juli 2027 vor Ort in Wien (genaues Datum wird nach der Antragsfrist bekannt gegeben)"
+     }
+    ],
+    "value": {
+     "admissionTest": "University of Vienna written admission test"
+    }
+   },
+   {
+    "id": "id-document",
+    "type": "document",
+    "summary": "Upload both sides of your valid passport or identity card.",
+    "mandatory": "required",
+    "applicantCategory": "EU/EEA citizens with an EU/EEA school-leaving certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/zulassungs-info/eu",
+      "title": "University of Vienna: admission with an EU/EEA school-leaving certificate (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "gültiger Reisepass oder Personalausweis (beide Seiten) im Format JPEG oder PNG"
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "JPEG or PNG"
+    }
+   },
+   {
+    "id": "diploma-copy",
+    "type": "document",
+    "summary": "Upload all pages of your school-leaving certificate in one PDF, with a translation if it is not in German or English.",
+    "mandatory": "required",
+    "applicantCategory": "EU/EEA citizens with an EU/EEA school-leaving certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/zulassungs-info/eu",
+      "title": "University of Vienna: admission with an EU/EEA school-leaving certificate (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "alle Seiten Ihres Reifezeugnisses zusammengefasst zu einer PDF-Datei"
+     },
+     {
+      "url": "https://studieren.univie.ac.at/zulassung/bachelor/eu",
+      "title": "University of Vienna: bachelor admission, EU/EEA certificate (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "inklusive Übersetzung, wenn es nicht auf Deutsch oder Englisch ausgestellt wurde"
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "One PDF, translated if not in German or English"
+    }
+   }
+  ],
+  "fees": [
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "label": "Tuition fee within the standard study time plus two extra semesters",
+    "feeCategory": "EU/EEA/Swiss citizens",
+    "appliesToBulgarian": true,
+    "amount": 0,
+    "currency": "EUR",
+    "period": "semester",
+    "academicYear": null,
+    "status": "sourced",
+    "note": "From the 9th bachelor's semester the tuition fee is €363.36 per semester. The page names no academic year.",
+    "evidence": [
+     {
+      "url": "https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/amount-of-the-tuition-fee/students-union-fee",
+      "title": "University of Vienna: amount of the tuition fee / Students' Union fee",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "During the stipulated degree programme duration plus two tolerance semesters, you only pay the Students' Union fee."
+     },
+     {
+      "url": "https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/amount-of-the-tuition-fee/students-union-fee",
+      "title": "University of Vienna: amount of the tuition fee / Students' Union fee",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Tuition fee: 363.36 Euro"
+     }
+    ]
+   },
+   {
+    "id": "union-fee",
+    "kind": "other",
+    "label": "Students' Union (ÖH) fee",
+    "feeCategory": "All students",
+    "appliesToBulgarian": true,
+    "amount": 26.2,
+    "currency": "EUR",
+    "period": "semester",
+    "academicYear": null,
+    "status": "sourced",
+    "note": "The page names no academic year, so the 2027/28 amount may differ.",
+    "evidence": [
+     {
+      "url": "https://studieren.univie.ac.at/en/studying-and-learning/financial-matters/amount-of-the-tuition-fee/students-union-fee",
+      "title": "University of Vienna: amount of the tuition fee / Students' Union fee",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Students' Union fee: 26.20 Euro"
+     }
+    ]
+   },
+   {
+    "id": "procedure-fee",
+    "kind": "application_fee",
+    "label": "Admission procedure fee",
+    "feeCategory": "Applicants to bachelor programmes with an admission procedure",
+    "appliesToBulgarian": true,
+    "amount": 50,
+    "currency": "EUR",
+    "period": "once",
+    "academicYear": null,
+    "status": "sourced",
+    "note": "The page names no academic year.",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/kostenbeitrag",
+      "title": "University of Vienna: admission procedure fee (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Der Kostenbeitrag für Bachelor- und Diplomstudien mit Aufnahme- oder Eignungsverfahren beträgt 50 Euro."
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "id": "application-open",
+    "label": "Applications open",
+    "type": "application_open",
+    "date": "2027-03-01",
+    "time": null,
+    "timezone": "Europe/Vienna",
+    "academicYear": "2027/28",
+    "intake": "Winter semester 2027/28",
+    "applicantCategory": "EU/EEA citizens with an EU/EEA school-leaving certificate",
+    "status": "confirmed",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/zulassungs-info/eu",
+      "title": "University of Vienna: admission with an EU/EEA school-leaving certificate (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "1. März bis 4. Mai 2027"
+     }
+    ]
+   },
+   {
+    "id": "application-close",
+    "label": "Application deadline",
+    "type": "application_close",
+    "date": "2027-05-04",
+    "time": null,
+    "timezone": "Europe/Vienna",
+    "academicYear": "2027/28",
+    "intake": "Winter semester 2027/28",
+    "applicantCategory": "EU/EEA citizens with an EU/EEA school-leaving certificate",
+    "status": "confirmed",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/volkswirtschaftslehre",
+      "title": "University of Vienna: Economics (bachelor), admission procedure (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "1. März bis 4. Mai 2027"
+     },
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/zulassungs-info/eu",
+      "title": "University of Vienna: admission with an EU/EEA school-leaving certificate (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "1. März bis 4. Mai 2027"
+     }
+    ]
+   },
+   {
+    "id": "written-test",
+    "label": "Written admission test in Vienna",
+    "type": "selection",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "Winter semester 2027/28",
+    "applicantCategory": "All applicants",
+    "status": "unverified",
+    "note": "It will be 13 or 14 July 2027. The university names the exact day after the application deadline.",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/volkswirtschaftslehre",
+      "title": "University of Vienna: Economics (bachelor), admission procedure (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "13. oder 14. Juli 2027 vor Ort in Wien (genaues Datum wird nach der Antragsfrist bekannt gegeben)"
+     }
+    ]
+   },
+   {
+    "id": "admission-close",
+    "label": "Last day to complete admission for the winter semester",
+    "type": "enrolment",
+    "date": "2027-10-31",
+    "time": null,
+    "timezone": "Europe/Vienna",
+    "academicYear": "2027/28",
+    "intake": "Winter semester 2027/28",
+    "applicantCategory": "EU/EEA citizens with an EU/EEA school-leaving certificate",
+    "status": "confirmed",
+    "note": "This step opens on 12 July 2027.",
+    "evidence": [
+     {
+      "url": "https://aufnahmeverfahren.univie.ac.at/zulassungs-info/eu",
+      "title": "University of Vienna: admission with an EU/EEA school-leaving certificate (German)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "12. Juli bis 31. Oktober 2027"
+     }
+    ]
+   }
+  ],
+  "scholarshipsUrl": null,
+  "confidence": "high",
+  "unresolvedQuestions": [
+   "Are there extra conditions for a Bulgarian diploma, such as proof of a right to study in Bulgaria? The pages read do not mention Bulgaria.",
+   "The page lists German and English as teaching languages, so check how much of the degree is in English.",
+   "The degree title was not on a page we could open. The three years come from the fee rule (six semesters plus two).",
+   "The 2027 test material is due by March 2027."
+  ],
+  "status": "needs_review",
+  "checkedAt": "2026-12-23"
+ },
+ {
+  "programmeId": "aarhus-business",
+  "officialTitle": "Economics and Business Administration",
+  "award": null,
+  "degreeLevel": "bachelor",
+  "campus": "Aarhus",
+  "teachingLanguages": [
+   "English"
+  ],
+  "durationYears": 3,
+  "studyMode": "full_time",
+  "academicYear": "2027/28",
+  "intake": "August / September 2027",
+  "activeForIntake": null,
+  "programmeUrl": "https://bachelor.au.dk/en/economics-and-business-administration",
+  "admissionsUrl": "https://bachelor.au.dk/en/international-applicants",
+  "applicationPortal": {
+   "name": "Optagelse.dk",
+   "url": "https://www.optagelse.dk"
+  },
+  "requirements": [
+   {
+    "id": "entry-exam",
+    "type": "academic",
+    "summary": "You must hold a school qualification that counts as a qualifying entry examination in Denmark.",
+    "mandatory": "required",
+    "applicantCategory": "International applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/admission/general-international-information",
+      "title": "Aarhus University: general international information",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "To apply to Aarhus University you must hold a qualifying entry examination."
+     }
+    ]
+   },
+   {
+    "id": "subjects",
+    "type": "subject",
+    "summary": "You need English and Mathematics, both at Danish B level.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/economics-and-business-administration",
+      "title": "Aarhus University: Economics and Business Administration",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "English B"
+     },
+     {
+      "url": "https://bachelor.au.dk/en/economics-and-business-administration",
+      "title": "Aarhus University: Economics and Business Administration",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Mathematics B"
+     }
+    ],
+    "value": {
+     "subjects": [
+      "English",
+      "Mathematics"
+     ]
+    }
+   },
+   {
+    "id": "social-subject",
+    "type": "subject",
+    "summary": "You also need one of these at Danish B level: History, History of Ideas, Social Studies, Contemporary History or International Economics.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/economics-and-business-administration",
+      "title": "Aarhus University: Economics and Business Administration",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "History B or History of Ideas B or Social Studies B or Contemporary History B or International Economics B"
+     }
+    ]
+   },
+   {
+    "id": "gpa",
+    "type": "academic",
+    "summary": "For quota 1 you need an average of at least 6.0 on the Danish 7-point scale; quota 2 does not have this rule.",
+    "mandatory": "conditional",
+    "condition": "Only if you are assessed in quota 1",
+    "applicantCategory": "All applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/economics-and-business-administration",
+      "title": "Aarhus University: Economics and Business Administration",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "You must have a minimum GPA of 6.0 on the Danish 7-point grading scale"
+     },
+     {
+      "url": "https://bachelor.au.dk/en/economics-and-business-administration",
+      "title": "Aarhus University: Economics and Business Administration",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "In quota 2, you must fulfil the above-mentioned admission requirements except the GPA requirement of 6.0."
+     }
+    ]
+   },
+   {
+    "id": "english-test",
+    "type": "language",
+    "summary": "If your school English is not accepted as B level, you need a test: IELTS Academic 6.5 with 6.0 in each section, TOEFL iBT 4.5 with 4.0 in each section (83 with 20 for tests before 21 January 2026), or B2 First with 180 points.",
+    "mandatory": "conditional",
+    "condition": "If your school diploma does not prove English at Danish B level",
+    "applicantCategory": "International applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/moreinfo/language-requirements",
+      "title": "Aarhus University: language requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "English B – Overall score of minimum 6.5 with a minimum subscore of 6.0 in each section"
+     },
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/moreinfo/language-requirements",
+      "title": "Aarhus University: language requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "English B – Overall score of minimum 83 (internet-based) with a minimum subscore of 20 in each section"
+     },
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/moreinfo/language-requirements",
+      "title": "Aarhus University: language requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Cambridge English First/B2 First with grade A or a minimum of 180 points."
+     }
+    ],
+    "value": {
+     "languageTests": [
+      {
+       "test": "ielts",
+       "min": 6.5,
+       "components": "at least 6.0 in each section"
+      },
+      {
+       "test": "toefl",
+       "min": 83,
+       "components": "at least 20 in each section, 0-120 scale; new scale: 4.5 with 4.0 in each section"
+      },
+      {
+       "test": "cambridge",
+       "min": 180,
+       "components": "B2 First or C1 Advanced"
+      }
+     ]
+    }
+   },
+   {
+    "id": "quotas",
+    "type": "selection",
+    "summary": "Places are limited: quota 1 ranks you by school average, and quota 2 looks at grades in relevant subjects and relevant experience.",
+    "mandatory": "required",
+    "applicantCategory": "International applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/quota1and2",
+      "title": "Aarhus University: quota 1 and quota 2",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Quota 1 admissions are allocated according to the grade point average of your upper secondary education."
+     },
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/quota1and2",
+      "title": "Aarhus University: quota 1 and quota 2",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Quota 2 admissions are allocated according to various selection criteria."
+     }
+    ]
+   },
+   {
+    "id": "diploma-copy",
+    "type": "document",
+    "summary": "Upload a certified copy of your school diploma and grade transcript, signed and stamped by the issuing authority.",
+    "mandatory": "required",
+    "applicantCategory": "International applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/admission/general-international-information",
+      "title": "Aarhus University: general international information",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "A certified upper secondary diploma and grade transcript"
+     },
+     {
+      "url": "https://bachelor.au.dk/en/admission/general-international-information",
+      "title": "Aarhus University: general international information",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "It is very important that you upload certified copies of your documentation, signed and stamped by the issuing authority."
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "Certified copy, signed and stamped"
+    }
+   },
+   {
+    "id": "citizenship",
+    "type": "document",
+    "summary": "Upload proof of citizenship: your passport or ID card.",
+    "mandatory": "required",
+    "applicantCategory": "International applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/admission/general-international-information",
+      "title": "Aarhus University: general international information",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Documentation of your citizenship (passport or ID card)"
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   }
+  ],
+  "fees": [
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "label": "Tuition fee",
+    "feeCategory": "EU/EEA and Swiss citizens",
+    "appliesToBulgarian": true,
+    "amount": 0,
+    "currency": "EUR",
+    "period": "year",
+    "academicYear": null,
+    "status": "sourced",
+    "note": "No tuition for EU citizens. The page names no academic year.",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/moreinfo/tuition-fees-and-application-fee",
+      "title": "Aarhus University: tuition fees and application fee",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "EU/EEA and Swiss citizens are not liable to pay fees."
+     }
+    ]
+   },
+   {
+    "id": "application-fee",
+    "kind": "application_fee",
+    "label": "Application fee",
+    "feeCategory": "EU/EEA and Swiss citizens",
+    "appliesToBulgarian": true,
+    "amount": 0,
+    "currency": "EUR",
+    "period": "once",
+    "academicYear": null,
+    "status": "sourced",
+    "note": "The €150 fee is only for paying applicants from outside the EU/EEA.",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/moreinfo/tuition-fees-and-application-fee",
+      "title": "Aarhus University: tuition fees and application fee",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "EU/EEA and Swiss citizens are not liable to pay fees."
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "id": "application-open",
+    "label": "Optagelse.dk opens",
+    "type": "application_open",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "August / September 2027",
+    "applicantCategory": "International applicants",
+    "status": "unverified",
+    "note": "The page says 1 February, without a year.",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/deadlines-important-dates",
+      "title": "Aarhus University: deadlines and important dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The application system opens"
+     }
+    ]
+   },
+   {
+    "id": "application-close",
+    "label": "Application deadline",
+    "type": "application_close",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "August / September 2027",
+    "applicantCategory": "Applicants with a non Danish qualifying upper secondary education",
+    "status": "unverified",
+    "note": "The page, revised in August 2026, says 15 March at 12:00 noon CET, but names no year. Confirm it for 2027. The quota 2 documents are due at the same time.",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/deadlines-important-dates",
+      "title": "Aarhus University: deadlines and important dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Application deadline for all international applicants:"
+     },
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/deadlines-important-dates",
+      "title": "Aarhus University: deadlines and important dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Applicants with a non Danish qualifying upper secondary education"
+     }
+    ]
+   },
+   {
+    "id": "documents",
+    "label": "Final diploma and English test",
+    "type": "document_upload",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "August / September 2027",
+    "applicantCategory": "International applicants",
+    "status": "unverified",
+    "note": "The page says 5 July at 12:00 noon CET, without a year.",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/deadlines-important-dates",
+      "title": "Aarhus University: deadlines and important dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "A qualifying upper secondary education"
+     },
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/deadlines-important-dates",
+      "title": "Aarhus University: deadlines and important dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "A passed english language test or proof of registration for an english language test"
+     }
+    ]
+   },
+   {
+    "id": "decision",
+    "label": "Answer to your application",
+    "type": "decision",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "August / September 2027",
+    "applicantCategory": "International applicants",
+    "status": "unverified",
+    "note": "The page says 28 July, without a year.",
+    "evidence": [
+     {
+      "url": "https://bachelor.au.dk/en/international-applicants/deadlines-important-dates",
+      "title": "Aarhus University: deadlines and important dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Answer to your application"
+     }
+    ]
+   }
+  ],
+  "scholarshipsUrl": null,
+  "confidence": "medium",
+  "unresolvedQuestions": [
+   "Which Bulgarian courses count as English B and Mathematics B, and is the Bulgarian average converted for quota 1? We found no Aarhus page about Bulgaria.",
+   "Aarhus gives its yearly deadlines without a year. Confirm 15 March for 2027.",
+   "The same degree is also mentioned for Herning; this record covers Aarhus.",
+   "The page does not state the length. Three years is based on the bachelor's project being in the sixth semester."
+  ],
+  "status": "needs_review",
+  "checkedAt": "2026-12-23"
+ },
+ {
+  "programmeId": "dtu-general-engineering",
+  "officialTitle": "Bachelor of Science (BSc) in General Engineering",
+  "award": "Bachelor of Science (BSc)",
+  "degreeLevel": "bachelor",
+  "campus": "Lyngby",
+  "teachingLanguages": [
+   "English"
+  ],
+  "durationYears": 3,
+  "studyMode": "full_time",
+  "academicYear": "2027/28",
+  "intake": "August 2027",
+  "activeForIntake": null,
+  "programmeUrl": "https://dtu.dk/en/english/education/undergraduate/general-engineering",
+  "admissionsUrl": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
+  "applicationPortal": {
+   "name": "Optagelse.dk",
+   "url": "https://www.optagelse.dk"
+  },
+  "requirements": [
+   {
+    "id": "entry-exam",
+    "type": "academic",
+    "summary": "You need an upper secondary exam that is equal to a Danish one.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
+      "title": "DTU: admission requirements for the BSc in General Engineering",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "You must have an upper secondary exam that equates a Danish upper secondary exam"
+     }
+    ]
+   },
+   {
+    "id": "subjects",
+    "type": "subject",
+    "summary": "You need Mathematics at Danish A level, and Physics, Chemistry and English at Danish B level.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
+      "title": "DTU: admission requirements for the BSc in General Engineering",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Mathematics A-level"
+     },
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
+      "title": "DTU: admission requirements for the BSc in General Engineering",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Physics B-level"
+     },
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
+      "title": "DTU: admission requirements for the BSc in General Engineering",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Chemistry B-level"
+     },
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
+      "title": "DTU: admission requirements for the BSc in General Engineering",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "English B-level"
+     }
+    ],
+    "value": {
+     "subjects": [
+      "Mathematics",
+      "Physics",
+      "Chemistry",
+      "English"
+     ]
+    }
+   },
+   {
+    "id": "english-test",
+    "type": "language",
+    "summary": "You must pass an English test: IELTS Academic 6.5, C1 Advanced or C2 Proficiency with 180 points, or TOEFL iBT 88 (4.5 on the new scale).",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with an international upper secondary exam (EU/EEA)",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
+      "title": "DTU: admission requirements for the BSc in General Engineering",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Minimum 6.5 points"
+     },
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
+      "title": "DTU: admission requirements for the BSc in General Engineering",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Minimum 180 points"
+     },
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/admission-requirements",
+      "title": "DTU: admission requirements for the BSc in General Engineering",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Minimum score 88 or 4.5 (for exams taken after the 21st of January)"
+     }
+    ],
+    "value": {
+     "languageTests": [
+      {
+       "test": "ielts",
+       "min": 6.5
+      },
+      {
+       "test": "cambridge",
+       "min": 180,
+       "components": "C1 Advanced or C2 Proficiency"
+      },
+      {
+       "test": "toefl",
+       "min": 88,
+       "components": "0-120 scale; 4.5 on the new scale"
+      }
+     ]
+    }
+   },
+   {
+    "id": "quotas",
+    "type": "selection",
+    "summary": "There are 150 places: quota 1 looks only at your average, and quota 2 also looks at motivation, grades in mathematics, physics and chemistry, and experience.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with an international upper secondary exam (EU/EEA)",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/en/english/education/undergraduate/general-engineering",
+      "title": "DTU: BSc in General Engineering",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "150"
+     },
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/how-to-apply/quotas",
+      "title": "DTU: quotas",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "hold a Danish upper secondary exam, an IB diploma, or an upper secondary exam from a Nordic or EU/EEA country."
+     },
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/how-to-apply/quotas",
+      "title": "DTU: quotas",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "considerable importance to your results in the following subjects: mathematics, physics and chemistry."
+     }
+    ]
+   },
+   {
+    "id": "diploma-copy",
+    "type": "document",
+    "summary": "Upload your diploma with grade transcripts in the original language, plus an English translation by an authorised translator.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with an international upper secondary exam (EU/EEA)",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/how-to-apply/required-documentation",
+      "title": "DTU: required documentation",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Diploma from your upper secondary exam/high school exam, including grade transcripts, in both the original language"
+     },
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/how-to-apply/required-documentation",
+      "title": "DTU: required documentation",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "an English translation carried out by an authorised translator"
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "Original language plus authorised English translation"
+    }
+   },
+   {
+    "id": "hours-form",
+    "type": "document",
+    "summary": "Upload the \"Statement of hours\" form about your school subjects.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with an international upper secondary exam (EU/EEA)",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/how-to-apply/required-documentation",
+      "title": "DTU: required documentation",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Statement of hours form"
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   },
+   {
+    "id": "personal-statement",
+    "type": "document",
+    "summary": "For quota 2, write a personal statement in English.",
+    "mandatory": "conditional",
+    "condition": "Only if you apply through quota 2",
+    "applicantCategory": "Quota 2 applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/how-to-apply/required-documentation",
+      "title": "DTU: required documentation",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "A personal statement (must be submitted by 15 March at noon)"
+     },
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/how-to-apply/required-documentation",
+      "title": "DTU: required documentation",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Your CV and personal statement, however, must be written in English."
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "In English"
+    }
+   },
+   {
+    "id": "cv",
+    "type": "document",
+    "summary": "For quota 2, add a CV in English.",
+    "mandatory": "conditional",
+    "condition": "Only if you apply through quota 2",
+    "applicantCategory": "Quota 2 applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/how-to-apply/required-documentation",
+      "title": "DTU: required documentation",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Your CV and personal statement, however, must be written in English."
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "In English"
+    }
+   }
+  ],
+  "fees": [
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "label": "Tuition fee",
+    "feeCategory": "EU/EEA citizens",
+    "appliesToBulgarian": true,
+    "amount": 0,
+    "currency": "EUR",
+    "period": "year",
+    "academicYear": null,
+    "status": "sourced",
+    "note": "No tuition for EU citizens. The page names no academic year.",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits",
+      "title": "DTU: fees, funding and permits",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "EU/EEA citizens are not required to pay tuition fee to enroll in degree programmes in Denmark"
+     }
+    ]
+   },
+   {
+    "id": "application-fee",
+    "kind": "application_fee",
+    "label": "Application fee",
+    "feeCategory": "EU/EEA citizens",
+    "appliesToBulgarian": true,
+    "amount": 0,
+    "currency": "EUR",
+    "period": "once",
+    "academicYear": null,
+    "status": "sourced",
+    "note": "The €100 fee is only for applicants from outside the EU/EEA.",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/fees-funding-and-permits",
+      "title": "DTU: fees, funding and permits",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Please note that all non-EU/EEA applicants are required to pay an application fee of € 100"
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "id": "application-open",
+    "label": "Optagelse.dk opens",
+    "type": "application_open",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "applicantCategory": "Applicants with an international upper secondary exam (EU/EEA)",
+    "status": "unverified",
+    "note": "The page gives 1 February without a year.",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/deadlines-and-important-dates",
+      "title": "DTU: deadlines and important dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "1 February"
+     }
+    ]
+   },
+   {
+    "id": "application-close",
+    "label": "Application deadline, quota 1 and quota 2",
+    "type": "application_close",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "applicantCategory": "Applicants with an international upper secondary exam (EU/EEA)",
+    "status": "unverified",
+    "note": "DTU says 15 March at 12 noon, without a year. Confirm it for 2027. The 5 July deadline is only for Danish exams.",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/deadlines-and-important-dates",
+      "title": "DTU: deadlines and important dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Applicants with an international upper secondary exam/high school exam (both EU/EEA and non-EU/EEA)"
+     },
+     {
+      "url": "https://dtu.dk/en/english/education/undergraduate/general-engineering",
+      "title": "DTU: BSc in General Engineering",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "15 March for Quota 2 (and all applicants with an international exam)"
+     }
+    ]
+   },
+   {
+    "id": "final-diploma",
+    "label": "Final grades and diploma, if you graduate in 2027",
+    "type": "document_upload",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "applicantCategory": "Applicants with an international upper secondary exam (EU/EEA)",
+    "status": "unverified",
+    "note": "The page gives 5 July at noon without a year.",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/deadlines-and-important-dates",
+      "title": "DTU: deadlines and important dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Applicants must submit their final grades and diploma by 5 July at noon to be part of the current year's intake"
+     }
+    ]
+   },
+   {
+    "id": "decision",
+    "label": "Offers of admission released",
+    "type": "decision",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "applicantCategory": "Applicants with an international upper secondary exam (EU/EEA)",
+    "status": "unverified",
+    "note": "The page gives 28 July without a year.",
+    "evidence": [
+     {
+      "url": "https://dtu.dk/english/education/undergraduate/general-engineering/admission-and-deadlines/deadlines-and-important-dates",
+      "title": "DTU: deadlines and important dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "28 July"
+     }
+    ]
+   }
+  ],
+  "scholarshipsUrl": null,
+  "confidence": "medium",
+  "unresolvedQuestions": [
+   "Which Bulgarian profiles give Mathematics A, Physics B and Chemistry B? DTU offers a pre-assessment, but the pages read do not mention Bulgaria.",
+   "The deadlines page mixes text from several years. Confirm 15 March for 2027.",
+   "By which date must the English test result be in?"
+  ],
+  "status": "needs_review",
+  "checkedAt": "2026-12-23"
+ },
+ {
+  "programmeId": "polimi-product-design",
+  "officialTitle": "Product Design (Design del Prodotto Industriale)",
+  "award": "Laurea, class L-4",
+  "degreeLevel": "bachelor",
+  "campus": "Milano Bovisa",
+  "teachingLanguages": [
+   "Italian"
+  ],
+  "durationYears": 3,
+  "studyMode": "full_time",
+  "academicYear": "2027/28",
+  "intake": "September 2027",
+  "activeForIntake": null,
+  "programmeUrl": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/product-design",
+  "admissionsUrl": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/enrolment",
+  "applicationPortal": {
+   "name": "Politecnico di Milano Online Services",
+   "url": "https://www.polimi.it/servizionline"
+  },
+  "requirements": [
+   {
+    "id": "diploma",
+    "type": "academic",
+    "summary": "You need a secondary school qualification after at least 12 years of schooling and must finish school by the end of 2026/27.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with a non-Italian qualification",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification",
+      "title": "Politecnico di Milano: students with a non-Italian qualification",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "at least a total number of 12 or 13 years of schooling."
+     },
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/enrolment",
+      "title": "Politecnico di Milano: Design enrolment 2027/2028",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "You graduate by the end of the 2026/2027 school year"
+     }
+    ]
+   },
+   {
+    "id": "told",
+    "type": "admission_test",
+    "summary": "You must pass the TOLD design test in Italian: at least 30 out of 100 points, plus a minimum number of correct answers in the design, logic, reading and culture sections.",
+    "mandatory": "required",
+    "applicantCategory": "Italian, EU and equivalent applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/enrolment",
+      "title": "Politecnico di Milano: Design enrolment 2027/2028",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "You have passed the TOLD Design Test"
+     },
+     {
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+      "title": "Politecnico di Milano: call for admission, Design bachelors 2027/2028 (Italian)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "trenta centesimi (30,00/100,00) per gli studenti “comunitari italiani ed equiparati”"
+     }
+    ],
+    "value": {
+     "admissionTest": "TOLD (Test of Design) in Italian"
+    }
+   },
+   {
+    "id": "ranking",
+    "type": "selection",
+    "summary": "Places go by test score, your programme preferences and the places available.",
+    "mandatory": "required",
+    "applicantCategory": "Italian, EU and equivalent applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+      "title": "Politecnico di Milano: call for admission, Design bachelors 2027/2028 (Italian)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "le graduatorie sono formulate sulla base del punteggio ottenuto, delle preferenze espresse e dei posti disponibili."
+     }
+    ]
+   },
+   {
+    "id": "italian-b2",
+    "type": "language",
+    "summary": "You must have a B2 Italian certificate from the CLIQ system before you enrol, unless you hold a school diploma earned in Italian.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants who are not Italian, San Marino or Ticino citizens",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/language-requirements",
+      "title": "Politecnico di Milano: language requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "you must provide a B2-level Italian-language certificate issued by CLIQ"
+     },
+     {
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+      "title": "Politecnico di Milano: call for admission, Design bachelors 2027/2028 (Italian)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "idonea certificazione di conoscenza della lingua italiana di livello B2 del CLIQ"
+     }
+    ]
+   },
+   {
+    "id": "english",
+    "type": "language",
+    "summary": "You do not need an English certificate to get in, but with fewer than 24 correct English answers in the test you get extra English obligations.",
+    "mandatory": "optional",
+    "applicantCategory": "Italian, EU and equivalent applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+      "title": "Politecnico di Milano: call for admission, Design bachelors 2027/2028 (Italian)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "che hanno sostenuto un TOLD e nella sezione di inglese hanno risposto con almeno 24 risposte esatte"
+     }
+    ]
+   },
+   {
+    "id": "qualification-documents",
+    "type": "document",
+    "summary": "Upload the documents that show your non-Italian school qualification is valid.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with a non-Italian qualification",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/enrolment",
+      "title": "Politecnico di Milano: Design enrolment 2027/2028",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "If you hold a non-Italian educational qualification, attach the documents required for enrolment."
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   },
+   {
+    "id": "italian-certificate",
+    "type": "document",
+    "summary": "Upload your Italian certificate when you enrol.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants who need a language certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/enrolment",
+      "title": "Politecnico di Milano: Design enrolment 2027/2028",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "If a language certificate is required for enrolment in your chosen programme, upload it."
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   }
+  ],
+  "fees": [
+   {
+    "id": "tuition-max",
+    "kind": "tuition",
+    "label": "Highest yearly fee (you may pay less, depending on family income)",
+    "feeCategory": "Income-based fee: maximum",
+    "appliesToBulgarian": true,
+    "amount": 3943.04,
+    "currency": "EUR",
+    "period": "year",
+    "academicYear": "2026/27",
+    "status": "sourced",
+    "isMaximum": true,
+    "note": "This is the maximum, not a typical fee. The lowest is €157.04 with an income indicator (ISEE) up to €22,000. Without income papers you pay the maximum. The 2027/28 amounts are not published.",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/laurea-laurea-magistrale-and-single-cycle-programmes",
+      "title": "Politecnico di Milano: fees 2026/2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "gradually increases up to a maximum of € 3,943.04"
+     }
+    ]
+   },
+   {
+    "id": "test-fee",
+    "kind": "application_fee",
+    "label": "TOLD test fee",
+    "feeCategory": "All applicants",
+    "appliesToBulgarian": true,
+    "amount": 35,
+    "currency": "EUR",
+    "period": "once",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "Not refunded.",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+      "title": "Politecnico di Milano: call for admission, Design bachelors 2027/2028 (Italian)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "L’iscrizione al test deve essere effettuata, tramite i Servizi Online, previo pagamento della quota di € 35,00."
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "id": "told-first-booking",
+    "label": "First TOLD session in Italian: last day to register",
+    "type": "test_booking",
+    "date": "2027-03-30",
+    "time": "23:59",
+    "timezone": "Europe/Rome",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "Italian, EU and equivalent applicants",
+    "status": "confirmed",
+    "note": "For the 10 April test, the last date of the first session (1 March to 10 April 2027). Earlier test dates close earlier, and places can run out.",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/told",
+      "title": "Politecnico di Milano: TOLD design test",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "10/4/2027"
+     },
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/told",
+      "title": "Politecnico di Milano: TOLD design test",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "30/3/2027"
+     },
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/told",
+      "title": "Politecnico di Milano: TOLD design test",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Registration opens at 2:00 pm (CEST) on the first available day and closes at 11:59 pm (CEST) on the last day."
+     }
+    ]
+   },
+   {
+    "id": "application-close",
+    "label": "Second TOLD session in Italian: last day to register",
+    "type": "application_close",
+    "date": "2027-05-17",
+    "time": "23:59",
+    "timezone": "Europe/Rome",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "Italian, EU and equivalent applicants",
+    "status": "confirmed",
+    "note": "Registering for the test is how you apply. This is the last chance, for tests on 20 to 29 May 2027. Earlier test dates close earlier.",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/told",
+      "title": "Politecnico di Milano: TOLD design test",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "29/5/2027"
+     },
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/told",
+      "title": "Politecnico di Milano: TOLD design test",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "17/5/2027"
+     },
+     {
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design/told",
+      "title": "Politecnico di Milano: TOLD design test",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Registration opens at 2:00 pm (CEST) on the first available day and closes at 11:59 pm (CEST) on the last day."
+     }
+    ]
+   },
+   {
+    "id": "first-ranking",
+    "label": "First ranking list",
+    "type": "decision",
+    "date": "2027-06-07",
+    "time": "10:30",
+    "timezone": "Europe/Rome",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "Italian, EU and equivalent applicants",
+    "status": "confirmed",
+    "note": "Four more lists follow, up to 5 July 2027.",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+      "title": "Politecnico di Milano: call for admission, Design bachelors 2027/2028 (Italian)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "I candidati in posizione idonea per l’immatricolazione potranno immatricolarsi dalle 10:30 del giorno 07.06.2027 alle ore 23:59:59 del giorno 09.06.2027."
+     }
+    ]
+   },
+   {
+    "id": "first-enrolment",
+    "label": "Enrolment deadline after the first ranking list",
+    "type": "enrolment",
+    "date": "2027-06-09",
+    "time": "23:59",
+    "timezone": "Europe/Rome",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "Italian, EU and equivalent applicants",
+    "status": "confirmed",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+      "title": "Politecnico di Milano: call for admission, Design bachelors 2027/2028 (Italian)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "I candidati in posizione idonea per l’immatricolazione potranno immatricolarsi dalle 10:30 del giorno 07.06.2027 alle ore 23:59:59 del giorno 09.06.2027."
+     }
+    ]
+   },
+   {
+    "id": "graduation-notice",
+    "label": "Report that you finished school",
+    "type": "document_upload",
+    "date": "2027-09-09",
+    "time": "23:59",
+    "timezone": "Europe/Rome",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "Italian, EU and equivalent applicants",
+    "status": "confirmed",
+    "evidence": [
+     {
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+      "title": "Politecnico di Milano: call for admission, Design bachelors 2027/2028 (Italian)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "entro le ore 23:59:59 del giorno 09/09/2027"
+     }
+    ]
+   }
+  ],
+  "scholarshipsUrl": "https://www.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
+  "confidence": "medium",
+  "unresolvedQuestions": [
+   "The 2027/2028 call says the list of programmes still needs approval by the Academic Senate.",
+   "Which exact papers does a Bulgarian diploma need (for example a declaration of value or CIMEA statement), and by when?",
+   "The programme is taught in Italian. The 2027/28 number of places is not published (300 in 2026/27).",
+   "How does a Bulgarian family prove its income to pay less than the maximum?"
+  ],
+  "status": "needs_review",
+  "checkedAt": "2026-12-23"
+ },
+ {
+  "programmeId": "ie-bba",
+  "officialTitle": "Bachelor in Business Administration",
+  "award": "Bachelor in Business Administration (BBA)",
+  "degreeLevel": "bachelor",
+  "campus": "Segovia or Madrid",
+  "teachingLanguages": [
+   "English"
+  ],
+  "durationYears": 4,
+  "studyMode": "full_time",
+  "academicYear": "2027/28",
+  "intake": "September 2027",
+  "activeForIntake": true,
+  "programmeUrl": "https://www.ie.edu/university/studies/academic-programs/bachelor-business-administration/",
+  "admissionsUrl": "https://www.ie.edu/university/admission/access-to-university/freshmen-students/",
+  "applicationPortal": {
+   "name": "IE University online application",
+   "url": "https://secure.ie.edu/university/new-onlineapplication/?locale=en-US"
+  },
+  "requirements": [
+   {
+    "id": "diploma",
+    "type": "academic",
+    "summary": "IE typically asks for the Bulgarian diploma with an average of at least 5.",
+    "mandatory": "required",
+    "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/access-to-university/freshmen-students/",
+      "title": "IE University: freshman requirements by country",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "We typically require a minimum average grade of 5 and the award of Diploma za Sredno Obrazovanie."
+     }
+    ],
+    "value": {
+     "minGradeBg": 5
+    }
+   },
+   {
+    "id": "english",
+    "type": "language",
+    "summary": "If English is not your first language, you need a certificate: IELTS 7, TOEFL 100, C1 Advanced or C2 Proficiency, or Duolingo 130, taken in the last two years.",
+    "mandatory": "required",
+    "applicantCategory": "Non-native English speakers",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/access-to-university/freshmen-students/",
+      "title": "IE University: freshman requirements by country",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The possession of a language certificate will be necessary for non-native English speakers"
+     },
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/application-form/",
+      "title": "IE University: application form",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The validity of all previously mentioned certificates is two years, from the date you took the exam."
+     },
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/application-form/",
+      "title": "IE University: application form",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "IELTS: minimum 7 points, 7.5 recommended"
+     },
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/application-form/",
+      "title": "IE University: application form",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "TOEFL: minimum score of 100, 105 recommended"
+     },
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/application-form/",
+      "title": "IE University: application form",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Duolingo English Test: minimum score of 130"
+     }
+    ],
+    "value": {
+     "languageTests": [
+      {
+       "test": "ielts",
+       "min": 7
+      },
+      {
+       "test": "toefl",
+       "min": 100
+      },
+      {
+       "test": "duolingo",
+       "min": 130
+      }
+     ]
+    }
+   },
+   {
+    "id": "admissions-test",
+    "type": "admission_test",
+    "summary": "You take IE's own admissions test in English, or send an SAT score of 1300 or an ACT score of 28.",
+    "mandatory": "required",
+    "applicantCategory": "All first-year applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/",
+      "title": "IE University: admission",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "IE University's Admissions Test is conducted exclusively in English"
+     },
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/admissions-test/",
+      "title": "IE University: admissions test",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "1300* or above"
+     },
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/admissions-test/",
+      "title": "IE University: admissions test",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "28 or above"
+     }
+    ],
+    "value": {
+     "admissionTest": "IE Admissions Test, SAT or ACT"
+    }
+   },
+   {
+    "id": "maths-assessment",
+    "type": "admission_test",
+    "summary": "BBA applicants also take a short mathematics assessment without a calculator.",
+    "mandatory": "required",
+    "applicantCategory": "BBA, BIE and PPLE applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/admissions-test/",
+      "title": "IE University: admissions test",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Mathematics Assessment for BBA, BIE and PPLE"
+     }
+    ],
+    "value": {
+     "admissionTest": "IE Mathematics Assessment"
+    }
+   },
+   {
+    "id": "interview",
+    "type": "interview",
+    "summary": "You complete an online assessment, and IE may invite you to a personal interview.",
+    "mandatory": "conditional",
+    "condition": "The interview is only if IE invites you",
+    "applicantCategory": "All first-year applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/",
+      "title": "IE University: admission",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Online Assessment and Personal Interview"
+     }
+    ]
+   },
+   {
+    "id": "diploma-certified",
+    "type": "document",
+    "summary": "For legal access to university, provide a certified copy of your diploma and your state matriculation exam grades.",
+    "mandatory": "required",
+    "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/access-to-university/freshmen-students/",
+      "title": "IE University: freshman requirements by country",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Certified copy of the Diploma za Sredno Obrasovanie and the grades obtained in the national high school graduation exams."
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "Certified copy"
+    }
+   },
+   {
+    "id": "uned",
+    "type": "document",
+    "summary": "Complete the university access accreditation online through UNEDassis.",
+    "mandatory": "required",
+    "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/access-to-university/freshmen-students/",
+      "title": "IE University: freshman requirements by country",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "complete the official university access accreditation process online via the UNED Assis platform."
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   },
+   {
+    "id": "transcripts",
+    "type": "document",
+    "summary": "Upload your school transcripts from the last two years and any grades from this year, with an English translation if they are not in English, Spanish, French or German.",
+    "mandatory": "required",
+    "applicantCategory": "All first-year applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/application-form/",
+      "title": "IE University: application form",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "transcripts from the previous two academic years as well as any grades you have already received this year"
+     },
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/application-form/",
+      "title": "IE University: application form",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "please also submit a translation into English."
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   },
+   {
+    "id": "recommendation",
+    "type": "document",
+    "summary": "Provide one recommendation letter from a teacher or from your head of studies.",
+    "mandatory": "required",
+    "applicantCategory": "All first-year applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/application-form/",
+      "title": "IE University: application form",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "One letter of recommendation from your professor/tutor, or another from your head of studies/dean."
+     }
+    ],
+    "value": {
+     "responsible": "referee"
+    }
+   },
+   {
+    "id": "cv",
+    "type": "document",
+    "summary": "Upload a recent CV with your studies, work experience and activities.",
+    "mandatory": "required",
+    "applicantCategory": "All first-year applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/application-form/",
+      "title": "IE University: application form",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "A recent CV which includes your academic background, work experience and extracurricular activities."
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   },
+   {
+    "id": "id-document",
+    "type": "document",
+    "summary": "Upload a copy of your passport or ID card.",
+    "mandatory": "required",
+    "applicantCategory": "All first-year applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/application-form/",
+      "title": "IE University: application form",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Copy of your passport, I.D. or residence permit (NIE)."
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   }
+  ],
+  "fees": [
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "label": "Tuition fee, first year",
+    "feeCategory": "All BBA students",
+    "appliesToBulgarian": true,
+    "amount": 29880,
+    "currency": "EUR",
+    "period": "year",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "IE changes its fees every year, so later years can cost more.",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/studies/academic-programs/bachelor-business-administration/admissions-fees/",
+      "title": "IE University: BBA admissions and fees",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Tuition fees displayed correspond to the first year of the program."
+     },
+     {
+      "url": "https://www.ie.edu/university/studies/academic-programs/bachelor-business-administration/admissions-fees/",
+      "title": "IE University: BBA admissions and fees",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "29,880€"
+     }
+    ]
+   },
+   {
+    "id": "reservation",
+    "kind": "deposit",
+    "label": "Place reservation fee",
+    "feeCategory": "Admitted students",
+    "appliesToBulgarian": true,
+    "amount": 5000,
+    "currency": "EUR",
+    "period": "once",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "€5,000 in the fee table for the BBA. Taken off the tuition fee. Not refunded, except if IE withdraws your place because your final grades miss its conditions.",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+      "title": "IE University: tuition fees 2027-2028",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "non refundable / non transferable"
+     },
+     {
+      "url": "https://www.ie.edu/university/admission/fees-scholarships/",
+      "title": "IE University: tuition fees 2027-2028",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The place reservation fee is deducted from the cost of the tuition fees."
+     }
+    ]
+   },
+   {
+    "id": "application-fee",
+    "kind": "application_fee",
+    "label": "Admission fee",
+    "feeCategory": "All applicants",
+    "appliesToBulgarian": true,
+    "amount": 150,
+    "currency": "EUR",
+    "period": "once",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "Not refunded.",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/application-form/",
+      "title": "IE University: application form",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Your application is subject to a non-refundable admission fee of €150."
+     }
+    ]
+   },
+   {
+    "id": "foundation",
+    "kind": "other",
+    "label": "One-time contribution to the IE Foundation",
+    "feeCategory": "All new students",
+    "appliesToBulgarian": true,
+    "amount": 1200,
+    "currency": "EUR",
+    "period": "once",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "Paid when you enrol in the first year.",
+    "evidence": [
+     {
+      "url": "https://docs.ie.edu/Admissions/Tasas_IE_University_27-28.pdf",
+      "title": "IE University: fees 2027-28 (Spanish)",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Contribución a la Fundación IE (una única contribución) 1.200 €"
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "id": "round-2",
+    "label": "Round 2: application deadline",
+    "type": "application_close",
+    "date": "2027-01-15",
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "All first-year applicants",
+    "status": "confirmed",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+      "title": "IE University: admissions rounds 2027-2028",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Application deadline: January 15, 2027"
+     }
+    ]
+   },
+   {
+    "id": "round-2-decision",
+    "label": "Round 2: decision by",
+    "type": "decision",
+    "date": "2027-02-19",
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "All first-year applicants",
+    "status": "confirmed",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+      "title": "IE University: admissions rounds 2027-2028",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Decision communication deadline: February 19, 2027"
+     }
+    ]
+   },
+   {
+    "id": "round-3",
+    "label": "Round 3: application deadline",
+    "type": "application_close",
+    "date": "2027-03-05",
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "All first-year applicants",
+    "status": "confirmed",
+    "note": "After this round, IE may still take applications from May 2027 if the programme has places.",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+      "title": "IE University: admissions rounds 2027-2028",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Application deadline: March 5, 2027"
+     }
+    ]
+   },
+   {
+    "id": "round-3-decision",
+    "label": "Round 3: decision by",
+    "type": "decision",
+    "date": "2027-04-23",
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "All first-year applicants",
+    "status": "confirmed",
+    "evidence": [
+     {
+      "url": "https://www.ie.edu/university/admission/admission-process/admissions-rounds/",
+      "title": "IE University: admissions rounds 2027-2028",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Decision communication deadline: April 23, 2027"
+     }
+    ]
+   }
+  ],
+  "scholarshipsUrl": null,
+  "confidence": "high",
+  "unresolvedQuestions": [
+   "When must the UNEDassis accreditation be ready for a September 2027 start?",
+   "IE says it \"typically\" requires an average of 5, so ask whether a lower average can still be considered.",
+   "The Early Round and Round 1 for 2027-2028 are already closed."
+  ],
+  "status": "needs_review",
+  "checkedAt": "2026-12-23"
+ },
+ {
+  "programmeId": "uc3m-computer-science",
+  "officialTitle": "Bachelor in Computer Science and Engineering",
+  "award": null,
+  "degreeLevel": "bachelor",
+  "campus": "Leganés",
+  "teachingLanguages": [
+   "English",
+   "Spanish"
+  ],
+  "durationYears": 4,
+  "studyMode": "full_time",
+  "academicYear": "2027/28",
+  "intake": "September 2027",
+  "activeForIntake": null,
+  "programmeUrl": "https://uc3m.es/bachelor-degree/computer-science",
+  "admissionsUrl": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/what-is",
+  "applicationPortal": {
+   "name": "UC3M Early Admission",
+   "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/application"
+  },
+  "requirements": [
+   {
+    "id": "diploma",
+    "type": "academic",
+    "summary": "You can enter without the Spanish university entrance exams if you meet the rules for university access in your own country.",
+    "mandatory": "required",
+    "applicantCategory": "Students with a diploma from an EU country (not Spain)",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/eu-students",
+      "title": "UC3M: European Union students",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "If these students fulfill with the university access requirements in their country, they could access to University in Spain without the spanish university entrance exams."
+     }
+    ]
+   },
+   {
+    "id": "early-selection",
+    "type": "selection",
+    "summary": "In Early Admission, 90% of the decision is based on your grades and 10% on other academic merits.",
+    "mandatory": "required",
+    "applicantCategory": "Early Admission: students from education systems other than the Spanish one",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/what-is",
+      "title": "UC3M: Early Admission, who can apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "90% of the admission decision will be based on your grades and 10% based on other duly accredited academic merits."
+     }
+    ]
+   },
+   {
+    "id": "not-living-in-spain",
+    "type": "other",
+    "summary": "For Early Admission with an EU diploma, you must not live in Spain while you study for it.",
+    "mandatory": "conditional",
+    "condition": "Only for the Early Admission route",
+    "applicantCategory": "Early Admission: students from education systems other than the Spanish one",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/what-is",
+      "title": "UC3M: Early Admission, who can apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "it is an essential requirement that students do not live in Spain at the time of their studies."
+     }
+    ]
+   },
+   {
+    "id": "english-b2",
+    "type": "language",
+    "summary": "The bilingual option needs an official certificate of English at B2 level or higher.",
+    "mandatory": "required",
+    "applicantCategory": "Non-native English speakers, degrees in English or bilingual",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/application",
+      "title": "UC3M: Early Admission, how to apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "you must attach an Official Certificate, recognized by the University, that accredits you have at least B2 level."
+     }
+    ]
+   },
+   {
+    "id": "spanish-b2",
+    "type": "language",
+    "summary": "For degrees taught in Spanish or bilingually, UC3M also asks for an official Spanish title at B2 level or higher.",
+    "mandatory": "required",
+    "applicantCategory": "Non-native Spanish speakers, degrees in Spanish or bilingual",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/application",
+      "title": "UC3M: Early Admission, how to apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "you must attach an Official Title recognized by the University, that accredits you have at least a B2 level."
+     },
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/eu-students",
+      "title": "UC3M: European Union students",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Spanish language certification may be required"
+     }
+    ]
+   },
+   {
+    "id": "id-document",
+    "type": "document",
+    "summary": "Upload your passport or ID card.",
+    "mandatory": "required",
+    "applicantCategory": "Early Admission: students from education systems other than the Spanish one",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/application",
+      "title": "UC3M: Early Admission, how to apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Passport, NIE, ID card"
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   },
+   {
+    "id": "transcripts",
+    "type": "document",
+    "summary": "Upload an academic certificate for your last two school years, in Spanish or English.",
+    "mandatory": "required",
+    "applicantCategory": "Early Admission: students from education systems other than the Spanish one",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/application",
+      "title": "UC3M: Early Admission, how to apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Academic certificate of the last two years of the Baccalaureate or High School."
+     },
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/application",
+      "title": "UC3M: Early Admission, how to apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Documents must be in Spanish or English."
+     }
+    ],
+    "value": {
+     "responsible": "school",
+     "format": "In Spanish or English"
+    }
+   },
+   {
+    "id": "motivation-letter",
+    "type": "document",
+    "summary": "Write a motivation letter about why you chose the degree.",
+    "mandatory": "required",
+    "applicantCategory": "Early Admission: students from education systems other than the Spanish one",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/application",
+      "title": "UC3M: Early Admission, how to apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Motivation letter: explaining the reasons why you want to study the degree chosen."
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   },
+   {
+    "id": "language-certificate",
+    "type": "document",
+    "summary": "Upload an official language certificate at B2 level or higher.",
+    "mandatory": "required",
+    "applicantCategory": "Early Admission: students from education systems other than the Spanish one",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/application",
+      "title": "UC3M: Early Admission, how to apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Official Certificate of Language with a minimum level B2."
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   },
+   {
+    "id": "recognition",
+    "type": "document",
+    "summary": "After Early Admission, hand in the official recognition of your school studies during your first academic year.",
+    "mandatory": "conditional",
+    "condition": "Only after you are admitted through Early Admission",
+    "applicantCategory": "Admitted Early Admission students",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/admission",
+      "title": "UC3M: Early Admission, answer to my application",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The deadline set for submitting the recognition is the first academic year"
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   }
+  ],
+  "fees": [
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "label": "Tuition for a full year (60 credits, first registration)",
+    "feeCategory": "Spanish and EU citizens",
+    "appliesToBulgarian": true,
+    "amount": 1165.8,
+    "currency": "EUR",
+    "period": "year",
+    "academicYear": "2026/27",
+    "status": "sourced",
+    "note": "€19.43 per credit. An administrative fee of €6.11 and school insurance are extra. The 2027/28 prices are not published.",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/enrollment/prices",
+      "title": "UC3M: tuition fees 2026/27",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Tuition fees for academic year 2026/27"
+     },
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/enrollment/prices",
+      "title": "UC3M: tuition fees 2026/27",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "1.165,80 €"
+     },
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/enrollment/prices",
+      "title": "UC3M: tuition fees 2026/27",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "These prices are applicable to students of Spanish nationality or of any member state of the European Union"
+     }
+    ]
+   },
+   {
+    "id": "application-fee",
+    "kind": "application_fee",
+    "label": "Early Admission application fee",
+    "feeCategory": "Early Admission applicants",
+    "appliesToBulgarian": true,
+    "amount": 150,
+    "currency": "EUR",
+    "period": "once",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "Through Common App it is $150 plus the platform's own fee.",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/application",
+      "title": "UC3M: Early Admission, how to apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The application fee is 150€ and you can choose a maximum of two degrees."
+     }
+    ]
+   },
+   {
+    "id": "reservation",
+    "kind": "deposit",
+    "label": "Seat reservation fee",
+    "feeCategory": "Admitted Early Admission students",
+    "appliesToBulgarian": true,
+    "amount": 300,
+    "currency": "EUR",
+    "period": "once",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "€300, due within 15 days of the answer. Taken off the tuition fee, but not refunded if you don't enrol.",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/admission",
+      "title": "UC3M: Early Admission, answer to my application",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "You must pay 300 € as a reservation fee, which will be deducted from the tuition fee."
+     },
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/admission",
+      "title": "UC3M: Early Admission, answer to my application",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "will not be refunded or transferred to later years"
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "id": "early-open",
+    "label": "Early Admission opens",
+    "type": "application_open",
+    "date": "2026-10-05",
+    "time": null,
+    "timezone": "Europe/Madrid",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "Early Admission: students from education systems other than the Spanish one",
+    "status": "confirmed",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/deadline",
+      "title": "UC3M: Early Admission, when to apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "from the 5th October 2026 until 2nd April 2027."
+     }
+    ]
+   },
+   {
+    "id": "early-close",
+    "label": "Early Admission: application deadline",
+    "type": "application_close",
+    "date": "2027-04-02",
+    "time": null,
+    "timezone": "Europe/Madrid",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "Early Admission: students from education systems other than the Spanish one",
+    "status": "confirmed",
+    "note": "Apply early: a degree stops taking applications when its places run out. Early Admission has 8% of all places.",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/international-students/early-admission/deadline",
+      "title": "UC3M: Early Admission, when to apply",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "from the 5th October 2026 until 2nd April 2027."
+     }
+    ]
+   },
+   {
+    "id": "general-close",
+    "label": "General pre-enrolment: application deadline",
+    "type": "application_close",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "Students from foreign education systems",
+    "status": "unverified",
+    "note": "The 2027 dates are not published. The page still shows the June and July 2026 dates. This route needs the UNEDassis accreditation.",
+    "evidence": [
+     {
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/preinscription",
+      "title": "UC3M: general pre-enrolment",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Students from overseas education systems"
+     }
+    ]
+   }
+  ],
+  "scholarshipsUrl": null,
+  "confidence": "medium",
+  "unresolvedQuestions": [
+   "The degree is not listed as fully English: UC3M calls it \"Bilingual, Spanish\", with the bilingual option in Leganés. Does a bilingual applicant need B2 in both languages?",
+   "The page confirms the new study plan for 2026/27, but does not mention 2027/28 yet.",
+   "Check that the degree still has Early Admission places before you pay the application fee."
+  ],
+  "status": "needs_review",
+  "checkedAt": "2026-12-23"
+ },
+ {
+  "programmeId": "upf-translation",
+  "officialTitle": "Bachelor's Degree in Translation and Interpreting",
+  "award": null,
+  "degreeLevel": "bachelor",
+  "campus": "Campus de la Comunicació Poblenou, Barcelona",
+  "teachingLanguages": [
+   "Catalan",
+   "Spanish",
+   "English",
+   "French",
+   "German"
+  ],
+  "durationYears": null,
+  "studyMode": "full_time",
+  "academicYear": "2027/28",
+  "intake": "September 2027",
+  "activeForIntake": null,
+  "programmeUrl": "https://universitats.gencat.cat/en/detalls/oferta/4561-Traduccio-i-Interpretacio-Angles-",
+  "admissionsUrl": "https://universitats.gencat.cat/ca/preinscripcions/acces-universitat-estudis-estrangers/",
+  "applicationPortal": null,
+  "requirements": [
+   {
+    "id": "uned",
+    "type": "academic",
+    "summary": "You need the UNEDassis accreditation of your school diploma, which gives an access grade between 5 and 10.",
+    "mandatory": "required",
+    "applicantCategory": "Students from EU education systems",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://universitats.gencat.cat/ca/preinscripcions/acces-universitat-estudis-estrangers/",
+      "title": "Canal Universitats: university access with foreign studies (Catalan)",
+      "tier": 2,
+      "checkedAt": "2026-12-23",
+      "excerpt": "La nota d’accés és entre 5 i 10 punts."
+     }
+    ]
+   },
+   {
+    "id": "grade-improvement",
+    "type": "admission_test",
+    "summary": "You can raise your grade with the Spanish PAU admission phase or UNEDassis PCE exams; the two best weighted marks count.",
+    "mandatory": "optional",
+    "applicantCategory": "Students from EU education systems",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://universitats.gencat.cat/ca/preinscripcions/acces-universitat-estudis-estrangers/",
+      "title": "Canal Universitats: university access with foreign studies (Catalan)",
+      "tier": 2,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Es tenen en compte les dues millors qualificacions ponderades"
+     },
+     {
+      "url": "https://universitats.gencat.cat/ca/preinscripcions/acces-universitat-estudis-estrangers/",
+      "title": "Canal Universitats: university access with foreign studies (Catalan)",
+      "tier": 2,
+      "checkedAt": "2026-12-23",
+      "excerpt": "No es reconeix cap matèria de batxillerat que aparegui a l’acreditació UNEDasiss si no s’ha examinat per PAU o PCE."
+     }
+    ],
+    "value": {
+     "admissionTest": "PAU admission phase or UNEDassis PCE"
+    }
+   },
+   {
+    "id": "places",
+    "type": "selection",
+    "summary": "Places are limited: the English option has 85 and the German / French / Catalan Sign Language option has 70.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://universitats.gencat.cat/en/detalls/oferta/4561-Traduccio-i-Interpretacio-Angles-",
+      "title": "Canal Universitats (Government of Catalonia): UPF Translation and Interpreting, English",
+      "tier": 2,
+      "checkedAt": "2026-12-23",
+      "excerpt": "85"
+     },
+     {
+      "url": "https://universitats.gencat.cat/en/detalls/oferta/4562-Traduccio-i-Interpretacio-Alemany---Frances---Llengua-de-Signes-Catalana-",
+      "title": "Canal Universitats: UPF Translation and Interpreting, German / French / Catalan Sign Language",
+      "tier": 2,
+      "checkedAt": "2026-12-23",
+      "excerpt": "70"
+     }
+    ]
+   },
+   {
+    "id": "language",
+    "type": "language",
+    "summary": "We could not confirm which language level or certificate UPF asks for.",
+    "mandatory": "required",
+    "applicantCategory": "Students from EU education systems",
+    "status": "unverified",
+    "evidence": []
+   }
+  ],
+  "fees": [
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "label": "Tuition fee",
+    "feeCategory": "Public universities in Catalonia, first registration",
+    "appliesToBulgarian": null,
+    "amount": null,
+    "currency": "EUR",
+    "period": null,
+    "academicYear": "2026/27",
+    "status": "unverified",
+    "note": "The official price is €17.69 per credit in 2026/27 for a first registration. We found no official yearly total for this degree. The 2027/28 price is not published.",
+    "evidence": [
+     {
+      "url": "https://universitats.gencat.cat/ca/acces-universitat/sobre-preus-beques/preus-estudis-universitaris/",
+      "title": "Canal Universitats: university prices 2026-2027 (Catalan)",
+      "tier": 2,
+      "checkedAt": "2026-12-23",
+      "excerpt": "el preu per crèdit és de 17,69 €"
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "id": "preinscription-close",
+    "label": "June pre-enrolment deadline",
+    "type": "application_close",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "Students from EU education systems",
+    "status": "unverified",
+    "note": "The 2027 dates are not published. The calendar still shows 2026.",
+    "evidence": [
+     {
+      "url": "https://universitats.gencat.cat/ca/preinscripcions/calendari/",
+      "title": "Canal Universitats: pre-enrolment calendar (Catalan)",
+      "tier": 2,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Convocatòria de juny 2026"
+     }
+    ]
+   }
+  ],
+  "scholarshipsUrl": null,
+  "confidence": "low",
+  "unresolvedQuestions": [
+   "The UPF website refused automated access, so nothing here comes from UPF itself. Check its own programme, fee and admission pages.",
+   "There are two separate options to apply for: English, or German / French / Catalan Sign Language. Which one do you want?",
+   "Is there a level requirement in Catalan, Spanish or the foreign language?",
+   "The portal lists 240 ECTS credits but not the length in years."
+  ],
+  "status": "needs_review",
+  "checkedAt": "2026-12-23"
+ },
+ {
+  "programmeId": "aalto-digital-systems",
+  "officialTitle": "Digital Systems and Design, Bachelor of Science and Master of Science (Technology)",
+  "award": "Bachelor of Science (Technology) + Master of Science (Technology)",
+  "degreeLevel": "bachelor",
+  "campus": "Otaniemi",
+  "teachingLanguages": [
+   "English"
+  ],
+  "durationYears": 3,
+  "studyMode": "full_time",
+  "academicYear": "2027/28",
+  "intake": "Autumn 2027",
+  "activeForIntake": true,
+  "programmeUrl": "https://www.aalto.fi/en/study-options/aalto-bachelors-programme-in-science-and-technology-digital-systems-and-design",
+  "admissionsUrl": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+  "applicationPortal": {
+   "name": "Studyinfo (Opintopolku)",
+   "url": "https://opintopolku.fi/hakemus/haku/1.2.246.562.29.00000000000000093700?lang=en"
+  },
+  "requirements": [
+   {
+    "id": "diploma",
+    "type": "academic",
+    "summary": "You need a school qualification that gives access to higher education, finished before or during spring 2027.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/study-options/aalto-bachelors-programme-in-science-and-technology-digital-systems-and-design",
+      "title": "Aalto University: Digital Systems and Design",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "General eligibility for higher education"
+     },
+     {
+      "url": "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english",
+      "title": "Aalto University: apply to bachelor's programmes in English, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "You are eligible to apply if you have completed or will complete during spring 2027 one of the following qualifications:"
+     }
+    ]
+   },
+   {
+    "id": "sat-act",
+    "type": "admission_test",
+    "summary": "You need an SAT total of at least 1350 with 700 in Mathematics, or an ACT composite of at least 29 with 30 in Mathematics, from a test taken on or after 1 January 2025.",
+    "mandatory": "required",
+    "applicantCategory": "Admission round A (foreign high school diploma)",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "SAT total score at least 1350 or ACT composite score at least 29"
+     },
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "SAT Mathematics section score at least 700 or ACT Mathematics section score at least 30"
+     },
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Only the SAT and ACT tests completed 1 January 2025 or later will be considered in the 2027 admissions."
+     }
+    ],
+    "value": {
+     "admissionTest": "SAT or ACT"
+    }
+   },
+   {
+    "id": "ranking",
+    "type": "selection",
+    "summary": "Applicants are ranked by their SAT or ACT score.",
+    "mandatory": "required",
+    "applicantCategory": "Admission round A (foreign high school diploma)",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The applicants are ranked based on their SAT or ACT test scores."
+     }
+    ]
+   },
+   {
+    "id": "english",
+    "type": "language",
+    "summary": "No English certificate is asked for, but your English must be good enough to study in.",
+    "mandatory": "optional",
+    "applicantCategory": "Admission round A (foreign high school diploma)",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "All students are expected to have sufficient language skills to be able to study in English."
+     }
+    ]
+   },
+   {
+    "id": "score-report",
+    "type": "document",
+    "summary": "The test organiser must send your SAT or ACT scores directly to Aalto.",
+    "mandatory": "required",
+    "applicantCategory": "Admission round A (foreign high school diploma)",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Test results delivered after the deadline or solely by the applicant are not accepted."
+     }
+    ],
+    "value": {
+     "responsible": "test_provider",
+     "format": "Sent directly by the test organiser"
+    }
+   },
+   {
+    "id": "application-documents",
+    "type": "document",
+    "summary": "Attach your school documents in Finnish, Swedish or English.",
+    "mandatory": "required",
+    "applicantCategory": "Admission round A (foreign high school diploma)",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "All application documents must be available in Finnish, Swedish or English."
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "In Finnish, Swedish or English"
+    }
+   }
+  ],
+  "fees": [
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "label": "Tuition fee",
+    "feeCategory": "EU/EEA citizens",
+    "appliesToBulgarian": true,
+    "amount": 0,
+    "currency": "EUR",
+    "period": "year",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "The tuition fee is only for citizens of countries outside the EU/EEA.",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english",
+      "title": "Aalto University: apply to bachelor's programmes in English, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Bachelor's and Master's programmes have a tuition fee for non-EU/EEA citizens."
+     }
+    ]
+   },
+   {
+    "id": "application-fee",
+    "kind": "application_fee",
+    "label": "Application fee",
+    "feeCategory": "EU/EEA and Swiss citizens",
+    "appliesToBulgarian": true,
+    "amount": 0,
+    "currency": "EUR",
+    "period": "once",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "The €100 fee is only for other citizens.",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english",
+      "title": "Aalto University: apply to bachelor's programmes in English, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Citizens of EU or EEA member states and Switzerland are exempt from the fee."
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "id": "application-open",
+    "label": "Applications open",
+    "type": "application_open",
+    "date": "2027-01-07",
+    "time": "08:00",
+    "timezone": "Europe/Helsinki",
+    "academicYear": "2027/28",
+    "intake": "Autumn 2027",
+    "applicantCategory": "Admission round A (foreign high school diploma)",
+    "status": "confirmed",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "7 January 2027 at 8.00/8am (UTC+2)"
+     }
+    ]
+   },
+   {
+    "id": "application-close",
+    "label": "Application deadline",
+    "type": "application_close",
+    "date": "2027-01-22",
+    "time": "23:59",
+    "timezone": "Europe/Helsinki",
+    "academicYear": "2027/28",
+    "intake": "Autumn 2027",
+    "applicantCategory": "Admission round A (foreign high school diploma)",
+    "status": "confirmed",
+    "note": "Aalto's other round (B) is only for Finnish matriculation, IB, EB and some German diplomas.",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "22 January 2027 at 23.59/11.59pm (UTC+2)"
+     },
+     {
+      "url": "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english",
+      "title": "Aalto University: apply to bachelor's programmes in English, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The application period for both rounds is from 7 to 22 January 2027."
+     }
+    ]
+   },
+   {
+    "id": "documents",
+    "label": "Documents and SAT or ACT scores must arrive",
+    "type": "document_upload",
+    "date": "2027-01-29",
+    "time": "23:59",
+    "timezone": "Europe/Helsinki",
+    "academicYear": "2027/28",
+    "intake": "Autumn 2027",
+    "applicantCategory": "Admission round A (foreign high school diploma)",
+    "status": "confirmed",
+    "note": "Your scores must reach Aalto from the test organiser by then.",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "attach to your application form by 29 January 2027 at 23.59/11.59pm"
+     }
+    ]
+   },
+   {
+    "id": "decision",
+    "label": "Admission results, at the latest",
+    "type": "decision",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "Autumn 2027",
+    "applicantCategory": "Admission round A (foreign high school diploma)",
+    "status": "unverified",
+    "note": "Expected by the end of March 2027.",
+    "evidence": [
+     {
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-a-high-school-diploma",
+      "title": "Aalto University: applying with a high school diploma, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Admission results are published for SAT/ACT-based admission (admission round A) at the latest"
+     },
+     {
+      "url": "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english",
+      "title": "Aalto University: apply to bachelor's programmes in English, 2027",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The admission results for admission round A are published by March 2027."
+     }
+    ]
+   }
+  ],
+  "scholarshipsUrl": null,
+  "confidence": "high",
+  "unresolvedQuestions": [
+   "Aalto offers this as a five-year path: three years of bachelor's studies plus two years of master's studies.",
+   "The pages also give 13 July 2027 to accept an offer and 31 July 2027 to send the final diploma; confirm both in your offer.",
+   "How exactly should the Bulgarian diploma be translated?",
+   "The campus was not on the page read, so confirm it."
+  ],
+  "status": "needs_review",
+  "checkedAt": "2026-12-23"
+ },
+ {
+  "programmeId": "eth-mathematics",
+  "officialTitle": "Bachelor's in Mathematics",
+  "award": null,
+  "degreeLevel": "bachelor",
+  "campus": "Zurich",
+  "teachingLanguages": [
+   "German"
+  ],
+  "durationYears": null,
+  "studyMode": "full_time",
+  "academicYear": "2027/28",
+  "intake": "Autumn semester 2027",
+  "activeForIntake": true,
+  "programmeUrl": "https://math.ethz.ch/studies/bachelor-programmes/mathematics.html",
+  "admissionsUrl": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/admission-prerequisites.html",
+  "applicationPortal": {
+   "name": "eApply",
+   "url": "https://www.eapply.ethz.ch/"
+  },
+  "requirements": [
+   {
+    "id": "diploma",
+    "type": "academic",
+    "summary": "To enter without an entrance exam you need the general-education Bulgarian diploma and proof that a recognised Bulgarian university has admitted you to the same subject (2026/27 rules).",
+    "mandatory": "required",
+    "applicantCategory": "Bulgarian Diploma za (Zavarsheno) Sredno Obrazovanie, general education",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/content/dam/ethz/main/education/admission/bachelor/andere-qual/ETH-ZulassungsbedingungenHS2026_EN.pdf",
+      "title": "ETH Zurich: admission requirements by country, 2026/27",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "certificate of university admission in the desired academic subject provided by a recognised Bulgarian university."
+     },
+     {
+      "url": "https://ethz.ch/content/dam/ethz/main/education/admission/bachelor/andere-qual/ETH-ZulassungsbedingungenHS2026_EN.pdf",
+      "title": "ETH Zurich: admission requirements by country, 2026/27",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Diploma za (Zavarseno) Sredno Obrazovanie (akademisch-allgemeinbildende Richtung)"
+     }
+    ]
+   },
+   {
+    "id": "exam-subjects",
+    "type": "subject",
+    "summary": "To enter without an entrance exam, Mathematics, one of Physics, Chemistry or Biology, and a language must be in your final exam, with an average of at least 70% (2026/27 rules).",
+    "mandatory": "conditional",
+    "condition": "To be admitted without an entrance exam",
+    "applicantCategory": "Bulgarian Diploma za (Zavarsheno) Sredno Obrazovanie, general education",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/content/dam/ethz/main/education/admission/bachelor/andere-qual/ETH-ZulassungsbedingungenHS2026_EN.pdf",
+      "title": "ETH Zurich: admission requirements by country, 2026/27",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "tuition in the subjects 1. mathematics, 2. physics or chemistry or biology and 3. language of instruction or foreign language during the last two years before the upper secondary school-leaving certificate."
+     },
+     {
+      "url": "https://ethz.ch/content/dam/ethz/main/education/admission/bachelor/andere-qual/ETH-ZulassungsbedingungenHS2026_EN.pdf",
+      "title": "ETH Zurich: admission requirements by country, 2026/27",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "These subjects must be part of the final exam and passed with a minimum grade average of 70%"
+     }
+    ],
+    "value": {
+     "subjects": [
+      "Mathematics"
+     ]
+    }
+   },
+   {
+    "id": "other-subjects",
+    "type": "subject",
+    "summary": "You also need four of these in your last three school years: Physics, Chemistry, Biology, computer science, another language, Geography, History or economics (2026/27 rules).",
+    "mandatory": "conditional",
+    "condition": "To be admitted without an entrance exam",
+    "applicantCategory": "Bulgarian Diploma za (Zavarsheno) Sredno Obrazovanie, general education",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/content/dam/ethz/main/education/admission/bachelor/andere-qual/ETH-ZulassungsbedingungenHS2026_EN.pdf",
+      "title": "ETH Zurich: admission requirements by country, 2026/27",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "four of the following subjects must have been part of the final three years of schooling: physics, chemistry, biology, computer science, another language, geography, history, economics"
+     }
+    ]
+   },
+   {
+    "id": "entrance-exam",
+    "type": "admission_test",
+    "summary": "If you do not meet all those conditions, you must pass the reduced ETH entrance exam in four subjects.",
+    "mandatory": "conditional",
+    "condition": "If you do not meet the conditions for entry without an exam",
+    "applicantCategory": "Bulgarian Diploma za (Zavarsheno) Sredno Obrazovanie, general education",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/content/dam/ethz/main/education/admission/bachelor/andere-qual/ETH-ZulassungsbedingungenHS2026_EN.pdf",
+      "title": "ETH Zurich: admission requirements by country, 2026/27",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Otherwise: Reduced Entrance Examination ETHZ"
+     }
+    ],
+    "value": {
+     "admissionTest": "Reduced ETH entrance examination"
+    }
+   },
+   {
+    "id": "german-c1",
+    "type": "language",
+    "summary": "You need a German C1 certificate by the application deadline.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with a non-Swiss school-leaving certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/language-requirements.html",
+      "title": "ETH Zurich: language requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The German C1 language certificate must be submitted by the application deadline (=31 March) at the latest."
+     },
+     {
+      "url": "https://math.ethz.ch/studies/bachelor-programmes/mathematics.html",
+      "title": "ETH Zurich: Bachelor's in Mathematics",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The Bachelor's degree programme in Mathematics is taught in German."
+     }
+    ]
+   },
+   {
+    "id": "diploma-copy",
+    "type": "document",
+    "summary": "Submit your school-leaving certificate; the original is needed when you register.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with a non-Swiss school-leaving certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/how-to-apply.html",
+      "title": "ETH Zurich: application process",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Upper secondary school-leaving certificate"
+     },
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/how-to-apply.html",
+      "title": "ETH Zurich: application process",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Copies / certified copies are not accepted."
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "Original at registration; official translation if not in German, English, French or Italian"
+    }
+   },
+   {
+    "id": "school-reports",
+    "type": "document",
+    "summary": "Upload your school reports from the last three years.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with a non-Swiss school-leaving certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/how-to-apply.html",
+      "title": "ETH Zurich: application process",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "School reports from the last three school years"
+     }
+    ],
+    "value": {
+     "responsible": "school"
+    }
+   },
+   {
+    "id": "cv",
+    "type": "document",
+    "summary": "Upload a CV.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with a non-Swiss school-leaving certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/how-to-apply.html",
+      "title": "ETH Zurich: application process",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Curriculum vitae / Resume"
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   },
+   {
+    "id": "german-certificate",
+    "type": "document",
+    "summary": "Upload your German certificate by 31 March; the C1 certificate can be at most two years old when applications open.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with a non-Swiss school-leaving certificate",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/how-to-apply.html",
+      "title": "ETH Zurich: application process",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Applications with invalid, insufficient or missing language certificates will be rejected after 31 March on formal grounds."
+     },
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/language-requirements.html",
+      "title": "ETH Zurich: language requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "may be no older than 2 years at the start of the application period."
+     }
+    ],
+    "value": {
+     "responsible": "test_provider"
+    }
+   }
+  ],
+  "fees": [
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "label": "Tuition and semester fees",
+    "feeCategory": "Threefold tuition fee (group 2)",
+    "appliesToBulgarian": true,
+    "amount": 2190,
+    "currency": "CHF",
+    "period": "semester",
+    "academicYear": null,
+    "status": "sourced",
+    "note": "This applies if you lived outside Switzerland and Liechtenstein when you got your diploma. In force since autumn 2025. No 2027/28 amount was found.",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+      "title": "ETH Zurich: tuition fees",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "CHF 2190 / semester"
+     },
+     {
+      "url": "https://ethz.ch/students/en/studies/financial/tuition-fees.html",
+      "title": "ETH Zurich: tuition fees",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "All students who do not fulfil the criteria for simple tuition fee will be assigned to the second group"
+     }
+    ]
+   },
+   {
+    "id": "application-fee",
+    "kind": "application_fee",
+    "label": "Application fee",
+    "feeCategory": "Applicants with a non-Swiss certificate",
+    "appliesToBulgarian": true,
+    "amount": null,
+    "currency": "CHF",
+    "period": "once",
+    "academicYear": null,
+    "status": "unverified",
+    "note": "The page read does not give the amount.",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/how-to-apply.html",
+      "title": "ETH Zurich: application process",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "An application fee is charged. Please note that this fee is non-refundable."
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "id": "application-open",
+    "label": "Applications open",
+    "type": "application_open",
+    "date": null,
+    "time": null,
+    "timezone": null,
+    "academicYear": "2027/28",
+    "intake": "Autumn semester 2027",
+    "applicantCategory": "Applicants with a non-Swiss school-leaving certificate",
+    "status": "unverified",
+    "note": "The page says 1 December, without a year, so applications for autumn 2027 should already be open.",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/how-to-apply.html",
+      "title": "ETH Zurich: application process",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "from 1 December to 31 March, 23:59 Central European Time"
+     }
+    ]
+   },
+   {
+    "id": "application-close",
+    "label": "Application deadline",
+    "type": "application_close",
+    "date": "2027-03-31",
+    "time": "23:59",
+    "timezone": "Europe/Zurich",
+    "academicYear": "2027/28",
+    "intake": "Autumn semester 2027",
+    "applicantCategory": "Applicants with a non-Swiss school-leaving certificate",
+    "status": "confirmed",
+    "note": "Your German C1 certificate must be in by then too.",
+    "evidence": [
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/dates.html",
+      "title": "ETH Zurich: application dates",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Late applications after 31 March 2027 are not possible."
+     },
+     {
+      "url": "https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/how-to-apply.html",
+      "title": "ETH Zurich: application process",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "from 1 December to 31 March, 23:59 Central European Time"
+     }
+    ]
+   }
+  ],
+  "scholarshipsUrl": null,
+  "confidence": "medium",
+  "unresolvedQuestions": [
+   "If you need the entrance exam, can you still start in autumn 2027? Registration for the exam runs from 15 September to 15 October, and the next exam is on 18 to 28 January 2027.",
+   "The Bulgarian rules are from the 2026/27 country list. ETH says its planned rule changes only affect starts from autumn 2028.",
+   "How does ETH work out the 70% average from Bulgarian grades?",
+   "By when must the final diploma and the Bulgarian university admission certificate be uploaded?",
+   "The page read does not state the length of the degree."
+  ],
+  "status": "needs_review",
+  "checkedAt": "2026-12-23"
+ },
+ {
+  "programmeId": "ehl-hospitality",
+  "officialTitle": "Bachelor of Science in International Hospitality Management",
+  "award": "Bachelor of Science (HES-SO) in Hospitality Management",
+  "degreeLevel": "bachelor",
+  "campus": "Lausanne",
+  "teachingLanguages": [
+   "English",
+   "French"
+  ],
+  "durationYears": 4,
+  "studyMode": "full_time",
+  "academicYear": "2027/28",
+  "intake": "September 2027",
+  "activeForIntake": true,
+  "programmeUrl": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality",
+  "admissionsUrl": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-requirements",
+  "applicationPortal": {
+   "name": "EHL online application",
+   "url": "https://ehlisa.ehl.edu"
+  },
+  "requirements": [
+   {
+    "id": "diploma",
+    "type": "academic",
+    "summary": "EHL may accept other upper secondary diplomas, and it expects grades well above the pass mark; ask EHL about the Bulgarian diploma.",
+    "mandatory": "required",
+    "applicantCategory": "Applicants with a diploma EHL does not list by name",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-requirements",
+      "title": "EHL: admission requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Other upper secondary diploma may be accepted."
+     },
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-requirements",
+      "title": "EHL: admission requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "In general, we require grades well above the minimum passing level."
+     }
+    ]
+   },
+   {
+    "id": "maths",
+    "type": "subject",
+    "summary": "You should have studied Mathematics during the last three years of school.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants to the four-year bachelor",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-requirements",
+      "title": "EHL: admission requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "we expect students to have studied Math during the last 3 years of secondary education."
+     }
+    ],
+    "value": {
+     "subjects": [
+      "Mathematics"
+     ]
+    }
+   },
+   {
+    "id": "english-c1",
+    "type": "language",
+    "summary": "You need English at C1 level, for example IELTS Academic 7.0 with 7.0 in speaking and listening; with a B2 result such as IELTS 6.0 you must take extra English classes and an exam in the preparatory year.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants to the four-year bachelor",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-requirements",
+      "title": "EHL: admission requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "all applicants need to demonstrate a minimum C1 level in speaking, writing, reading, and listening."
+     },
+     {
+      "url": "https://www.ehl.edu/en/admission-fees/bachelor",
+      "title": "EHL: bachelor's degree admissions",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "IELTS Academic module – Overall 7.0 | Speaking & Listening: 7.0"
+     },
+     {
+      "url": "https://www.ehl.edu/en/admission-fees/bachelor",
+      "title": "EHL: bachelor's degree admissions",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "IELTS Academic module – Overall 6.0 | Speaking & Listening: 6.0"
+     }
+    ],
+    "value": {
+     "languageTests": [
+      {
+       "test": "ielts",
+       "min": 6,
+       "components": "6.0 in speaking and listening gives a conditional place with extra English classes; 7.0 with 7.0 in both for full admission"
+      },
+      {
+       "test": "duolingo",
+       "min": 110,
+       "components": "110 gives a conditional place; 130 for full admission"
+      }
+     ]
+    }
+   },
+   {
+    "id": "age",
+    "type": "other",
+    "summary": "You must be 18 before the course starts.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants to the four-year bachelor",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-requirements",
+      "title": "EHL: admission requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The minimum age for entry to our Bachelor's program is 18 (you must be 18 before the course start date)."
+     }
+    ]
+   },
+   {
+    "id": "aptitude-test",
+    "type": "admission_test",
+    "summary": "You take EHL's online aptitude test, made of three exams on leadership, people skills, reasoning and motivation.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants to the four-year bachelor",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-procedures",
+      "title": "EHL: admission procedures",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "The analytical and quantitative aptitude test"
+     },
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-procedures",
+      "title": "EHL: admission procedures",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "composed of 3 different exams in order to evaluate your leadership, interpersonal skills"
+     }
+    ],
+    "value": {
+     "admissionTest": "EHL online aptitude test"
+    }
+   },
+   {
+    "id": "interview",
+    "type": "interview",
+    "summary": "You have a 20-minute online interview, and then a final interview if you pass the online stage.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants to the four-year bachelor",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-procedures",
+      "title": "EHL: admission procedures",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "This interview lasts 20 minutes and we will ask you to turn on your webcam."
+     }
+    ]
+   },
+   {
+    "id": "id-document",
+    "type": "document",
+    "summary": "Upload a copy of your passport.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants to the four-year bachelor",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-procedures",
+      "title": "EHL: admission procedures",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Passport/s copy"
+     }
+    ],
+    "value": {
+     "responsible": "student"
+    }
+   },
+   {
+    "id": "transcripts",
+    "type": "document",
+    "summary": "Upload your diplomas and transcripts, with a certified English translation if they are not in English, French, German or Italian.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants to the four-year bachelor",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-procedures",
+      "title": "EHL: admission procedures",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Diplomas and academic transcripts"
+     },
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-requirements",
+      "title": "EHL: admission requirements",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "All certificates and transcripts that are not in English, French, German or Italian must be translated into English"
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "Certified English translation if needed"
+    }
+   },
+   {
+    "id": "language-certificate",
+    "type": "document",
+    "summary": "Upload your language certificate.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants to the four-year bachelor",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-procedures",
+      "title": "EHL: admission procedures",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Language certificate"
+     }
+    ],
+    "value": {
+     "responsible": "test_provider"
+    }
+   },
+   {
+    "id": "essay",
+    "type": "document",
+    "summary": "Write a typed essay of 500 to 650 words.",
+    "mandatory": "required",
+    "applicantCategory": "All applicants to the four-year bachelor",
+    "status": "sourced",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-procedures",
+      "title": "EHL: admission procedures",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "It should be between 500 and 650 words."
+     }
+    ],
+    "value": {
+     "responsible": "student",
+     "format": "Typed, 500 to 650 words"
+    }
+   }
+  ],
+  "fees": [
+   {
+    "id": "tuition",
+    "kind": "tuition",
+    "label": "Tuition plus infrastructure and service fees, all four years",
+    "feeCategory": "International students",
+    "appliesToBulgarian": true,
+    "amount": 172012,
+    "currency": "CHF",
+    "period": "total",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "The preparatory year costs CHF 36,233 and year 1 costs CHF 55,534. The lower price is for Swiss citizens and some residents of Switzerland. EHL says the amounts can change.",
+    "evidence": [
+     {
+      "url": "https://info.ehl.edu/hubfs/DL_Docs/Tuition_Fees_BOS_EN.pdf",
+      "title": "EHL: fees for the September 2027 and February 2028 intakes",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Total Academic fees 36,233 55,534 32,983 47,262 172,012"
+     },
+     {
+      "url": "https://info.ehl.edu/hubfs/DL_Docs/Tuition_Fees_BOS_EN.pdf",
+      "title": "EHL: fees for the September 2027 and February 2028 intakes",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "September 2027 & February 2028 intakes"
+     }
+    ]
+   },
+   {
+    "id": "food-credit",
+    "kind": "other",
+    "label": "Prepaid food and drink credit, all four years",
+    "feeCategory": "International students",
+    "appliesToBulgarian": true,
+    "amount": 11863,
+    "currency": "CHF",
+    "period": "total",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "Compulsory, on top of the academic fees.",
+    "evidence": [
+     {
+      "url": "https://info.ehl.edu/hubfs/DL_Docs/Tuition_Fees_BOS_EN.pdf",
+      "title": "EHL: fees for the September 2027 and February 2028 intakes",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Prepaid Food and Beverage credit 3,606 4,126 2,066 2,066 11,863"
+     }
+    ]
+   },
+   {
+    "id": "guarantee",
+    "kind": "deposit",
+    "label": "Deposit of guarantee",
+    "feeCategory": "International students",
+    "appliesToBulgarian": true,
+    "amount": 5000,
+    "currency": "CHF",
+    "period": "once",
+    "academicYear": "2027/28",
+    "status": "sourced",
+    "note": "CHF 5,000, paid back at the end of your studies.",
+    "evidence": [
+     {
+      "url": "https://info.ehl.edu/hubfs/DL_Docs/Tuition_Fees_BOS_EN.pdf",
+      "title": "EHL: fees for the September 2027 and February 2028 intakes",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "Deposit of guarantee (reimbursed at the end"
+     }
+    ]
+   },
+   {
+    "id": "application-fee",
+    "kind": "application_fee",
+    "label": "Application fee",
+    "feeCategory": "All applicants",
+    "appliesToBulgarian": true,
+    "amount": 220,
+    "currency": "CHF",
+    "period": "once",
+    "academicYear": null,
+    "status": "sourced",
+    "note": "Not refunded.",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-procedures",
+      "title": "EHL: admission procedures",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "you will be charged an application fee of CHF220."
+     }
+    ]
+   }
+  ],
+  "dates": [
+   {
+    "id": "visa-close",
+    "label": "Application deadline if you need a visa",
+    "type": "application_close",
+    "date": "2027-05-31",
+    "time": null,
+    "timezone": "Europe/Zurich",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "Applicants who need a visa",
+    "status": "confirmed",
+    "note": "Check with EHL whether this date applies to you as an EU citizen.",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-procedures",
+      "title": "EHL: admission procedures",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "31st May 2027 (VISA deadline)"
+     }
+    ]
+   },
+   {
+    "id": "application-close",
+    "label": "Final application deadline",
+    "type": "application_close",
+    "date": "2027-06-15",
+    "time": null,
+    "timezone": "Europe/Zurich",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "applicantCategory": "All applicants to the four-year bachelor",
+    "status": "confirmed",
+    "note": "The 26 February 2027 date on another EHL page is for direct entry into the bachelor, not for the four-year programme.",
+    "evidence": [
+     {
+      "url": "https://www.ehl.edu/en/study/bachelor-degree-in-hospitality/admission-procedures",
+      "title": "EHL: admission procedures",
+      "tier": 1,
+      "checkedAt": "2026-12-23",
+      "excerpt": "15th June 2027 (Final deadline)"
+     }
+    ]
+   }
+  ],
+  "scholarshipsUrl": "https://www.ehl.edu/en/study/scholarships-and-financial-aid",
+  "confidence": "medium",
+  "unresolvedQuestions": [
+   "Does EHL accept the Bulgarian diploma, and with which minimum average? The pages name no rule for Bulgaria.",
+   "Housing (from CHF 27,035 over four years) and health insurance are extra."
+  ],
+  "status": "needs_review",
+  "checkedAt": "2026-12-23"
+ }
+]

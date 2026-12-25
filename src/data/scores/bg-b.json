@@ -1,0 +1,5044 @@
+[
+  {
+    "id": "tus-engineering-2027",
+    "universityId": "tu-sofia",
+    "specialties": [
+      "Автоматика, информационна и управляваща техника",
+      "Интелигентни системи в индустрията, града и дома",
+      "Електроенергетика и електрообзавеждане",
+      "Електротехника",
+      "Топлоенергетика и ядрена енергетика",
+      "Топлинни и хладилни технологии и системи",
+      "Възобновяеми енергийни технологии и флуидна техника",
+      "Дизайн и технологии за облекло и текстил",
+      "Дигитални индустриални технологии и роботизация",
+      "Компютърно проектиране и технологии в машиностроенето",
+      "Машиностроене",
+      "Инженерна логистика",
+      "Мехатроника",
+      "Електронни информационни системи",
+      "Автомобилна електроника",
+      "Микро- и наноелектроника",
+      "Телекомуникации",
+      "Интелигентни технологии в индустрията",
+      "Транспортна техника и технологии",
+      "Авиационна техника и технологии",
+      "Технология и управление на транспорта",
+      "Индустриален мениджмънт",
+      "Мениджмънт и бизнес информационни системи",
+      "Кръгово инженерство",
+      "Педагогика на обучението по математика, физика и информатика",
+      "Информатика и софтуерни науки",
+      "Приложна физика и компютърно моделиране",
+      "Компютърни системи и технологии (на немски език)",
+      "Мехатроника и информационна техника (на немски език)",
+      "Стопанска информатика (на немски език)",
+      "Индустриално инженерство (на английски език)",
+      "Електроинженерство и информационни технологии (на френски език)"
+    ],
+    "fieldIds": [
+      "engineering",
+      "computing"
+    ],
+    "programmeIds": [
+      "tus-mechatronics"
+    ],
+    "academicYear": "2027/28",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "stem",
+        "label": "Maths, physics, informatics or IT matura, or the maths test",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "informatics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "information-technology"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "informatics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "information-technology",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bulgarian",
+        "label": "Bulgarian matura",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "informatics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "information-technology"
+              }
+            ]
+          },
+          {
+            "weight": 2.5,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vocational",
+        "label": "State vocational exam, only for a speciality in the same professional field",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "informatics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "information-technology"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Specialities taught in English, German or French also need a passed exam, a matura or an accepted certificate in that language.",
+      "A vocational state exam counts only for specialities in the same professional field as your vocational qualification.",
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "A maths exam from another university, or a grade of 4 or more from some olympiads and competitions, can replace the TU-Sofia maths test. It is multiplied by 0.9 first.",
+      "National and international olympiad winners can be admitted without an exam in the matching subject.",
+      "The rules don't state a maximum score. The number here is the best result this formula can give."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "най-високата от физика, информатика или информационни технологии, се прибави една от следните оценки"
+      },
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "български език и литература, умножена по 2,5; - или по математика, умножена по 3; - или по физика, умножена по 3; - или по информатика, умножена по 3; - или по информационни технологии, умножена по 3;"
+      },
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "или от тест по математика (предварителен или редовен), умножена по 3."
+      },
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "по специалностите от професионалното направление, съответстващо на професионалната му квалификация от завършената специалност в средното образование."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "tus-computing-2027",
+    "universityId": "tu-sofia",
+    "specialties": [
+      "Компютърно и софтуерно инженерство",
+      "Киберсигурност",
+      "Интелигентни системи и изкуствен интелект",
+      "Приложна математика и информатика",
+      "Квантово инженерство",
+      "Аерокосмическо инженерство (на английски език)"
+    ],
+    "fieldIds": [
+      "computing",
+      "mathematics",
+      "engineering"
+    ],
+    "programmeIds": [
+      "tus-software-engineering",
+      "tus-cybersecurity",
+      "tus-artificial-intelligence"
+    ],
+    "academicYear": "2027/28",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "stem",
+        "label": "Maths, physics, informatics or IT matura, or the maths test",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "informatics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "information-technology"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "informatics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "information-technology",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vocational",
+        "label": "State vocational exam, only for a speciality in the same professional field",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "informatics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "information-technology"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Intelligent Systems and Artificial Intelligence and Aerospace Engineering also need a passed exam, a matura or an accepted certificate in English.",
+      "A vocational state exam counts only for specialities in the same professional field as your vocational qualification.",
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "A maths exam from another university, or a grade of 4 or more from some olympiads and competitions, can replace the TU-Sofia maths test. It is multiplied by 0.9 first.",
+      "National and international olympiad winners can be admitted without an exam in the matching subject.",
+      "The rules don't state a maximum score. The number here is the best result this formula can give."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "„Киберсигурност“, „Компютърно и софтуерно инженерство”, „Квантово инженерство“ и „Аерокосмическо инженерство (на английски език)” се образува"
+      },
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "математика, умножена по 3; - или по физика, умножена по 3; - или по информатика, умножена по 3; - или по информационни технологии, умножена по 3;"
+      },
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "по специалностите от професионалното направление, съответстващо на професионалната му квалификация от завършената специалност в средното образование."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "tus-data-analysis-2027",
+    "universityId": "tu-sofia",
+    "specialties": [
+      "Анализ на данни"
+    ],
+    "fieldIds": [
+      "computing",
+      "mathematics"
+    ],
+    "programmeIds": [],
+    "academicYear": "2027/28",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "stem",
+        "label": "Maths, informatics or IT matura, or the maths test",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "informatics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "information-technology"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "informatics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "information-technology",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vocational",
+        "label": "State vocational exam, only for a speciality in the same professional field",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "informatics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "information-technology"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "A vocational state exam counts only for specialities in the same professional field as your vocational qualification.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "A maths exam from another university, or a grade of 4 or more from some olympiads and competitions, can replace the TU-Sofia maths test. It is multiplied by 0.9 first.",
+      "National and international olympiad winners can be admitted without an exam in the matching subject.",
+      "The rules don't state a maximum score. The number here is the best result this formula can give."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "математика и по-високата от информатика или информационни технологии"
+      },
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "по специалностите от професионалното направление, съответстващо на професионалната му квалификация от завършената специалност в средното образование."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "tus-business-2027",
+    "universityId": "tu-sofia",
+    "specialties": [
+      "Бизнес управление"
+    ],
+    "fieldIds": [
+      "business"
+    ],
+    "programmeIds": [],
+    "academicYear": "2027/28",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "subjects",
+        "label": "Maths, geography, history or foreign language matura, or the maths test",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "geography"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "geography",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "history",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "foreign-language",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bulgarian",
+        "label": "Bulgarian matura",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "geography"
+              }
+            ]
+          },
+          {
+            "weight": 2.5,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vocational",
+        "label": "State vocational exam, only for a speciality in the same professional field",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "geography"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "A vocational state exam counts only for specialities in the same professional field as your vocational qualification.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "A maths exam from another university, or a grade of 4 or more from some olympiads and competitions, can replace the TU-Sofia maths test. It is multiplied by 0.9 first.",
+      "National and international olympiad winners can be admitted without an exam in the matching subject.",
+      "The rules don't state a maximum score. The number here is the best result this formula can give."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "към оценките по математика и география от дипломата за средно образование се прибави една от следните оценки"
+      },
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "по специалностите от професионалното направление, съответстващо на професионалната му квалификация от завършената специалност в средното образование."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "tus-design-2027",
+    "universityId": "tu-sofia",
+    "specialties": [
+      "Инженерен дизайн"
+    ],
+    "fieldIds": [
+      "arts-design",
+      "engineering"
+    ],
+    "programmeIds": [
+      "tus-engineering-design"
+    ],
+    "academicYear": "2027/28",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "exams",
+        "label": "Drawing and composition exams",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "informatics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "information-technology"
+              }
+            ]
+          },
+          {
+            "weight": 1.5,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "drawing",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1.5,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "other",
+                "name": "Изпит по композиция",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vocational",
+        "label": "State vocational exam, only for a speciality in the same professional field",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "informatics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "information-technology"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "The drawing and composition exams are held only in Sofia.",
+      "A vocational state exam counts only for specialities in the same professional field as your vocational qualification.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "The rules don't state a maximum score. The number here is the best result this formula can give."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "от успешно издържан конкурсен изпит по рисуване, умножена"
+      },
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "от конкурсния изпит по композиция, умножена по 1.5."
+      },
+      {
+        "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – София през учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "по специалностите от професионалното направление, съответстващо на професионалната му квалификация от завършената специалност в средното образование."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "tuv-general-2027",
+    "universityId": "tu-varna",
+    "specialties": [
+      "Автоматика, информационни и управляващи компютърни системи",
+      "Автомобилна техника",
+      "Възобновяеми енергийни източници",
+      "Електроенергетика",
+      "Електроника",
+      "Електроснабдяване и електрообзавеждане",
+      "Електротехника и електротехнологии",
+      "Защита на населението при бедствия и аварии",
+      "Изкуствен интелект",
+      "Индустриален мениджмънт",
+      "Информационни и комуникационни технологии",
+      "Киберсигурност",
+      "Компютъризирани технологии в машиностроенето",
+      "Компютърни системи и технологии",
+      "Корабостроене и морска техника",
+      "Логистика на водния транспорт",
+      "Машиностроителна техника и технологии",
+      "Роботика и мехатроника",
+      "Строителен мениджмънт",
+      "Технологично предприемачество и иновации",
+      "Топлотехника и инвестиционно проектиране",
+      "Транспортна техника и технологии"
+    ],
+    "fieldIds": [
+      "engineering",
+      "computing"
+    ],
+    "programmeIds": [
+      "tuv-artificial-intelligence"
+    ],
+    "academicYear": "2027/28",
+    "maxScore": 33,
+    "options": [
+      {
+        "id": "maths-profile",
+        "label": "Profile-level maths matura",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          },
+          {
+            "weight": 3.5,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "name": "Профилирана подготовка",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "science",
+        "label": "Maths or physics matura, or a maths, physics or technical test",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "other",
+                "name": "Тест по общотехническа подготовка",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "name": "Общ изпит по математика",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bulgarian",
+        "label": "Bulgarian matura or test, or state vocational exam",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Enter your average as it is in the diploma. If you are still at school, use the certificate after 10th grade.",
+      "If your diploma shows both a class grade and a matura in Mathematics, the matura counts as the diploma grade.",
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "A vocational state exam counts only for specialities in the same professional field. Enter the average of your state exam grades.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "The rules give no maximum. 33 is only possible with a profile-level maths matura; the speciality pages still say 30.",
+      "The rules for 2027/28 multiply maths and physics maturas by 3 (profile-level maths by 3.5), but the speciality pages still say 2. We follow the rules; ask the university to confirm."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Оценките от успешно положен изпит „ДЗИ по математика - профил“ се умножават с коефициент 3,5; „ДЗИ по математика -ООП“, „ДЗИ по физика“, “Общ изпит по математика”"
+      },
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "оценката от ДИППК (чл. 3, т. 1 б) и успешно положен изпит „Тест по български език и литература“, се умножават с коефициент 2."
+      },
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Състезателният бал на кандидат-студентите за всички специалности, с изключение на „Индустриален дизайн”, „Инженерна екология”, “Социален мениджмънт” и “Агрономство”, е сума от"
+      },
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "най-високата конкурсна оценка от получените оценки в ал.2 и ал.3 от чл.14; - оценката по „Математика“ и средния успех от дипломата за средно образование"
+      },
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "средноаритметичната оценка от оценките на държавните изпити за придобиване на професионална квалификация (ДИППК) от съответното професионално направление"
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "tuv-software-2027",
+    "universityId": "tu-varna",
+    "specialties": [
+      "Софтуерни и интернет технологии"
+    ],
+    "fieldIds": [
+      "computing"
+    ],
+    "programmeIds": [
+      "tuv-software"
+    ],
+    "academicYear": "2027/28",
+    "maxScore": 33,
+    "options": [
+      {
+        "id": "maths-profile",
+        "label": "Profile-level maths matura",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          },
+          {
+            "weight": 3.5,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "name": "Профилирана подготовка",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "science",
+        "label": "Maths or physics matura, or a maths, physics or technical test",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "other",
+                "name": "Тест по общотехническа подготовка",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "name": "Общ изпит по математика",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "other",
+        "label": "Bulgarian, informatics, IT or foreign language matura, Bulgarian test, or state vocational exam",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "informatics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "information-technology",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "foreign-language",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Enter your average as it is in the diploma. If you are still at school, use the certificate after 10th grade.",
+      "If your diploma shows both a class grade and a matura in Mathematics, the matura counts as the diploma grade.",
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "A vocational state exam counts only for specialities in the same professional field. Enter the average of your state exam grades.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "The rules give no maximum. 33 is only possible with a profile-level maths matura; the speciality pages still say 30.",
+      "The rules for 2027/28 multiply maths and physics maturas by 3 (profile-level maths by 3.5), but the speciality pages still say 2. We follow the rules; ask the university to confirm."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Оценките от успешно положен изпит „ДЗИ по математика - профил“ се умножават с коефициент 3,5; „ДЗИ по математика -ООП“, „ДЗИ по физика“, “Общ изпит по математика”"
+      },
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "оценката от ДИППК (чл. 3, т. 1 б) и успешно положен изпит „Тест по български език и литература“, се умножават с коефициент 2."
+      },
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Състезателният бал на кандидат-студентите за всички специалности, с изключение на „Индустриален дизайн”, „Инженерна екология”, “Социален мениджмънт” и “Агрономство”, е сума от"
+      },
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "(последните три само за специалност „Софтуерни и интернет технологии“)"
+      },
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "средноаритметичната оценка от оценките на държавните изпити за придобиване на професионална квалификация (ДИППК) от съответното професионално направление"
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "tuv-maritime-2027",
+    "universityId": "tu-varna",
+    "specialties": [
+      "Корабоводене",
+      "Корабни машини и механизми",
+      "Електрообзавеждане на кораба"
+    ],
+    "fieldIds": [
+      "engineering"
+    ],
+    "programmeIds": [
+      "tuv-navigation"
+    ],
+    "academicYear": "2027/28",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "test",
+        "label": "Maths, physics or technical test, or the general maths exam",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "other",
+                "name": "Тест по общотехническа подготовка",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "name": "Общ изпит по математика",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bulgarian",
+        "label": "Bulgarian test",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "bulgarian",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Maturas don't count for these three specialities.",
+      "You also need a seafarer's medical certificate.",
+      "Enter your average as it is in the diploma. If you are still at school, use the certificate after 10th grade.",
+      "If your diploma shows both a class grade and a matura in Mathematics, the matura counts as the diploma grade.",
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "The rules don't state a maximum score. The number here is the best result this formula can give."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "задължително общ изпит по математика, електронен кандидатстудентски изпит"
+      },
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Оценките от успешно положен изпит „ДЗИ по математика - профил“ се умножават с коефициент 3,5; „ДЗИ по математика -ООП“, „ДЗИ по физика“, “Общ изпит по математика”"
+      },
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "най-високата конкурсна оценка от получените оценки в ал.2 и ал.3 от чл.14; - оценката по „Математика“ и средния успех от дипломата за средно образование"
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "tuv-design-2027",
+    "universityId": "tu-varna",
+    "specialties": [
+      "Индустриален дизайн"
+    ],
+    "fieldIds": [
+      "arts-design"
+    ],
+    "programmeIds": [
+      "tuv-industrial-design"
+    ],
+    "academicYear": "2027/28",
+    "maxScore": 18,
+    "options": [
+      {
+        "id": "drawing",
+        "label": "Drawing exam",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "drawing",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "arts-school",
+        "label": "State vocational exams from an arts school",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "For the vocational exams, enter the average of the theory and practice grades. Only arts schools count.",
+      "Enter your average as it is in the diploma. If you are still at school, use the certificate after 10th grade.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "The rules don't state a maximum score. The number here is the best result this formula can give."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://ksp.tu-varna.bg/images/PDF/Bachelor/2027/35_Pravilnik_priem_2027_2028.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Варна за учебната 2027/2028 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "удвоената оценка от изпита по рисуване; - средния успех от дипломата за средно образование"
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "uacg-architecture-2026",
+    "universityId": "uacg",
+    "specialties": [
+      "Архитектура"
+    ],
+    "fieldIds": [
+      "architecture"
+    ],
+    "programmeIds": [
+      "uacg-architecture"
+    ],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "drawing",
+        "label": "Maths plus three drawing exams",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "drawing",
+                "name": "Рисуване I част (перспектива)",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "drawing",
+                "name": "Рисуване II част (пластичен модел)",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "drawing",
+                "name": "Рисуване III част (цветна композиция)",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "There is no score if the average of the three drawings is under 4.00, or if any drawing is 2.00.",
+      "Women and men are ranked separately.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked.",
+      "Maturas count only if you finished school after 2008."
+    ],
+    "cutoffs": [
+      {
+        "academicYear": "2026/27",
+        "specialty": "Архитектура",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 20.45,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "АРХИТЕКТУРА 20.450 25.620"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Архитектура",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 25.62,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "АРХИТЕКТУРА 20.450 25.620"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Архитектура",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 25.61,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "АРХИТЕКТУРА 25.610"
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://ksk.uacg.bg/assets/files/pravilnik.pdf",
+        "title": "Правилник за приемане на студенти в УАСГ за академичната 2026–2027 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Балът за специалност „АРХИТЕКТУРА” се формира като сума от следните числа"
+      },
+      {
+        "url": "https://ksk.uacg.bg/assets/files/pravilnik.pdf",
+        "title": "Правилник за приемане на студенти в УАСГ за академичната 2026–2027 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Максимален бал – 30,00."
+      },
+      {
+        "url": "https://ksk.uacg.bg/assets/files/pravilnik.pdf",
+        "title": "Правилник за приемане на студенти в УАСГ за академичната 2026–2027 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Оценките от трите части на кандидатстудентския изпит по рисуване (рисунка 1 – перспектива, рисунка 2 – пластичен модел, рисунка 3 – цветна композиция)."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "uacg-engineering-2026",
+    "universityId": "uacg",
+    "specialties": [
+      "Строителство на сгради и съоръжения",
+      "Строителство на сгради и съоръжения – англоезично обучение",
+      "Транспортно строителство",
+      "Водоснабдяване и канализация",
+      "Хидростроителство",
+      "Геодезия",
+      "Устройство и управление на земи и имоти",
+      "Управление в строителството",
+      "Инженерна екология"
+    ],
+    "fieldIds": [
+      "engineering",
+      "environment"
+    ],
+    "programmeIds": [
+      "uacg-civil-engineering"
+    ],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "maths",
+        "label": "Maths matura or maths exam",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bulgarian",
+        "label": "Bulgarian matura",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              }
+            ]
+          },
+          {
+            "weight": 2.5,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Some places (the ones with a condition) are only for applicants with a maths matura or a passed maths exam.",
+      "Take the Physics grade from the certificate after 10th grade. If you finished school before 2022, take it from the diploma.",
+      "The English-taught programme also needs an English exam, an English matura of at least 4.00, an accepted certificate at B1 or an English-language school.",
+      "Women and men are ranked separately.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked.",
+      "Maturas count only if you finished school after 2008."
+    ],
+    "cutoffs": [
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 24.29,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС 24.290 25.400"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 25.4,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС 24.290 25.400"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения – англоезично обучение",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 26.075,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС – АНГЛИЙСКИ 26.075 25.025"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения – англоезично обучение",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 25.025,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС – АНГЛИЙСКИ 26.075 25.025"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Управление в строителството",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 22.75,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УС 22.750 24.025"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Управление в строителството",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 24.025,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УС 22.750 24.025"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 22.85,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТС 22.850 23.940"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 23.94,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТС 22.850 23.940"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "part_time",
+        "score": 21.7,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТСЗ 21.700 20.230"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "part_time",
+        "score": 20.23,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТСЗ 21.700 20.230"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 22.48,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиК 22.480 23.570"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 23.57,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиК 22.480 23.570"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "part_time",
+        "score": 21.275,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиКЗ 21.275 21.480"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "part_time",
+        "score": 21.48,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиКЗ 21.275 21.480"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Хидростроителство",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 23.58,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ХС – защитена 23.580 23.725"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Хидростроителство",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 23.725,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ХС – защитена 23.580 23.725"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Хидростроителство",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "part_time",
+        "score": 21.93,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ХСЗ – защитена 21.930 22.230"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Хидростроителство",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "part_time",
+        "score": 22.23,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ХСЗ – защитена 21.930 22.230"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Инженерна екология",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 21.2,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ИНЖЕНЕРНА 21.200 25.900"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Инженерна екология",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 25.9,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ИНЖЕНЕРНА 21.200 25.900"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Геодезия",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 23.05,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ГЕОДЕЗИЯ 23.050 25.580"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Геодезия",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 25.58,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ГЕОДЕЗИЯ 23.050 25.580"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Устройство и управление на земи и имоти",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 22.2,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УУЗИ 22.200 24.195"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Устройство и управление на земи и имоти",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 24.195,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УУЗИ 22.200 24.195"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 27.36,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС 27.360 27.750"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 27.75,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС 27.360 27.750"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения – англоезично обучение",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 22.97,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС – АНГЛИЙСКИ 22.970 23.630"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения – англоезично обучение",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 23.63,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС – АНГЛИЙСКИ 22.970 23.630"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Управление в строителството",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 27.49,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УС 27.490 24.950"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Управление в строителството",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 24.95,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УС 27.490 24.950"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 28.65,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТС 28.650 24.940"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 24.94,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТС 28.650 24.940"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "part_time",
+        "score": 23.71,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТСЗ 23.710 21.900"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "part_time",
+        "score": 21.9,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТСЗ 23.710 21.900"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 26.0,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиК 26.000 25.830"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 25.83,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиК 26.000 25.830"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "part_time",
+        "score": 21.38,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиКЗ 21.380 21.100"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "part_time",
+        "score": 21.1,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиКЗ 21.380 21.100"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Инженерна екология",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 21.56,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "21.560 25.680"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Инженерна екология",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 25.68,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "21.560 25.680"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Геодезия",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 26.28,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ГЕОДЕЗИЯ 26.280 29.260"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Геодезия",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 29.26,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ГЕОДЕЗИЯ 26.280 29.260"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Устройство и управление на земи и имоти",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 22.44,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УУЗИ 22.440 24.920"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Устройство и управление на земи и имоти",
+        "round": "First ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 24.92,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УУЗИ 22.440 24.920"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 22.7,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС 22.700 24.580"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 24.58,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС 22.700 24.580"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения – англоезично обучение",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 24.025,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС – АНГЛИЙСКИ 24.025"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Управление в строителството",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 21.7,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УС 21.700 23.555"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Управление в строителството",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 23.555,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УС 21.700 23.555"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 21.85,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТС 21.850 22.575"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 22.575,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТС 21.850 22.575"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "part_time",
+        "score": 20.855,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТСЗ 20.855 18.625"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "part_time",
+        "score": 18.625,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТСЗ 20.855 18.625"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 20.85,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиК 20.850 22.400"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 22.4,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиК 20.850 22.400"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "part_time",
+        "score": 19.63,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиКЗ 19.630 18.900"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "part_time",
+        "score": 18.9,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиКЗ 19.630 18.900"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Хидростроителство",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 22.08,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ХС – защитена 22.080 23.325"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Хидростроителство",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 23.325,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ХС – защитена 22.080 23.325"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Хидростроителство",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "part_time",
+        "score": 20.295,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ХСЗ – защитена 20.295 19.450"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Хидростроителство",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "part_time",
+        "score": 19.45,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ХСЗ – защитена 20.295 19.450"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Инженерна екология",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 20.625,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ИНЖЕНЕРНА 20.625 24.450"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Инженерна екология",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 24.45,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ИНЖЕНЕРНА 20.625 24.450"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Геодезия",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 21.875,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ГЕОДЕЗИЯ 21.875 24.650"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Геодезия",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 24.65,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ГЕОДЕЗИЯ 21.875 24.650"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Устройство и управление на земи и имоти",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 20.85,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УУЗИ 20.850 23.555"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Устройство и управление на земи и имоти",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 23.555,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УУЗИ 20.850 23.555"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 22.48,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС 22.480 25.570"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 25.57,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС 22.480 25.570"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения – англоезично обучение",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 20.6,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС – АНГЛИЙСКИ 20.600 22.300"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Строителство на сгради и съоръжения – англоезично обучение",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 22.3,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ССС – АНГЛИЙСКИ 20.600 22.300"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Управление в строителството",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 23.92,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УС 23.920"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 21.47,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТС 21.470 24.080"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 24.08,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТС 21.470 24.080"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Транспортно строителство",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "part_time",
+        "score": 19.7,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ТСЗ 19.700"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 21.05,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиК 21.050 30.000"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 30.0,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиК 21.050 30.000"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "part_time",
+        "score": 19.4,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиКЗ 19.400 19.200"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Водоснабдяване и канализация",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "part_time",
+        "score": 19.2,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ВиКЗ 19.400 19.200"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Инженерна екология",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 18.79,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "18.790 24.260"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Инженерна екология",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 24.26,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "18.790 24.260"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Геодезия",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 21.76,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ГЕОДЕЗИЯ 21.760 29.000"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Геодезия",
+        "round": "Second ranking, extra places with a condition",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 29.0,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ГЕОДЕЗИЯ 21.760 29.000"
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://ksk.uacg.bg/assets/files/pravilnik.pdf",
+        "title": "Правилник за приемане на студенти в УАСГ за академичната 2026–2027 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Балът за всички ИНЖЕНЕРНИ СПЕЦИАЛНОСТИ се образува като сума от следните числа"
+      },
+      {
+        "url": "https://ksk.uacg.bg/assets/files/pravilnik.pdf",
+        "title": "Правилник за приемане на студенти в УАСГ за академичната 2026–2027 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Оценката от ДЗИ по математика, умножена с коефициент 3;"
+      },
+      {
+        "url": "https://ksk.uacg.bg/assets/files/pravilnik.pdf",
+        "title": "Правилник за приемане на студенти в УАСГ за академичната 2026–2027 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Оценката от ДЗИ по български език и литература, умножена с коефициент 2,5."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "uacg-urban-2026",
+    "universityId": "uacg",
+    "specialties": [
+      "Урбанизъм"
+    ],
+    "fieldIds": [
+      "architecture",
+      "social-sciences"
+    ],
+    "programmeIds": [
+      "uacg-urban-planning"
+    ],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "main",
+        "label": "Maths or Bulgarian matura, or the maths exam",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "bulgarian"
+              },
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "geography"
+              },
+              {
+                "kind": "matura",
+                "subject": "geography",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "For Bulgarian and for Geography, the higher of the diploma grade and the matura grade counts.",
+      "Women and men are ranked separately.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked.",
+      "Maturas count only if you finished school after 2008."
+    ],
+    "cutoffs": [
+      {
+        "academicYear": "2026/27",
+        "specialty": "Урбанизъм",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 25.38,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УРБАНИЗЪМ 25.380 28.850"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Урбанизъм",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 28.85,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УРБАНИЗЪМ 25.380 28.850"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Урбанизъм",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 24.66,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УРБАНИЗЪМ 24.660 28.600"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Урбанизъм",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 28.6,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "УРБАНИЗЪМ 24.660 28.600"
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://ksk.uacg.bg/assets/files/pravilnik.pdf",
+        "title": "Правилник за приемане на студенти в УАСГ за академичната 2026–2027 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Балът за специалност „УРБАНИЗЪМ” се образува като сума от следните числа"
+      },
+      {
+        "url": "https://ksk.uacg.bg/assets/files/pravilnik.pdf",
+        "title": "Правилник за приемане на студенти в УАСГ за академичната 2026–2027 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "удвоената оценка от ДЗИ по математика; − удвоената оценка от ДЗИ по български език и литература."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "uacg-landscape-2026",
+    "universityId": "uacg",
+    "specialties": [
+      "Ландшафтна архитектура и ландшафтно планиране"
+    ],
+    "fieldIds": [
+      "architecture",
+      "environment"
+    ],
+    "programmeIds": [],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "main",
+        "label": "Maths or Bulgarian matura, or the maths exam, plus one drawing exam",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "drawing",
+                "name": "Рисуване I част (перспектива)",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_average"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Your Bulgarian matura is a separate part of the score, so you need it even if you use maths for the first part.",
+      "Women and men are ranked separately.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked.",
+      "Maturas count only if you finished school after 2008."
+    ],
+    "cutoffs": [
+      {
+        "academicYear": "2026/27",
+        "specialty": "Ландшафтна архитектура и ландшафтно планиране",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 22.44,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ЛАЛП 22.440 28.060"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Ландшафтна архитектура и ландшафтно планиране",
+        "round": "First ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 28.06,
+        "evidence": [
+          {
+            "url": "https://ksk.uacg.bg/uploads/%D0%9C%D0%B8%D0%BD%D0%B8%D0%BC%D0%B0%D0%BB%D0%BD%D0%B8_%D0%B1%D0%B0%D0%BB%D0%BE%D0%B2%D0%B5_%D0%BF%D1%8A%D1%80%D0%B2%D0%BE_%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5-2026.pdf",
+            "title": "Минимални балове по категории и специалности, първо класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ЛАЛП 22.440 28.060"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Ландшафтна архитектура и ландшафтно планиране",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "men",
+        "studyMode": "full_time",
+        "score": 21.79,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ЛАЛП 21.790 27.890"
+          }
+        ]
+      },
+      {
+        "academicYear": "2026/27",
+        "specialty": "Ландшафтна архитектура и ландшафтно планиране",
+        "round": "Second ranking",
+        "quota": "state",
+        "group": "women",
+        "studyMode": "full_time",
+        "score": 27.89,
+        "evidence": [
+          {
+            "url": "https://uacg.bg/upload/editor/min-bal-kasirane-ii-2026.pdf",
+            "title": "Минимални балове по категории и специалности, второ класиране 2026 - УАСГ",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "ЛАЛП 21.790 27.890"
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "url": "https://ksk.uacg.bg/assets/files/pravilnik.pdf",
+        "title": "Правилник за приемане на студенти в УАСГ за академичната 2026–2027 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Оценката от изпита по рисуване I част (перспектива)."
+      },
+      {
+        "url": "https://ksk.uacg.bg/assets/files/pravilnik.pdf",
+        "title": "Правилник за приемане на студенти в УАСГ за академичната 2026–2027 година",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Оценката от ДЗИ по български език и литература. Максимален бал – 30,00."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "uctm-general-2026",
+    "universityId": "uctm",
+    "specialties": [
+      "Биоматериали за приложения в медицината",
+      "Биопродуктово инженерство, хартия и опаковки",
+      "Биотехнологии",
+      "Биомедицинско инженерство",
+      "Горива и биоенергийни технологии",
+      "Дигитални и конвенционални печатни технологии и дизайн",
+      "Зелени технологии",
+      "Индустриална безопасност",
+      "Индустриална фармация",
+      "Инженерна електрохимия и корозия",
+      "Инженерни материали и материалознание",
+      "Неорганични технологии",
+      "Парфюмерия и козметика",
+      "Полимерно инженерство",
+      "Технологичен дизайн на текстила и кожите",
+      "Технология на стъклото, керамиката и свързващите вещества",
+      "Фин органичен синтез",
+      "Химично инженерство",
+      "Чиста енергия и устойчиво развитие"
+    ],
+    "fieldIds": [
+      "engineering",
+      "natural-sciences"
+    ],
+    "programmeIds": [
+      "uctm-biotechnology",
+      "uctm-perfumery-cosmetics"
+    ],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "main",
+        "label": "Your best competition grade",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "chemistry",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "biology",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "chemistry",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "chemistry"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "biology"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "For programmes taught in English or German, a matura in that language counts too, and you must show you studied it for at least 278 hours or pass a test.",
+      "Take Chemistry, Physics and Biology from the certificate after 10th grade, and Mathematics from the diploma.",
+      "The rule says Physics or Biology without saying who chooses. We use the higher grade.",
+      "Olympiads, competitions and exams at other universities can count too. Ask the university.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "удвоената конкурсна оценка"
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "оценката по „Физика и астрономия“ или по „Биология и здравно образование“ от удостоверение за завършен първи гимназиален етап."
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Максималният бал на кандидат-студента е 30,00."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "uctm-informatics-2026",
+    "universityId": "uctm",
+    "specialties": [
+      "Инженерна информатика",
+      "Автоматика и информационни технологии"
+    ],
+    "fieldIds": [
+      "computing",
+      "engineering"
+    ],
+    "programmeIds": [
+      "uctm-engineering-informatics"
+    ],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "main",
+        "label": "Your best competition grade",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "chemistry",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "biology",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "chemistry",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "informatics",
+                "min": 3,
+                "name": "ДЗИ по информатика, профилирана подготовка"
+              },
+              {
+                "kind": "matura",
+                "subject": "information-technology",
+                "min": 3,
+                "name": "ДЗИ по информационни технологии, профилирана подготовка"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "chemistry"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "biology"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Informatics and IT count only as profile-level maturas.",
+      "Take Chemistry, Physics and Biology from the certificate after 10th grade, and Mathematics from the diploma.",
+      "The rule says Physics or Biology without saying who chooses. We use the higher grade.",
+      "Olympiads, competitions and exams at other universities can count too. Ask the university.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "удвоената конкурсна оценка"
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "оценката по „Физика и астрономия“ или по „Биология и здравно образование“ от удостоверение за завършен първи гимназиален етап."
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Максималният бал на кандидат-студента е 30,00."
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "профилиращ предмет по Информационни технологии – за специалностите „Автоматика и информационни технологии“ и „Инженерна информатика“;"
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "uctm-ai-2026",
+    "universityId": "uctm",
+    "specialties": [
+      "Интелигентни системи и изкуствен интелект"
+    ],
+    "fieldIds": [
+      "computing",
+      "engineering"
+    ],
+    "programmeIds": [],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "main",
+        "label": "Your best competition grade",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "chemistry",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "biology",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "chemistry",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "informatics",
+                "min": 3,
+                "name": "ДЗИ по информатика, профилирана подготовка"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "chemistry"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "biology"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Informatics counts only as a profile-level matura. The IT matura is not accepted for this speciality.",
+      "Take Chemistry, Physics and Biology from the certificate after 10th grade, and Mathematics from the diploma.",
+      "The rule says Physics or Biology without saying who chooses. We use the higher grade.",
+      "Olympiads, competitions and exams at other universities can count too. Ask the university.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "удвоената конкурсна оценка"
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "оценката по „Физика и астрономия“ или по „Биология и здравно образование“ от удостоверение за завършен първи гимназиален етап."
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Максималният бал на кандидат-студента е 30,00."
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "профилиращ предмет по Информатика - за специалности \"Автоматика и информационни технологии\", Инженерна информатика\" и \"Интелигентни системи и изкуствен интелект\"."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "uctm-geography-2026",
+    "universityId": "uctm",
+    "specialties": [
+      "Инженерна екология и опазване на околната среда",
+      "Индустриален мениджмънт",
+      "Металургия",
+      "Енергийна и екологична ефективност"
+    ],
+    "fieldIds": [
+      "environment",
+      "engineering",
+      "business"
+    ],
+    "programmeIds": [],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "main",
+        "label": "Your best competition grade",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "chemistry",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "biology",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "chemistry",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "geography",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "chemistry"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "biology"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Take Chemistry, Physics and Biology from the certificate after 10th grade, and Mathematics from the diploma.",
+      "The rule says Physics or Biology without saying who chooses. We use the higher grade.",
+      "Olympiads, competitions and exams at other universities can count too. Ask the university.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "удвоената конкурсна оценка"
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "оценката по „Физика и астрономия“ или по „Биология и здравно образование“ от удостоверение за завършен първи гимназиален етап."
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Максималният бал на кандидат-студента е 30,00."
+      },
+      {
+        "url": "https://uctm.edu/bg/case-study/bakalavur",
+        "title": "Степен Бакалавър - ХТМУ",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "география и икономика — за специалностите: „Инженерна екология и опазване на околната среда”, „Енергийна и екологична ефективност”, „Индустриален мениджмънт”, „Металургия”;"
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "ruse-engineering-2026",
+    "universityId": "uni-ruse",
+    "specialties": [
+      "Земеделска техника и технологии",
+      "Мениджмънт и сервиз на техниката",
+      "Климатизация, хидравлика и газификация",
+      "Аграрно инженерство",
+      "Машинно инженерство",
+      "Мениджмънт на качеството и метрология",
+      "Материалознание и технологии",
+      "Индустриално инженерство",
+      "Строително инженерство",
+      "Електроенергетика и електрообзавеждане",
+      "Електроника",
+      "Електроинженерство",
+      "Компютърно управление и автоматизация",
+      "Интернет и мобилни комуникации",
+      "Компютърни системи и технологии",
+      "Информационни и комуникационни технологии",
+      "Транспортна техника и технологии",
+      "Автомобилно инженерство",
+      "Технология и управление на транспорта"
+    ],
+    "fieldIds": [
+      "engineering",
+      "computing"
+    ],
+    "programmeIds": [
+      "ruse-automotive-engineering"
+    ],
+    "academicYear": "2026/27",
+    "maxScore": 24,
+    "options": [
+      {
+        "id": "main",
+        "label": "Your best exam or matura grade",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "informatics",
+                "name": "Информатика и информационни технологии",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "other",
+                "name": "Общотехническа подготовка",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "informatics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "information-technology",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "bulgarian"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "The Physics matura and the state vocational exam count as the general technical knowledge exam.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "18 Автомобилно инженерство избираем 1 бълг. език математика 2А+Б+В 24"
+      },
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "С “избираем 1” е означен кандидатстудентски изпит по: български език, информатика и информационни технологии, математика и общотехническа подготовка или съответната оценка от ДЗИ / ДИППК;"
+      },
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "информатика и информационни технологии информатика или информационни технологии"
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "ruse-computing-2026",
+    "universityId": "uni-ruse",
+    "specialties": [
+      "Софтуерно инженерство",
+      "Компютърни науки",
+      "Педагогика на обучението по математика и информатика",
+      "Педагогика на обучението по физика и информатика"
+    ],
+    "fieldIds": [
+      "computing",
+      "education"
+    ],
+    "programmeIds": [
+      "ruse-software-engineering"
+    ],
+    "academicYear": "2026/27",
+    "maxScore": 24,
+    "options": [
+      {
+        "id": "main",
+        "label": "Your best exam or matura grade",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "informatics",
+                "name": "Информатика и информационни технологии",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "other",
+                "name": "Общотехническа подготовка",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "informatics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "information-technology",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "bulgarian"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "For the two teaching specialities you also have an interview.",
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "The Physics matura and the state vocational exam count as the general technical knowledge exam.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "16 Софтуерно инженерство избираем 4 бълг. език математика 2А+В+Г 24"
+      },
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "С „избираем 4” е означен кандидатстудентски изпит по: български език, информатика и информационни технологии, математика и общотехническа подготовка или съответната оценка от ДЗИ/ДИППК;"
+      },
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "информатика и информационни технологии информатика или информационни технологии"
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "ruse-economics-2026",
+    "universityId": "uni-ruse",
+    "specialties": [
+      "Икономика",
+      "Бизнес мениджмънт"
+    ],
+    "fieldIds": [
+      "economics",
+      "business"
+    ],
+    "programmeIds": [],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "main",
+        "label": "Your best exam or matura grade",
+        "terms": [
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "informatics",
+                "name": "Информатика и информационни технологии",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "other",
+                "name": "Общотехническа подготовка",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "informatics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "information-technology",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "english",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "history",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "geography",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "english",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "history",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "geography",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Предприемачество",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "bulgarian"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "The Physics matura and the state vocational exam count as the general technical knowledge exam.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "2 Икономика избираем 3 бълг. език математика 3А+В+Г 30"
+      },
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "3 Бизнес мениджмънт избираем 3 бълг. език математика 3А+В+Г 30"
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "ruse-law-2026",
+    "universityId": "uni-ruse",
+    "specialties": [
+      "Право"
+    ],
+    "fieldIds": [
+      "law"
+    ],
+    "programmeIds": [
+      "ruse-law"
+    ],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "main",
+        "label": "History exam plus Bulgarian matura",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "history",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "bulgarian"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "A history matura can't replace the university history exam.",
+      "If you finished school before 2008 and have no Bulgarian matura, your overall average is used instead.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "оценка от държавен зрелостен изпит по БЕЛ, а за завършили преди 2008 г. се взема общият успех от дипломата за средно образование, 2) оценка от кандидатстудентски изпит по история на България; 3) оценка от дипломата по български език."
+      },
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "2А1+2А2+В 30"
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "ruse-health-care-2026",
+    "universityId": "uni-ruse",
+    "specialties": [
+      "Медицинска сестра",
+      "Акушерка",
+      "Лекарски асистент"
+    ],
+    "fieldIds": [
+      "health"
+    ],
+    "programmeIds": [
+      "ruse-nursing"
+    ],
+    "academicYear": "2026/27",
+    "maxScore": 24,
+    "options": [
+      {
+        "id": "main",
+        "label": "Biology exam",
+        "terms": [
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "entrance_exam",
+                "subject": "biology",
+                "min": 3
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "bulgarian"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "biology"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Only the university exam from the same year counts. A biology matura doesn't.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "3 Медицинска сестра биология бълг. език биология 2А+Б +В 24"
+      },
+      {
+        "url": "https://www.uni-ruse.bg/admission/downloads/bachelors-guide-26-27.pdf",
+        "title": "Справочник на кандидат-студента 2026/2027 - Русенски университет",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "по биология за специалностите Акушерка, Медицинска сестра и Лекарски асистент са задължителни."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "id": "tug-engineering-2026",
+    "universityId": "tu-gabrovo",
+    "specialties": [
+      "Автоматика, роботика и компютърни управляващи системи",
+      "Електроенергетика и електрообзавеждане",
+      "Промишлена и автомобилна електроника",
+      "Компютърни системи и технологии",
+      "Софтуерно и компютърно инженерство",
+      "Комуникационни технологии и киберсигурност",
+      "Дизайн, техника и технологии в текстила",
+      "Компютърен дизайн",
+      "Компютърни технологии в машиностроенето",
+      "Мехатроника",
+      "Индустриални топлинни и газови системи",
+      "Технология на материалите и материалознание",
+      "Индустриален мениджмънт",
+      "Техническа безопасност",
+      "Бизнес и иновации"
+    ],
+    "fieldIds": [
+      "engineering",
+      "computing"
+    ],
+    "programmeIds": [
+      "tug-software-engineering",
+      "tug-mechatronics"
+    ],
+    "academicYear": "2026/27",
+    "maxScore": 30,
+    "options": [
+      {
+        "id": "maths",
+        "label": "Maths matura or the general maths exam",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "bulgarian"
+              }
+            ]
+          },
+          {
+            "weight": 3,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "mathematics",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "mathematics",
+                "name": "Общ изпит по математика",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "other",
+        "label": "Another matura, a TU-Gabrovo test or a state vocational exam",
+        "terms": [
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "mathematics"
+              }
+            ]
+          },
+          {
+            "weight": 1,
+            "anyOf": [
+              {
+                "kind": "diploma_subject",
+                "subject": "physics"
+              },
+              {
+                "kind": "diploma_subject",
+                "subject": "bulgarian"
+              }
+            ]
+          },
+          {
+            "weight": 2,
+            "anyOf": [
+              {
+                "kind": "matura",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "physics",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "geography",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "bulgarian",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "geography",
+                "min": 3
+              },
+              {
+                "kind": "entrance_exam",
+                "subject": "other",
+                "name": "Общотехническа подготовка",
+                "min": 3
+              },
+              {
+                "kind": "matura",
+                "subject": "other",
+                "name": "Държавен изпит за придобиване на професионална квалификация",
+                "min": 3
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "The rule says Physics or Bulgarian without saying who chooses. We use the higher grade.",
+      "If you have several valid exam or matura grades, the one that gives you the highest score counts.",
+      "A failed exam or matura (2.00) can't be used for the score.",
+      "These are the 2026/27 rules. The 2027/28 rules were not out when we checked."
+    ],
+    "cutoffs": [],
+    "evidence": [
+      {
+        "url": "https://www.tugab.bg/images/ksp/2026/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%B7%D0%B0%20%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%B8.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Габрово",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "утроената оценка от ДЗИ по математика; • утроената оценка от общ конкурсен изпит по математика;"
+      },
+      {
+        "url": "https://www.tugab.bg/images/ksp/2026/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%B7%D0%B0%20%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%B8.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Габрово",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "удвоената оценка от ДЗИ по български език и литература, физика и астрономия или география и икономика;"
+      },
+      {
+        "url": "https://www.tugab.bg/images/ksp/2026/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%B7%D0%B0%20%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%B8.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Габрово",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "оценката по физика и астрономия или български език и литература от дипломата за средно образование."
+      },
+      {
+        "url": "https://www.tugab.bg/images/ksp/2026/%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BD%D0%B8%D0%BA%20%D0%B7%D0%B0%20%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0%D0%BD%D0%B5%20%D0%BD%D0%B0%20%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%B8.pdf",
+        "title": "Правилник за приемане на студенти в ТУ – Габрово",
+        "tier": 1,
+        "checkedAt": "2026-12-24",
+        "excerpt": "Максималният бал е 30.00."
+      }
+    ],
+    "status": "sourced",
+    "checkedAt": "2026-12-24"
+  }
+]

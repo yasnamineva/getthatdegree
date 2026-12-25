@@ -1,0 +1,2656 @@
+[
+  {
+    "degreeLevel": "bachelor",
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "wu-business-economics",
+    "officialTitle": "Bachelor's Program in Business and Economics (BBE)",
+    "award": "Bachelor of Science, BSc (WU)",
+    "campus": "Vienna",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "intake": "Winter semester 2027/28",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview",
+    "admissionsUrl": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1",
+    "applicationPortal": null,
+    "requirements": [
+      {
+        "id": "school-leaving-certificate",
+        "type": "academic",
+        "summary": "You submit your secondary school leaving certificate after completing the whole selection procedure, not when you register.",
+        "mandatory": "required",
+        "applicantCategory": "All BBE applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1/faq-on-the-selection-procedure",
+            "title": "FAQ on the Selection Procedure",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You will only need to submit your secondary school leaving certificate and/or language proficiency certificate"
+          }
+        ]
+      },
+      {
+        "id": "english-b2",
+        "type": "language",
+        "summary": "You need proof of English at level B2 by personal admission; a passing English grade on a school leaving certificate from an EU school is accepted, or a test such as IELTS 6.0.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's Program in Business and Economics applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/application-and-admission/language",
+            "title": "Proof of Language Proficiency",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A passing grade in English on a secondary school leaving certificate issued by a school in the EU, the EEA, or Switzerland"
+          },
+          {
+            "url": "https://www.wu.ac.at/en/programs/application-and-admission/language",
+            "title": "Proof of Language Proficiency",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "at the latest upon personal admission to the regular degree program"
+          }
+        ]
+      },
+      {
+        "id": "selection-procedure",
+        "type": "selection",
+        "summary": "If more people register than there are places (240 for winter 2027/28), a selection procedure takes place.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants (EU and non EU/EEA)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1",
+            "title": "Selection Procedure BBE",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If the number of applicants who complete the online registration during the registration period exceeds the number of places available in the program, the selection procedure will start."
+          },
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1",
+            "title": "Selection Procedure BBE",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "In the winter semester 2027/28 we will accept 240 students."
+          }
+        ]
+      },
+      {
+        "id": "online-self-assessment",
+        "type": "selection",
+        "summary": "Once the selection procedure begins, you must complete the Online Self-Assessment in full.",
+        "mandatory": "conditional",
+        "applicantCategory": "All applicants (EU and non EU/EEA)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1",
+            "title": "Selection Procedure BBE",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Once the selection procedure begins, you must complete the Online Self-Assessment (OSA) in full by June 02, 2027 (12:00 noon CEST)."
+          }
+        ],
+        "condition": "If the selection procedure starts because registrations exceed the places available."
+      },
+      {
+        "id": "entrance-exam",
+        "type": "admission_test",
+        "summary": "The in-person multiple-choice entrance exam covers basic economics and business, English and mathematics.",
+        "mandatory": "conditional",
+        "applicantCategory": "All applicants (EU and non EU/EEA)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1/faq-on-the-selection-procedure",
+            "title": "FAQ on the Selection Procedure",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "elementary economics and business knowledge, English language skills and mathematics"
+          },
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1/faq-on-the-selection-procedure",
+            "title": "FAQ on the Selection Procedure",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The questions in the entrance exam consist exclusively of multiple-choice questions."
+          }
+        ],
+        "condition": "If an entrance exam is held; WU emails applicants after the self-assessment deadline.",
+        "value": {
+          "admissionTest": "WU BBE entrance examination"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition within the standard study time plus two semesters",
+        "feeCategory": "Citizens of EU countries (temporary waiver)",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "Waived for the standard duration plus two semesters; after that the standard fee of EUR 363.36 per semester applies. The page names no academic year. Amount shown on 23 December 2026.",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/students/getting-organized/tuition-fees-students-union-oeh-dues",
+            "title": "Tuition Fees / Students' Union (ÖH) Dues",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Tuition fees are waived temporarily for the length of the prescribed standard duration"
+          },
+          {
+            "url": "https://www.wu.ac.at/en/students/getting-organized/tuition-fees-students-union-oeh-dues",
+            "title": "Tuition Fees / Students' Union (ÖH) Dues",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Citizens of EU countries"
+          }
+        ]
+      },
+      {
+        "id": "oeh-dues",
+        "kind": "other",
+        "label": "Students' Union (ÖH) dues",
+        "feeCategory": "All students, including those whose tuition fees are waived",
+        "appliesToBulgarian": true,
+        "amount": 26.2,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "The page names no academic year for this amount. Amount shown on 23 December 2026. The 2027/28 amount may differ.",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/students/getting-organized/tuition-fees-students-union-oeh-dues",
+            "title": "Tuition Fees / Students' Union (ÖH) Dues",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "is compulsory for all degree program and non-degree program students and costs € 26.20"
+          },
+          {
+            "url": "https://www.wu.ac.at/en/students/getting-organized/tuition-fees-students-union-oeh-dues",
+            "title": "Tuition Fees / Students' Union (ÖH) Dues",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The ÖH membership dues must be paid by all students, including those whose tuition fees are waived."
+          }
+        ]
+      },
+      {
+        "id": "registration-fee",
+        "kind": "application_fee",
+        "label": "Selection procedure registration fee",
+        "feeCategory": "All applicants (EU and non EU/EEA)",
+        "appliesToBulgarian": true,
+        "amount": 90,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1",
+            "title": "Selection Procedure BBE",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Register online using our registration tool and pay the registration fee of EUR 90."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "registration-open",
+        "label": "Selection procedure registration opens",
+        "type": "application_open",
+        "date": "2027-03-01",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "All applicants (EU and non EU/EEA)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1",
+            "title": "Selection Procedure BBE",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Online Registration: March 01 - May 24, 2027"
+          }
+        ]
+      },
+      {
+        "id": "registration-close",
+        "label": "Selection procedure registration closes",
+        "type": "application_close",
+        "date": "2027-05-24",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "All applicants (EU and non EU/EEA)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1",
+            "title": "Selection Procedure BBE",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Online Registration: March 01 - May 24, 2027"
+          }
+        ],
+        "note": "An older FAQ block further down the same page still shows 2023 dates; the 2027 heading is the current one."
+      },
+      {
+        "id": "self-assessment",
+        "label": "Online Self-Assessment must be complete",
+        "type": "selection",
+        "date": "2027-06-02",
+        "time": "12:00",
+        "timezone": "Europe/Vienna",
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "All applicants (EU and non EU/EEA)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1",
+            "title": "Selection Procedure BBE",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Once the selection procedure begins, you must complete the Online Self-Assessment (OSA) in full by June 02, 2027 (12:00 noon CEST)."
+          }
+        ]
+      },
+      {
+        "id": "entrance-exam",
+        "label": "Entrance exam in Vienna",
+        "type": "selection",
+        "date": "2027-07-07",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "All applicants (EU and non EU/EEA)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1",
+            "title": "Selection Procedure BBE",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The BBE entrance examination will take place on July 07, 2027 at VIECON (Messe Wien)."
+          }
+        ]
+      },
+      {
+        "id": "enrolment-close",
+        "label": "Enrolment period ends (opens 12 July 2027)",
+        "type": "enrolment",
+        "date": "2027-09-05",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "All applicants (EU and non EU/EEA)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.wu.ac.at/en/programs/bachelors-programs/business-and-economics/overview/selection-procedure-bbe-1/faq-on-the-selection-procedure",
+            "title": "FAQ on the Selection Procedure",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Enrollment for the 2027/28 winter semester is open in the period from July 12, 2027, through September 05, 2027."
+          }
+        ]
+      }
+    ],
+    "unresolvedQuestions": [
+      "WU's document checklist for holders of EU/EEA school certificates could not be opened; the pages reached were for non-EU/EEA certificates. Confirm translation and legalisation rules for a Bulgarian diploma.",
+      "No date for the 2027 entrance exam results was found.",
+      "2027/28 students' union dues are not published separately."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "tum-mathematics",
+    "officialTitle": "Mathematics, Bachelor of Science (B.Sc.)",
+    "award": "Bachelor of Science (B.Sc.)",
+    "campus": "Garching",
+    "teachingLanguages": [
+      "German"
+    ],
+    "durationYears": 3,
+    "intake": "Winter semester 2027/28",
+    "activeForIntake": null,
+    "programmeUrl": "https://www.tum.de/en/studies/degree-programs/detail/mathematics-bachelor-of-science-bsc",
+    "admissionsUrl": "https://www.cit.tum.de/en/cit/studies/degree-programs/bachelor-mathematics/",
+    "applicationPortal": {
+      "name": "TUMonline",
+      "url": "https://campus.tum.de/tumonline/ee/ui/ca2/app/desktop/#/login"
+    },
+    "requirements": [
+      {
+        "id": "uni-assist-review",
+        "type": "academic",
+        "summary": "If your school qualification is not German, uni-assist must review your documents before you apply.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an international higher education entrance qualification",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/bachelor-mathematics/",
+            "title": "Bachelor Mathematics - TUM School of Computation, Information and Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "documents reviewed in advance through uni-assist"
+          }
+        ]
+      },
+      {
+        "id": "german-proof",
+        "type": "language",
+        "summary": "The programme is taught in German, and you must prove your German before the application deadline.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants without a German university entrance qualification",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/mathematics-bachelor-of-science-bsc",
+            "title": "Mathematics - Bachelor of Science (B.Sc.) - TUM",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Evidence of your language proficiency has to be submitted before the end of the application deadline."
+          },
+          {
+            "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/bachelor-mathematics/",
+            "title": "Bachelor Mathematics - TUM School of Computation, Information and Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Language of Instruction: German"
+          }
+        ]
+      },
+      {
+        "id": "aptitude-recommendation",
+        "type": "selection",
+        "summary": "Places are not capped, but you must take part in the aptitude recommendation procedure (SOV).",
+        "mandatory": "required",
+        "applicantCategory": "All first-semester applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/bachelor-mathematics/",
+            "title": "Bachelor Mathematics - TUM School of Computation, Information and Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The Bachelor's Program Mathematics has unrestricted admission but requires an aptitude recommendation (SOV)."
+          }
+        ]
+      },
+      {
+        "id": "orientation-interview",
+        "type": "interview",
+        "summary": "You may be invited to an in-person orientation interview of about 20 minutes between early July and mid-September.",
+        "mandatory": "conditional",
+        "applicantCategory": "Applicants invited after the document review",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/bachelor-mathematics/",
+            "title": "Bachelor Mathematics - TUM School of Computation, Information and Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "attend a personal orientation interview if they receive an invitation from us"
+          }
+        ],
+        "condition": "If TUM invites you after reviewing your documents."
+      },
+      {
+        "id": "vpd",
+        "type": "document",
+        "summary": "You need a preliminary documentation (VPD) from uni-assist; it usually takes about 4 to 6 weeks.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an international higher education entrance qualification",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/mathematics-bachelor-of-science-bsc",
+            "title": "Mathematics - Bachelor of Science (B.Sc.) - TUM",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Preliminary Documentation (VPD) by uni-assist - for international applicants only"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "motivation-letter",
+        "type": "document",
+        "summary": "Submit a letter of motivation of at most one page.",
+        "mandatory": "required",
+        "applicantCategory": "All first-semester applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/bachelor-mathematics/",
+            "title": "Bachelor Mathematics - TUM School of Computation, Information and Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "submit a letter of motivation (maximum one page) with the online application"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Maximum one page, in German"
+        }
+      },
+      {
+        "id": "maths-essay",
+        "type": "document",
+        "summary": "Submit a mathematics essay with the online application.",
+        "mandatory": "required",
+        "applicantCategory": "All first-semester applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/bachelor-mathematics/",
+            "title": "Bachelor Mathematics - TUM School of Computation, Information and Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "submit a mathematics essay (approx. one page) with the online application."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "About one page"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "Students from an EU/EEA country",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "This is the page's list of people who generally do not pay tuition. No year is named. Amount shown on 23 December 2026. The increase announced for winter 2027/28 concerns non-EU/EEA students.",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/fees/tuition",
+            "title": "Tuition Fees - TUM",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "are from an EU/EEA country or an equivalent state (EU member states as well as Iceland, Liechtenstein, and Norway)"
+          }
+        ]
+      },
+      {
+        "id": "semester-fee",
+        "kind": "other",
+        "label": "Student fees",
+        "feeCategory": "All students, Garching campus",
+        "appliesToBulgarian": true,
+        "amount": 97,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": "2025/26",
+        "status": "sourced",
+        "note": "TUM's fee page gives this amount for the summer semester 2026. The 2027/28 amount was not found.",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/mathematics-bachelor-of-science-bsc",
+            "title": "Mathematics - Bachelor of Science (B.Sc.) - TUM",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Student Fees: 97.00 €"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline in TUMonline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "Applicants with an international higher education entrance qualification",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/bachelor-mathematics/",
+            "title": "Bachelor Mathematics - TUM School of Computation, Information and Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Winter semester: 15 May to 15 July"
+          }
+        ],
+        "note": "TUM shows a yearly window of 15 May to 15 July without naming a year, so the date for this intake is not confirmed."
+      },
+      {
+        "id": "vpd-deadline",
+        "label": "Latest date to apply to uni-assist for the VPD",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "Applicants with an international higher education entrance qualification",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/bachelor-mathematics/",
+            "title": "Bachelor Mathematics - TUM School of Computation, Information and Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The application for a VPD certificate from Uni-assist must be submitted at the latest by July 15."
+          }
+        ],
+        "note": "Yearly date with no year stated. uni-assist needs about 4 to 6 weeks."
+      }
+    ],
+    "unresolvedQuestions": [
+      "Confirm the 2027 application dates once TUM shows them with a year.",
+      "Whether a Bulgarian diploma gives direct access was not stated on the pages read; uni-assist decides this in its review.",
+      "The semester fee for 2027/28 was not found.",
+      "The department page gives two lengths for the mathematics essay: about one page and 1-2 pages.",
+      "Accepted German certificates are listed at https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates ; we read them as DSH-2, TestDaF 4 in all sections, Goethe C2 and others, but check the list."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "scholarshipsUrl": "https://constructor.university/admission-aid/financing-undergraduate",
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "constructor-computer-science",
+    "officialTitle": "Computer Science",
+    "award": "Bachelor of Science",
+    "campus": "Bremen",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "intake": "Fall 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://constructor.university/programs/undergraduate-education/computer-science",
+    "admissionsUrl": "https://constructor.university/admission-aid/application-information-undergraduate",
+    "applicationPortal": {
+      "name": "Constructor University application portal",
+      "url": "https://apply.constructor.university/"
+    },
+    "requirements": [
+      {
+        "id": "school-transcripts",
+        "type": "academic",
+        "summary": "You can apply before you have your diploma; an offer then depends on your final grades.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/programs/undergraduate-education/faq-undergraduate-study",
+            "title": "FAQ - Undergraduate Study",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Yes, you can apply before receiving your high school certificate/diploma."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need to show adequate English, for example IELTS 6.5 or Duolingo 110.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "All applicants must show an adequate command of the English language to enroll at Constructor University."
+          },
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "British Council IELTS (Int'l. English Language Testing System) | 6.5"
+          },
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Duolingo English Test | 110"
+          },
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Pearson PTE Academic | 58"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5
+            },
+            {
+              "test": "duolingo",
+              "min": 110
+            },
+            {
+              "test": "pte",
+              "min": 58
+            }
+          ]
+        }
+      },
+      {
+        "id": "sat-act",
+        "type": "admission_test",
+        "summary": "SAT or ACT is not needed to be considered, but may be required to enrol if your diploma does not give direct access to German universities.",
+        "mandatory": "conditional",
+        "applicantCategory": "Applicants whose diploma does not grant direct admission to a German university",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Constructor University does not require SAT/ACT scores for admission evaluation."
+          },
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "if the high school diploma does not grant direct admission to a German university"
+          }
+        ],
+        "condition": "If your diploma does not grant direct admission to a German university.",
+        "value": {
+          "admissionTest": "SAT or ACT"
+        }
+      },
+      {
+        "id": "identity",
+        "type": "document",
+        "summary": "Provide proof of identity; EU citizens can use a national ID card.",
+        "mandatory": "required",
+        "applicantCategory": "EU/EFTA/EEA citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "We can accept a government-issued national ID as a proof of identity for EU/EFTA/EAA citizens"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Provide school transcripts or report cards covering the last 2-3 years.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "transcripts or report cards covering the last 2-3 years of their high school education"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "translation",
+        "type": "document",
+        "summary": "Documents not in English or German need a sworn translation.",
+        "mandatory": "conditional",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "must be accompanied by a translated copy in English or German, completed by a sworn translator"
+          }
+        ],
+        "condition": "If the document is not in English or German.",
+        "value": {
+          "responsible": "translator"
+        }
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Provide a CV.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Please use the CV to provide a comprehensive overview of your qualifications, achievements, and skills."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "motivation-statement",
+        "type": "document",
+        "summary": "Write a motivation statement.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The essay should delve into your interests and motivation for choosing our university program."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "recommendation",
+        "type": "document",
+        "summary": "A recommendation letter is optional or given on request.",
+        "mandatory": "optional",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A recommendation letter is optional/upon request."
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition per semester",
+        "feeCategory": "All students (one rate, no EU/non-EU split)",
+        "appliesToBulgarian": true,
+        "amount": 11925,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "The university says costs can change without notice.",
+        "evidence": [
+          {
+            "url": "https://constructor.university/programs/undergraduate-education/computer-science",
+            "title": "Computer Science",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Tuition: €11,925 per semester"
+          },
+          {
+            "url": "https://constructor.university/admission-aid/financing-undergraduate",
+            "title": "Financing for undergraduates",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Cost of Attendance 2027 / 2028"
+          }
+        ]
+      },
+      {
+        "id": "enrolment-fee",
+        "kind": "other",
+        "label": "One-time enrolment fee",
+        "feeCategory": "EU",
+        "appliesToBulgarian": true,
+        "amount": 640,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/programs/undergraduate-education/computer-science",
+            "title": "Computer Science",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "One-time enrollment fee: €640 (EU), €940 (non-EU)"
+          }
+        ]
+      },
+      {
+        "id": "semester-ticket-fees",
+        "kind": "other",
+        "label": "University fees and semester ticket (up to)",
+        "feeCategory": "All students",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": "2027/28",
+        "status": "unverified",
+        "note": "The 2027/2028 cost table shows up to €350 for this, but not clearly whether per semester or per year.",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/financing-undergraduate",
+            "title": "Financing for undergraduates",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Fees up to (University Fees, Semester Ticket)"
+          }
+        ]
+      },
+      {
+        "id": "enrolment-deposit",
+        "kind": "deposit",
+        "label": "Enrolment deposit (non-refundable, counted towards a later invoice)",
+        "feeCategory": "Admitted students",
+        "appliesToBulgarian": true,
+        "amount": 1000,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "The page names no academic year for this amount. Amount shown on 23 December 2026. The 2027/28 amount may differ.",
+        "evidence": [
+          {
+            "url": "https://constructor.university/programs/undergraduate-education/faq-undergraduate-study",
+            "title": "FAQ - Undergraduate Study",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Why do I have to pay an enrollment deposit of €1,000?"
+          },
+          {
+            "url": "https://constructor.university/programs/undergraduate-education/faq-undergraduate-study",
+            "title": "FAQ - Undergraduate Study",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "No, the enrollment deposit is non-refundable."
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Undergraduate applicants",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/programs/undergraduate-education/faq-undergraduate-study",
+            "title": "FAQ - Undergraduate Study",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "No, Constructor University does not charge an application fee."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-open",
+        "label": "Applications open",
+        "type": "application_open",
+        "date": "2026-10-01",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "First-year applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Early Action: October 1, 2026 – February 1, 2027"
+          }
+        ]
+      },
+      {
+        "id": "early-action",
+        "label": "Early Action deadline",
+        "type": "application_close",
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "First-year applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Early Action: October 1, 2026 – February 1, 2027"
+          }
+        ],
+        "note": "Not the last chance: rolling admissions follow until 31 July 2027."
+      },
+      {
+        "id": "rolling-close",
+        "label": "Rolling admissions close",
+        "type": "application_close",
+        "date": "2027-07-31",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "First-year applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Application Information Undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Rolling Admissions (Visa and No Visa): February 2, 2027 – July 31, 2027"
+          }
+        ]
+      }
+    ],
+    "unresolvedQuestions": [
+      "The pages do not say whether a Bulgarian diploma gives direct admission to a German university; if not, SAT/ACT or another entrance test may be needed.",
+      "TOEFL is listed on two scales (4.5 new, 90 old), so it is not stored as a comparable score."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "mannheim-business",
+    "officialTitle": "Bachelor's Program in Business Administration",
+    "award": "Bachelor of Science (B.Sc.)",
+    "campus": "Mannheim",
+    "teachingLanguages": [
+      "German"
+    ],
+    "durationYears": 3,
+    "intake": "Fall semester 2027/2028",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/business-administration/",
+    "admissionsUrl": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/bachelors-program/citizens-of-the-eu-eea/",
+    "applicationPortal": {
+      "name": "Portal² (University of Mannheim)",
+      "url": "https://portal2.uni-mannheim.de"
+    },
+    "requirements": [
+      {
+        "id": "entrance-qualification",
+        "type": "academic",
+        "summary": "Your school diploma must be equivalent to a German entrance qualification; otherwise you may first need a Studienkolleg course.",
+        "mandatory": "required",
+        "applicantCategory": "EU/EEA citizens without a German university entrance qualification",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/bachelors-program/citizens-of-the-eu-eea/",
+            "title": "Citizens of the EU/EEA",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "complete a course at a Studienkolleg before you can study."
+          }
+        ]
+      },
+      {
+        "id": "german-c1",
+        "type": "language",
+        "summary": "You must prove German at level C1 by the application deadline (for example TestDaF 4 in all parts, DSH 2, telc C1 Hochschule or Goethe C2).",
+        "mandatory": "required",
+        "applicantCategory": "EU/EEA citizens without a German university entrance qualification",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/business-administration/",
+            "title": "Study Business Administration at the University of Mannheim",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "you must submit proof of proficiency in German at C1 level"
+          },
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/bachelors-program/citizens-of-the-eu-eea/",
+            "title": "Citizens of the EU/EEA",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Please note that you need German language proof for all bachelor's programs applications."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need very good English (for example IELTS Academic 7.0 or TOEFL iBT 100), proven by the start of lectures; proof sent by the application deadline also earns selection points.",
+        "mandatory": "required",
+        "applicantCategory": "Business Administration applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/the-a-to-z-of-applying/bachelors-programs-language-requirements/",
+            "title": "Bachelor's programs - Language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS (Academic Test) with a band score of 7.0 or better"
+          },
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/the-a-to-z-of-applying/bachelors-programs-language-requirements/",
+            "title": "Bachelor's programs - Language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "you must submit proof of your English language proficiency by the beginning of lectures of the year of your application"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 7
+            },
+            {
+              "test": "toefl",
+              "min": 100,
+              "components": "Test Date Score, iBT 0-120 scale"
+            }
+          ]
+        }
+      },
+      {
+        "id": "selection",
+        "type": "selection",
+        "summary": "The programme is selective: applicants are ranked by diploma average, grades in Mathematics, German and a foreign language, and relevant experience.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/business-administration/",
+            "title": "Study Business Administration at the University of Mannheim",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The bachelor’s program in Business Administration is currently selective."
+          },
+          {
+            "url": "https://www.uni-mannheim.de/media/Einrichtungen/zula/Auswahlsatzungen_bachelor/satzung_ba_bwl.pdf",
+            "title": "Satzung für das hochschuleigene Auswahlverfahren, B.Sc. Betriebswirtschaftslehre",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "die in der Hochschulzugangsberechtigung ausgewiesenen Noten in Mathematik, Deutsch und einer fortgeführten Fremdsprache"
+          }
+        ]
+      },
+      {
+        "id": "translated-diploma",
+        "type": "document",
+        "summary": "Upload your school qualification with a sworn translation into German or English.",
+        "mandatory": "required",
+        "applicantCategory": "EU/EEA citizens without a German university entrance qualification",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/bachelors-program/citizens-of-the-eu-eea/",
+            "title": "Citizens of the EU/EEA",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "We also need a German or English translation of the qualification which has been issued by a sworn translator."
+          }
+        ],
+        "value": {
+          "responsible": "translator",
+          "format": "PDF"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA students",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "The fee page lists tuition only for non-EU/EEA international students (EUR 1,500 per semester) and for second degrees. It does not state the EU position outright, so no amount is recorded.",
+        "evidence": []
+      },
+      {
+        "id": "semester-fee",
+        "kind": "other",
+        "label": "Semester fee",
+        "feeCategory": "All students",
+        "appliesToBulgarian": true,
+        "amount": 194,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "The fee page gives this for the spring semester 2027. The 2027/28 amount is not published yet.",
+        "evidence": [
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/business-administration/",
+            "title": "Study Business Administration at the University of Mannheim",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "EUR 194"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-open",
+        "label": "Applications open",
+        "type": "application_open",
+        "date": "2027-06-01",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall semester 2027/2028",
+        "applicantCategory": "Bachelor's applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/dates/application-deadlines/",
+            "title": "Application Deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "| Business Administration | 1 June – 15 July |"
+          },
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/dates/application-deadlines/",
+            "title": "Application Deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "start on 1 June and end on 15 July / 31 August 2027"
+          }
+        ]
+      },
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": "2027-07-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall semester 2027/2028",
+        "applicantCategory": "Bachelor's applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/dates/application-deadlines/",
+            "title": "Application Deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "| Business Administration | 1 June – 15 July |"
+          },
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/dates/application-deadlines/",
+            "title": "Application Deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "start on 1 June and end on 15 July / 31 August 2027"
+          }
+        ],
+        "note": "The university calls this window 'planned'. The table column is headed 'Fall Semester 2027/2028'."
+      },
+      {
+        "id": "german-proof",
+        "label": "German certificate must arrive",
+        "type": "document_upload",
+        "date": "2027-07-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall semester 2027/2028",
+        "applicantCategory": "EU/EEA citizens without a German university entrance qualification",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/applying/bachelors-program/citizens-of-the-eu-eea/",
+            "title": "Citizens of the EU/EEA",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "by the application deadline (15 July)"
+          },
+          {
+            "url": "https://www.uni-mannheim.de/en/academics/dates/application-deadlines/",
+            "title": "Application Deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "| Business Administration | 1 June – 15 July |"
+          }
+        ]
+      }
+    ],
+    "unresolvedQuestions": [
+      "One university page says all bachelor's programmes are taught in German; the programme page says 'English, German'. German C1 is required either way.",
+      "Whether a Bulgarian diploma counts as directly equivalent is not stated.",
+      "Confirm in writing that EU students pay no tuition; the pages only state who does pay."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "scholarshipsUrl": null,
+    "confidence": "low",
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "rwth-mechanical",
+    "officialTitle": "Mechanical Engineering B.Sc.",
+    "award": "Bachelor of Science",
+    "campus": "Aachen",
+    "teachingLanguages": [
+      "German"
+    ],
+    "durationYears": 3.5,
+    "intake": "Winter semester 2027/28",
+    "activeForIntake": null,
+    "programmeUrl": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bnev/maschinenbau-b-sc-/?lidx=1",
+    "admissionsUrl": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/bewerbung-um-einen-studienplatz/bewerbung-bachelor/~bqrn/internationale-studierende/?lidx=1",
+    "applicationPortal": {
+      "name": "RWTHonline",
+      "url": "https://online.rwth-aachen.de"
+    },
+    "requirements": [
+      {
+        "id": "open-admission",
+        "type": "academic",
+        "summary": "Admission to the first semester is open, with no grade cut-off (no NC), if you hold a recognised university entrance qualification.",
+        "mandatory": "required",
+        "applicantCategory": "First-semester applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bnev/maschinenbau-b-sc-/?lidx=1",
+            "title": "Mechanical Engineering B.Sc.",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Open (No NC)"
+          }
+        ]
+      },
+      {
+        "id": "german-proof",
+        "type": "language",
+        "summary": "The programme is taught in German and you must prove your German when you enrol.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a foreign school qualification",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bnev/maschinenbau-b-sc-/?lidx=1",
+            "title": "Mechanical Engineering B.Sc.",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must provide documentation of your language skills for the language of instruction at the time of enrollment."
+          }
+        ]
+      },
+      {
+        "id": "self-assessment",
+        "type": "other",
+        "summary": "You must show that you took the subject self-assessment to enrol, but not to apply.",
+        "mandatory": "required",
+        "applicantCategory": "All first-semester applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bnev/maschinenbau-b-sc-/?lidx=1",
+            "title": "Mechanical Engineering B.Sc.",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You will need to show proof of participation in a subject specific self assessment in order to enroll (not to apply)."
+          }
+        ]
+      },
+      {
+        "id": "internship",
+        "type": "other",
+        "summary": "A six-week industry placement is part of the enrolment requirements.",
+        "mandatory": "required",
+        "applicantCategory": "All first-semester applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/~bnev/maschinenbau-b-sc-/?lidx=1",
+            "title": "Mechanical Engineering B.Sc.",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A six week industry placement must be completed in accordance with the exam regulations."
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "All students (except RWTH International Academy programmes)",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "The page names no year. Amount shown on 23 December 2026.",
+        "evidence": [
+          {
+            "url": "https://www.rwth-aachen.de/cms/root/studium/im-studium/internationales/~inno/faq/?lidx=1",
+            "title": "International Student Center: FAQ",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "There are no tuition fees at RWTH Aachen, with the exception of the programs from RWTH Academy."
+          }
+        ]
+      },
+      {
+        "id": "semester-contribution",
+        "kind": "other",
+        "label": "Student body and social contribution (semester fee)",
+        "feeCategory": "All students",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "Every student pays this each semester. The student union's finance page shows EUR 358.34 but does not label which semester it is for, so no amount is recorded.",
+        "evidence": []
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "First-semester bachelor's applicants, programmes without NC",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.rwth-aachen.de/cms/root/studium/Vor-dem-Studium/~bsottx/Bewerbungs-und-Einschreibefrist/lidx/1/",
+            "title": "Application and Enrollment Deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "May 1 until October 20 (Deadline)"
+          }
+        ],
+        "note": "RWTH shows a yearly window of 1 May to 20 October for programmes without NC, with no year and no separate line for foreign school certificates. Not confirmed for 2027/28."
+      }
+    ],
+    "unresolvedQuestions": [
+      "Which deadline applies in 2027 to an EU citizen with a foreign school certificate?",
+      "Which German certificates and levels are accepted? We couldn't open RWTH's regulation document.",
+      "When must the six-week placement be finished, and how much can be done after enrolment?",
+      "Semester contribution for 2027/28."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "tuwien-architecture",
+    "officialTitle": "Bachelor's Programme Architecture",
+    "award": "Bachelor of Science (BSc)",
+    "campus": "Vienna",
+    "teachingLanguages": [
+      "German"
+    ],
+    "durationYears": 3,
+    "intake": "Winter semester 2027/28",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.tuwien.at/en/studies/studies/bachelor-programmes/architecture",
+    "admissionsUrl": "https://www.tuwien.at/en/studies/studies/bachelor-programmes/architecture/admission-procedure",
+    "applicationPortal": {
+      "name": "TISS",
+      "url": "https://tiss.tuwien.ac.at/aufnahme/aufnahmeverfahren"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-diploma",
+        "type": "academic",
+        "summary": "A Bulgarian secondary diploma of the general-education (Gimnazija) type with 12 school years is accepted for direct admission together with a C1 German certificate.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za sredno obrazovanie (type Gimnazija)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/admission/bachelors-programmes/admission-with-an-international-school-leaving-certificate/equal-secondary-school-leaving-certificate",
+            "title": "Equal Secondary School Leaving Certificate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Diploma za sredno obrazovanie (general education and 12 school years) Type: Gimnazija"
+          },
+          {
+            "url": "https://www.tuwien.at/en/studies/admission/bachelors-programmes/admission-with-an-international-school-leaving-certificate/equal-secondary-school-leaving-certificate",
+            "title": "Equal Secondary School Leaving Certificate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "direct admission is possible in person at the Admission Office"
+          }
+        ]
+      },
+      {
+        "id": "german-c1",
+        "type": "language",
+        "summary": "The programme is taught in German and you need a C1 certificate no more than two years old (for example Goethe C1, ÖSD C1, telc C1 Hochschule, DSH2 or TestDaF 4 in all parts).",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an international school leaving certificate",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/admission/bachelors-programmes/admission-with-an-international-school-leaving-certificate/competence-in-german",
+            "title": "Competence in German",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "proof of German language proficiency (Level C1)"
+          }
+        ]
+      },
+      {
+        "id": "motivational-letter",
+        "type": "selection",
+        "summary": "The first stage is a motivational letter, written in German and uploaded during registration.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/studies/bachelor-programmes/architecture/admission-procedure",
+            "title": "Admission procedure - Architecture",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The first stage of the selection process is to upload a motivational letter"
+          },
+          {
+            "url": "https://www.tuwien.at/en/studies/studies/bachelor-programmes/architecture/admission-procedure",
+            "title": "Admission procedure - Architecture",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The letter of motivation must be written in German"
+          }
+        ]
+      },
+      {
+        "id": "online-self-assessment",
+        "type": "selection",
+        "summary": "The second stage includes an online self-assessment.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/studies/bachelor-programmes/architecture/admission-procedure",
+            "title": "Admission procedure - Architecture",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "includes an Online-Self-Assessment"
+          }
+        ]
+      },
+      {
+        "id": "ranking-test",
+        "type": "admission_test",
+        "summary": "The third stage is a written ranking test in Vienna.",
+        "mandatory": "conditional",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/studies/bachelor-programmes/architecture/admission-procedure",
+            "title": "Admission procedure - Architecture",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The written test, which is the third stage of the selection procedure"
+          },
+          {
+            "url": "https://www.tuwien.at/en/studies/studies/bachelor-programmes/architecture/admission-procedure",
+            "title": "Admission procedure - Architecture",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The ranking test will only take place if there are more applicants than places available after the first stage."
+          }
+        ],
+        "condition": "If there are more applicants than places after the first stage (625 places in the 2026 procedure).",
+        "value": {
+          "admissionTest": "TU Wien Architecture ranking test"
+        }
+      },
+      {
+        "id": "descriptive-geometry",
+        "type": "subject",
+        "summary": "You must show at least 4 hours per week of Descriptive Geometry after the 8th school year, or pass an extra exam before finishing the degree.",
+        "mandatory": "conditional",
+        "applicantCategory": "Architecture applicants with an international school leaving certificate",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/admission/bachelors-programmes/admission-with-an-international-school-leaving-certificate/additional-and-supplementary-examinations",
+            "title": "Additional and Supplementary Examinations",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "at least 4 hours per week of Descriptive Geometry after the 8th school year must be proven."
+          },
+          {
+            "url": "https://www.tuwien.at/en/studies/admission/bachelors-programmes/admission-with-an-international-school-leaving-certificate/additional-and-supplementary-examinations",
+            "title": "Additional and Supplementary Examinations",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "must be successfully passed before completion of the bachelor's degree"
+          }
+        ],
+        "condition": "The extra exam applies if you cannot prove Descriptive Geometry at school."
+      },
+      {
+        "id": "diploma-translation",
+        "type": "document",
+        "summary": "Bring the original or a certified copy of your diploma with a German or English translation.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za sredno obrazovanie (type Gimnazija)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/admission/bachelors-programmes/admission-with-an-international-school-leaving-certificate/equal-secondary-school-leaving-certificate",
+            "title": "Equal Secondary School Leaving Certificate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "German or English translation"
+          }
+        ],
+        "value": {
+          "responsible": "translator"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition within the standard study time plus two semesters",
+        "feeCategory": "Austrian and EU nationals",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "From the 9th bachelor's semester EUR 363.36 per semester applies. The page names no year. Amount shown on 23 December 2026.",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/admission/students-union-fee-and-tuition-fee/tuition-fee",
+            "title": "Tuition Fee",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A temporary exemption from tuition fees exists for the prescribed duration"
+          }
+        ]
+      },
+      {
+        "id": "oeh-fee",
+        "kind": "other",
+        "label": "Students' union (ÖH) fee",
+        "feeCategory": "All students",
+        "appliesToBulgarian": true,
+        "amount": 26.2,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "The page names no academic year for this amount. Amount shown on 23 December 2026. The 2027/28 amount may differ.",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/admission/students-union-fee-and-tuition-fee/continuation-of-studies",
+            "title": "Continuation of studies",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "ÖH fee: 26,20 €"
+          }
+        ]
+      },
+      {
+        "id": "procedure-fee",
+        "kind": "application_fee",
+        "label": "Admission procedure fee",
+        "feeCategory": "All applicants",
+        "appliesToBulgarian": true,
+        "amount": 50,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "From the 2026 procedure. The 2027 fee is not published yet.",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/studies/bachelor-programmes/architecture/admission-procedure",
+            "title": "Admission procedure - Architecture",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "the applicants have to pay a fee of EUR 50,00"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "registration-close",
+        "label": "Registration for the Architecture admission procedure",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "All applicants to the bachelor's programme Architecture",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/admission/academic-calendar",
+            "title": "Academic Calendar",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Registration: to be announced"
+          }
+        ],
+        "note": "TU Wien says the 2027/28 dates are still to be announced."
+      },
+      {
+        "id": "ranking-test",
+        "label": "Ranking test",
+        "type": "selection",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "All applicants to the bachelor's programme Architecture",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.tuwien.at/en/studies/admission/academic-calendar",
+            "title": "Academic Calendar",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Ranking Test: to be announced"
+          }
+        ],
+        "note": "TU Wien says the 2027/28 dates are still to be announced."
+      }
+    ],
+    "unresolvedQuestions": [
+      "Architecture registration and ranking-test dates for 2027/28 are still to be announced.",
+      "Does a Bulgarian diploma from a vocational or specialised school (not type Gimnazija) also qualify?",
+      "The 2027 procedure fee and number of places are not published."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "scholarshipsUrl": "https://www.aubg.edu/admissions/bachelors/cost-aid/",
+    "confidence": "high",
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "aubg-business",
+    "officialTitle": "Business Administration",
+    "award": "Bachelor of Arts",
+    "campus": "Blagoevgrad",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 4,
+    "intake": "Fall 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.aubg.edu/academics/bachelor-degrees/business-administration/",
+    "admissionsUrl": "https://www.aubg.edu/admissions/bachelors/",
+    "applicationPortal": {
+      "name": "AUBG application form",
+      "url": "https://apply.aubg.edu/apply"
+    },
+    "requirements": [
+      {
+        "id": "recommended-gpa",
+        "type": "academic",
+        "summary": "AUBG recommends an average of at least 4.5 out of 6 on the Bulgarian scale (3.0 on the US scale); this is a recommendation, not a cut-off.",
+        "mandatory": "optional",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/how-to-apply/",
+            "title": "How to Apply - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The recommended minimum GPA for applicants is 3.0 on a 4.0 scale (4.5 out of six 6 on the Bulgarian scale)."
+          }
+        ],
+        "value": {
+          "minGradeBg": 4.5
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need an official English score, for example IELTS 6.5 or Duolingo 110, unless you qualify for a waiver.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/how-to-apply/",
+            "title": "How to Apply - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS | 6.5"
+          },
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/how-to-apply/",
+            "title": "How to Apply - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Duolingo English Test | 110"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5
+            },
+            {
+              "test": "duolingo",
+              "min": 110
+            }
+          ]
+        }
+      },
+      {
+        "id": "interview",
+        "type": "interview",
+        "summary": "You have an online or in-person admissions interview after you upload your transcript and English score.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/how-to-apply/",
+            "title": "How to Apply - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The Admissions interview is your chance to show your motivation"
+          }
+        ]
+      },
+      {
+        "id": "sat-act",
+        "type": "admission_test",
+        "summary": "SAT or ACT is not required.",
+        "mandatory": "optional",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/how-to-apply/",
+            "title": "How to Apply - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "AUBG does not require SAT or ACT results for bachelor's degrees admissions or financial aid purposes."
+          }
+        ]
+      },
+      {
+        "id": "essay",
+        "type": "document",
+        "summary": "Write an essay of about 650 words on one of the set topics.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/how-to-apply/",
+            "title": "How to Apply - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Your essay should be around 650 words"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "About 650 words"
+        }
+      },
+      {
+        "id": "recommendation",
+        "type": "document",
+        "summary": "Provide one recommendation letter.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/how-to-apply/",
+            "title": "How to Apply - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Submit one letter of recommendation from a teacher, professor, college counselor"
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      },
+      {
+        "id": "transcript",
+        "type": "document",
+        "summary": "Provide an official transcript from the last three years of high school.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/how-to-apply/",
+            "title": "How to Apply - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Submit an official transcript from the last three years of high school"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition before any financial support",
+        "feeCategory": "All students, regardless of nationality",
+        "appliesToBulgarian": true,
+        "amount": 7100,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/cost-aid/",
+            "title": "Tuition, Fees and Financial Support",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Tuition before any financial support €7,100"
+          },
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/cost-aid/",
+            "title": "Tuition, Fees and Financial Support",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Cost per Semester for the 2027/ 2028 Academic Year"
+          },
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/cost-aid/",
+            "title": "Tuition, Fees and Financial Support",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The tuition fees are the same for all students, regardless of nationality."
+          }
+        ]
+      },
+      {
+        "id": "activity-fee",
+        "kind": "other",
+        "label": "Student activity fee",
+        "feeCategory": "All students",
+        "appliesToBulgarian": true,
+        "amount": 325,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/cost-aid/",
+            "title": "Tuition, Fees and Financial Support",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Student activity fee €325"
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Bachelor's applicants",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/how-to-apply/",
+            "title": "How to Apply - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "There is no application fee for bachelor's degree applications to the American University in Bulgaria."
+          }
+        ]
+      },
+      {
+        "id": "confirmation-deposit",
+        "kind": "deposit",
+        "label": "Confirmation deposit (non-refundable)",
+        "feeCategory": "Admitted students",
+        "appliesToBulgarian": true,
+        "amount": 500,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2025/26",
+        "status": "sourced",
+        "note": "From the 2025-26 catalogue; a newer amount was not found.",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/wp-content/uploads/2025/06/AY-2025-26.pdf",
+            "title": "AUBG Academic Catalog 2025-26",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "firm the acceptance of the offer and pay a non-refundable deposit of €500"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "priority-deadline",
+        "label": "Priority Admission deadline",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "First-year bachelor's applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/",
+            "title": "Admissions - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application Deadlines for Fall '27"
+          },
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/",
+            "title": "Admissions - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "January 15 - Application Deadline"
+          }
+        ],
+        "note": "Not the last chance: Early and Regular deadlines follow."
+      },
+      {
+        "id": "merit-scholarship",
+        "label": "Donor-funded merit scholarships deadline",
+        "type": "scholarship",
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "First-year bachelor's applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/",
+            "title": "Admissions - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "January 15 - Donor Funded Merit-Based Scholarships Application Deadline"
+          },
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/",
+            "title": "Admissions - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application Deadlines for Fall '27"
+          }
+        ]
+      },
+      {
+        "id": "need-scholarship",
+        "label": "Donor-funded need-based scholarships deadline",
+        "type": "scholarship",
+        "date": "2027-01-31",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "First-year bachelor's applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/",
+            "title": "Admissions - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "January 31 - Donor Funded Need-Based Scholarships Application Deadline"
+          },
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/",
+            "title": "Admissions - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application Deadlines for Fall '27"
+          }
+        ]
+      },
+      {
+        "id": "early-deadline",
+        "label": "Early Admission deadline",
+        "type": "application_close",
+        "date": "2027-03-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "First-year bachelor's applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/",
+            "title": "Admissions - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "March 15 - Application Deadline"
+          },
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/",
+            "title": "Admissions - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application Deadlines for Fall '27"
+          }
+        ]
+      },
+      {
+        "id": "regular-deadline",
+        "label": "Regular Admission deadline (last chance for fall)",
+        "type": "application_close",
+        "date": "2027-05-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "First-year bachelor's applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/",
+            "title": "Admissions - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "May 15 - Application Deadline"
+          },
+          {
+            "url": "https://www.aubg.edu/admissions/bachelors/",
+            "title": "Admissions - Bachelor's Degrees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application Deadlines for Fall '27"
+          }
+        ]
+      }
+    ],
+    "unresolvedQuestions": [
+      "The degree name and 120-credit rule come from the 2025-26 catalogue.",
+      "TOEFL is listed on two scales (4.0 new, 80 old), so it is not stored as a comparable score.",
+      "The 2027/28 confirmation deposit was not found."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "su-computer-science",
+    "officialTitle": "Компютърни науки",
+    "award": "Бакалавър",
+    "campus": "Sofia",
+    "teachingLanguages": [],
+    "durationYears": 4,
+    "intake": "September 2027 (academic year 2027/2028)",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.fmi.uni-sofia.bg/bg/kompyutrni-nauki",
+    "admissionsUrl": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027",
+    "applicationPortal": {
+      "name": "Online admissions, Sofia University",
+      "url": "https://online.uni-sofia.bg"
+    },
+    "requirements": [
+      {
+        "id": "secondary-diploma",
+        "type": "academic",
+        "summary": "You need completed secondary education with a diploma that contains the grades used in the admission score.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants 2027/2028",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/usloviya_za_kandidatstvane",
+            "title": "Условия за кандидатстване, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "да имат балообразуващи оценки в дипломата за средно образование за съответните специалности"
+          }
+        ]
+      },
+      {
+        "id": "maths-in-diploma",
+        "type": "subject",
+        "summary": "Your diploma grade in Mathematics counts in the score for Computer Science.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://uni-sofia.bg/index.php/bul/content/download/370613/2369534/version/1/file/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+2-%D0%B1%D0%B0%D0%BB%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%B5+2027.pdf",
+            "title": "Приложение 2 - балообразуване 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Компютърни науки Редовна 1. изпит по математика Математика"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "maths-exam-or-matura",
+        "type": "admission_test",
+        "summary": "You need one competition grade: the university mathematics exam or a matura in Mathematics or Informatics (profile level) count with coefficient 3.25; a matura in Information Technologies or the general-level Mathematics matura count with 2.75.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://uni-sofia.bg/index.php/bul/content/download/370613/2369534/version/1/file/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+2-%D0%B1%D0%B0%D0%BB%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%B5+2027.pdf",
+            "title": "Приложение 2 - балообразуване 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "С коефициент 3,25: 1. изпит по математика 2. ДЗИ¹ по математика 3. ДЗИ¹ по информатика"
+          },
+          {
+            "url": "https://uni-sofia.bg/index.php/bul/content/download/370613/2369534/version/1/file/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+2-%D0%B1%D0%B0%D0%BB%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%B5+2027.pdf",
+            "title": "Приложение 2 - балообразуване 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "С коефициент 2,75: 7. ДЗИ¹ по информационни технологии 8. ДЗИ² по математика"
+          }
+        ],
+        "value": {
+          "admissionTest": "Sofia University mathematics exam, or a matura (DZI) in Mathematics, Informatics or Information Technologies"
+        }
+      },
+      {
+        "id": "score-ranking",
+        "type": "selection",
+        "summary": "Applicants are ranked by score; if you have several valid competition grades, the one giving the higher score is used.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/klasirane_na_kandidat_studentite",
+            "title": "Класиране на кандидат-студентите, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Първият етап на класирането се извършва на 9 юли 2027 г."
+          },
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/obrazuvane_na_s_stezatelen_bal",
+            "title": "Образуване на състезателен бал, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Оценки от държавни зрелостни изпити се признават за резултат от кандидатстудентски изпити,"
+          }
+        ]
+      },
+      {
+        "id": "application-form",
+        "type": "document",
+        "summary": "Fill in the application in the online system.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/dokumenti_za_klasirane",
+            "title": "Документи за класиране, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Заявление за кандидатстване, попълнено в електронната система"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Online form"
+        }
+      },
+      {
+        "id": "diploma-scan",
+        "type": "document",
+        "summary": "Upload a scan of your secondary diploma.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/dokumenti_za_klasirane",
+            "title": "Документи за класиране, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Сканирана диплома за завършено средно образование"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Scan"
+        }
+      },
+      {
+        "id": "ranking-fee-paid",
+        "type": "document",
+        "summary": "Pay the ranking fee.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/dokumenti_za_klasirane",
+            "title": "Документи за класиране, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Платена такса за участие в класирането"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-state",
+        "kind": "tuition",
+        "label": "Yearly fee, state-subsidised place",
+        "feeCategory": "Държавна поръчка (граждани на България, ЕС, ЕИП или Швейцария)",
+        "appliesToBulgarian": true,
+        "amount": 460,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "2026/27 fee; 2027/28 is not published. The faculty page gives the same sum as EUR 230 per semester.",
+        "evidence": [
+          {
+            "url": "https://uni-sofia.bg/index.php/bul/content/download/357984/2294533/version/4/file/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D1%8A%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%B0+%D0%BF%D0%BE%D1%80%D1%8A%D1%87%D0%BA%D0%B0.pdf",
+            "title": "Приложение към Заповед РД-19-276/15.06.2026 - годишни такси 2026/2027, държавна поръчка",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "ФМИ | Информационни системи | 460 EUR | няма | 460 EUR | няма | 920 EUR | 460 EUR | компютърни науки | ФМИ | Компютърни науки"
+          },
+          {
+            "url": "https://www.fmi.uni-sofia.bg/en/node/10534",
+            "title": "Записване на новоприети студенти 2026/2027, ФМИ",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "За спец. Информатика, Информационни системи, Софтуерно инженерство и Компютърни науки е 230 евро."
+          }
+        ]
+      },
+      {
+        "id": "tuition-paid",
+        "kind": "tuition",
+        "label": "Paid (non-subsidised) place, first semester",
+        "feeCategory": "Платено обучение",
+        "appliesToBulgarian": false,
+        "amount": 2010,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "Applies only if you are admitted to a paid place instead of a subsidised one. 2027/28 is not published.",
+        "evidence": [
+          {
+            "url": "https://www.fmi.uni-sofia.bg/en/node/10534",
+            "title": "Записване на новоприети студенти 2026/2027, ФМИ",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Платено обучение – 2010 евро."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "exam-registration-open",
+        "label": "Registration for the entrance exams opens",
+        "type": "application_open",
+        "date": "2027-03-01",
+        "time": "08:30",
+        "timezone": "Europe/Sofia",
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/kandidatstudentski_izpitni_sesii",
+            "title": "Кандидатстудентски изпитни сесии, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "от 8,30 ч. на 01.03.2027 г. до 17,00 ч. на 02.04.2027 г."
+          }
+        ]
+      },
+      {
+        "id": "exam-registration-1",
+        "label": "Register for the first exam session (optional exam)",
+        "type": "test_booking",
+        "date": "2027-04-02",
+        "time": "17:00",
+        "timezone": "Europe/Sofia",
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/kandidatstudentski_izpitni_sesii",
+            "title": "Кандидатстудентски изпитни сесии, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "от 8,30 ч. на 01.03.2027 г. до 17,00 ч. на 02.04.2027 г."
+          }
+        ],
+        "note": "Only if you sit the university mathematics exam; a matura grade can be used instead."
+      },
+      {
+        "id": "maths-exam-1",
+        "label": "University mathematics exam, first session",
+        "type": "selection",
+        "date": "2027-04-10",
+        "time": "09:00",
+        "timezone": "Europe/Sofia",
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/novini/novini_i_s_bitiya/akademichniyat_s_vet_prie_dokumentite_za_kandidatstudentskata_kampaniya_na_sofijskiya_universitet_prez_2027_g",
+            "title": "Академичният съвет прие документите за кандидатстудентската кампания 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Математика – от 9.00 часа на 10 април 2027;"
+          }
+        ]
+      },
+      {
+        "id": "exam-registration-2",
+        "label": "Register for the second exam session (optional exam)",
+        "type": "test_booking",
+        "date": "2027-05-31",
+        "time": "17:00",
+        "timezone": "Europe/Sofia",
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/kandidatstudentski_izpitni_sesii",
+            "title": "Кандидатстудентски изпитни сесии, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "до 17,00 ч. на 31.05.2027 г."
+          }
+        ],
+        "note": "Only if you sit the university mathematics exam."
+      },
+      {
+        "id": "maths-exam-2",
+        "label": "University mathematics exam, second session",
+        "type": "selection",
+        "date": "2027-06-05",
+        "time": "09:00",
+        "timezone": "Europe/Sofia",
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/novini/novini_i_s_bitiya/akademichniyat_s_vet_prie_dokumentite_za_kandidatstudentskata_kampaniya_na_sofijskiya_universitet_prez_2027_g",
+            "title": "Академичният съвет прие документите за кандидатстудентската кампания 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Математика – от 9.00 часа на 5 юни 2027 г.;"
+          }
+        ]
+      },
+      {
+        "id": "ranking-close",
+        "label": "Submit documents for ranking (opens 11 June 2027, 08:30)",
+        "type": "application_close",
+        "date": "2027-07-02",
+        "time": "17:00",
+        "timezone": "Europe/Sofia",
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/dokumenti_za_klasirane",
+            "title": "Документи за класиране, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "в срок от 8,30 ч. на 11 юни до 17,00 ч. на 02 юли 2027 г."
+          }
+        ]
+      },
+      {
+        "id": "ranking-1",
+        "label": "First ranking results",
+        "type": "decision",
+        "date": "2027-07-09",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/klasirane_na_kandidat_studentite",
+            "title": "Класиране на кандидат-студентите, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Първият етап на класирането се извършва на 9 юли 2027 г."
+          }
+        ]
+      },
+      {
+        "id": "enrolment-1",
+        "label": "Enrol after the first ranking (from 12 July 2027)",
+        "type": "enrolment",
+        "date": "2027-07-16",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/klasirane_na_kandidat_studentite",
+            "title": "Класиране на кандидат-студентите, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "В срок от 12 юли до 16 юли включително"
+          }
+        ]
+      },
+      {
+        "id": "ranking-2",
+        "label": "Second and final ranking results",
+        "type": "decision",
+        "date": "2027-07-20",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/klasirane_na_kandidat_studentite",
+            "title": "Класиране на кандидат-студентите, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Вторият етап на класирането се извършва на 20 юли 2027 г."
+          }
+        ]
+      },
+      {
+        "id": "enrolment-2",
+        "label": "Enrol after the second ranking (from 21 July 2027)",
+        "type": "enrolment",
+        "date": "2027-07-27",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/klasirane_na_kandidat_studentite",
+            "title": "Класиране на кандидат-студентите, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Срок за записване – от 21 до 27 юли 2027 г. вкл."
+          }
+        ]
+      }
+    ],
+    "unresolvedQuestions": [
+      "The teaching language is not stated on the programme page.",
+      "2027/28 yearly fees are not published yet.",
+      "The exam and ranking fees were not found."
+    ]
+  }
+]

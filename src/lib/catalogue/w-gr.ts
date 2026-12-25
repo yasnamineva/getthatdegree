@@ -1,0 +1,47 @@
+import type { ProgrammeDraft } from "@/lib/catalogue/draft";
+import type { University } from "@/lib/types";
+
+export const universities: University[] = [
+  { id: "auth", name: "Aristotle University of Thessaloniki", city: "Thessaloniki", country: "Greece", region: "europe", website: "https://www.auth.gr" },
+  { id: "nkua", name: "National and Kapodistrian University of Athens", city: "Athens", country: "Greece", region: "europe", website: "https://en.uoa.gr" },
+  { id: "unic", name: "University of Nicosia", city: "Nicosia", country: "Cyprus", region: "europe", website: "https://www.unic.ac.cy" },
+  { id: "euc", name: "European University Cyprus", city: "Nicosia", country: "Cyprus", region: "europe", website: "https://euc.ac.cy" },
+  { id: "umf-iasi", name: "Grigore T. Popa University of Medicine and Pharmacy", city: "Iași", country: "Romania", region: "europe", website: "https://www.umfiasi.ro" },
+  { id: "umf-cluj", name: "Iuliu Hațieganu University of Medicine and Pharmacy", city: "Cluj-Napoca", country: "Romania", region: "europe", website: "https://umfcluj.ro" },
+  { id: "umfcd", name: "Carol Davila University of Medicine and Pharmacy", city: "Bucharest", country: "Romania", region: "europe", website: "https://umfcd.ro" },
+  { id: "ubb", name: "Babeș-Bolyai University", city: "Cluj-Napoca", country: "Romania", region: "europe", website: "https://www.ubbcluj.ro" },
+];
+
+export const drafts: ProgrammeDraft[] = [
+  { id: "auth-medicine", universityId: "auth", name: "Medicine (MD) in English", field: "Medicine", fieldId: "medicine", durationYears: 6, intake: "September 2027", route: "Aristotle Medical online application", routeId: "eu-direct" },
+  { id: "auth-dentistry", universityId: "auth", name: "Dental Science (BDS) in English", field: "Dentistry", fieldId: "medicine", durationYears: 5, intake: "September 2027", route: "Aristotle School of Dentistry online application", routeId: "eu-direct" },
+  { id: "auth-law", universityId: "auth", name: "Law (LLB) in English", field: "Law", fieldId: "law", durationYears: 4, intake: "September 2027", route: "Aristotle Law online application", routeId: "eu-direct" },
+  { id: "auth-sport-science", universityId: "auth", name: "Sport and Exercise Sciences in English", field: "Sport science", fieldId: "health", durationYears: 4, intake: "September 2027", route: "Aristotle Sport Sciences online application", routeId: "eu-direct" },
+  { id: "auth-clean-energy", universityId: "auth", name: "Clean Energy Science and Engineering", field: "Energy engineering", fieldId: "engineering", durationYears: 4, intake: "September 2027", route: "Clean Energy online application", routeId: "eu-direct" },
+  { id: "auth-environmental-engineering", universityId: "auth", name: "Environmental Sciences and Engineering", field: "Environmental engineering", fieldId: "environment", durationYears: 5, intake: "September 2027", route: "Environmental Sciences online application", routeId: "eu-direct" },
+  { id: "nkua-medicine", universityId: "nkua", name: "Medicine (MD) in English", field: "Medicine", fieldId: "medicine", durationYears: 6, intake: "September 2027", route: "MEDICEN online application", routeId: "eu-direct" },
+  { id: "nkua-archaeology", universityId: "nkua", name: "Archaeology, History and Literature of Ancient Greece", field: "Archaeology and history", fieldId: "humanities", durationYears: 4, intake: "September 2027", route: "BAAG online application", routeId: "eu-direct" },
+  { id: "unic-computer-science", universityId: "unic", name: "Computer Science", field: "Computer science", fieldId: "computing", durationYears: 4, intake: "September 2027", route: "University of Nicosia online application", routeId: "eu-direct" },
+  { id: "unic-psychology", universityId: "unic", name: "Psychology", field: "Psychology", fieldId: "psychology", durationYears: 4, intake: "September 2027", route: "University of Nicosia online application", routeId: "eu-direct" },
+  { id: "unic-hospitality", universityId: "unic", name: "Hospitality Management", field: "Hospitality management", fieldId: "hospitality", durationYears: 4, intake: "September 2027", route: "University of Nicosia online application", routeId: "eu-direct" },
+  { id: "unic-business-marketing", universityId: "unic", name: "Business Administration: Marketing and Digital Media", field: "Business administration", fieldId: "business", durationYears: 4, intake: "September 2027", route: "University of Nicosia online application", routeId: "eu-direct" },
+  { id: "unic-medicine", universityId: "unic", name: "Medicine (MD), 6 years", field: "Medicine", fieldId: "medicine", durationYears: 6, intake: "September 2027", route: "University of Nicosia online application", routeId: "eu-direct" },
+  { id: "euc-computer-science", universityId: "euc", name: "Computer Science", field: "Computer science", fieldId: "computing", durationYears: 4, intake: "October 2027", route: "European University Cyprus online application", routeId: "eu-direct" },
+  { id: "euc-economics-finance", universityId: "euc", name: "Economics and Finance", field: "Economics and finance", fieldId: "economics", durationYears: 4, intake: "October 2027", route: "European University Cyprus online application", routeId: "eu-direct" },
+  { id: "euc-hospitality-tourism", universityId: "euc", name: "Hospitality and Tourism Management", field: "Hospitality and tourism", fieldId: "hospitality", durationYears: 4, intake: "October 2027", route: "European University Cyprus online application", routeId: "eu-direct" },
+  { id: "euc-medicine", universityId: "euc", name: "Medicine (MD)", field: "Medicine", fieldId: "medicine", durationYears: 6, intake: "October 2027", route: "European University Cyprus online application", routeId: "eu-direct" },
+  { id: "euc-dentistry", universityId: "euc", name: "Dental Surgery (BDS)", field: "Dentistry", fieldId: "medicine", durationYears: 5, intake: "October 2027", route: "European University Cyprus online application", routeId: "eu-direct" },
+  { id: "umf-iasi-medicine", universityId: "umf-iasi", name: "Medicine in English", field: "Medicine", fieldId: "medicine", durationYears: 6, intake: "October 2027", route: "UMF Iasi online admission platform", routeId: "eu-direct" },
+  { id: "umf-iasi-dentistry", universityId: "umf-iasi", name: "Dental Medicine in English", field: "Dentistry", fieldId: "medicine", durationYears: 6, intake: "October 2027", route: "UMF Iasi online admission platform", routeId: "eu-direct" },
+  { id: "umf-iasi-physiotherapy", universityId: "umf-iasi", name: "Physiotherapy in English", field: "Physiotherapy", fieldId: "health", durationYears: 3, intake: "October 2027", route: "UMF Iasi online admission platform", routeId: "eu-direct" },
+  { id: "umf-cluj-medicine", universityId: "umf-cluj", name: "Medicine in English", field: "Medicine", fieldId: "medicine", durationYears: 6, intake: "October 2027", route: "UMF Cluj-Napoca online admission platform", routeId: "eu-direct" },
+  { id: "umf-cluj-dentistry", universityId: "umf-cluj", name: "Dental Medicine in English", field: "Dentistry", fieldId: "medicine", durationYears: 6, intake: "October 2027", route: "UMF Cluj-Napoca online admission platform", routeId: "eu-direct" },
+  { id: "umf-cluj-nursing", universityId: "umf-cluj", name: "Nursing in English", field: "Nursing", fieldId: "health", durationYears: 4, intake: "October 2027", route: "UMF Cluj-Napoca online admission platform", routeId: "eu-direct" },
+  { id: "umfcd-medicine", universityId: "umfcd", name: "Medicine in English", field: "Medicine", fieldId: "medicine", durationYears: 6, intake: "October 2027", route: "Carol Davila online admission platform", routeId: "eu-direct" },
+  { id: "umfcd-dentistry", universityId: "umfcd", name: "Dental Medicine in English", field: "Dentistry", fieldId: "medicine", durationYears: 6, intake: "October 2027", route: "Carol Davila online admission platform", routeId: "eu-direct" },
+  { id: "ubb-computer-science", universityId: "ubb", name: "Computer Science in English", field: "Computer science", fieldId: "computing", durationYears: 3, intake: "October 2027", route: "Babeș-Bolyai University online admission platform", routeId: "eu-direct" },
+  { id: "ubb-artificial-intelligence", universityId: "ubb", name: "Artificial Intelligence in English", field: "Artificial intelligence", fieldId: "computing", durationYears: 3, intake: "October 2027", route: "Babeș-Bolyai University online admission platform", routeId: "eu-direct" },
+  { id: "ubb-psychology", universityId: "ubb", name: "Psychology: Cognitive Sciences in English", field: "Psychology", fieldId: "psychology", durationYears: 3, intake: "October 2027", route: "Babeș-Bolyai University online admission platform", routeId: "eu-direct" },
+  { id: "ubb-business", universityId: "ubb", name: "Business Administration in English", field: "Business administration", fieldId: "business", durationYears: 3, intake: "October 2027", route: "Babeș-Bolyai University online admission platform", routeId: "eu-direct" },
+  { id: "ubb-hospitality", universityId: "ubb", name: "Business Administration in Hospitality Services in English", field: "Hospitality management", fieldId: "hospitality", durationYears: 3, intake: "October 2027", route: "Babeș-Bolyai University online admission platform", routeId: "eu-direct" },
+];

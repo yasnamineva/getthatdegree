@@ -1,0 +1,1584 @@
+[
+  {
+    "programmeId": "tu-sofia-engineering-en",
+    "officialTitle": "Компютърни системи и технологии",
+    "award": "Bachelor's degree",
+    "degreeLevel": "bachelor",
+    "campus": "Sofia",
+    "teachingLanguages": [],
+    "durationYears": null,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "Academic year 2027/2028 (autumn 2027)",
+    "activeForIntake": false,
+    "programmeUrl": "https://tu-sofia.bg/en/specialty/kompyutarni-sistemi-i-tehnologii-5",
+    "admissionsUrl": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+    "applicationPortal": {
+      "name": "TU-Sofia admissions",
+      "url": "https://priem.tu-sofia.bg"
+    },
+    "requirements": [
+      {
+        "id": "secondary-diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives you the right to continue to higher education.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian, EU and EEA citizens, all TU-Sofia bachelor's programmes 2027/2028",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+            "title": "Правилник за приемане на студенти в ТУ–София през учебната 2027/2028 година",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Български граждани и граждани на страните-членки на Европейския съюз (ЕС) и Европейското икономическо пространство (ЕИП), притежаващи диплома за завършено средно образование"
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "Bulgarian and EU citizens",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "No fee recorded: this programme is not in the 2027/2028 list in English.",
+        "evidence": []
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application documents deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Bulgarian and EU applicants",
+        "status": "unverified",
+        "note": "No date recorded for this programme because the 2027/2028 list does not offer it in English. The regulation sets one application period for all TU-Sofia bachelor's programmes; check it there for the programme you pick instead.",
+        "evidence": []
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "The official 2027/2028 list of bachelor's programmes has Computer Systems and Technologies in German (Sofia) and without a language label (Plovdiv branch), but not in English.",
+      "The English-taught programmes in that list are: Intelligent Systems in Industry, the City and the Home; Intelligent Systems and Artificial Intelligence; Aerospace Engineering; Industrial Engineering.",
+      "The faculty website also shows Computer Science and Engineering as a bachelor in English, open to foreign and EU citizens, but the 2027/2028 regulation does not list it."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "mup-medicine-en",
+    "officialTitle": "Medicine (English degree programme)",
+    "award": "Master’s; professional qualification: master-physician",
+    "degreeLevel": "bachelor",
+    "campus": "Plovdiv",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 6,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "Academic year 2027/2028 (autumn 2027)",
+    "activeForIntake": null,
+    "programmeUrl": "https://mu-plovdiv.bg/en/admission/general-information/",
+    "admissionsUrl": "https://mu-plovdiv.bg/en/admission-info/",
+    "applicationPortal": null,
+    "requirements": [
+      {
+        "id": "secondary-diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives you access to higher education.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian, EU and other applicants to the English degree programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpravocnikAEO_2026_EN_print_compressed.pdf",
+            "title": "Admission guide for students in the English degree programmes, 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applicants holding a secondary/high school diploma, providing them with access to higher education, may apply"
+          },
+          {
+            "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpravocnikAEO_2026_EN_print_compressed.pdf",
+            "title": "Admission guide for students in the English degree programmes, 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Bulgarian citizens, including applicants with dual citizenship"
+          }
+        ]
+      },
+      {
+        "id": "biology-chemistry-studied",
+        "type": "subject",
+        "summary": "You must have studied Biology and Chemistry at school with an average of at least 62% of the maximum grade in your country's system.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian, EU and other applicants to the English degree programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/en/admission-info/",
+            "title": "Admission to English programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The applicants should have attended Biology and Chemistry courses and have obtained an average score of not less than 62% of the maximum one"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Biology",
+            "Chemistry"
+          ]
+        }
+      },
+      {
+        "id": "english-b1",
+        "type": "language",
+        "summary": "You must prove English at level B1 or higher, for example with an accepted certificate, a language-school diploma with a passed English matura, or the university's own English test.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian, EU and other applicants to the English degree programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpravocnikAEO_2026_EN_print_compressed.pdf",
+            "title": "Admission guide for students in the English degree programmes, 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The applicants for the English degree programmes should prove their B1 language level"
+          },
+          {
+            "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpravocnikAEO_2026_EN_print_compressed.pdf",
+            "title": "Admission guide for students in the English degree programmes, 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Diploma issued by a language school (where English is the first language of instruction) with a pass mark in the State Matriculation Exam in English."
+          }
+        ]
+      },
+      {
+        "id": "entry-tests",
+        "type": "admission_test",
+        "summary": "You sit online entry tests in Biology and Chemistry, plus an English test if you need one.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian, EU and other applicants to the English degree programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpravocnikAEO_2026_EN_print_compressed.pdf",
+            "title": "Admission guide for students in the English degree programmes, 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The entrance exams are conducted online in one and the same day"
+          },
+          {
+            "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpravocnikAEO_2026_EN_print_compressed.pdf",
+            "title": "Admission guide for students in the English degree programmes, 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The minimum passing grade being average 3.00."
+          }
+        ],
+        "value": {
+          "admissionTest": "MU-Plovdiv entry tests in Biology and Chemistry (in English), plus the English Language Diagnostic Test"
+        }
+      },
+      {
+        "id": "score-ranking",
+        "type": "selection",
+        "summary": "Applicants are ranked by score: three times the Biology test mark, three times the Chemistry test mark, plus the English test mark.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian, EU and other applicants to the English degree programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/en/admission-info/",
+            "title": "Admission to English programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "is the sum of the tripled marks from the entry test in Biology, the tripled marks from the entry test in Chemistry and the mark from the English Language Diagnostic Test"
+          }
+        ]
+      },
+      {
+        "id": "application-form",
+        "type": "document",
+        "summary": "Submit the printed, completed and signed application form from the online system.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian, EU and other applicants to the English degree programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/en/admission-info/",
+            "title": "Admission to English programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A printed, completed, and signed application form generated from the information system through the applicant’s profile."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Paper and electronic copy"
+        }
+      },
+      {
+        "id": "diploma-transcript",
+        "type": "document",
+        "summary": "Submit a copy of your secondary diploma and an academic transcript with subjects and marks.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian, EU and other applicants to the English degree programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/en/admission-info/",
+            "title": "Admission to English programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A copy of a secondary (high) school diploma and an academic transcript indicating the disciplines studied and the marks received respectively."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Paper and PDF scan"
+        }
+      },
+      {
+        "id": "citizenship-document",
+        "type": "document",
+        "summary": "Submit a copy of a valid citizenship document.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian, EU and other applicants to the English degree programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/en/admission-info/",
+            "title": "Admission to English programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A copy of a valid citizenship document (for applicants with dual citizenship – a copy of both documents)."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Paper and PDF scan"
+        }
+      },
+      {
+        "id": "photos",
+        "type": "document",
+        "summary": "Submit four recent passport-size photographs.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian, EU and other applicants to the English degree programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/en/admission-info/",
+            "title": "Admission to English programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Four recent passport-size photographs 4/5 cm."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "4/5 cm, plus a JPG scan"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-first-year",
+        "kind": "tuition",
+        "label": "Tuition, first year",
+        "feeCategory": "Newly admitted students in the English degree programmes",
+        "appliesToBulgarian": true,
+        "amount": 10000,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "2026/27 first-year fee; 2027/28 is not published. Bulgarian citizens may apply, but the English programmes have paid places only.",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/en/admission-info/",
+            "title": "Admission to English programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Annual tuition fees for the academic 2026/2027 for newly admitted students in the first year (For students in the English Degree Programmes)"
+          },
+          {
+            "url": "https://mu-plovdiv.bg/en/admission-info/",
+            "title": "Admission to English programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Medicine 10000 €"
+          },
+          {
+            "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpravocnikAEO_2026_EN_print_compressed.pdf",
+            "title": "Admission guide for students in the English degree programmes, 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "MU-Plovdiv admits students in English degree programmes solely on the basis of a paid tuition fee"
+          }
+        ]
+      },
+      {
+        "id": "data-processing",
+        "kind": "application_fee",
+        "label": "Data processing fee",
+        "feeCategory": "All applicants to the English degree programmes",
+        "appliesToBulgarian": true,
+        "amount": 30,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "Set for the 2026 campaign; the 2027 amount is not published.",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/en/admission-info/",
+            "title": "Admission to English programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The fee includes 30 EUR for data processing and 270 EUR for the entry tests per exam date."
+          }
+        ]
+      },
+      {
+        "id": "entry-tests-fee",
+        "kind": "application_fee",
+        "label": "Entry tests fee, per exam date",
+        "feeCategory": "All applicants to the English degree programmes",
+        "appliesToBulgarian": true,
+        "amount": 270,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "Paid for each exam date, on top of the data processing fee. Set for the 2026 campaign. The extra re-sit date cost EUR 400 in 2026.",
+        "evidence": [
+          {
+            "url": "https://mu-plovdiv.bg/en/admission-info/",
+            "title": "Admission to English programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The fee includes 30 EUR for data processing and 270 EUR for the entry tests per exam date."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application documents deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Applicants to the English degree programmes",
+        "status": "unverified",
+        "note": "Only the 2026/2027 deadlines are published so far.",
+        "evidence": []
+      },
+      {
+        "id": "entry-tests",
+        "label": "Entry tests (several dates to choose from)",
+        "type": "selection",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Applicants to the English degree programmes",
+        "status": "unverified",
+        "note": "Only the 2026 test dates are published so far. In the 2026 campaign each test date had its own registration deadline.",
+        "evidence": []
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "The 2027/2028 admission guide, dates and fees are not published. All rules recorded here come from the 2026/2027 guide.",
+      "The guide asks for a secondary education certificate from NACID and does not clearly say whether it applies to a diploma issued in Bulgaria. Ask the admissions office.",
+      "The university website does not state whether the 2027/2028 intake will run; it was running for 2026/2027."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "mus-dental-medicine",
+    "officialTitle": "Дентална медицина",
+    "award": "Master's degree; qualification: Doctor of Dental Medicine",
+    "degreeLevel": "bachelor",
+    "campus": "Sofia",
+    "teachingLanguages": [],
+    "durationYears": 6,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "Academic year 2027/2028 (autumn 2027)",
+    "activeForIntake": true,
+    "programmeUrl": "https://mu-sofia.bg/obuchenie/specialnosti/fakultet-dentalna-medicina/",
+    "admissionsUrl": "https://mu-sofia.bg/priem/ksk/grafik/",
+    "applicationPortal": {
+      "name": "Online admissions, Medical University – Sofia",
+      "url": "https://admission.mu-sofia.bg/"
+    },
+    "requirements": [
+      {
+        "id": "secondary-diploma-bel",
+        "type": "academic",
+        "summary": "You need completed secondary education and a matura (DZI) grade in Bulgarian Language and Literature.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/wp-content/uploads/2026/01/Spravochnik-_2026.pdf",
+            "title": "Справочник за прием на студенти в МУ-София за учебната 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "които имат оценки от Държавен зрелостен изпит /ДЗИ / по български език и литература"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Bulgarian"
+          ]
+        }
+      },
+      {
+        "id": "biology-chemistry-exams",
+        "type": "admission_test",
+        "summary": "You sit the university's written exams in Biology and Chemistry, in the preliminary session, the regular session or both; the higher grade counts.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/wp-content/uploads/2026/01/Spravochnik-_2026.pdf",
+            "title": "Справочник за прием на студенти в МУ-София за учебната 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "полагат писмени изпити по биология и химия ( на предварителна и/ или на редовна кандидатстудентска изпитна сесия)"
+          },
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Конкурсен изпит по биология – 26.06.2027 г."
+          }
+        ],
+        "value": {
+          "admissionTest": "Medical University – Sofia written exams in Biology and Chemistry"
+        }
+      },
+      {
+        "id": "score-ranking",
+        "type": "selection",
+        "summary": "Your score is the matura grade in Bulgarian plus three times each of the Biology and Chemistry exam grades; you need at least 24.00 out of 42.00 to be ranked.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "Сбор от оценките от проведен ДЗИ по БЕЛ и утроените оценки от положените кандидат- студентски изпити по биология и химия. Максимален бал: 42.00."
+          },
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "Минималният бал за участие в класирането е 24.00."
+          }
+        ]
+      },
+      {
+        "id": "health-conditions",
+        "type": "other",
+        "summary": "The rulebook lists medical conditions that rule out training, with extra ones for Dental Medicine; read the list before you apply.",
+        "mandatory": "conditional",
+        "condition": "If you have one of the medical conditions listed in the rulebook.",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/wp-content/uploads/2026/01/Spravochnik-_2026.pdf",
+            "title": "Справочник за прием на студенти в МУ-София за учебната 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "за специалността „дентална медицина”"
+          }
+        ]
+      },
+      {
+        "id": "application-card",
+        "type": "document",
+        "summary": "Fill in the online competition card with your programmes in order of preference, and the online declarations.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/wp-content/uploads/2026/01/Spravochnik-_2026.pdf",
+            "title": "Справочник за прием на студенти в МУ-София за учебната 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Попълнен онлайн Състезателен картон с реда на специалностите"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Online form"
+        }
+      },
+      {
+        "id": "diploma-scan",
+        "type": "document",
+        "summary": "Upload a scan of your secondary diploma.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/wp-content/uploads/2026/01/Spravochnik-_2026.pdf",
+            "title": "Справочник за прием на студенти в МУ-София за учебната 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Сканирано и прикачено копие на Дипломата за завършено средно образование"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Scan"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-state",
+        "kind": "tuition",
+        "label": "Yearly fee, state-funded place",
+        "feeCategory": "Bulgarian, EU and EEA citizens",
+        "appliesToBulgarian": true,
+        "amount": 614,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "2026/27 fee; 2027/28 is not published.",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/wp-content/uploads/2026/10/MU-Sofia-taksi-TABL-26-27.pdf",
+            "title": "Учебни такси на МУ-София за 2026-2027 г.",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Български граждани и граждани на ЕС и ЕИП (в евро)"
+          },
+          {
+            "url": "https://mu-sofia.bg/wp-content/uploads/2026/10/MU-Sofia-taksi-TABL-26-27.pdf",
+            "title": "Учебни такси на МУ-София за 2026-2027 г.",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Дентална медицина 614"
+          }
+        ]
+      },
+      {
+        "id": "tuition-paid",
+        "kind": "tuition",
+        "label": "Yearly fee, paid place",
+        "feeCategory": "Paid place",
+        "appliesToBulgarian": true,
+        "amount": 6850,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "Only if you take a paid place instead of a state-funded one. 2026/27 fee; 2027/28 is not published.",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "Такси за платено обучение за учебната 2026/2027"
+          },
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "Дентална медицина – 6850"
+          },
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "На основание чл.21, ал.2 и ал.3 от Закона за висше образование"
+          },
+          {
+            "url": "https://mu-sofia.bg/wp-content/uploads/2026/01/Spravochnik-_2026.pdf",
+            "title": "Справочник за прием на студенти в МУ-София за учебната 2026/2027 г.",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "за обучение срещу заплащане по чл. 21, ал.2 и 3 от ЗВО за български граждани"
+          }
+        ]
+      },
+      {
+        "id": "first-exam",
+        "kind": "application_fee",
+        "label": "Entrance exam fee, first exam",
+        "feeCategory": "Applicants",
+        "appliesToBulgarian": true,
+        "amount": 51,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "2026/27 amount; 2027/28 is not published.",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/wp-content/uploads/2026/10/MU-Sofia-taksi-TABL-26-27.pdf",
+            "title": "Учебни такси на МУ-София за 2026-2027 г.",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "за един изпит 51 евро, за всеки следващ – 26 евро"
+          }
+        ]
+      },
+      {
+        "id": "next-exam",
+        "kind": "application_fee",
+        "label": "Entrance exam fee, each further exam",
+        "feeCategory": "Applicants",
+        "appliesToBulgarian": true,
+        "amount": 26,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "2026/27 amount; 2027/28 is not published. You need two exams: Biology and Chemistry.",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/wp-content/uploads/2026/10/MU-Sofia-taksi-TABL-26-27.pdf",
+            "title": "Учебни такси на МУ-София за 2026-2027 г.",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "за един изпит 51 евро, за всеки следващ – 26 евро"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "preliminary-open",
+        "label": "Online registration for the preliminary exams opens",
+        "type": "application_open",
+        "date": "2027-03-08",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "от 08.03.2027 г. до 13.00 ч. на 24.03.2027 г."
+          }
+        ]
+      },
+      {
+        "id": "preliminary-close",
+        "label": "Register for the preliminary exams (optional session)",
+        "type": "test_booking",
+        "date": "2027-03-24",
+        "time": "13:00",
+        "timezone": "Europe/Sofia",
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy",
+        "status": "confirmed",
+        "note": "Only for the preliminary session; you can also sit the regular exams in June.",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "от 08.03.2027 г. до 13.00 ч. на 24.03.2027 г."
+          }
+        ]
+      },
+      {
+        "id": "preliminary-biology",
+        "label": "Preliminary Biology exam",
+        "type": "selection",
+        "date": "2027-03-27",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Конкурсен изпит по биология – 27.03.2027 г."
+          }
+        ]
+      },
+      {
+        "id": "preliminary-chemistry",
+        "label": "Preliminary Chemistry exam",
+        "type": "selection",
+        "date": "2027-03-28",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Конкурсен изпит по химия – 28.03.2027 г."
+          }
+        ]
+      },
+      {
+        "id": "application-close",
+        "label": "Submit documents online for the regular exams and ranking (opens 10 June 2027)",
+        "type": "application_close",
+        "date": "2027-06-24",
+        "time": "13:00",
+        "timezone": "Europe/Sofia",
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy",
+        "status": "confirmed",
+        "note": "The 2026/2027 rulebook makes this submission compulsory for the ranking, even if you use preliminary exam grades.",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "от 10.06.2027 г. до 13.00 ч. на 24.06.2027 г."
+          }
+        ]
+      },
+      {
+        "id": "regular-biology",
+        "label": "Regular Biology exam",
+        "type": "selection",
+        "date": "2027-06-26",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Конкурсен изпит по биология – 26.06.2027 г."
+          }
+        ]
+      },
+      {
+        "id": "regular-chemistry",
+        "label": "Regular Chemistry exam",
+        "type": "selection",
+        "date": "2027-06-27",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Конкурсен изпит по химия – 27.06.2027 г."
+          }
+        ]
+      },
+      {
+        "id": "ranking",
+        "label": "Ranking results",
+        "type": "decision",
+        "date": "2027-07-09",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "Bulgarian applicants for Medicine, Dental Medicine and Pharmacy",
+        "status": "confirmed",
+        "note": "Documents for paid places are accepted separately from 2 to 6 August 2027, 13:00.",
+        "evidence": [
+          {
+            "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+            "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Класиране – 09.07.2027 г."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "The score formula and dates are for 2027/2028. The other rules and the document list are from the 2026/2027 rulebook.",
+      "The teaching language is not stated in the rows we read for Bulgarian applicants, though the university also runs a separate English programme for foreign citizens.",
+      "The enrolment dates after the July ranking are not in the 2027/2028 timetable.",
+      "2027/28 tuition and exam fees are not published."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "unwe-economics",
+    "officialTitle": "Икономика",
+    "award": "Bachelor's degree",
+    "degreeLevel": "bachelor",
+    "campus": "Sofia",
+    "teachingLanguages": [],
+    "durationYears": 4,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "Academic year 2027/2028 (autumn 2027)",
+    "activeForIntake": null,
+    "programmeUrl": "https://priem.unwe.bg/bg/pages/12698/%D0%BA%D0%B0%D0%BA%D0%B2%D0%BE-%D0%B4%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BC-.html",
+    "admissionsUrl": "https://priem.unwe.bg/bg/pages/17759/%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5.html",
+    "applicationPortal": {
+      "name": "UNWE online admissions",
+      "url": "https://webpriem.unwe.bg/"
+    },
+    "requirements": [
+      {
+        "id": "secondary-diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives you the right to continue to higher education.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://priem.unwe.bg/bg/pages/17759/%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5.html",
+            "title": "Условия за кандидатстване, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "да притежават диплома за средно образование, която им дава право да продължат обучението си във висшите училища"
+          }
+        ]
+      },
+      {
+        "id": "minimum-average",
+        "type": "academic",
+        "summary": "Your overall diploma average must be at least “добър” (good) when you apply for the ranking.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://priem.unwe.bg/bg/pages/17759/%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5.html",
+            "title": "Условия за кандидатстване, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "да имат минимален входящ бал „добър“, формиран от общия успех от дипломата за завършено средно образование"
+          }
+        ]
+      },
+      {
+        "id": "matura-or-exam",
+        "type": "admission_test",
+        "summary": "You need one competition grade: a recognised matura (DZI), or a UNWE entrance exam such as the unified exam or the mathematics exam; the grade that gives you the higher score counts.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://priem.unwe.bg/bg/pages/17716/%D0%B4%D0%B7%D0%B8-%D0%BC%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D0%B8%D0%BB%D0%B8-%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%BD%D0%B8-%D0%B8%D0%B7%D0%BF%D0%B8%D1%82%D0%B8.html",
+            "title": "ДЗИ (матура) или приемни изпити, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "За прием в УНСС се признават ОЦЕНКИТЕ ОТ ДЪРЖАВЕН ЗРЕЛОСТЕН ИЗПИТ (ДЗИ)"
+          },
+          {
+            "url": "https://priem.unwe.bg/bg/pages/17716/%D0%B4%D0%B7%D0%B8-%D0%BC%D0%B0%D1%82%D1%83%D1%80%D0%B0-%D0%B8%D0%BB%D0%B8-%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%BD%D0%B8-%D0%B8%D0%B7%D0%BF%D0%B8%D1%82%D0%B8.html",
+            "title": "ДЗИ (матура) или приемни изпити, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Кандидат-студентите могат да се явят и на кандидатстудентски изпит – единен приемен изпит (ЕПИ) или общ конкурсен изпит по математика (ОКИМ)"
+          }
+        ],
+        "value": {
+          "admissionTest": "A recognised matura (DZI), or the UNWE unified entrance exam, mathematics exam or DZI-format preliminary exam"
+        }
+      },
+      {
+        "id": "score-ranking",
+        "type": "selection",
+        "summary": "Your score is your diploma average plus the better of two options: a mathematics exam or mathematics matura times 4, or another accepted exam or matura times 3.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://priem.unwe.bg/Uploads/Priem/Spravochnik_bakalavri_2025-2026.pdf",
+            "title": "Справочник за кандидат-студенти 2026/2027, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "общ конкурсен изпит по математика или държавен зрелостен изпит по математика от дипломата за средно образование, умножена с коефициент 4 (четири)"
+          },
+          {
+            "url": "https://priem.unwe.bg/Uploads/Priem/Spravochnik_bakalavri_2025-2026.pdf",
+            "title": "Справочник за кандидат-студенти 2026/2027, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "държавен зрелостен изпит съгласно чл. 5, ал. 2, умножена с коефициент 3 (три)"
+          }
+        ]
+      },
+      {
+        "id": "diploma-copy",
+        "type": "document",
+        "summary": "Enter your diploma data online and upload a two-sided scan of the diploma.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://priem.unwe.bg/bg/pages/22550/%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B8-%D1%82%D0%B0%D0%BA%D1%81%D0%B8-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5-%D1%80%D0%B5%D0%B4%D0%BE%D0%B2%D0%BD%D0%B8-%D0%B8%D0%B7%D0%BF%D0%B8%D1%82%D0%B8-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5.html",
+            "title": "Документи и такси за кандидатстване – редовни изпити и класиране, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "попълнят данните от дипломата за завършено средно образование и да прикачат двустранно сканирано изображение на дипломата"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Two-sided scan"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Semester fee, first year",
+        "feeCategory": "State-funded or paid place",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "Fees are charged per semester. The official fee page on www.unwe.bg refuses automated access, so the amount was not read; check it there.",
+        "evidence": []
+      },
+      {
+        "id": "ranking-fee",
+        "kind": "application_fee",
+        "label": "Ranking fee, or fee for the first entrance exam",
+        "feeCategory": "Applicants",
+        "appliesToBulgarian": true,
+        "amount": 30,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "2026/27 amount; 2027/28 is not published. If you paid for an entrance exam, you do not pay the ranking fee. Each further exam cost EUR 15.",
+        "evidence": [
+          {
+            "url": "https://priem.unwe.bg/bg/pages/22550/%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B8-%D1%82%D0%B0%D0%BA%D1%81%D0%B8-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5-%D1%80%D0%B5%D0%B4%D0%BE%D0%B2%D0%BD%D0%B8-%D0%B8%D0%B7%D0%BF%D0%B8%D1%82%D0%B8-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5.html",
+            "title": "Документи и такси за кандидатстване – редовни изпити и класиране, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "класиране по документи (вкл. кандидатите със сертификат) – 30 евро"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Documents deadline for the regular exams and ranking",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "UNWE bachelor's applicants",
+        "status": "unverified",
+        "note": "Only the 2026/2027 timetable is published so far.",
+        "evidence": []
+      },
+      {
+        "id": "preliminary-exams",
+        "label": "Preliminary entrance exams",
+        "type": "selection",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "UNWE bachelor's applicants",
+        "status": "unverified",
+        "note": "Only the 2026 exam sessions are published so far.",
+        "evidence": []
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "The 2027/2028 rules, dates and admission plan are not published. Requirements and the application fee are from the 2026/2027 campaign.",
+      "What is the first-year tuition? We couldn't open the fee page on www.unwe.bg.",
+      "The programme page does not state the teaching language. A separate programme, Economics taught in English, is listed next to it."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "unwe-tourism",
+    "officialTitle": "Икономика на туризма",
+    "award": "Bachelor's degree",
+    "degreeLevel": "bachelor",
+    "campus": "Sofia",
+    "teachingLanguages": [],
+    "durationYears": null,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "Academic year 2027/2028 (autumn 2027)",
+    "activeForIntake": false,
+    "programmeUrl": "https://priem.unwe.bg/bg/pages/12698/%D0%BA%D0%B0%D0%BA%D0%B2%D0%BE-%D0%B4%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BC-.html",
+    "admissionsUrl": "https://priem.unwe.bg/bg/pages/17759/%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5.html",
+    "applicationPortal": {
+      "name": "UNWE online admissions",
+      "url": "https://webpriem.unwe.bg/"
+    },
+    "requirements": [
+      {
+        "id": "secondary-diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives you the right to continue to higher education.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://priem.unwe.bg/bg/pages/17759/%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5.html",
+            "title": "Условия за кандидатстване, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "да притежават диплома за средно образование, която им дава право да продължат обучението си във висшите училища"
+          }
+        ]
+      },
+      {
+        "id": "minimum-average",
+        "type": "academic",
+        "summary": "Your overall diploma average must be at least “добър” (good) when you apply for the ranking.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://priem.unwe.bg/bg/pages/17759/%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5.html",
+            "title": "Условия за кандидатстване, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "да имат минимален входящ бал „добър“, формиран от общия успех от дипломата за завършено средно образование"
+          }
+        ]
+      },
+      {
+        "id": "diploma-copy",
+        "type": "document",
+        "summary": "Enter your diploma data online and upload a two-sided scan of the diploma.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://priem.unwe.bg/bg/pages/22550/%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B8-%D1%82%D0%B0%D0%BA%D1%81%D0%B8-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5-%D1%80%D0%B5%D0%B4%D0%BE%D0%B2%D0%BD%D0%B8-%D0%B8%D0%B7%D0%BF%D0%B8%D1%82%D0%B8-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5.html",
+            "title": "Документи и такси за кандидатстване – редовни изпити и класиране, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "попълнят данните от дипломата за завършено средно образование и да прикачат двустранно сканирано изображение на дипломата"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Two-sided scan"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Semester fee, first year",
+        "feeCategory": "State-funded or paid place",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "Fees are charged per semester. The official fee page on www.unwe.bg refuses automated access, so the amount was not read; check it there.",
+        "evidence": []
+      },
+      {
+        "id": "ranking-fee",
+        "kind": "application_fee",
+        "label": "Ranking fee, or fee for the first entrance exam",
+        "feeCategory": "Applicants",
+        "appliesToBulgarian": true,
+        "amount": 30,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "2026/27 amount; 2027/28 is not published. If you paid for an entrance exam, you do not pay the ranking fee. Each further exam cost EUR 15.",
+        "evidence": [
+          {
+            "url": "https://priem.unwe.bg/bg/pages/22550/%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B8-%D1%82%D0%B0%D0%BA%D1%81%D0%B8-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5-%D1%80%D0%B5%D0%B4%D0%BE%D0%B2%D0%BD%D0%B8-%D0%B8%D0%B7%D0%BF%D0%B8%D1%82%D0%B8-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D0%B8%D1%80%D0%B0%D0%BD%D0%B5.html",
+            "title": "Документи и такси за кандидатстване – редовни изпити и класиране, УНСС",
+            "tier": 1,
+            "checkedAt": "2026-12-24",
+            "excerpt": "класиране по документи (вкл. кандидатите със сертификат) – 30 евро"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Documents deadline for the regular exams and ranking",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "UNWE bachelor's applicants",
+        "status": "unverified",
+        "note": "Only the 2026/2027 timetable is published so far.",
+        "evidence": []
+      },
+      {
+        "id": "preliminary-exams",
+        "label": "Preliminary entrance exams",
+        "type": "selection",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Academic year 2027/2028 (autumn 2027)",
+        "applicantCategory": "UNWE bachelor's applicants",
+        "status": "unverified",
+        "note": "Only the 2026 exam sessions are published so far.",
+        "evidence": []
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "“Икономика на туризма” (Economics of Tourism) is not in UNWE's official 2026/2027 programme list. The closest programme there is “Международен туризъм и икономика” (International Tourism and Economics). “Здравен и делови туризъм и икономика” (Health and Business Tourism and Economics) is also listed.",
+      "Was the programme renamed? We couldn't open the page of the Economics of Tourism department, so ask UNWE.",
+      "The 2027/2028 rules, dates and admission plan are not published. The general UNWE rules recorded here are from 2026/2027.",
+      "Tuition was not read because www.unwe.bg refuses automated access."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-24"
+  },
+  {
+    "programmeId": "su-primary-pedagogy",
+    "officialTitle": "Предучилищна и начална училищна педагогика",
+    "award": "Bachelor's degree",
+    "degreeLevel": "bachelor",
+    "campus": "Sofia",
+    "teachingLanguages": [],
+    "durationYears": 4,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027 (academic year 2027/2028)",
+    "activeForIntake": true,
+    "programmeUrl": "https://fnoi.uni-sofia.bg/?page_id=1111",
+    "admissionsUrl": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027",
+    "applicationPortal": {
+      "name": "Online admissions, Sofia University",
+      "url": "https://online.uni-sofia.bg"
+    },
+    "requirements": [
+      {
+        "id": "secondary-diploma",
+        "type": "academic",
+        "summary": "You need completed secondary education with a diploma that contains the grades used in the admission score.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/usloviya_za_kandidatstvane",
+            "title": "Условия за кандидатстване, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "да имат балообразуващи оценки в дипломата за средно образование за съответните специалности"
+          }
+        ]
+      },
+      {
+        "id": "bulgarian-in-diploma",
+        "type": "subject",
+        "summary": "Your diploma grade in Bulgarian Language and Literature counts in the score.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://uni-sofia.bg/index.php/bul/content/download/370613/2369534/version/1/file/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+2-%D0%B1%D0%B0%D0%BB%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%B5+2027.pdf",
+            "title": "Приложение 2 - балообразуване 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Предучилищна и начална училищна педагогика"
+          },
+          {
+            "url": "https://uni-sofia.bg/index.php/bul/content/download/370613/2369534/version/1/file/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+2-%D0%B1%D0%B0%D0%BB%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%B5+2027.pdf",
+            "title": "Приложение 2 - балообразуване 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Български език и литература"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Bulgarian"
+          ]
+        }
+      },
+      {
+        "id": "matura-grade",
+        "type": "admission_test",
+        "summary": "You need one matura (DZI) grade, which counts three times: Bulgarian, History, Geography, Philosophy, English, German, French, Spanish, Italian or Russian.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://uni-sofia.bg/index.php/bul/content/download/370613/2369534/version/1/file/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+2-%D0%B1%D0%B0%D0%BB%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%B5+2027.pdf",
+            "title": "Приложение 2 - балообразуване 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "С коефициент 3: 1. ДЗИ по български език и литература"
+          },
+          {
+            "url": "https://uni-sofia.bg/index.php/bul/content/download/370613/2369534/version/1/file/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5+2-%D0%B1%D0%B0%D0%BB%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%B5+2027.pdf",
+            "title": "Приложение 2 - балообразуване 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2. ДЗИ по история и цивилизации 3. ДЗИ по география и икономика 4. ДЗИ по философия 5. ДЗИ по английски език"
+          }
+        ],
+        "value": {
+          "admissionTest": "A matura (DZI) in one of the listed subjects; no university entrance exam is listed for this programme"
+        }
+      },
+      {
+        "id": "score-ranking",
+        "type": "selection",
+        "summary": "Applicants are ranked by a score made of the competition grade times its coefficient plus the diploma grade.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/obrazuvane_na_s_stezatelen_bal",
+            "title": "Образуване на състезателен бал, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Балът за класиране на кандидат-студентите се образува като сума от конкурсни оценки, умножени със съответен коефициент"
+          }
+        ]
+      },
+      {
+        "id": "application-form",
+        "type": "document",
+        "summary": "Fill in the application in the online system.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/dokumenti_za_klasirane",
+            "title": "Документи за класиране, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Заявление за кандидатстване, попълнено в електронната система"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Online form"
+        }
+      },
+      {
+        "id": "diploma-scan",
+        "type": "document",
+        "summary": "Upload a scan of your secondary diploma.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/dokumenti_za_klasirane",
+            "title": "Документи за класиране, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Сканирана диплома за завършено средно образование"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Scan"
+        }
+      },
+      {
+        "id": "ranking-fee-paid",
+        "type": "document",
+        "summary": "Pay the ranking fee.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/dokumenti_za_klasirane",
+            "title": "Документи за класиране, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Платена такса за участие в класирането."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-state",
+        "kind": "tuition",
+        "label": "Yearly fee, state-subsidised place",
+        "feeCategory": "State-funded place (Bulgarian, EU, EEA or Swiss citizens)",
+        "appliesToBulgarian": true,
+        "amount": 270,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "2026/27 fee for the whole field of Pedagogy; 2027/28 is not published.",
+        "evidence": [
+          {
+            "url": "https://uni-sofia.bg/index.php/bul/content/download/357984/2294533/version/4/file/%D0%9F%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B4%D1%8A%D1%80%D0%B6%D0%B0%D0%B2%D0%BD%D0%B0+%D0%BF%D0%BE%D1%80%D1%8A%D1%87%D0%BA%D0%B0.pdf",
+            "title": "Приложение към Заповед РД-19-276/15.06.2026 - годишни такси 2026/2027, държавна поръчка",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Предучилищна и начална училищна педагогика"
+          },
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/content/download/360089/2307381/version/1/file/%D0%97%D0%B0%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4+%D0%A0%D0%94+19-311-22-07-2026-%D0%B2%D0%B8%D0%B4%D0%BE%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D1%8F%D1%89%D0%B0+%D0%A0%D0%94+19-276-15-06-2026.pdf",
+            "title": "Заповед РД-19-311/22.07.2026",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "определените годишни такси за обучение за професионалното направление – 270 евро за студенти"
+          }
+        ]
+      },
+      {
+        "id": "tuition-paid",
+        "kind": "tuition",
+        "label": "Yearly fee, paid (non-subsidised) place, full-time",
+        "feeCategory": "Paid place, newly admitted students",
+        "appliesToBulgarian": false,
+        "amount": 2320,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "Applies only if you are admitted to a paid place instead of a subsidised one. 2027/28 is not published.",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/content/download/359133/2301345/version/2/file/%D0%A2%D0%90%D0%9A%D0%A1%D0%98+2026-2027-%D0%BF%D0%BB%D0%B0%D1%82%D0%B5%D0%BD%D0%BE.pdf",
+            "title": "Годишни такси 2026/2027, бакалавър, платено обучение",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Предучилищна и начална училищна педагогика"
+          },
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/content/download/359133/2301345/version/2/file/%D0%A2%D0%90%D0%9A%D0%A1%D0%98+2026-2027-%D0%BF%D0%BB%D0%B0%D1%82%D0%B5%D0%BD%D0%BE.pdf",
+            "title": "Годишни такси 2026/2027, бакалавър, платено обучение",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2 320 EUR"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ranking-close",
+        "label": "Submit documents for ranking (opens 11 June 2027, 08:30)",
+        "type": "application_close",
+        "date": "2027-07-02",
+        "time": "17:00",
+        "timezone": "Europe/Sofia",
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/dokumenti_za_klasirane",
+            "title": "Документи за класиране, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "в срок от 8,30 ч. на 11 юни до 17,00 ч. на 02 юли 2027 г."
+          }
+        ]
+      },
+      {
+        "id": "ranking-1",
+        "label": "First ranking results",
+        "type": "decision",
+        "date": "2027-07-09",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/klasirane_na_kandidat_studentite",
+            "title": "Класиране на кандидат-студентите, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Първият етап на класирането се извършва на 9 юли 2027 г."
+          }
+        ]
+      },
+      {
+        "id": "enrolment-1",
+        "label": "Enrol after the first ranking (from 12 July 2027)",
+        "type": "enrolment",
+        "date": "2027-07-16",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/klasirane_na_kandidat_studentite",
+            "title": "Класиране на кандидат-студентите, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "В срок от 12 юли до 16 юли включително"
+          }
+        ]
+      },
+      {
+        "id": "ranking-2",
+        "label": "Second and final ranking results",
+        "type": "decision",
+        "date": "2027-07-20",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/klasirane_na_kandidat_studentite",
+            "title": "Класиране на кандидат-студентите, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Вторият етап на класирането се извършва на 20 юли 2027 г."
+          }
+        ]
+      },
+      {
+        "id": "enrolment-2",
+        "label": "Enrol after the second ranking (from 21 July 2027)",
+        "type": "enrolment",
+        "date": "2027-07-27",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027 (academic year 2027/2028)",
+        "applicantCategory": "Bachelor's applicants, 2027 admission campaign",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/pravilnik_za_priemane_na_studenti_v_sofijskiya_universitet_sv_kliment_ohridski_za_uchebnata_2027_2028_g/klasirane_na_kandidat_studentite",
+            "title": "Класиране на кандидат-студентите, Правилник 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Срок за записване – от 21 до 27 юли 2027 г. вкл."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "The teaching language is not stated on the programme page.",
+      "2027/28 yearly fees are not published yet.",
+      "The ranking fee amount was not found.",
+      "The faculty also offers this programme part-time (задочно); this record covers the full-time form."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  }
+]

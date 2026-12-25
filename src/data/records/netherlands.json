@@ -1,0 +1,2160 @@
+[
+  {
+    "degreeLevel": "bachelor",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "scholarshipsUrl": null,
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "uva-psychology",
+    "officialTitle": "Psychology",
+    "award": "BSc",
+    "campus": "Roeterseiland campus, Amsterdam",
+    "programmeUrl": "https://www.uva.nl/en/programmes/bachelors/psychology/psychology.html",
+    "admissionsUrl": "https://www.uva.nl/en/programmes/bachelors/psychology/application-and-admission/international-prior-education/application-and-admission.html",
+    "requirements": [
+      {
+        "id": "selection",
+        "type": "selection",
+        "summary": "The English track has limited places (270), so you take part in a selection procedure.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/programmes/bachelors/psychology/application-and-admission/selection-procedure/selection-procedure.html",
+            "title": "Bachelor's Psychology: selection, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "This Bachelor's programme has a numerus fixus."
+          },
+          {
+            "url": "https://www.uva.nl/en/programmes/bachelors/psychology/application-and-admission/selection-procedure/selection-procedure.html",
+            "title": "Bachelor's Psychology: selection, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The programme has 270 places available for the English track."
+          },
+          {
+            "url": "https://www.studiekeuze123.nl/numerus-fixus/web/2027-2028",
+            "title": "Numerus fixus programmes 2027-2028, Studiekeuze123",
+            "tier": 3,
+            "checkedAt": "2026-12-23",
+            "excerpt": "56604 | Psychologie | Universiteit van Amsterdam | Voltijd | Bachelor | 270 | 1 | Engels"
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EEA nationals taking a first Dutch degree at this level.",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees/tuition-fees.html",
+            "title": "Tuition fees, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "full-time students | €2,771"
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Applicants with a non-Dutch diploma",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "Not stated on the pages we could read.",
+        "evidence": []
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Studielink application deadline (numerus fixus)",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "note": "The page says 15 January but doesn't name the year. Treat it as urgent and check the UvA page now.",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/programmes/bachelors/psychology/application-and-admission/selection-procedure/selection-procedure.html",
+            "title": "Bachelor's Psychology: selection, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "This means that you need to apply for the selection procedure by 15 January at the latest."
+          }
+        ]
+      }
+    ],
+    "confidence": "low",
+    "unresolvedQuestions": [
+      "Is the 15 January deadline for the September 2027 intake 15 January 2027? The page we read names no year.",
+      "Which grade and mathematics level does UvA Psychology ask for with a Bulgarian diploma? The step-by-step section for international applicants couldn't be read.",
+      "Which English tests and minimum scores are accepted, and by what date?",
+      "What does the selection consist of, and which documents are needed?"
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "scholarshipsUrl": null,
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "tue-computer-science",
+    "officialTitle": "Bachelor Computer Science and Engineering",
+    "award": "BSc",
+    "campus": "Eindhoven",
+    "programmeUrl": "https://www.tue.nl/en/education/bachelor-college/bachelor-computer-science-and-engineering",
+    "admissionsUrl": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/bachelor-1/program/computer-science-and-engineering/country/bulgarije",
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need the Bulgarian secondary diploma, and a profile that is too vocational is not accepted.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/bachelor-1/program/computer-science-and-engineering/country/bulgarije",
+            "title": "Admission and enrollment: Computer Science and Engineering, Bulgaria, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You hold a 'Diploma za Zavarsheno Sredno Obrazovanie (DZSO)'."
+          },
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/bachelor-1/program/computer-science-and-engineering/country/bulgarije",
+            "title": "Admission and enrollment: Computer Science and Engineering, Bulgaria, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "if you follow a profile that is too much vocationally oriented, you are not eligible for admission."
+          }
+        ]
+      },
+      {
+        "id": "mathematics",
+        "type": "subject",
+        "summary": "Mathematics must be a profiled subject and a Matura exam subject, with a Matura score of at least 3.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/bachelor-1/program/computer-science-and-engineering/country/bulgarije",
+            "title": "Admission and enrollment: Computer Science and Engineering, Bulgaria, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "are Elective/Profiled subjects in your curriculum and Matura exam subjects as such."
+          },
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/bachelor-1/program/computer-science-and-engineering/country/bulgarije",
+            "title": "Admission and enrollment: Computer Science and Engineering, Bulgaria, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must obtain a score of at least 3 for each of the required Matura exam subjects."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need proof of English, for example IELTS Academic 6.5 with at least 6.0 in each section.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/language-proficiency-requirements",
+            "title": "Language proficiency requirements, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Minimum overall score: 6.5"
+          },
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/language-proficiency-requirements",
+            "title": "Language proficiency requirements, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "C1 Advanced Certificate (CAE): overall score 176, minimum of 169 per section"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "At least 6.0 per section"
+            },
+            {
+              "test": "cambridge",
+              "min": 176,
+              "components": "C1 Advanced: at least 169 per section. C2 Proficiency needs 180 overall."
+            }
+          ]
+        }
+      },
+      {
+        "id": "selection",
+        "type": "selection",
+        "summary": "There are 375 places, and you must take part in an online selection day.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/bachelor-college/bachelor-computer-science-and-engineering/selection-procedure",
+            "title": "Selection procedure Computer Science and Engineering, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The maximum number of students that can enroll in this program for the academic year 2027-2028 is 375."
+          },
+          {
+            "url": "https://www.tue.nl/en/education/bachelor-college/bachelor-computer-science-and-engineering/selection-procedure",
+            "title": "Selection procedure Computer Science and Engineering, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Participation is mandatory and will take place online on: Saturday, 6 March 2027"
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "A certified copy of your diploma if you have already graduated; if you are in your final year, proof of enrolment instead.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/documents-for-admission",
+            "title": "Documents for admission, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Certified copy of your secondary / high school diploma if you have already graduated"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-grades",
+        "type": "document",
+        "summary": "Certified grade reports for the last three years of secondary school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/documents-for-admission",
+            "title": "Documents for admission, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Certified grade reports of the last 3 years of secondary education."
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-translation",
+        "type": "document",
+        "summary": "An official English or Dutch translation of your diploma and grade list.",
+        "mandatory": "conditional",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/documents-for-admission",
+            "title": "Documents for admission, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Official English or Dutch translation of your diploma and grade list (if applicable)."
+          }
+        ],
+        "value": {
+          "responsible": "translator"
+        },
+        "condition": "If the documents aren't in English or Dutch."
+      },
+      {
+        "id": "doc-english",
+        "type": "document",
+        "summary": "Proof of your English level.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/documents-for-admission",
+            "title": "Documents for admission, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Proof of English language proficiency"
+          }
+        ],
+        "value": {
+          "responsible": "test_provider"
+        }
+      },
+      {
+        "id": "doc-passport",
+        "type": "document",
+        "summary": "A copy of your passport.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/documents-for-admission",
+            "title": "Documents for admission, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Copy of your passport."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "doc-cv",
+        "type": "document",
+        "summary": "A CV.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/documents-for-admission",
+            "title": "Documents for admission, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Curriculum vitae (CV)."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EEA nationals without an earlier comparable Dutch degree. A second TU/e page still shows 2027-2028 as TBA; it gives no different amount.",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-and-other-study-costs/tuition-fee",
+            "title": "Tuition fee, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "€ 2,771"
+          },
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/tuition-fees-living-expenses",
+            "title": "Tuition fees & living expenses, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Bachelor €2,694 TBA €18,600 €22,400"
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee (non-refundable)",
+        "feeCategory": "Applicants with a non-Dutch diploma",
+        "appliesToBulgarian": true,
+        "amount": 100,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/bachelor-1/program/computer-science-and-engineering/country/bulgarije",
+            "title": "Admission and enrollment: Computer Science and Engineering, Bulgaria, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "An application fee of € 100 is required per application."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Studielink and complete application deadline",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": "23:59",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "note": "By this date the whole application, with documents and paid fee, must be in.",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/bachelor-college/bachelor-computer-science-and-engineering/selection-procedure",
+            "title": "Selection procedure Computer Science and Engineering, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If you would like to apply, please register through Studielink before 15 January 2027, 23:59 CET"
+          },
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/bachelor-1/program/computer-science-and-engineering/country/bulgarije",
+            "title": "Admission and enrollment: Computer Science and Engineering, Bulgaria, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "15 January 2027"
+          }
+        ]
+      },
+      {
+        "id": "questionnaire",
+        "label": "Motivation and capacities questionnaire",
+        "type": "selection",
+        "date": "2027-02-14",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/bachelor-1/program/computer-science-and-engineering/country/bulgarije",
+            "title": "Admission and enrollment: Computer Science and Engineering, Bulgaria, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "14 February 2027."
+          }
+        ]
+      },
+      {
+        "id": "selection-day",
+        "label": "Online selection day",
+        "type": "selection",
+        "date": "2027-03-06",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/bachelor-college/bachelor-computer-science-and-engineering/selection-procedure",
+            "title": "Selection procedure Computer Science and Engineering, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Participation is mandatory and will take place online on: Saturday, 6 March 2027"
+          }
+        ]
+      },
+      {
+        "id": "ranking",
+        "label": "Ranking numbers released",
+        "type": "decision",
+        "date": "2027-04-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.tue.nl/en/education/bachelor-college/bachelor-computer-science-and-engineering/selection-procedure",
+            "title": "Selection procedure Computer Science and Engineering, TU/e",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "On 15 April 2027, you will receive your ranking number via Studielink."
+          }
+        ]
+      }
+    ],
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "The page gives separate TOEFL minimums for the old and new score scales, so the TOEFL score isn't stored as a comparable value.",
+      "How is the Bulgarian grade average weighed in the selection ranking? The page describes it for Dutch VWO grades only."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "scholarshipsUrl": null,
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "rug-international-business",
+    "officialTitle": "International Business",
+    "award": "BSc",
+    "campus": "Groningen",
+    "programmeUrl": "https://www.rug.nl/bachelors/international-business/?lang=en",
+    "admissionsUrl": "https://www.rug.nl/feb/education/study-programmes/numerus-fixus-bsc-ib/?lang=en",
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "The Bulgarian Diploma za Sredno Obrazovanie is listed as the equivalent of the Dutch VWO diploma.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinkscountry/bulgaria?lang=en",
+            "title": "Entry requirements: Bulgaria, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Diploma za Sredno Obrazovanie"
+          },
+          {
+            "url": "https://www.rug.nl/bachelors/international-business/?lang=en",
+            "title": "International Business, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "an educational background equivalent to the Dutch pre-university education (VWO)"
+          }
+        ]
+      },
+      {
+        "id": "mathematics",
+        "type": "subject",
+        "summary": "You must have passed mathematics as a standard-level school subject; the Admissions Board assesses the level.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/bachelors/international-business/?lang=en",
+            "title": "International Business, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Mathematics should have been passed as a standard/methods level subject in your secondary school education."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need proof of English, for example IELTS Academic 6.0 overall with 6 in speaking and writing and 5.5 in listening and reading.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/feb/education/admission-application/apply-bsc/int-diploma/step-1",
+            "title": "Apply with an international diploma, step 1, University of Groningen (FEB)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Overall score 6.0"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6,
+              "components": "Speaking 6, writing 6, listening 5.5, reading 5.5"
+            }
+          ]
+        }
+      },
+      {
+        "id": "selection",
+        "type": "selection",
+        "summary": "There are 400 places, and you take part in a Fit & Benchmarking procedure.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/bachelors/international-business/?lang=en",
+            "title": "International Business, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "This programme has a numerus fixus with a maximum of 400 attendees a year."
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your secondary school diploma, or a statement of enrolment if you haven't finished yet.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/feb/education/admission-application/application-checklist?lang=en",
+            "title": "Application checklist international students, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Diploma of completed upper secondary education"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-transcript",
+        "type": "document",
+        "summary": "A scan of your grade list.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/feb/education/admission-application/application-checklist?lang=en",
+            "title": "Application checklist international students, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Scan(s) of your academic record (i.e. final grade list/report card)."
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-maths-description",
+        "type": "document",
+        "summary": "Descriptions of your mathematics courses, using the faculty's mathematics checklist.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/feb/education/admission-application/application-checklist?lang=en",
+            "title": "Application checklist international students, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "curriculum outlines/descriptions of the courses you have completed/will complete in Mathematics"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-english",
+        "type": "document",
+        "summary": "Proof of your English level.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/feb/education/admission-application/application-checklist?lang=en",
+            "title": "Application checklist international students, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Proof of English proficiency"
+          }
+        ],
+        "value": {
+          "responsible": "test_provider"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EEA nationals taking a first Dutch degree at this level.",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/bachelors/international-business/?lang=en",
+            "title": "International Business, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "EU/EEA | 2027-2028 | € 2771 | full-time"
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Applicants with a non-Dutch diploma",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "Not mentioned on the programme, admission or checklist pages we read.",
+        "evidence": []
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Studielink and Progress Portal deadline",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "EU/EEA students",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/bachelors/international-business/?lang=en",
+            "title": "International Business, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "EU/EEA students | 15 January 2027 | 01 September 2027"
+          },
+          {
+            "url": "https://www.rug.nl/feb/education/study-programmes/numerus-fixus-bsc-ib/?lang=en",
+            "title": "BSc International Business: numerus fixus, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "the deadline for submitting your application in the Progress Portal is 15 January 2027."
+          }
+        ]
+      },
+      {
+        "id": "fit-benchmark-form",
+        "label": "Fit & Benchmark web form deadline",
+        "type": "selection",
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/feb/education/study-programmes/numerus-fixus-bsc-ib/?lang=en",
+            "title": "BSc International Business: numerus fixus, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The final deadline to submit the BSc IB Fit & Benchmark web form is 1 February 2027."
+          }
+        ]
+      },
+      {
+        "id": "ranking",
+        "label": "Ranking numbers released",
+        "type": "decision",
+        "date": "2027-04-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.rug.nl/feb/education/study-programmes/numerus-fixus-bsc-ib/?lang=en",
+            "title": "BSc International Business: numerus fixus, University of Groningen",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You will receive your ranking number via Studielink on 15 April 2027."
+          }
+        ]
+      }
+    ],
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Is there an application fee for applicants with a Bulgarian diploma?",
+      "By what date must English results arrive? One page says before 20 August, another 31 August, for EU/EEA applicants.",
+      "The page gives separate TOEFL minimums for the old and new score scales, so the TOEFL score isn't stored as a comparable value.",
+      "The online selection activity runs on 13 or 27 February 2027; confirm how the day is chosen."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "scholarshipsUrl": null,
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "maastricht-european-law",
+    "officialTitle": "European Law School",
+    "award": "LLB",
+    "campus": "Maastricht",
+    "programmeUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school",
+    "admissionsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/admission-requirements",
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "The Bulgarian diploma is accepted if it has enough general, academic subjects.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/non-Dutch-diplomas-equivalent-VWO",
+            "title": "Non-Dutch diplomas equivalent to VWO, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Diploma za Sredno Obrazovanie with sufficient general, academic subjects"
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need good English, but the accepted tests and scores couldn't be read on the page.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/admission-requirements",
+            "title": "European Law School: admission requirements, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Answer the questions below to find out if you meet the language requirements."
+          }
+        ]
+      },
+      {
+        "id": "selection",
+        "type": "selection",
+        "summary": "Places are limited and given out by an unweighted lottery, so grades don't change your chance.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/bachelor-european-law-school-numerus-fixus",
+            "title": "European Law School: numerus fixus, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The unweighted lottery system is used to determine who will be granted a spot in the programme."
+          }
+        ]
+      },
+      {
+        "id": "doc-subjects",
+        "type": "document",
+        "summary": "An overview of your subjects in the last two school years, showing your profile subjects.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/non-Dutch-diplomas-equivalent-VWO",
+            "title": "Non-Dutch diplomas equivalent to VWO, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "When applying with this diploma, please upload an overview of your school subjects in the final 2 years,"
+          },
+          {
+            "url": "https://www.maastrichtuniversity.nl/non-Dutch-diplomas-equivalent-VWO",
+            "title": "Non-Dutch diplomas equivalent to VWO, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "clearly indicating your profile subjects for both years."
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-id",
+        "type": "document",
+        "summary": "A copy of your passport or EU identity card.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/admission-requirements",
+            "title": "European Law School: admission requirements, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A copy of your valid passport or your EU/EEA identity card"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "doc-transcript",
+        "type": "document",
+        "summary": "Your latest grade transcript, and your diploma if you already have it.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/admission-requirements",
+            "title": "European Law School: admission requirements, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A copy of your most recent grades transcript and a copy of your diploma"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-english",
+        "type": "document",
+        "summary": "Documents that show your English level.",
+        "mandatory": "conditional",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/admission-requirements",
+            "title": "European Law School: admission requirements, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Document(s) that demonstrate your proficiency in English"
+          }
+        ],
+        "value": {
+          "responsible": "test_provider"
+        },
+        "condition": "May be needed, depending on your previous education."
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EEA nationals taking a first Dutch degree at this level.",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/tuition-fees",
+            "title": "European Law School: tuition fees, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The statutory tuition fee (generally for EU/EEA students) for this programme is: €2,771"
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Handling fee",
+        "feeCategory": "Diploma based on a non-EU/EEA curriculum",
+        "appliesToBulgarian": false,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "The page asks for a handling fee only from applicants whose diploma is based on a non-EU/EEA curriculum. It may not apply with a Bulgarian diploma; ask the university to be sure.",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/admission-requirements",
+            "title": "European Law School: admission requirements, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applicants for this study programme whose diploma is based on a non-EU/EEA curriculum are required to pay a handling fee."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Studielink and MyApplication deadline",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": "23:59",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/admission-requirements",
+            "title": "European Law School: admission requirements, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "15 January 2027, 23:59 CET"
+          },
+          {
+            "url": "https://www.maastrichtuniversity.nl/bachelor-european-law-school-numerus-fixus",
+            "title": "European Law School: numerus fixus, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "January 15th, 2027, 23:59 CET."
+          }
+        ]
+      },
+      {
+        "id": "ranking",
+        "label": "Ranking numbers released",
+        "type": "decision",
+        "date": "2027-04-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/bachelor-european-law-school-numerus-fixus",
+            "title": "European Law School: numerus fixus, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "April 15th, 2027."
+          }
+        ]
+      },
+      {
+        "id": "enrolment",
+        "label": "Deadline for all enrolment tasks",
+        "type": "enrolment",
+        "date": "2027-08-31",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/admission-requirements",
+            "title": "European Law School: admission requirements, Maastricht University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "31 August 2027, 23:59 CET"
+          }
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Which English tests and scores are accepted for 2027/28, and is a Bulgarian applicant exempt? The page answers this through an interactive tool we couldn't read.",
+      "How many places are there? Studiekeuze123 lists 900, but we didn't find the number on a university page."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "scholarshipsUrl": null,
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "eur-ibeb",
+    "officialTitle": "International Bachelor Economics and Business Economics",
+    "award": "BSc",
+    "campus": "Rotterdam",
+    "programmeUrl": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics",
+    "admissionsUrl": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "The Bulgarian diploma is accepted if it is from the academic stream.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+            "title": "IBEB admission requirements, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Diploma za Sredno Obrazovanie (Диплома за средно образование) – academic stream"
+          },
+          {
+            "url": "https://www.eur.nl/en/education/practical-matters/bachelor-admission-and-application/diploma-overview",
+            "title": "Diploma overview, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Diploma za Sredno Obrazovanie with a general education stream including 2 final exams in general academic subjects,"
+          }
+        ]
+      },
+      {
+        "id": "maths-final-year",
+        "type": "subject",
+        "summary": "You must study mathematics up to and including your last school year.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+            "title": "IBEB admission requirements, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Mathematics should be studied up to and including the final year of secondary school."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "maths-exam",
+        "type": "admission_test",
+        "summary": "With a Bulgarian diploma you must also pass an accepted mathematics exam, such as OMPT-A with 70% or OMPT-B with 60%, by the 15 January deadline.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+            "title": "IBEB admission requirements, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Mandatory to pass mathematics deficiency exam."
+          },
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+            "title": "IBEB admission requirements, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "OMPT-A minimum score 70%"
+          },
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+            "title": "IBEB admission requirements, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "OMPT-B minimum score 60%"
+          }
+        ],
+        "value": {
+          "admissionTest": "Mathematics deficiency exam (OMPT-A 70%, OMPT-B 60% or another accepted certificate)"
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "With a Bulgarian diploma you must pass an English test, for example IELTS Academic 6.0, before the application deadline.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+            "title": "IBEB admission requirements, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Mandatory to pass English language test."
+          },
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+            "title": "IBEB admission requirements, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS Academic, minimum overall score 6.0"
+          },
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+            "title": "IBEB admission requirements, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Cambridge C1 Advanced, minimum overall score 170"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6,
+              "components": "No subscores required"
+            },
+            {
+              "test": "cambridge",
+              "min": 170,
+              "components": "B2 First or C1 Advanced. C2 Proficiency needs 180."
+            }
+          ]
+        }
+      },
+      {
+        "id": "selection",
+        "type": "selection",
+        "summary": "There are 500 places, given out through a selection procedure that includes an online activity.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/application",
+            "title": "Apply for IBEB, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "500 for 2027-2028"
+          },
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+            "title": "IBEB admission requirements, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A pass is awarded when all parts of all E-modules are successfully completed prior to 15 March 2027 12:00 AM CET (noon)."
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EEA nationals taking a first Dutch degree at this level.",
+        "evidence": [
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/facts-figures",
+            "title": "IBEB facts and figures, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "€2.771 (Statutory fee: Dutch / EEA students)"
+          },
+          {
+            "url": "https://www.eur.nl/en/education/practical-matters/registration/tuition-fee/tuition-fee-2027-2028",
+            "title": "Tuition fee 2027-2028, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The statutory tuition fee for 2027-2028 is € 2.771,-."
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee (non-refundable)",
+        "feeCategory": "Applicants with a non-Dutch diploma",
+        "appliesToBulgarian": true,
+        "amount": 100,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/application",
+            "title": "Apply for IBEB, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "you must pay a handling fee of €100,-"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Studielink and EUR Admission Portal deadline",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": "23:59",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "note": "English and mathematics certificates must be in by this date too.",
+        "evidence": [
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/application",
+            "title": "Apply for IBEB, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "you must apply by 15 January 2027 23:59 CET."
+          }
+        ]
+      },
+      {
+        "id": "selection-activity",
+        "label": "Online curriculum-based activity must be finished",
+        "type": "selection",
+        "date": "2027-03-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "note": "The page writes \"12:00 AM CET (noon)\". Finish the day before to be safe.",
+        "evidence": [
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/admission",
+            "title": "IBEB admission requirements, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A pass is awarded when all parts of all E-modules are successfully completed prior to 15 March 2027 12:00 AM CET (noon)."
+          }
+        ]
+      },
+      {
+        "id": "ranking",
+        "label": "Ranking numbers released",
+        "type": "decision",
+        "date": "2027-04-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.eur.nl/en/bachelor/international-bachelor-economics-and-business-economics/application",
+            "title": "Apply for IBEB, Erasmus University Rotterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "on 15 April 2027"
+          }
+        ]
+      }
+    ],
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "The certified diploma is due by 1 August. Can a Bulgarian school issue it, with a sworn translation, in time?",
+      "TOEFL iBT is accepted with 4.5 on the new 1-6 scale; it isn't stored as a comparable value because old scores use 0-120."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": null,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "scholarshipsUrl": null,
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "tudelft-aerospace",
+    "officialTitle": "BSc Aerospace Engineering",
+    "award": "BSc",
+    "campus": "Delft",
+    "programmeUrl": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering",
+    "admissionsUrl": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need the Bulgarian diploma with mathematics as a profiled Matura exam.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements/country-specific-requirements",
+            "title": "Country-specific requirements, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Diploma Za Sredno Obrazovanie (DZSO) with Mathematics as a Profiled Matura State examination."
+          }
+        ]
+      },
+      {
+        "id": "maths-physics",
+        "type": "subject",
+        "summary": "Aerospace Engineering requires mathematics and physics, each as a profiled Matura exam with a score of at least 3.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements/country-specific-requirements",
+            "title": "Country-specific requirements, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must obtain a score of at least 3 for each of the required Matura examination subjects."
+          },
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/admission-requirements",
+            "title": "Admission requirements Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Physics / Mathematics B"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics",
+            "Physics"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "The English track asks for proof of English, for example IELTS Academic 6.5 overall or a C1 Advanced certificate.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+            "title": "BSc admission requirements, international diploma, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS (Academic version) with an overall band score of at least 6.5."
+          },
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+            "title": "BSc admission requirements, international diploma, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Cambridge Assessment English: at least a C1 Advanced"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5
+            }
+          ]
+        }
+      },
+      {
+        "id": "selection",
+        "type": "selection",
+        "summary": "There are 440 places, 308 of them in the English track, and you must go through a selection procedure with an online test.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/selection-procedure",
+            "title": "Selection procedure Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "There are 440 places available for the academic year 2027-2028."
+          },
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/selection-procedure",
+            "title": "Selection procedure Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "There are 308 spots reserved for the English track and 132 spots for the Dutch-English track."
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your secondary school diploma, with a certified translation if needed.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/required-documents",
+            "title": "Required documents, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Your secondary school diploma and a certified translation (if applicable)."
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-transcript",
+        "type": "document",
+        "summary": "Your grade list, with a certified translation if needed.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/required-documents",
+            "title": "Required documents, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Your secondary school transcript/list of grades and a certified translation (if applicable)."
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-id",
+        "type": "document",
+        "summary": "A copy of your passport or European ID card.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/required-documents",
+            "title": "Required documents, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A copy of your passport (all relevant pages) or your European ID card (front and back)."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "doc-cv",
+        "type": "document",
+        "summary": "A CV.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/required-documents",
+            "title": "Required documents, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Your Curriculum Vitae (CV)."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "doc-english",
+        "type": "document",
+        "summary": "Proof of your English level.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/required-documents",
+            "title": "Required documents, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Proof of English language proficiency."
+          }
+        ],
+        "value": {
+          "responsible": "test_provider"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EFTA nationals.",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/tuition-and-additional-fees",
+            "title": "Study costs Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2027-2028: €2.771"
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Applicants with a non-Dutch diploma",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "The page says \"A non-refundable application fee of €100 applies to all applicants\" but doesn't say for which year, so the amount isn't recorded as a 2027/28 value.",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/application-procedure",
+            "title": "Application procedure, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A non-refundable application fee of €100 applies to all applicants."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Studielink and TU Delft application deadline",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": "23:59",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/selection-procedure",
+            "title": "Selection procedure Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "no later than 15 January 2027 (23:59 CET)"
+          },
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/selection-procedure",
+            "title": "Selection procedure Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "your application in the TU Delft registration system Osiaan is also finalized"
+          }
+        ]
+      },
+      {
+        "id": "matching",
+        "label": "Matching phase deadline",
+        "type": "selection",
+        "date": "2027-02-15",
+        "time": "13:59",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/selection-procedure",
+            "title": "Selection procedure Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The deadline is 15 February 2027, 13:59 CET."
+          }
+        ]
+      },
+      {
+        "id": "aptitude",
+        "label": "Academic Aptitude Assessment deadline",
+        "type": "selection",
+        "date": "2027-02-25",
+        "time": "13:59",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/selection-procedure",
+            "title": "Selection procedure Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The deadline for completion is 25 February 2027, 13:59 CET."
+          }
+        ]
+      },
+      {
+        "id": "selection-test",
+        "label": "Selection test",
+        "type": "selection",
+        "date": "2027-03-11",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/selection-procedure",
+            "title": "Selection procedure Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "On 11 March 2027 candidates will have to participate in our selection test."
+          }
+        ]
+      },
+      {
+        "id": "ranking",
+        "label": "Ranking numbers released",
+        "type": "decision",
+        "date": "2027-04-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/selection-procedure",
+            "title": "Selection procedure Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Your ranking number will be emailed to you by Studielink on 15 April 2027."
+          }
+        ]
+      },
+      {
+        "id": "payment",
+        "label": "Confirmation statement and full payment deadline",
+        "type": "payment",
+        "date": "2027-07-01",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ae/bsc-aerospace-engineering/from-application-to-enrolment/selection-procedure",
+            "title": "Selection procedure Aerospace Engineering, TU Delft",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The deadline for receiving your online confirmation statement and the full payment is 1 July 2027."
+          }
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "The Bulgaria entry on the country page names no academic year. Confirm it applies to 2027/28.",
+      "Is the €100 application fee the same for 2027/28?",
+      "The page gives separate TOEFL minimums for the old and new score scales, so the TOEFL score isn't stored as a comparable value."
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "scholarshipsUrl": null,
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "leiden-international-studies",
+    "officialTitle": "International Studies",
+    "award": "BA",
+    "campus": "The Hague",
+    "programmeUrl": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies",
+    "admissionsUrl": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies/admission-and-application/admission-requirements",
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need the general-stream Bulgarian diploma with an academic profile and a final overall grade of at least 5.0.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/binaries/content/assets/algemeen/onderwijs/general-admission-diploma-requirements.pdf",
+            "title": "General admission: diploma requirements 2027/2028, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "with a final overall grade of at least 5.0, in a general, academic profile."
+          }
+        ],
+        "value": {
+          "minGradeBg": 5
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need proof of English, for example IELTS Academic 6.0 with at least 6.0 in each part.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies/admission-and-application/admission-requirements",
+            "title": "International Studies: admission requirements, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Minimum score of 6.0 overall and 6.0 for each separate component."
+          },
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies/admission-and-application/admission-requirements",
+            "title": "International Studies: admission requirements, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "61 overall, with at least 61 for each separate component score."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6,
+              "components": "6.0 in each part"
+            },
+            {
+              "test": "pte",
+              "min": 61,
+              "components": "61 in each part"
+            }
+          ]
+        }
+      },
+      {
+        "id": "matching",
+        "type": "other",
+        "summary": "You must complete an online matching activity; its result doesn't decide your place.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies/admission-and-application/matching",
+            "title": "International Studies: matching, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Matching is compulsory but not binding"
+          }
+        ]
+      },
+      {
+        "id": "doc-records",
+        "type": "document",
+        "summary": "Your school records so far, and your diploma once you have it.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies/admission-and-application/required-documents",
+            "title": "International Studies: required documents, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Please upload your academic records of all attended secondary and higher education (completed and uncompleted)."
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-translation",
+        "type": "document",
+        "summary": "Official translations of your documents.",
+        "mandatory": "conditional",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies/admission-and-application/required-documents",
+            "title": "International Studies: required documents, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "accompanied by official translations if they are not in English, Dutch, German or French."
+          }
+        ],
+        "value": {
+          "responsible": "translator"
+        },
+        "condition": "If the documents aren't in English, Dutch, German or French."
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EEA nationals taking a first Dutch degree at this level.",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies/admission-and-application/tuition-fees",
+            "title": "International Studies: tuition fees, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "€2771,-"
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Applicants with a non-Dutch diploma",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "The page says the application fee is €100 but doesn't say for which year, so the amount isn't recorded as a 2027/28 value.",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies/admission-and-application/application-procedure",
+            "title": "International Studies: start your application, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The application fee for degree programmes at Leiden University is €100."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Studielink and Leiden application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "International students who don't need a visa or residence permit",
+        "status": "unverified",
+        "note": "The page says 1 May but doesn't name the year.",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/international-studies/admission-and-application/application-deadlines",
+            "title": "International Studies: application deadlines, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "International students who don't need to request a visa or residence permit"
+          }
+        ]
+      }
+    ],
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Is the 1 May deadline for the September 2027 intake 1 May 2027? The page names no year.",
+      "By what date must the English test result arrive?",
+      "Is the €100 application fee the same for 2027/28?"
+    ]
+  },
+  {
+    "degreeLevel": "bachelor",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": null,
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "scholarshipsUrl": null,
+    "status": "needs_review",
+    "checkedAt": "2026-12-23",
+    "programmeId": "uva-communication",
+    "officialTitle": "Global Communication Science (Communication Science)",
+    "award": "BSc",
+    "campus": "Amsterdam",
+    "programmeUrl": "https://www.uva.nl/en/programmes/bachelors/communication-science/communication-science.html",
+    "admissionsUrl": "https://www.uva.nl/en/programmes/bachelors/communication-science/application-and-admission/application-and-admission.html",
+    "requirements": [],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EEA nationals taking a first Dutch degree at this level.",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees/tuition-fees.html",
+            "title": "Tuition fees, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "full-time students | €2,771"
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Applicants with a non-Dutch diploma",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "Not stated on the pages we could read.",
+        "evidence": []
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Studielink application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "note": "The step-by-step section for international applicants couldn't be read. Check the UvA page.",
+        "evidence": []
+      }
+    ],
+    "confidence": "low",
+    "unresolvedQuestions": [
+      "The programme is now shown as Global Communication Science; search results say to pick that name in Studielink. Confirm.",
+      "What is the deadline for the September 2027 intake? Search results mention 1 April (advised) and 1 May (final), without a year.",
+      "Which grade, mathematics level and English scores are needed with a Bulgarian diploma?",
+      "Does the programme have a selection? It isn't on Studiekeuze123's 2027-2028 list of limited-place programmes."
+    ]
+  }
+]

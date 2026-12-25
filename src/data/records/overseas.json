@@ -1,0 +1,1603 @@
+[
+  {
+    "programmeId": "umich-computer-science",
+    "officialTitle": "Computer Science (BSE)",
+    "award": null,
+    "degreeLevel": "bachelor",
+    "campus": "Ann Arbor",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": null,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "Fall 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://cse.engin.umich.edu/academics/undergraduate/",
+    "admissionsUrl": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7570/Materials-Needed-to-Complete-a-First-year-Application",
+    "applicationPortal": {
+      "name": "Common App",
+      "url": "https://www.commonapp.org/"
+    },
+    "requirements": [
+      {
+        "id": "academic",
+        "type": "academic",
+        "summary": "The grades and school subjects needed from a Bulgarian diploma are not verified: Michigan's requirements-by-country page could not be opened.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "unverified",
+        "evidence": []
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "If English is your second language you must take a test: Michigan looks for around 7.0 in IELTS with 6.5+ in each section, C1 Advanced 185 with 180+ in each section, or PTE Academic 68; it does not accept Duolingo.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants whose second language is English",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7504/English-Language-Proficiency",
+            "title": "University of Michigan: English Language Proficiency",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If English is your second language, you must take the TOEFL (U-M code 1839), IELTS, ECPE, CAE or CPE"
+          },
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7504/English-Language-Proficiency",
+            "title": "University of Michigan: English Language Proficiency",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS/IELTS Indicator: 7.0 range with section scores 6.5+"
+          },
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7504/English-Language-Proficiency",
+            "title": "University of Michigan: English Language Proficiency",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "CAE (C1 Advanced): 185 with no less than 180+ in all sections (CEFR C1)"
+          },
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7504/English-Language-Proficiency",
+            "title": "University of Michigan: English Language Proficiency",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "PTE Academic: 68 with all sections equally strong"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 7,
+              "components": "the source says 7.0 range, with section scores 6.5+"
+            },
+            {
+              "test": "cambridge",
+              "min": 185,
+              "components": "no less than 180 in all sections"
+            },
+            {
+              "test": "pte",
+              "min": 68,
+              "components": "all sections equally strong"
+            }
+          ]
+        }
+      },
+      {
+        "id": "essays",
+        "type": "document",
+        "summary": "You must answer Michigan's own essay questions as well as the Common Application.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7453/2027-First-year-and-Transfer-Admissions-Application",
+            "title": "University of Michigan: 2027 First-year and Transfer Admissions Application",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You will also need to complete specific University of Michigan essay questions."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "transcript",
+        "type": "document",
+        "summary": "Your school must send your official high school transcript directly to Michigan.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7570/Materials-Needed-to-Complete-a-First-year-Application",
+            "title": "University of Michigan: Materials needed to complete a first-year application",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Official high school transcript*"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "translation",
+        "type": "document",
+        "summary": "Documents not issued in English need an official English translation.",
+        "mandatory": "conditional",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7570/Materials-Needed-to-Complete-a-First-year-Application",
+            "title": "University of Michigan: Materials needed to complete a first-year application",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Documents not issued originally in English must be accompanied by an official English translation."
+          }
+        ],
+        "condition": "If your documents are not issued in English.",
+        "value": {
+          "responsible": "translator"
+        }
+      },
+      {
+        "id": "school-report",
+        "type": "document",
+        "summary": "A School Report must arrive together with the official transcript.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7570/Materials-Needed-to-Complete-a-First-year-Application",
+            "title": "University of Michigan: Materials needed to complete a first-year application",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "School Report**"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "teacher-evaluation",
+        "type": "document",
+        "summary": "You need one teacher evaluation, from a core academic teacher or another non-relative who knows your classroom work.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7570/Materials-Needed-to-Complete-a-First-year-Application",
+            "title": "University of Michigan: Materials needed to complete a first-year application",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "One Teacher Evaluation (core academic teacher or other non-relative"
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      },
+      {
+        "id": "sat-act",
+        "type": "admission_test",
+        "summary": "SAT or ACT scores are optional.",
+        "mandatory": "optional",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7570/Materials-Needed-to-Complete-a-First-year-Application",
+            "title": "University of Michigan: Materials needed to complete a first-year application",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "SAT or ACT scores, if available and you wish them to be considered;"
+          }
+        ],
+        "value": {
+          "admissionTest": "SAT or ACT"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-nonresident",
+        "kind": "tuition",
+        "label": "Tuition and required fees per term, College of Engineering, lower division",
+        "feeCategory": "Undergraduate non-resident",
+        "appliesToBulgarian": true,
+        "amount": 33744,
+        "currency": "USD",
+        "period": "semester",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://provost.umich.edu/wp-content/uploads/FY-2027-Tuition-Fee-Table-FINAL-1.pdf",
+            "title": "University of Michigan - Ann Arbor: Tuition and Fees Schedule, Fall 2026",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "UNDERGRADUATE NON-RESIDENT Lower Division ** $31,981 $33,548 $1,567 4.9%"
+          },
+          {
+            "url": "https://provost.umich.edu/wp-content/uploads/FY-2027-Tuition-Fee-Table-FINAL-1.pdf",
+            "title": "University of Michigan - Ann Arbor: Tuition and Fees Schedule, Fall 2026",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Engineering 32,168 $33,744 1,576 4.9%"
+          }
+        ],
+        "note": "This is for the 2026/27 year; 2027/28 was not found. The schedule calls it the proposed rate for Fall 2026 and includes required fees. Non-resident means not a resident of the state of Michigan. Later years (upper division) cost more: $37,859 a term in the same table."
+      },
+      {
+        "id": "international-fee",
+        "kind": "other",
+        "label": "International fee per term",
+        "feeCategory": "Students with F or J visa status",
+        "appliesToBulgarian": true,
+        "amount": 500,
+        "currency": "USD",
+        "period": "semester",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://provost.umich.edu/wp-content/uploads/FY-2027-Tuition-Fee-Table-FINAL-1.pdf",
+            "title": "University of Michigan - Ann Arbor: Tuition and Fees Schedule, Fall 2026",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A $500 International Fee is assessed to all enrolled students with F or J visa status."
+          }
+        ],
+        "note": "Charged each term on top of tuition. The 2027/28 amount was not found."
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "All applicants",
+        "appliesToBulgarian": true,
+        "amount": 75,
+        "currency": "USD",
+        "period": "once",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7570/Materials-Needed-to-Complete-a-First-year-Application",
+            "title": "University of Michigan: Materials needed to complete a first-year application",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application fee ($75) or app fee waiver request"
+          },
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7507/Application-Fee-Payment-or-Waiver",
+            "title": "University of Michigan: Application fee payment or waiver",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "International students are not typically eligible for application fee waivers."
+          }
+        ],
+        "note": "The page doesn't name a year."
+      }
+    ],
+    "dates": [
+      {
+        "id": "regular-decision",
+        "label": "Fall term application deadline (Regular Decision)",
+        "type": "application_close",
+        "date": "2027-02-01",
+        "time": "23:59",
+        "timezone": "Europe/Sofia",
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "First-year applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7497/Admissions-Application-Deadline",
+            "title": "University of Michigan: Admissions application deadline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Fall term—Feb. 1*"
+          },
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7497/Admissions-Application-Deadline",
+            "title": "University of Michigan: Admissions application deadline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The 2027 application is available via the Common Application."
+          },
+          {
+            "url": "https://teamdynamix.umich.edu/TDClient/154/Portal/KB/Article/7497/Admissions-Application-Deadline",
+            "title": "University of Michigan: Admissions application deadline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applicants must submit their completed application by 11:59 p.m. their local time."
+          }
+        ],
+        "note": "The page gives the day and month next to the statement that the 2027 application is open. The time is your own local time, so Bulgarian time if you apply from Bulgaria. All required materials are due by the same date. The Early Action and Early Decision date, November 1, has passed."
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "The admissions office, College of Engineering, registrar and Computer Science pages refused automated access, so the official title, length and Fall 2027 intake of this degree were not confirmed.",
+      "How are first-year applicants chosen for Computer Science in the College of Engineering, and is anything needed beyond the Common Application?",
+      "Which school subjects and Bulgarian grades does Michigan expect?",
+      "The 2027/28 tuition was not found."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "nyu-film-tv",
+    "officialTitle": "Film and Television (BFA)",
+    "award": "BFA",
+    "degreeLevel": "bachelor",
+    "campus": "New York",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": null,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "Fall 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://tisch.nyu.edu/film-tv/admissions_film_tv_portfolio",
+    "admissionsUrl": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html",
+    "applicationPortal": {
+      "name": "Common App",
+      "url": "https://www.commonapp.org/"
+    },
+    "requirements": [
+      {
+        "id": "school-completion",
+        "type": "academic",
+        "summary": "You must finish your country's pre-university education, equal to US 12th grade, before you enrol; no Bulgarian grade is published on the pages read.",
+        "mandatory": "required",
+        "applicantCategory": "International applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/international-applicants.html",
+            "title": "NYU: International applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "complete your country's pre-university education (equivalent to U.S. 12th grade) before enrolling at NYU"
+          }
+        ]
+      },
+      {
+        "id": "creative-portfolio",
+        "type": "portfolio",
+        "summary": "You must submit a five-part Creative Portfolio through SlideRoom: a one-page resume, a 1-2 minute self-portrait video, two short pieces of writing and one creative submission.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants to Undergraduate Film & TV",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://tisch.nyu.edu/film-tv/admissions_film_tv_portfolio/the-creative-portfolio",
+            "title": "NYU Tisch: The Creative Portfolio",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Undergraduate Film & TV requires a five-part Creative Portfolio from all applicants."
+          },
+          {
+            "url": "https://tisch.nyu.edu/film-tv/admissions_film_tv_portfolio/the-creative-portfolio",
+            "title": "NYU Tisch: The Creative Portfolio",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The Creative Portfolio must be received by the application deadline."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You generally need an English test if English isn't your first language; NYU sets no minimum but calls 7.5+ in IELTS, 135+ in Duolingo, 70+ in PTE and 191+ on the Cambridge scale competitive.",
+        "mandatory": "conditional",
+        "applicantCategory": "Applicants whose first language is not English",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests/english-language-testing.html",
+            "title": "NYU: English language testing",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "applicants whose first language is not English are generally required to submit results"
+          },
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests/english-language-testing.html",
+            "title": "NYU: English language testing",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "We don’t have minimum score requirements, but competitive applicants will receive:"
+          },
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests/english-language-testing.html",
+            "title": "NYU: English language testing",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "7.5 and above on the IELTS Academic"
+          },
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests/english-language-testing.html",
+            "title": "NYU: English language testing",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "135 and above on the Duolingo English Test"
+          },
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests/english-language-testing.html",
+            "title": "NYU: English language testing",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "70 and above on the PTE Academic"
+          },
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/standardized-tests/english-language-testing.html",
+            "title": "NYU: English language testing",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "191 and above on the Cambridge English Scale"
+          }
+        ],
+        "condition": "If English isn't your first language and you haven't completed at least 3 years of study taught only in English."
+      },
+      {
+        "id": "tests",
+        "type": "admission_test",
+        "summary": "The SAT, ACT and other standardized tests are not required.",
+        "mandatory": "optional",
+        "applicantCategory": "Applicants to Undergraduate Film & TV",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://tisch.nyu.edu/film-tv/admissions_film_tv_portfolio",
+            "title": "NYU Tisch: Undergraduate Film & Television admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "We DO NOT require the SAT/ACT or any other standardized test."
+          }
+        ],
+        "value": {
+          "admissionTest": "SAT or ACT"
+        }
+      },
+      {
+        "id": "recommendation",
+        "type": "document",
+        "summary": "You need one letter of recommendation, from a teacher, counselor, coach, supervisor or similar.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html",
+            "title": "NYU: First-year applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "NYU requires one letter of recommendation from a teacher, counselor, coach, supervisor"
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      },
+      {
+        "id": "school-report",
+        "type": "document",
+        "summary": "Your counselor or another school representative completes the Common Application School Report and sends your transcript with it.",
+        "mandatory": "required",
+        "applicantCategory": "First-year applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html",
+            "title": "NYU: First-year applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Contact information for the counselor or other school representative who will complete your Common Application School Report"
+          },
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html",
+            "title": "NYU: First-year applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "where they are able to submit your high school transcript and optional letter of recommendation."
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition and fees, Tisch School of the Arts",
+        "feeCategory": "Full-time undergraduates, Tisch School of the Arts",
+        "appliesToBulgarian": true,
+        "amount": 78716,
+        "currency": "USD",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/tuitiontisch.html",
+            "title": "NYU: Cost of Attendance 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Tuition and Fees: $78,716"
+          },
+          {
+            "url": "https://www.nyu.edu/admissions/financial-aid-and-scholarships/tuitiontisch.html",
+            "title": "NYU: Cost of Attendance 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The amounts shown below are not officially approved until July 2027."
+          }
+        ],
+        "note": "An estimate for two semesters of full-time study. NYU says the amounts are not officially approved until July 2027. Housing, food and other costs are extra."
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "NYU application fee",
+        "feeCategory": "First-year applicants",
+        "appliesToBulgarian": true,
+        "amount": 85,
+        "currency": "USD",
+        "period": "once",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html",
+            "title": "NYU: First-year applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Nonrefundable $85.00 application fee."
+          }
+        ],
+        "note": "The page doesn't name a year. You can ask for a waiver if you can't pay."
+      },
+      {
+        "id": "slideroom-fee",
+        "kind": "other",
+        "label": "SlideRoom portfolio fee",
+        "feeCategory": "Applicants to Undergraduate Film & TV",
+        "appliesToBulgarian": true,
+        "amount": 12,
+        "currency": "USD",
+        "period": "once",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://tisch.nyu.edu/film-tv/admissions_film_tv_portfolio/the-creative-portfolio",
+            "title": "NYU Tisch: The Creative Portfolio",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "SlideRoom charges a $12 (you may pay this fee with credit or debit card)."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "regular-decision",
+        "label": "Regular Decision deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "First-year applicants",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://tisch.nyu.edu/film-tv/admissions_film_tv_portfolio",
+            "title": "NYU Tisch: Undergraduate Film & Television admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Deadline: January 5 @ 11:59pm ET"
+          },
+          {
+            "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html",
+            "title": "NYU: First-year applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "| Regular Decision | January 5 | April 1 |"
+          },
+          {
+            "url": "https://tisch.nyu.edu/admissions/undergraduate-admissions",
+            "title": "NYU Tisch: Undergraduate Admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "November 1 (Early Decision I), January 1 (Early Decision II), and January 5 (Regular Decision)"
+          }
+        ],
+        "note": "Urgent: NYU's pages list January 5 (and January 1 for Early Decision II) but don't tie either date to Fall 2027. Tisch labels them for the 2026-2027 school year. Check the date in the Common App now. The pages also differ on the time: 11:59pm New York time on one, 11:59 pm your local time on the other."
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Confirm that January 5 is the Regular Decision deadline for Fall 2027 entry, and whether the time is New York time or local time.",
+      "NYU's bulletin did not load, so the length of the degree was not confirmed; Tisch only says a minimum of 128 credits.",
+      "No page read names Fall 2027 for this programme.",
+      "Which Bulgarian documents and grades does NYU ask for?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "toronto-life-sci",
+    "officialTitle": "Life Sciences (HBSc)",
+    "award": "HBSc",
+    "degreeLevel": "bachelor",
+    "campus": "Toronto: U of T St. George",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": null,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "Fall 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.artsci.utoronto.ca/future",
+    "admissionsUrl": "https://future.utoronto.ca/international-high-school-requirements-country?page=1",
+    "applicationPortal": {
+      "name": "University of Toronto International Application",
+      "url": "https://future.utoronto.ca/applications"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-diploma",
+        "type": "academic",
+        "summary": "The minimum for Bulgaria is the Diploma Za Zavarsheno Sredno Obrazovanie; the page gives no grade, and places are limited and competitive.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://future.utoronto.ca/international-high-school-requirements-country?page=1",
+            "title": "University of Toronto: International high school requirements by country",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Minimum Admission Requirements: Diploma Za Zavarsheno Sredno Obrazovanie"
+          },
+          {
+            "url": "https://future.utoronto.ca/media/1081/download",
+            "title": "University of Toronto: 2027-28 International Undergraduate Admissions Bulletin",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "All programs have limited spaces and selection is competitive."
+          }
+        ]
+      },
+      {
+        "id": "english-course",
+        "type": "subject",
+        "summary": "You need a final-year (Grade 12 level) school course in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://future.utoronto.ca/media/1081/download",
+            "title": "University of Toronto: 2027-28 International Undergraduate Admissions Bulletin",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "All applicants are required to present a Senior Year/Grade 12 English course for admission consideration."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "English"
+          ]
+        }
+      },
+      {
+        "id": "mathematics",
+        "type": "subject",
+        "summary": "Mathematics including calculus is required for programs that list Mathematics as a prerequisite.",
+        "mandatory": "conditional",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://future.utoronto.ca/media/1081/download",
+            "title": "University of Toronto: 2027-28 International Undergraduate Admissions Bulletin",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Mathematics (including Calculus) is required for programs with Mathematics prerequisites."
+          }
+        ],
+        "condition": "If your program lists Mathematics as a prerequisite.",
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "If English isn't your first language you need proof, for example IELTS Academic 6.5 with no band below 6.0, PTE 65 with no part below 60, Cambridge 180 with 170 in each part, Duolingo 120 with 120 in Production, or TOEFL iBT 4.5 on the new scale.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants whose first language is not English",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://future.utoronto.ca/media/1081/download",
+            "title": "University of Toronto: 2027-28 International Undergraduate Admissions Bulletin",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The minimum requirement is an overall band of 6.5 with no band lower than 6.0."
+          },
+          {
+            "url": "https://future.utoronto.ca/media/1081/download",
+            "title": "University of Toronto: 2027-28 International Undergraduate Admissions Bulletin",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The minimum requirement is an overall score of 65 with no part below 60."
+          },
+          {
+            "url": "https://future.utoronto.ca/media/1081/download",
+            "title": "University of Toronto: 2027-28 International Undergraduate Admissions Bulletin",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The minimum requirement is an overall score of 4.5 with 4.5 in Writing and 4.0 in Speaking."
+          },
+          {
+            "url": "https://future.utoronto.ca/english-language-requirements",
+            "title": "University of Toronto: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A minimum overall score of 180, with at least 170 in each component."
+          },
+          {
+            "url": "https://future.utoronto.ca/english-language-requirements",
+            "title": "University of Toronto: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The minimum requirement for tests completed on or after July 1st, 2024 is an overall score of 120"
+          },
+          {
+            "url": "https://future.utoronto.ca/english-language-requirements",
+            "title": "University of Toronto: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "with a score of 120 in Production."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "no band lower than 6.0"
+            },
+            {
+              "test": "pte",
+              "min": 65,
+              "components": "no part below 60"
+            },
+            {
+              "test": "cambridge",
+              "min": 180,
+              "components": "C1 Advanced or C2 Proficiency, at least 170 in each component"
+            },
+            {
+              "test": "duolingo",
+              "min": 120,
+              "components": "120 in Production"
+            }
+          ]
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Year 1 program fee, Arts & Science admission streams",
+        "feeCategory": "International full-time program fee",
+        "appliesToBulgarian": true,
+        "amount": 66110,
+        "currency": "CAD",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&campus=UTSG&college=UC&faculty=ARTSC-UG&program=207&residency=INT&sessionType=1&studyLevel=UG",
+            "title": "University of Toronto: Tuition Explorer, 2026/27",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "$66,110.00"
+          },
+          {
+            "url": "https://tuitionexplorer.registrar.utoronto.ca/index.php?academicYear=2026-27&campus=UTSG&college=UC&faculty=ARTSC-UG&program=207&residency=INT&sessionType=1&studyLevel=UG",
+            "title": "University of Toronto: Tuition Explorer, 2026/27",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Admission Streams Year 1: Commerce, Computer Science, Humanities, Life Sciences, Mathematical and Physical Sciences"
+          },
+          {
+            "url": "https://future.utoronto.ca/media/1081/download",
+            "title": "University of Toronto: 2027-28 International Undergraduate Admissions Bulletin",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Updated fees for 2027-2028 will be available in the summer of 2027."
+          }
+        ],
+        "note": "This is for 2026/27. The 2027/28 fee comes out in summer 2027. Incidental fees and health insurance (UHIP) bring the 2026/27 total to $69,158.29. The fee goes up in the second year of some programs."
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "International application fee",
+        "feeCategory": "Full-time International Undergraduate Application",
+        "appliesToBulgarian": true,
+        "amount": 196,
+        "currency": "CAD",
+        "period": "once",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://future.utoronto.ca/applications",
+            "title": "University of Toronto: Applications",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The application fee is $196."
+          }
+        ],
+        "note": "The page shows a dollar sign without naming the currency or year; Canadian dollars is our reading."
+      }
+    ],
+    "dates": [
+      {
+        "id": "application",
+        "label": "Final application deadline",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "International applicants, Arts & Science, U of T St. George",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://future.utoronto.ca/media/1081/download",
+            "title": "University of Toronto: 2027-28 International Undergraduate Admissions Bulletin",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The final application deadline is January 15, 2027."
+          },
+          {
+            "url": "https://future.utoronto.ca/deadlines",
+            "title": "University of Toronto: Dates & Deadlines, 2027 admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Arts & Science, U of T St. George (including International Foundation Program) | November 7 | January 15"
+          }
+        ],
+        "note": "No time or time zone is stated. The early consideration date, November 7, 2026, has passed."
+      },
+      {
+        "id": "documents",
+        "label": "Supporting documents deadline",
+        "type": "document_upload",
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "Arts & Science, U of T St. George, all program areas except those listed separately",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://future.utoronto.ca/deadlines",
+            "title": "University of Toronto: Dates & Deadlines, 2027 admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2027 admissions Deadlines to submit supporting documentation"
+          },
+          {
+            "url": "https://future.utoronto.ca/deadlines",
+            "title": "University of Toronto: Dates & Deadlines, 2027 admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Arts & Science, U of T St. George - All other program areas | February 1"
+          }
+        ],
+        "note": "The page gives the day and month under a 2027 admissions heading. No time or time zone is stated."
+      },
+      {
+        "id": "residence",
+        "label": "Residence application deadline",
+        "type": "housing",
+        "date": "2027-03-31",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "New full-time students who want a place in residence",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://future.utoronto.ca/media/1081/download",
+            "title": "University of Toronto: 2027-28 International Undergraduate Admissions Bulletin",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Submit your residence application by March 31, 2027, even if you haven’t received an admission decision yet."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": "https://future.utoronto.ca/pearson-scholarships",
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Which subjects does the St. George Life Sciences stream itself require? The Arts & Science site blocked automated access.",
+      "The grades expected from the Bulgarian diploma are not published on the pages read.",
+      "The length of the degree was not stated on the pages read.",
+      "Which application form do you need? If you live outside Canada, have never studied there and apply only to U of T, the bulletin sends you to U of T's own International Application, not OUAC 105."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "ubc-natural-resources",
+    "officialTitle": "B.Sc. in Natural Resources Conservation",
+    "award": "B.Sc.",
+    "degreeLevel": "bachelor",
+    "campus": "Vancouver",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": null,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": false,
+    "programmeUrl": "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-forestry/bsc-natural-resources-conservation/admission",
+    "admissionsUrl": "https://you.ubc.ca/programs/conservation",
+    "applicationPortal": {
+      "name": "UBC online application",
+      "url": "https://you.ubc.ca/applying-ubc/how-to-apply/"
+    },
+    "requirements": [
+      {
+        "id": "admission-suspended",
+        "type": "other",
+        "summary": "This degree has taken no new students since September 2024; the B.Sc. in Natural Resources (Conservation Major) replaces it.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-forestry/bsc-natural-resources-conservation/admission",
+            "title": "UBC Vancouver Academic Calendar: B.Sc. in Natural Resources Conservation, Admission",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Admission to the B.Sc. in Natural Resources Conservation is suspended effective September 2024."
+          },
+          {
+            "url": "https://vancouver.calendar.ubc.ca/faculties-colleges-and-schools/faculty-forestry/bsc-natural-resources-conservation/admission",
+            "title": "UBC Vancouver Academic Calendar: B.Sc. in Natural Resources Conservation, Admission",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "This degree program will be replaced by the B.Sc. in Natural Resources (Conservation Major)."
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition fee",
+        "feeCategory": "International students",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "evidence": [],
+        "note": "No fee is recorded because this degree takes no new students."
+      }
+    ],
+    "dates": [
+      {
+        "id": "application",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": [],
+        "note": "No deadline: this degree takes no new students. UBC's general deadline for September 2027, which would matter for the replacement degree, is January 15, 2027."
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "What are the requirements for the replacement, the B.Sc. in Natural Resources (Conservation Major)? We haven't checked them.",
+      "For that record: UBC's student fee pages refused automated access, and Bulgaria could not be read in the international high school selector."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "mcgill-psychology",
+    "officialTitle": "Bachelor of Arts (B.A.) - Major Concentration Psychology",
+    "award": "Bachelor of Arts (B.A.)",
+    "degreeLevel": "bachelor",
+    "campus": "Montreal",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 4,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "Fall 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.mcgill.ca/psychology/undergraduate/programs-study/bachelor-arts-ba",
+    "admissionsUrl": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international/other",
+    "applicationPortal": {
+      "name": "McGill Applicant Portal",
+      "url": "https://future.mcgill.ca/apply/"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-diploma",
+        "type": "academic",
+        "summary": "McGill accepts the Bulgarian diploma of completed secondary education; the minimum is the equivalent of a B+ average and most programs ask for more.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgaria: Diploma za Zavursheno Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international/other",
+            "title": "McGill: Other international high schools",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Bulgaria* | Diploma za Zavursheno Sredno Obrazovanie"
+          },
+          {
+            "url": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international/other",
+            "title": "McGill: Other international high schools",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "While the minimum requirements is the equivalent of a B+ average, most programs will have higher requirements."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need proof of English unless you are exempt, for example IELTS 6.5 with 6.0 in each part, PTE 65 with 60 in each part, Duolingo 125 or C1 Advanced with grade B; TOEFL iBT is also accepted.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants who don't meet an exemption",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.mcgill.ca/undergraduate-admissions/apply/english-proficiency",
+            "title": "McGill: English language proficiency",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A band score of 6.5 or better; individual component scores of 6.0 or better."
+          },
+          {
+            "url": "https://www.mcgill.ca/undergraduate-admissions/apply/english-proficiency",
+            "title": "McGill: English language proficiency",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Overall score of 65 or better; individual component scores of 60 or better"
+          },
+          {
+            "url": "https://www.mcgill.ca/undergraduate-admissions/apply/english-proficiency",
+            "title": "McGill: English language proficiency",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Score of 125 or better (130 for B.Ed. (TESL), B.Com.)"
+          },
+          {
+            "url": "https://www.mcgill.ca/undergraduate-admissions/apply/english-proficiency",
+            "title": "McGill: English language proficiency",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Certificate awarded with a Grade B or better."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "component scores of 6.0 or better"
+            },
+            {
+              "test": "pte",
+              "min": 65,
+              "components": "component scores of 60 or better"
+            },
+            {
+              "test": "duolingo",
+              "min": 125,
+              "components": "overall score"
+            }
+          ]
+        }
+      },
+      {
+        "id": "transcript",
+        "type": "document",
+        "summary": "You upload a copy of your high school transcript, including mid-year results from your final year.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from other international high schools",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international/other",
+            "title": "McGill: Other international high schools",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Copy of high school transcript, including interim/mid-year/first semester results of the final year."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "translation",
+        "type": "document",
+        "summary": "Transcripts not in English or French need a certified translation.",
+        "mandatory": "conditional",
+        "applicantCategory": "Applicants whose transcripts are not in English or French",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.mcgill.ca/undergraduate-admissions/apply/preparing-your-documents",
+            "title": "McGill: Preparing your documents",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Transcripts in languages other than English or French must be accompanied by a certified translation."
+          }
+        ],
+        "condition": "If your transcript is not in English or French.",
+        "value": {
+          "responsible": "translator"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition, Bachelor of Arts",
+        "feeCategory": "International students admitted in 2026-27",
+        "appliesToBulgarian": true,
+        "amount": 54000,
+        "currency": "CAD",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.mcgill.ca/student-accounts/bachelor-arts-ba-3",
+            "title": "McGill Student Accounts: Bachelor of Arts (BA), 2026-2027",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Tuition / Droits de scolarité | 54,000.00 | 48,999.90 | 44,000.10 | 39,000.00"
+          },
+          {
+            "url": "https://www.mcgill.ca/student-accounts/files/student-accounts/new_intl_ugrad_degree_students_admitted_2026-27_0.pdf",
+            "title": "McGill: Tuition and Fees 2026-27, international undergraduates",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The tuition listed below is for international students who are admitted and enrolled as of Fall 2026."
+          }
+        ],
+        "note": "This is for students admitted in 2026-27; the rate for Fall 2027 was not found. Other compulsory fees bring the 2026/27 total to 57,646.94. McGill guaranteed the 2026-27 group the same tuition for the whole degree."
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "All applicants",
+        "appliesToBulgarian": true,
+        "amount": 140.16,
+        "currency": "CAD",
+        "period": "once",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.mcgill.ca/undergraduate-admissions/apply",
+            "title": "McGill: Apply",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application fee: $140.16 CAD (non-refundable)."
+          }
+        ],
+        "note": "The page doesn't name a year."
+      }
+    ],
+    "dates": [
+      {
+        "id": "application",
+        "label": "Application deadline for applicants from schools outside Canada",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "Applicants studying or who last studied in an overseas or U.S. high school, college or university",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.mcgill.ca/importantdates/channels/event/application-deadline-fall-2027-admission-undergraduate-programs-applicants-studying-or-who-last-370820",
+            "title": "McGill Important Dates: Application deadline for Fall 2027 admission",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Friday, January 15, 2027"
+          },
+          {
+            "url": "https://www.mcgill.ca/importantdates/channels/event/application-deadline-fall-2027-admission-undergraduate-programs-applicants-studying-or-who-last-370820",
+            "title": "McGill Important Dates: Application deadline for Fall 2027 admission",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application deadline for Fall 2027 admission to undergraduate programs by applicants"
+          }
+        ],
+        "note": "Covers Arts. No time or time zone is stated."
+      },
+      {
+        "id": "documents",
+        "label": "Supporting documents deadline",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Fall 2027",
+        "applicantCategory": "Applicants from other international high schools",
+        "status": "unverified",
+        "evidence": [],
+        "note": "McGill's page says March 1 but doesn't say for which year. Check the date for Fall 2027."
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "The first-year Foundation programme (U0) page says it covers students who start before Fall 2027. What changes for Fall 2027?",
+      "The four years come from McGill's page on the 120-credit B.A.; confirm this still holds from Fall 2027.",
+      "Do you apply to Psychology directly, or to Arts and choose Psychology later?",
+      "Which Bulgarian grades count as a B+ average, and how much higher does Arts go?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "melbourne-commerce",
+    "officialTitle": "Bachelor of Commerce (B-COM)",
+    "award": "Bachelor of Commerce",
+    "degreeLevel": "bachelor",
+    "campus": "Parkville",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "February 2028",
+    "activeForIntake": null,
+    "programmeUrl": "https://handbook.unimelb.edu.au/2027/courses/b-com",
+    "admissionsUrl": "https://handbook.unimelb.edu.au/courses/b-com/entry-participation-requirements",
+    "applicationPortal": null,
+    "requirements": [
+      {
+        "id": "secondary",
+        "type": "academic",
+        "summary": "You need an Australian senior secondary certificate, a foundation programme or an approved equivalent; whether the Bulgarian diploma counts is not stated, and meeting the minimum does not guarantee a place.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with secondary qualifications (2027 Handbook)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://handbook.unimelb.edu.au/courses/b-com/entry-participation-requirements",
+            "title": "University of Melbourne Handbook 2027: Bachelor of Commerce, entry and participation requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "or equivalent approved by the Academic Board including prerequisite subject(s):"
+          },
+          {
+            "url": "https://handbook.unimelb.edu.au/courses/b-com/entry-participation-requirements",
+            "title": "University of Melbourne Handbook 2027: Bachelor of Commerce, entry and participation requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Meeting the minimum entry and English language requirements does not guarantee selection."
+          }
+        ]
+      },
+      {
+        "id": "subjects",
+        "type": "subject",
+        "summary": "You need appropriate studies in English and Mathematics.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an equivalent secondary qualification (2027 Handbook)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://handbook.unimelb.edu.au/courses/b-com/entry-participation-requirements",
+            "title": "University of Melbourne Handbook 2027: Bachelor of Commerce, entry and participation requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "appropriate English language and Mathematics studies."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "English",
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You must meet the University's Level 1 English scores; the page with the test scores could not be opened.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://handbook.unimelb.edu.au/courses/b-com/entry-participation-requirements",
+            "title": "University of Melbourne Handbook 2027: Bachelor of Commerce, entry and participation requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applicants must satisfy the University's English language requirements."
+          },
+          {
+            "url": "https://handbook.unimelb.edu.au/courses/b-com/entry-participation-requirements",
+            "title": "University of Melbourne Handbook 2027: Bachelor of Commerce, entry and participation requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Level 1 English scores are required for this course."
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Tuition fee",
+        "feeCategory": "International students",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "evidence": [],
+        "note": "Melbourne's international fee tables refused automated access, so no amount is recorded."
+      }
+    ],
+    "dates": [
+      {
+        "id": "application",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "February 2028",
+        "applicantCategory": "International applicants",
+        "status": "unverified",
+        "evidence": [],
+        "note": "No deadline for the 2028 intake was found; Melbourne's application pages could not be opened. The start month comes from our catalogue and is not confirmed."
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "low",
+    "unresolvedQuestions": [
+      "The intake recorded is the first one after finishing school in mid-2027: the start of the 2028 Australian academic year. The requirements come from the 2027 Handbook; the 2028 one was not found.",
+      "Is there also a July 2027 intake that a student finishing school in May or June 2027 could join?",
+      "The admissions site (study.unimelb.edu.au) refused automated access: fees, English test scores, application dates and how to apply are missing.",
+      "Does Melbourne accept the Bulgarian diploma directly, or ask for a foundation year first?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "unsw-media",
+    "officialTitle": "Bachelor of Media",
+    "award": "Bachelor of Media",
+    "degreeLevel": "bachelor",
+    "campus": "Kensington",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "Semester 1, February 2028",
+    "activeForIntake": null,
+    "programmeUrl": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media?studentType=international",
+    "admissionsUrl": "https://www.unsw.edu.au/study/how-to-apply/international",
+    "applicationPortal": {
+      "name": "UNSW Applicant Portal",
+      "url": "https://apply.unsw.edu.au/"
+    },
+    "requirements": [
+      {
+        "id": "academic",
+        "type": "academic",
+        "summary": "The academic requirement for a Bulgarian diploma is not verified: UNSW's 2027 table of accepted qualifications does not list Bulgaria and says to contact the university about anything not listed.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "unverified",
+        "evidence": []
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You must prove your English before you can get an offer, for example IELTS 6.5 with 6.0 in each part, PTE 64 with 54 in each part, or C1 Advanced 176 with 169 in each part.",
+        "mandatory": "required",
+        "applicantCategory": "Undergraduate applicants, Arts, Design & Architecture",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media?studentType=international",
+            "title": "UNSW Sydney: Bachelor of Media (international)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "you’ll need to provide proof of your English proficiency before you can be given an offer to study at UNSW."
+          },
+          {
+            "url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements",
+            "title": "UNSW Sydney: English language requirements, Arts, Design & Architecture undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "6.5 overall (min. 6.0 in each subtest)"
+          },
+          {
+            "url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements",
+            "title": "UNSW Sydney: English language requirements, Arts, Design & Architecture undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "64 overall (min. 54 in each subtest)"
+          },
+          {
+            "url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements",
+            "title": "UNSW Sydney: English language requirements, Arts, Design & Architecture undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "176 overall (min. 169 in each subtest)"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "min. 6.0 in each subtest"
+            },
+            {
+              "test": "pte",
+              "min": 64,
+              "components": "min. 54 in each subtest"
+            },
+            {
+              "test": "cambridge",
+              "min": 176,
+              "components": "C1 Advanced, min. 169 in each subtest"
+            }
+          ]
+        }
+      },
+      {
+        "id": "portfolio",
+        "type": "portfolio",
+        "summary": "A portfolio is optional: a strong one could help you get an early conditional offer.",
+        "mandatory": "optional",
+        "applicantCategory": "Applicants to the Bachelor of Media",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media?studentType=international",
+            "title": "UNSW Sydney: Bachelor of Media (international)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A strong portfolio could help you secure an early conditional offer"
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Indicative first year full fee",
+        "feeCategory": "International students",
+        "appliesToBulgarian": true,
+        "amount": 52000,
+        "currency": "AUD",
+        "period": "year",
+        "academicYear": "2027",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media?studentType=international",
+            "title": "UNSW Sydney: Bachelor of Media (international)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2027 Indicative first year full fee $52,000*"
+          },
+          {
+            "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-media?studentType=international",
+            "title": "UNSW Sydney: Bachelor of Media (international)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2027 Indicative full fee to complete degree $166,500*"
+          }
+        ],
+        "note": "This is the 2027 calendar-year fee; 2028 is not published. It is indicative and reviewed every year. UNSW puts the whole degree at $166,500 at 2027 rates."
+      }
+    ],
+    "dates": [
+      {
+        "id": "application",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Semester 1, February 2028",
+        "applicantCategory": "International applicants living outside Australia",
+        "status": "unverified",
+        "evidence": [],
+        "note": "The 2028 closing date was not found: UNSW's page only lists dates for 2027 starts."
+      }
+    ],
+    "scholarshipsUrl": "https://www.scholarships.unsw.edu.au/",
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "The intake recorded is the first one after finishing school in mid-2027: the start of the 2028 Australian academic year. UNSW moves to a new calendar in 2028; it lists orientation week from 21 February 2028 and teaching from 28 February 2028, and says 2028 information may change.",
+      "The degree is now called Bachelor of Media. Communication & journalism is one of its five specialisations, not part of the title. Will it still be offered in 2028?",
+      "UNSW also has a Term 3 start in September 2027; applications from outside Australia close on 10 June 2027. Could a Bulgarian student have the diploma in time?",
+      "Does UNSW accept the Bulgarian diploma directly, or ask for a pathway programme first?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  }
+]

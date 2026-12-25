@@ -1,0 +1,64 @@
+import type { Messages } from "../translate";
+import schools from "./schools";
+import review from "./review";
+import coach from "./coach";
+import assistant from "./assistant";
+import account from "./account";
+import parents from "./parents";
+import readiness from "./readiness";
+import careers from "./careers";
+import choose from "./choose";
+import common from "./common";
+import content from "./content";
+import countries from "./countries";
+import fields from "./fields";
+import marketing from "./marketing";
+import money from "./money";
+import organise from "./organise";
+import prepare from "./prepare";
+import decide from "./decide";
+import admin from "./admin";
+import agents from "./agents";
+import evidence from "./evidence";
+import finder from "./finder";
+import home from "./home";
+import seo from "./seo";
+import workflow from "./workflow";
+import honesty from "./honesty";
+import recordsA from "./records-a";
+import recordsB from "./records-b";
+import recordsC from "./records-c";
+import recordsD from "./records-d";
+import recordsE from "./records-e";
+import recordsF from "./records-f";
+import score from "./score";
+import pricing from "./pricing";
+import pilot from "./pilot";
+import outcomes from "./outcomes";
+import origin from "./origin";
+import photos from "./photos";
+import recordsBgA from "./records-bg-a";
+import recordsBgB from "./records-bg-b";
+import recordsBgC from "./records-bg-c";
+import recordsBgD from "./records-bg-d";
+import wNl from "./records-w-nl";
+import wUk from "./records-w-uk";
+import wNordic from "./records-w-nordic";
+import wDach from "./records-w-dach";
+import wSouth from "./records-w-south";
+import wBg from "./records-w-bg";
+import wPl from "./records-w-pl";
+import wHu from "./records-w-hu";
+import wGr from "./records-w-gr";
+import wPt from "./records-w-pt";
+import wNo from "./records-w-no";
+import wEu from "./records-w-eu";
+import wOv from "./records-w-ov";
+import recordsAuto from "./records-auto.json";
+
+// One file per area keeps parallel translation work conflict-free. Keys are
+// the English source strings; see src/i18n/translate.ts.
+// decide comes first so existing translations of shared words win.
+const bg: Messages = { ...admin, ...decide, ...common, ...marketing, ...content, ...choose, ...fields, ...countries, ...organise, ...prepare, ...money, ...careers, ...account, ...readiness, ...parents, ...assistant, ...coach, ...review, ...schools, ...agents, ...workflow, ...finder, ...home, ...seo, ...recordsA, ...recordsB, ...recordsC, ...recordsD, ...recordsE, ...recordsF, ...score, ...pricing, ...pilot, ...outcomes, ...origin, ...photos, ...recordsBgA, ...recordsBgB, ...recordsBgC, ...recordsBgD, ...wNl, ...wUk, ...wNordic, ...wDach, ...wSouth, ...wBg, ...wPl, ...wHu, ...wGr, ...wPt, ...wNo, ...wEu, ...wOv, ...recordsAuto, ...honesty, ...evidence };
+
+export default bg;

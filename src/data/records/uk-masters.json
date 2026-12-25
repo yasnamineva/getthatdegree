@@ -1,0 +1,2657 @@
+[
+  {
+    "programmeId": "ucl-education-studies",
+    "officialTitle": "Education Studies BA",
+    "award": null,
+    "degreeLevel": "bachelor",
+    "campus": "London",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": null,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "2027 entry",
+    "activeForIntake": null,
+    "programmeUrl": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/education-society-and-culture-ba",
+    "admissionsUrl": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/entry-requirements",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "entry-requirements",
+        "type": "academic",
+        "summary": "We couldn't open UCL's website, so we haven't read the entry requirements.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": []
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "Overseas",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "We couldn't open UCL's website, so we haven't read the fee.",
+        "evidence": []
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "2027 entry",
+        "applicantCategory": "Applicants to most undergraduate courses",
+        "status": "confirmed",
+        "note": "From the UCAS calendar for most courses; UCL's own page could not be opened to confirm it.",
+        "evidence": [
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "(18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "low",
+    "unresolvedQuestions": [
+      "Is Education Studies BA still offered? Search results show no such course for 2027, only \"Education, Society and Culture BA\" (UCAS code X300), which may be its new name. The link goes to that course. UCL's site and the UCAS course page both refused to open, so this is not confirmed.",
+      "Still to check: title, degree, length, grades, Bulgarian diploma equivalent, English level and fee."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "kcl-nursing",
+    "officialTitle": "Nursing with Registration as an Adult Nurse BSc",
+    "award": "BSc",
+    "degreeLevel": "bachelor",
+    "campus": "London (Waterloo and Guy's campuses)",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc",
+    "admissionsUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "academic-a-level",
+        "type": "academic",
+        "summary": "The required level is BBC at A level; the page we read gives no Bulgarian diploma equivalent.",
+        "mandatory": "required",
+        "applicantCategory": "A-level applicants (Bulgarian equivalent not found)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+            "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Required grades: BBC"
+          }
+        ]
+      },
+      {
+        "id": "gcse-subjects",
+        "type": "subject",
+        "summary": "You need five GCSEs at grade 4/C, including English Language, Mathematics and Science; the page doesn't say what counts as the equivalent in a Bulgarian diploma.",
+        "mandatory": "required",
+        "applicantCategory": "GCSE applicants (Bulgarian equivalent not found)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+            "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Five GCSEs at grade 4/C including English Language, Mathematics and Science."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need King's English band B, for example IELTS Academic 7.0 with 6.5 in each skill, Cambridge 185 with 176 in each skill, or PTE Academic 69 with 62 in each skill.",
+        "mandatory": "required",
+        "applicantCategory": "International applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+            "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "English language band: B"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+            "title": "King's College London: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "7.0 overall with a minimum of 6.5 in each skill"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+            "title": "King's College London: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "185 overall with a minimum of 176 in each skill"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+            "title": "King's College London: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "69 overall with a minimum of 62 in each communicative skill"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 7.0,
+              "components": "minimum 6.5 in each skill"
+            },
+            {
+              "test": "cambridge",
+              "min": 185,
+              "components": "minimum 176 in each skill"
+            },
+            {
+              "test": "pte",
+              "min": 69,
+              "components": "minimum 62 in each communicative skill"
+            }
+          ]
+        }
+      },
+      {
+        "id": "interview",
+        "type": "interview",
+        "summary": "King's makes no offers without an interview; interviews run from November to May.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+            "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "No offers are made without an interview."
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+            "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Interviews are held between November and May"
+          }
+        ]
+      },
+      {
+        "id": "age-18",
+        "type": "other",
+        "summary": "You must be 18 by 1 November of your first year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+            "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "King's is only able to accept applicants who will be 18 years of age on 1st November on the first year of this programme."
+          }
+        ]
+      },
+      {
+        "id": "criminal-record-check",
+        "type": "other",
+        "summary": "Your offer and your place depend on a satisfactory criminal record (DBS) check.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+            "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "All offers of a place, and continued enrolment, are made subject to a satisfactory Disclosure and Barring Service"
+          }
+        ]
+      },
+      {
+        "id": "occupational-health",
+        "type": "other",
+        "summary": "If you get an offer, you must complete an occupational health clearance.",
+        "mandatory": "required",
+        "applicantCategory": "Offer holders",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+            "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "all offer holders will be required to complete the Occupational Health Clearance process."
+          }
+        ]
+      },
+      {
+        "id": "personal-statement",
+        "type": "document",
+        "summary": "Your personal statement is used in shortlisting and should show commitment to nursing and a realistic view of it.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+            "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "We are looking particularly for evidence of appropriate commitment to, and realistic appreciation of,"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "reference",
+        "type": "document",
+        "summary": "Your reference is used in shortlisting.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
+            "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "the personal statement, and reference."
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "International",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "unverified",
+        "note": "EU students starting in 2021 or later pay the international rate. We couldn't read the amount on the course fees page; check it there.",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/tuition-fees",
+            "title": "King's College London: Undergraduate tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "will instead pay the international tuition fee rate."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Applicants to most undergraduate courses",
+        "status": "confirmed",
+        "note": "From the UCAS calendar for most courses. The deadline field on the King's page was empty when we read it.",
+        "evidence": [
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "(18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "What is the international fee and deposit for 2027/28? The course fees page showed no amounts when read automatically.",
+      "What Bulgarian diploma grade equals BBC, and how are the GCSE subjects met with a Bulgarian diploma?",
+      "Does King's take international fee-paying students on this course? The page we read says nothing about it.",
+      "Which application deadline does the King's course page show?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "cambridge-medicine",
+    "officialTitle": "Medicine, MB and BChir",
+    "award": "MB, BChir",
+    "degreeLevel": "bachelor",
+    "campus": "Cambridge",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 6,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "October 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
+    "admissionsUrl": "https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-diploma",
+        "type": "academic",
+        "summary": "Cambridge's minimum offer for the Bulgarian diploma is 5.8 overall, with 6.0 in two relevant Matura subjects; Medicine's typical A-level offer is A*A*A.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements",
+            "title": "University of Cambridge: International entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "would be based on an overall score of 5.8, and 6.0 in 2 relevant Matura subjects."
+          },
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
+            "title": "University of Cambridge: Medicine, MB and BChir",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A*A*A"
+          }
+        ],
+        "value": {
+          "minGradeBg": 5.8
+        }
+      },
+      {
+        "id": "third-subject",
+        "type": "academic",
+        "summary": "Cambridge recommends taking a third relevant subject to the highest level your school offers.",
+        "mandatory": "optional",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements",
+            "title": "University of Cambridge: International entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "We recommend that prospective applicants take a third relevant subject to the highest level possible within their school."
+          }
+        ]
+      },
+      {
+        "id": "chemistry",
+        "type": "subject",
+        "summary": "You need Chemistry plus one or two other science or mathematics subjects; the exact rule depends on the College.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
+            "title": "University of Cambridge: Medicine, MB and BChir",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A Levels/IB Higher Levels (or the equivalent) in:"
+          },
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
+            "title": "University of Cambridge: Medicine, MB and BChir",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Colleges usually require A* in Chemistry."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Chemistry"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "If you're not from a majority English-speaking country you must show your English, normally with IELTS Academic 7.5 with 7.0 in each part, or C2 Proficiency 200 with 185 in each part; some school diplomas at C1 level also count.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants not from a majority English speaking country",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/apply/before/entry-requirements",
+            "title": "University of Cambridge: Entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS Academic – normally a minimum overall grade of 7.5, usually with 7.0 or above in each element"
+          },
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/apply/before/entry-requirements",
+            "title": "University of Cambridge: Entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "C2 Proficiency – accepted with a minimum overall score of 200, with no element lower than 185"
+          },
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/apply/before/entry-requirements",
+            "title": "University of Cambridge: Entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "School-leaving qualifications that demonstrate English language attainment at C1 level or above."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 7.5,
+              "components": "usually 7.0 or above in each element"
+            },
+            {
+              "test": "cambridge",
+              "min": 200,
+              "components": "C2 Proficiency, no element lower than 185"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ucat",
+        "type": "admission_test",
+        "summary": "You must take the UCAT; Cambridge sets no minimum score.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants to Medicine (A100)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/apply/how/medicine-admission-test",
+            "title": "University of Cambridge: University Clinical Aptitude Test (UCAT)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You need to take the UCAT if you are applying to:"
+          },
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
+            "title": "University of Cambridge: Medicine, MB and BChir",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "There is no minimum threshold for UCAT score."
+          }
+        ],
+        "value": {
+          "admissionTest": "UCAT"
+        }
+      },
+      {
+        "id": "interview",
+        "type": "interview",
+        "summary": "Cambridge uses interviews together with your academic record and UCAT.",
+        "mandatory": "conditional",
+        "condition": "If the College shortlists you.",
+        "applicantCategory": "Shortlisted applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
+            "title": "University of Cambridge: Medicine, MB and BChir",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "We assess applicants through a mixture of academic record, UCAT and interviews."
+          }
+        ]
+      },
+      {
+        "id": "age-18",
+        "type": "other",
+        "summary": "You can't apply if you won't be 18 by 1 November of your first year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
+            "title": "University of Cambridge: Medicine, MB and BChir",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "will not be 18 years old on 1 November of year 1."
+          }
+        ]
+      },
+      {
+        "id": "criminal-record-check",
+        "type": "other",
+        "summary": "If you get an offer, you must complete a criminal record check, and also health checks.",
+        "mandatory": "conditional",
+        "condition": "If you receive an offer.",
+        "applicantCategory": "Offer holders",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
+            "title": "University of Cambridge: Medicine, MB and BChir",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "a criminal record check. In the UK this is called a DBS (Disclosure and Barring Service) check."
+          }
+        ]
+      },
+      {
+        "id": "my-cambridge-application",
+        "type": "document",
+        "summary": "Besides the UCAS form, you must submit the My Cambridge Application form.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants to undergraduate courses (not Graduate Medicine)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines",
+            "title": "University of Cambridge: Application dates and deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Deadline to submit My Cambridge Application (6pm UK time)."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-overseas",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "Overseas",
+        "appliesToBulgarian": true,
+        "amount": 70554,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "Published for 2027 entry. EU citizens can pay the Home fee only in special cases, such as settled or pre-settled status in the UK. Overseas students also pay a College fee, which is not included; its amount wasn't read.",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
+            "title": "University of Cambridge: International fees and costs",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Medical and Veterinary Science (including for this purpose the Second M.B. and Second Vet.M.B. Examinations) | £70,554"
+          },
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/fees-and-finance/tuition-fees",
+            "title": "University of Cambridge: Tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "many of these students are now classified as international/overseas students."
+          }
+        ]
+      },
+      {
+        "id": "college-fee",
+        "kind": "other",
+        "label": "College fee",
+        "feeCategory": "Overseas",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "unverified",
+        "note": "Cambridge publishes this in a separate PDF that we didn't read.",
+        "evidence": []
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucat-register",
+        "label": "Last day to register for the UCAT",
+        "type": "test_booking",
+        "date": "2026-09-16",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "Medicine applicants",
+        "status": "confirmed",
+        "note": "This date has passed. Dates for 2028 entry were not published on the page.",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/apply/how/medicine-admission-test",
+            "title": "University of Cambridge: University Clinical Aptitude Test (UCAT)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must be registered for the UCAT by 16 September"
+          }
+        ]
+      },
+      {
+        "id": "ucat-sit-by",
+        "label": "Last day to take the UCAT",
+        "type": "selection",
+        "date": "2026-09-24",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "Medicine applicants",
+        "status": "confirmed",
+        "note": "This date has passed. Dates for 2028 entry were not published on the page.",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/apply/how/medicine-admission-test",
+            "title": "University of Cambridge: University Clinical Aptitude Test (UCAT)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "you must have taken the test by 24 September 2026."
+          }
+        ]
+      },
+      {
+        "id": "ucas-cambridge-deadline",
+        "label": "UCAS deadline for Cambridge",
+        "type": "application_close",
+        "date": "2026-10-15",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "Applicants to undergraduate courses at Cambridge",
+        "status": "confirmed",
+        "note": "This date has passed. Dates for 2028 entry were not published on the page.",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines",
+            "title": "University of Cambridge: Application dates and deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Deadline to submit your UCAS application (6pm UK time)."
+          },
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "(18:00 UK time) Equal consideration date for applications to the universities of Oxford and Cambridge"
+          }
+        ]
+      },
+      {
+        "id": "my-cambridge-application",
+        "label": "My Cambridge Application deadline",
+        "type": "document_upload",
+        "date": "2026-10-22",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "Applicants to undergraduate courses at Cambridge",
+        "status": "confirmed",
+        "note": "This date has passed. Dates for 2028 entry were not published on the page.",
+        "evidence": [
+          {
+            "url": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines",
+            "title": "University of Cambridge: Application dates and deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Deadline to submit My Cambridge Application (6pm UK time)."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "The 2027 entry deadline (15 October 2026) has passed. A new applicant would aim for 2028 entry; its dates, fees and UCAT rules still need checking.",
+      "What is the College fee for overseas students?",
+      "Which exact subjects does each College want besides Chemistry, and do they accept them from a Bulgarian Matura?",
+      "Does a Bulgarian diploma count as proof of C1 English? The page's examples don't name it."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "ual-graphic-communication",
+    "officialTitle": "BA (Hons) Graphic Communication Design",
+    "award": "BA (Hons)",
+    "degreeLevel": "bachelor",
+    "campus": "London (Central Saint Martins, King's Cross)",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+    "admissionsUrl": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "academic",
+        "type": "academic",
+        "summary": "You need a Foundation Diploma in Art and Design, two A levels at grade C, or an equivalent EU or international qualification; no Bulgarian diploma grade is given.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with EU/international qualifications (Bulgarian grade not stated)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Two A Levels at grade C or above"
+          },
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Equivalent EU/international qualifications, such as International Baccalaureate Diploma (24 points)"
+          }
+        ]
+      },
+      {
+        "id": "gcse",
+        "type": "subject",
+        "summary": "You also need three GCSE passes at grade 4 or above; the page doesn't say what counts as the equivalent in a Bulgarian diploma.",
+        "mandatory": "required",
+        "applicantCategory": "GCSE applicants (Bulgarian equivalent not found)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "And three GCSE passes at grade 4 or above (grade A*–C)."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need IELTS 6.0 or above, with at least 5.5 in each part.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS level 6.0 or above, with at least 5.5 in reading, writing, listening and speaking"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.0,
+              "components": "at least 5.5 in reading, writing, listening and speaking"
+            }
+          ]
+        }
+      },
+      {
+        "id": "portfolio",
+        "type": "portfolio",
+        "summary": "You submit a digital portfolio of up to 25 pages through PebblePad, ideally with 4 to 8 projects.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "It should be a maximum of 25 pages."
+          },
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "We recommend including 4–8 projects or items of work."
+          },
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You'll need to submit this via PebblePad, our online portfolio tool."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Digital portfolio, maximum 25 pages, submitted via PebblePad"
+        }
+      },
+      {
+        "id": "interview",
+        "type": "interview",
+        "summary": "You may be invited to an online interview of 15 to 20 minutes after your application is reviewed.",
+        "mandatory": "conditional",
+        "condition": "If UAL invites you after reviewing your application.",
+        "applicantCategory": "Shortlisted applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You may be invited to an interview following our review of your application."
+          },
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "All interviews are held online and last 15 to 20 minutes."
+          }
+        ]
+      },
+      {
+        "id": "personal-statement",
+        "type": "document",
+        "summary": "You submit a personal statement of up to 4,000 characters through UCAS.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "As part of your application through the UCAS website you'll need to submit a personal statement."
+          },
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The total character limit is 4,000 characters or less."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Up to 4,000 characters"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "International",
+        "appliesToBulgarian": true,
+        "amount": 31510,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For entry in September 2027. UAL's pages keep the Home rate for EU students who started in 2020-21 or earlier; they don't state the rule for new EU students outright, so check your fee status with UAL.",
+        "evidence": [
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "£31,510 per year"
+          },
+          {
+            "url": "https://www.arts.ac.uk/study-at-ual/fees-and-funding/tuition-fees/undergraduate-tuition-fees",
+            "title": "UAL: Undergraduate tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Full time Home and EU students who started their course in 2020-21 or earlier are entitled to pay at the Home fee rate."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS application deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "note": "If places are left after this date, the course stays open until they are filled.",
+        "evidence": [
+          {
+            "url": "https://www.arts.ac.uk/subjects/communication-and-graphic-design/undergraduate/ba-hons-graphic-communication-design-csm",
+            "title": "UAL Central Saint Martins: BA (Hons) Graphic Communication Design",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "13 January 2027, 6pm (GMT)"
+          },
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "(18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "What grade in the Bulgarian diploma does UAL accept? The course page gives no Bulgarian equivalent.",
+      "By when must the portfolio be uploaded? The page gives no separate date.",
+      "Confirm with UAL that a Bulgarian citizen living in Bulgaria pays the international fee."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "tudelft-cs-msc",
+    "officialTitle": "MSc Computer Science",
+    "award": "Master of Computer Science",
+    "degreeLevel": "master",
+    "campus": "Delft",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 2,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science",
+    "admissionsUrl": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science/admission-and-application/eu-efta-applicants-with-an-international-bachelor-degree",
+    "applicationPortal": {
+      "name": "Studielink, then Osiaan (TU Delft)",
+      "url": "https://www.studielink.nl/"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-bachelor",
+        "type": "academic",
+        "summary": "With a Bulgarian degree you need a 4-year Bakalavr with a final average (CGPA) of at least 4.5 out of 6.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a Bulgarian bachelor's degree",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements/where-did-you-obtain-your-degree",
+            "title": "TU Delft: Where did you obtain your degree?",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A 4 year Bakalavr (Бакалавър) degree with a final cumulative grade point average (CGPA) of 4.5/6 or better."
+          }
+        ]
+      },
+      {
+        "id": "computer-science-background",
+        "type": "academic",
+        "summary": "Your bachelor's must be an engineering degree in Computer Science or a closely related field, with good marks in key subjects.",
+        "mandatory": "required",
+        "applicantCategory": "EU/EFTA applicants with an international bachelor's degree",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science/admission-and-application/eu-efta-applicants-with-an-international-bachelor-degree",
+            "title": "TU Delft: MSc Computer Science, EU/EFTA applicants with an international bachelor degree",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "an engineering bachelor degree in Computer Science or a closely related field with good scores for key subjects."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need IELTS Academic 7.0 with 6.5 in each part, or Cambridge C1 Advanced or C2 Proficiency at 185; the certificate can be at most two years old when you apply.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an international bachelor's degree",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
+            "title": "TU Delft: MSc admission requirements, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Minimum overall score: 7.0"
+          },
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
+            "title": "TU Delft: MSc admission requirements, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Minimum score for each section: 6.5."
+          },
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
+            "title": "TU Delft: MSc admission requirements, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Minimum overall score for both tests: 185."
+          },
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
+            "title": "TU Delft: MSc admission requirements, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The test date printed on your certificate must be no older than two years on the day you submit your application."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 7.0,
+              "components": "minimum 6.5 in each section"
+            },
+            {
+              "test": "cambridge",
+              "min": 185
+            }
+          ]
+        }
+      },
+      {
+        "id": "gre",
+        "type": "admission_test",
+        "summary": "You must take the GRE General Test; there is no official minimum for this programme, but low scores can lead to rejection.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an international bachelor's degree",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science/admission-and-application/eu-efta-applicants-with-an-international-bachelor-degree",
+            "title": "TU Delft: MSc Computer Science, EU/EFTA applicants with an international bachelor degree",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "are also required to take the GRE revised General Test."
+          }
+        ],
+        "value": {
+          "admissionTest": "GRE"
+        }
+      },
+      {
+        "id": "bachelor-certificate",
+        "type": "document",
+        "summary": "You upload the official proof of your bachelor's degree, or an official confirmation of enrolment if you haven't finished.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an international bachelor's degree",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/required-documents",
+            "title": "TU Delft: MSc required documents, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Upload an official document issued by your university confirming that you have completed your Bachelor's degree."
+          }
+        ],
+        "value": {
+          "responsible": "university"
+        }
+      },
+      {
+        "id": "transcript",
+        "type": "document",
+        "summary": "You upload your latest official academic transcript, including the grading scale.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an international bachelor's degree",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/required-documents",
+            "title": "TU Delft: MSc required documents, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Upload your most recent official academic transcript issued by your university."
+          }
+        ],
+        "value": {
+          "responsible": "university"
+        }
+      },
+      {
+        "id": "motivation-letter",
+        "type": "document",
+        "summary": "You write a motivation essay in English of 1,000 to 1,500 words.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an international bachelor's degree",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/required-documents",
+            "title": "TU Delft: MSc required documents, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A clear and relevant essay in English (1,000 – 1,500 words) addressing the following:"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "1,000 to 1,500 words, in English"
+        }
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "You upload a CV in English of at most 3 pages.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an international bachelor's degree",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/required-documents",
+            "title": "TU Delft: MSc required documents, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "An extensive curriculum vitae (resume) written in English."
+          },
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/required-documents",
+            "title": "TU Delft: MSc required documents, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The CV may contain a maximum of 3 pages."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Maximum 3 pages, in English"
+        }
+      },
+      {
+        "id": "one-application",
+        "type": "other",
+        "summary": "You may apply to only one TU Delft master's programme.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with an international bachelor's degree",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/application-procedure",
+            "title": "TU Delft: MSc application procedure, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You may apply for one MSc programme only."
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "Statutory rate (EU/EEA nationality)",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances",
+            "title": "TU Delft: Tuition fee and finances",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2026/2027 2027/2028 | Statutory rate € 2.694 € 2.771"
+          },
+          {
+            "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances",
+            "title": "TU Delft: Tuition fee and finances",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Dutch or that of another EU/EEA country, Swiss, or Surinamese."
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "All applicants with an international diploma",
+        "appliesToBulgarian": true,
+        "amount": 100,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "Non-refundable. The page shows no academic year.",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/application-procedure",
+            "title": "TU Delft: MSc application procedure, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "All applicants are required to pay"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "eu-application-close",
+        "label": "Application deadline for EU/EFTA applicants",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "EU/EFTA applicants with an international bachelor's degree",
+        "status": "unverified",
+        "note": "TU Delft shows 1 April (23:59 CEST) without a year, so the date for this intake is not confirmed.",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/dates-deadlines",
+            "title": "TU Delft: MSc dates and deadlines, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "1 April (23:59 CEST)"
+          }
+        ]
+      },
+      {
+        "id": "eu-english-certificate",
+        "label": "Last day to upload the English certificate",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "EU/EFTA nationals",
+        "status": "unverified",
+        "note": "TU Delft shows 1 July (23:59 CEST) without a year. It applies only if all other documents are in by the application deadline.",
+        "evidence": [
+          {
+            "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/dates-deadlines",
+            "title": "TU Delft: MSc dates and deadlines, international diploma",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "1 July (23:59 CEST)"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Does the 1 April deadline apply for September 2027? The dates page names no year.",
+      "Is the €100 application fee the amount for 2027/28?",
+      "Is a Bulgarian Bakalavr in a specific subject close enough to Computer Science? The programme page asks for at least 120 EC in computer science subjects, with 100 EC across five key areas; it's unclear whether this applies in the same way to EU applicants with a foreign degree.",
+      "The 4.5 out of 6 is a university average, not a school diploma grade, so it isn't stored as a comparable diploma grade."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "tum-informatics-msc",
+    "officialTitle": "Informatics - Master of Science (M.Sc.)",
+    "award": "Master of Science (M.Sc.)",
+    "degreeLevel": "master",
+    "campus": "Garching",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 2,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "Winter semester 2027/28",
+    "activeForIntake": null,
+    "programmeUrl": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+    "admissionsUrl": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
+    "applicationPortal": {
+      "name": "TUMonline",
+      "url": "https://campus.tum.de/"
+    },
+    "requirements": [
+      {
+        "id": "bachelor-degree",
+        "type": "academic",
+        "summary": "You need a recognised undergraduate degree, such as a bachelor's, and must pass the aptitude assessment.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "a recognized undergraduate degree (e.g. a Bachelor's) and the successful completion of the aptitude assessment procedure"
+          }
+        ]
+      },
+      {
+        "id": "aptitude-assessment",
+        "type": "selection",
+        "summary": "TUM first reviews your documents and may then invite you to a 90-minute written test in English on computer science and mathematics.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The aptitude assessment is a two-part procedure after the submission of an official application to a program."
+          },
+          {
+            "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
+            "title": "TUM School of Computation, Information and Technology: Master Informatics",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The written test takes 90 minutes and includes approx. 20-30 questions (in English)."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need proof of English, for example IELTS Academic 6.5, PTE Academic 65 or a Cambridge CAE or CPE certificate at grade A, B or C; school grades are not accepted.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants to English-taught master's programmes",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+            "title": "TUM: Language certificates",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "IELTS Academic with a minimum overall band score of 6.5"
+          },
+          {
+            "url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+            "title": "TUM: Language certificates",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "PTE Academic with an Overall Score of at least 65 points."
+          },
+          {
+            "url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
+            "title": "TUM: Language certificates",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "English language proficiency cannot be proven by school grades in any case."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5
+            },
+            {
+              "test": "pte",
+              "min": 65
+            }
+          ]
+        }
+      },
+      {
+        "id": "vpd",
+        "type": "document",
+        "summary": "If your degree is from outside Germany, you need a preliminary documentation (VPD) from uni-assist; allow 4 to 6 weeks.",
+        "mandatory": "conditional",
+        "condition": "If you did not get your qualification in Germany.",
+        "applicantCategory": "Applicants with a bachelor's degree from outside Germany",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "must have their documents reviewed in advance through uni-assist (Preliminary Documentation)."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "degree-certificate",
+        "type": "document",
+        "summary": "You upload your degree certificate and diploma, or your transcript of studies so far.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Degree Certificate and Diploma or Subject and Grade Transcript of Studies to Date"
+          }
+        ],
+        "value": {
+          "responsible": "university"
+        }
+      },
+      {
+        "id": "curricular-analysis",
+        "type": "document",
+        "summary": "You fill in TUM's curricular analysis form.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Curricular Analysis"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "module-catalog",
+        "type": "document",
+        "summary": "You upload the module catalogue of your bachelor's degree.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Module Catalog"
+          }
+        ],
+        "value": {
+          "responsible": "university"
+        }
+      },
+      {
+        "id": "essay",
+        "type": "document",
+        "summary": "You write an essay in English on one of the set topics.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Essay (in English)"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "About 1,000 words, in English"
+        }
+      },
+      {
+        "id": "motivation-letter",
+        "type": "document",
+        "summary": "You write a letter of motivation in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Letter of Motivation (in English)"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Up to two pages, in English"
+        }
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "You upload a complete, current CV.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Complete and Current Résumé"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "passport",
+        "type": "document",
+        "summary": "You upload a copy of your passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Passport"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "Students from an EU/EEA country",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "TUM charges tuition only to students from outside the EU/EEA, so EU citizens don't pay it. The page names no year for this rule. The programme's €6,800 per semester is for third-country students.",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/fees/tuition",
+            "title": "TUM: Tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "are from an EU/EEA country or an equivalent state (EU member states as well as Iceland, Liechtenstein, and Norway),"
+          },
+          {
+            "url": "https://www.tum.de/en/studies/fees",
+            "title": "TUM: Study fees and costs",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "International students from third countries, i.e. countries that do not belong to the European Economic Area"
+          }
+        ]
+      },
+      {
+        "id": "semester-fee",
+        "kind": "other",
+        "label": "Semester fee",
+        "feeCategory": "All students, Munich, Garching and Weihenstephan",
+        "appliesToBulgarian": true,
+        "amount": 97,
+        "currency": "EUR",
+        "period": "semester",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "This is the amount for the summer semester 2027. The 2027/28 amount was not found.",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/fees",
+            "title": "TUM: Study fees and costs",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "97.00 Euro in Munich, Garching and Weihenstephan."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline in TUMonline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "note": "TUM shows a yearly window of 1 February to 31 May without naming a year, so the date for this intake is not confirmed.",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
+            "title": "TUM: Informatics, Master of Science (M.Sc.)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Winter semester: 01.02. – 31.05."
+          },
+          {
+            "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
+            "title": "TUM School of Computation, Information and Technology: Master Informatics",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "February 1 – May 31: compulsory application deadline."
+          }
+        ]
+      },
+      {
+        "id": "vpd-upload",
+        "label": "Last day to upload the final uni-assist VPD",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Winter semester 2027/28",
+        "applicantCategory": "Applicants with a bachelor's degree from outside Germany",
+        "status": "unverified",
+        "note": "Yearly date with no year stated. You must still apply to uni-assist by the end of the application period.",
+        "evidence": [
+          {
+            "url": "https://www.tum.de/en/studies/application/application-info-portal/uni-assist",
+            "title": "TUM: uni-assist",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "July 15 for Master applications."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Confirm the application window for winter semester 2027/28. The pages show 1 February to 31 May with no year.",
+      "When is the written aptitude test for the 2027/28 intake? Only the August 2026 date for the previous intake was shown.",
+      "TUM's new-scale TOEFL minimum wasn't read; the page gives 88 on the old scale.",
+      "What is the semester fee for 2027/28?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "bocconi-msc-finance",
+    "officialTitle": "Finance",
+    "award": "Master of Science",
+    "degreeLevel": "master",
+    "campus": "Milan",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 2,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "2027/28 academic year",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.unibocconi.it/en/programs/master-science/finance",
+    "admissionsUrl": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+    "applicationPortal": {
+      "name": "Bocconi Apply2B",
+      "url": "https://apply.unibocconi.it/"
+    },
+    "requirements": [
+      {
+        "id": "bachelor-degree",
+        "type": "academic",
+        "summary": "You need a recognised bachelor's degree, finished by October 2027 at the latest; you can apply while still studying.",
+        "mandatory": "required",
+        "applicantCategory": "International candidates",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The qualification must be acquired by and no later than October 2027"
+          },
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Preferential consideration for admission is given to applicants whose undergraduate studies are still underway"
+          }
+        ]
+      },
+      {
+        "id": "gpa",
+        "type": "selection",
+        "summary": "Bocconi looks at your undergraduate grade average, converts it to its own scale, and sets no minimum.",
+        "mandatory": "required",
+        "applicantCategory": "International candidates",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "No particular scores are required to participate in the selections."
+          }
+        ]
+      },
+      {
+        "id": "admission-test",
+        "type": "admission_test",
+        "summary": "You need a GMAT or GRE result, or the online Bocconi test; the GMAT minimum is 500, or 485 on the Focus Edition.",
+        "mandatory": "required",
+        "applicantCategory": "International candidates",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Check the threshold scores required to participate in the selection process."
+          },
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/gmat-and-gre-test",
+            "title": "Bocconi University: GMAT and GRE test",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "minimum 500"
+          },
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/gmat-and-gre-test",
+            "title": "Bocconi University: GMAT and GRE test",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "minimum 485"
+          },
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You can take the test up to 3 times per academic year"
+          }
+        ],
+        "value": {
+          "admissionTest": "GMAT, GRE or online Bocconi test"
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You don't need an English certificate to apply, but if admitted you must provide one by the enrolment deadline, and by the end of June 2027 at the latest.",
+        "mandatory": "conditional",
+        "condition": "If you are admitted.",
+        "applicantCategory": "Admitted candidates",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "For selection purposes, English certifications are not required."
+          },
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "a valid English language requirement MUST be provided by the enrollment deadline and in any case by the end of June 2027."
+          }
+        ]
+      },
+      {
+        "id": "dossier-motivation",
+        "type": "document",
+        "summary": "You submit a Dossier and a Motivation in English; without them your application is not evaluated.",
+        "mandatory": "required",
+        "applicantCategory": "International candidates",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The Dossier/Motivation supporting the candidate's application must be in English."
+          },
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applications will not be evaluated if any of these three elements are missing."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "In English"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Annual tuition and fees",
+        "feeCategory": "First-year Master of Science students",
+        "appliesToBulgarian": true,
+        "amount": 19300,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "One rate, not split by nationality on the page. Partial waivers lower it to €15,440 or €7,720. A €365 graduation fee is separate.",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/fees",
+            "title": "Bocconi University: Master of Science fees",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "tuition and fees at Bocconi are set at € 19,300 per year."
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "All applicants",
+        "appliesToBulgarian": true,
+        "amount": 100,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Pay the application fee of €100"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "round-2-close",
+        "label": "Round II: application deadline",
+        "type": "application_close",
+        "date": "2027-01-26",
+        "time": "15:00",
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "2027/28 academic year",
+        "applicantCategory": "International candidates",
+        "status": "confirmed",
+        "note": "Round I (1 to 29 October 2026) is over. This is for the standard Finance track; Finance Global Experience has its own rounds.",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Each round closes at 3 p.m. (Italian time) on the date indicated."
+          },
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "26 January 2027 | Application deadline"
+          }
+        ]
+      },
+      {
+        "id": "round-2-results",
+        "label": "Round II: results",
+        "type": "decision",
+        "date": "2027-03-04",
+        "time": null,
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "2027/28 academic year",
+        "applicantCategory": "International candidates",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "04 March 2027 | Results"
+          }
+        ]
+      },
+      {
+        "id": "round-2-enrol",
+        "label": "Round II: enrolment deadline",
+        "type": "enrolment",
+        "date": "2027-03-18",
+        "time": null,
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "2027/28 academic year",
+        "applicantCategory": "Admitted international candidates",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "18 March 2027 | Enrollment deadline"
+          }
+        ]
+      },
+      {
+        "id": "round-3-close",
+        "label": "Round III: application deadline",
+        "type": "application_close",
+        "date": "2027-03-11",
+        "time": "15:00",
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "2027/28 academic year",
+        "applicantCategory": "International candidates",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Each round closes at 3 p.m. (Italian time) on the date indicated."
+          },
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "11 March 2027 | Application deadline"
+          }
+        ]
+      },
+      {
+        "id": "round-3-results",
+        "label": "Round III: results",
+        "type": "decision",
+        "date": "2027-04-13",
+        "time": null,
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "2027/28 academic year",
+        "applicantCategory": "International candidates",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "13 April 2027 | Results"
+          }
+        ]
+      },
+      {
+        "id": "round-3-enrol",
+        "label": "Round III: enrolment deadline",
+        "type": "enrolment",
+        "date": "2027-04-27",
+        "time": null,
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "2027/28 academic year",
+        "applicantCategory": "Admitted international candidates",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "27 April 2027 | Enrollment deadline"
+          }
+        ]
+      },
+      {
+        "id": "round-4-close",
+        "label": "Round IV: application deadline",
+        "type": "application_close",
+        "date": "2027-04-29",
+        "time": "15:00",
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "2027/28 academic year",
+        "applicantCategory": "International candidates",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Each round closes at 3 p.m. (Italian time) on the date indicated."
+          },
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "29 April 2027 | Application deadline"
+          }
+        ]
+      },
+      {
+        "id": "round-4-results",
+        "label": "Round IV: results",
+        "type": "decision",
+        "date": "2027-06-10",
+        "time": null,
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "2027/28 academic year",
+        "applicantCategory": "International candidates",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "10 June 2027 | Results"
+          }
+        ]
+      },
+      {
+        "id": "round-4-enrol",
+        "label": "Round IV: enrolment deadline",
+        "type": "enrolment",
+        "date": "2027-06-18",
+        "time": null,
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "2027/28 academic year",
+        "applicantCategory": "Admitted international candidates",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "18 June 2027 | Enrollment deadline"
+          }
+        ]
+      },
+      {
+        "id": "english-certificate",
+        "label": "Last day to provide the English certificate",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027/28 academic year",
+        "applicantCategory": "Admitted international candidates",
+        "status": "unverified",
+        "conflict": "The admissions page says by the end of June 2027; the timeline page says 30 June 2026.",
+        "note": "The timeline page's entry looks like it was left from last year. Your round's enrolment deadline may come first.",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
+            "title": "Bocconi University: Master of Science admissions, 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "by the enrollment deadline and in any case by the end of June 2027."
+          },
+          {
+            "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
+            "title": "Bocconi University: Master of Science timeline",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "30 June 2026 | Deadline for meeting the English language requirement"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding",
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Which English level and certificates does the Finance programme need for 2027/28? The course portal says at least B2; the admissions page gives no level.",
+      "Which GRE score combinations are accepted? The page has a table that wasn't copied.",
+      "Does Finance ask for specific bachelor's courses, such as mathematics or economics? None were listed on the pages read.",
+      "When does teaching start?",
+      "Does the general MSc fee apply to this programme without changes?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "kth-sustainable-technology",
+    "officialTitle": "MSc Sustainable Technology",
+    "award": "Master of Science",
+    "degreeLevel": "master",
+    "campus": "Stockholm (KTH Campus)",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 2,
+    "studyMode": null,
+    "academicYear": "2027/28",
+    "intake": "Autumn 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.kth.se/en/studies/master/sustainable-technology/msc-sustainable-technology-1.8721",
+    "admissionsUrl": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+    "applicationPortal": {
+      "name": "University Admissions",
+      "url": "https://www.universityadmissions.se/"
+    },
+    "requirements": [
+      {
+        "id": "bachelor-degree",
+        "type": "academic",
+        "summary": "You need a bachelor's degree from an internationally recognised university, equal to a Swedish bachelor's; you can apply in your final year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Academic qualifications from an internationally recognised university equivalent to a Swedish bachelor's degree."
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/admissions/entry-requirements-for-master-s-studies-1.6915",
+            "title": "KTH: Entry requirements for master's studies",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You can meet the requirement if you are in the final year of your bachelor's studies."
+          }
+        ]
+      },
+      {
+        "id": "degree-field",
+        "type": "academic",
+        "summary": "Your degree must be in technology, natural science or another relevant science, worth at least 180 ECTS credits.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A technical bachelor's degree, or other corresponding technical, natural or science degree relevant for the programme"
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "corresponding to at least 180 ECTS credits."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need English equal to Swedish upper secondary English 6, for example IELTS 6.5 or TOEFL 4.5 on the new scale.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "English proficiency equivalent to the Swedish upper secondary course English 6/English Level 2."
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "an overall IELTS score of 6.5 or a TOEFL score of 4.5."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5
+            }
+          ]
+        }
+      },
+      {
+        "id": "selection",
+        "type": "selection",
+        "summary": "KTH scores eligible applicants from 1 to 75, based on grades, relevant courses, English, basic mathematics, letters, work experience and references.",
+        "mandatory": "required",
+        "applicantCategory": "Eligible applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Grades, relevant courses to the programme, English skills, basic mathematical knowledge,"
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The evaluation scale is 1-75."
+          }
+        ]
+      },
+      {
+        "id": "degree-certificate",
+        "type": "document",
+        "summary": "You upload official certificates of the degrees you have completed.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Official certificates of your completed degrees."
+          }
+        ],
+        "value": {
+          "responsible": "university"
+        }
+      },
+      {
+        "id": "transcript",
+        "type": "document",
+        "summary": "You upload an official transcript of your courses and grades.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Official transcript of courses and grades completed in your degree."
+          }
+        ],
+        "value": {
+          "responsible": "university"
+        }
+      },
+      {
+        "id": "identification",
+        "type": "document",
+        "summary": "You upload a copy of your passport or another identity document.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A copy of passport with personal data and photograph, or other identification document."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "summary-sheet",
+        "type": "document",
+        "summary": "You submit a complete programme summary sheet; without it your score drops.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If you do not submit a complete summary sheet, it will negatively affect your evaluation score."
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "You upload a CV in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "It must be written in English."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "In English"
+        }
+      },
+      {
+        "id": "motivation-letter",
+        "type": "document",
+        "summary": "You write a letter of motivation in English of under 500 words.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "it must be in English and less than 500 words."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Under 500 words, in English"
+        }
+      },
+      {
+        "id": "recommendation-letters",
+        "type": "document",
+        "summary": "You upload two letters of recommendation.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
+            "title": "KTH: Entry requirements for Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Two letters of recommendation describing why you are the right choice for admission."
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "Citizens of the EU, EEA and Switzerland",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "SEK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "EU citizens generally pay no tuition; the page names some joint programmes as the exception, and this programme isn't listed as one on the pages read. You must prove your citizenship. The page names no academic year.",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/admissions/application-and-tuition-fees-for-master-s-studies-1.65817",
+            "title": "KTH: Application and tuition fees for master's studies",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If you are a citizen of EU, EEA or Switzerland, you generally do not pay application and tuition fees."
+          }
+        ]
+      },
+      {
+        "id": "application-fee-eu",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Citizens of the EU, EEA and Switzerland",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "SEK",
+        "period": "once",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "The SEK 900 fee is for applicants from outside the EU, EEA and Switzerland. You must prove your citizenship, for example with a passport copy.",
+        "evidence": [
+          {
+            "url": "https://www.kth.se/en/studies/master/admissions/application-and-tuition-fees-for-master-s-studies-1.65817",
+            "title": "KTH: Application and tuition fees for master's studies",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If you are a citizen of EU, EEA or Switzerland, you generally do not pay application and tuition fees."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "round-1-open",
+        "label": "Applications open",
+        "type": "application_open",
+        "date": "2026-10-16",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "First admissions round (international applicants)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions: Autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "16 October 2026 | Application round opens"
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/admissions/how-to-apply-for-masters-studies-1.68487",
+            "title": "KTH: How to apply for master's studies",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application for studies starting in 2027 opens 16 October."
+          }
+        ]
+      },
+      {
+        "id": "round-1-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "First admissions round (international applicants)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions: Autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "15 January 2027 | Application deadline + last day to rank your courses*"
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/admissions/how-to-apply-for-masters-studies-1.68487",
+            "title": "KTH: How to apply for master's studies",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Submit your application by 15 January"
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/msc-sustainable-technology-1.8721",
+            "title": "KTH: MSc Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application deadlines for studies starting August 2027"
+          }
+        ]
+      },
+      {
+        "id": "round-1-documents",
+        "label": "Documents and proof of EU citizenship",
+        "type": "document_upload",
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "First admissions round (international applicants)",
+        "status": "confirmed",
+        "note": "The pages give the day without a year, in the calendar for studies starting in August 2027.",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions: Autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "1 February | Supporting documentation deadline"
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/admissions/how-to-apply-for-masters-studies-1.68487",
+            "title": "KTH: How to apply for master's studies",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Submit your required documents by 1 February"
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/msc-sustainable-technology-1.8721",
+            "title": "KTH: MSc Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application deadlines for studies starting August 2027"
+          }
+        ]
+      },
+      {
+        "id": "round-1-results",
+        "label": "Results",
+        "type": "decision",
+        "date": "2027-04-01",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "First admissions round (international applicants)",
+        "status": "confirmed",
+        "note": "The pages give the day without a year, in the calendar for studies starting in August 2027.",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions: Autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "1 April | Admissions results published for Master's"
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/admissions/how-to-apply-for-masters-studies-1.68487",
+            "title": "KTH: How to apply for master's studies",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Check the admission results on 1 April"
+          },
+          {
+            "url": "https://www.kth.se/en/studies/master/sustainable-technology/msc-sustainable-technology-1.8721",
+            "title": "KTH: MSc Sustainable Technology",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application deadlines for studies starting August 2027"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Final-year students at a Bulgarian university: which proof of enrolment does University Admissions want by 1 February?",
+      "Can a Bulgarian school or university English grade replace the IELTS or TOEFL test? This wasn't checked.",
+      "Is the programme also open in the second admissions round (April 2027)? KTH only names the January deadline."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  }
+]

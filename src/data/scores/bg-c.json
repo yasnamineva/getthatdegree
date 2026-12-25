@@ -1,0 +1,2323 @@
+[
+ {
+  "id": "mus-medicine-dentistry-pharmacy",
+  "universityId": "mu-sofia",
+  "specialties": [
+   "Медицина",
+   "Дентална медицина",
+   "Фармация"
+  ],
+  "fieldIds": [
+   "medicine",
+   "health"
+  ],
+  "programmeIds": [
+   "mus-medicine",
+   "mus-dental-medicine",
+   "mus-pharmacy"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 42,
+  "options": [
+   {
+    "id": "exams",
+    "label": "Matura in Bulgarian and two entrance exams",
+    "terms": [
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology"
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "chemistry"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "You need at least 24.00 to be ranked.",
+   "If you sit an exam more than once this year, the higher grade counts.",
+   "Women and men are ranked separately, so the lowest admitted score is different for each.",
+   "If your diploma has both a matura grade and a school grade in Bulgarian, the matura grade counts.",
+   "If you finished school before the matura exams existed, the old school-leaving exam grade in Bulgarian counts.",
+   "If you went to school abroad, other rules apply to the Bulgarian grade. Ask the university.",
+   "Later rankings only fill places left free, so their lowest scores are usually lower.",
+   "Past scores are the lowest ones in the published ranking lists for ordinary applicants. People admitted under special conditions are left out."
+  ],
+  "cutoffs": [
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Second ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 40.25,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1juloaQhdv09iTRbvrXo6Ia7AtHsZLB68/view?usp=sharing",
+      "title": "ВТОРО КЛАСИРАНЕ, МЕДИЦИНА - ЖЕНИ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "40,25 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Второ класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Second ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 35.97,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1vNxjBXl02HvhouRUk6thBJPXtZuCYKQN/view?usp=sharing",
+      "title": "ВТОРО КЛАСИРАНЕ, МЕДИЦИНА - МЪЖЕ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "35,97 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Второ класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 40.31,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1yz8XjVtZOZvea824lODhPUhHySRYTtQS/view?usp=sharing",
+      "title": "ПЪРВО КЛАСИРАНЕ, МЕДИЦИНА - ЖЕНИ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "40.31 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Първо класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 36.14,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1QBVihgIolJQqIQKncR_myoKPCziyov4y/view?usp=sharing",
+      "title": "ПЪРВО КЛАСИРАНЕ, МЕДИЦИНА - МЪЖЕ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "36,14 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Първо класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "Second ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 39.92,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1fYv-qu-kTrpw1zEUQ8t8fedLQyf2dHPm/view?usp=sharing",
+      "title": "ВТОРО КЛАСИРАНЕ, ДЕНТАЛНА МЕДИЦИНА - ЖЕНИ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "39,92 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Второ класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 29.15,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1_b9GK7PHF7ap2qi_LIQ61_sxQBq0gtQ2/view?usp=sharing",
+      "title": "ТРЕТО КЛАСИРАНЕ, ДЕНТАЛНА МЕДИЦИНА - МЪЖЕ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "29.15 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Трето класиране за специалностите „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "Second ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 29.64,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1IwqeZEzx_t6-lZZlRvlTRjtiqPPnitjN/view?usp=sharing",
+      "title": "ВТОРО КЛАСИРАНЕ, ДЕНТАЛНА МЕДИЦИНА - МЪЖЕ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "29,64 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Второ класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 39.93,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1WyueM8XPX2VZvIPa68a3igHh_NnA9cPh/view?usp=sharing",
+      "title": "ПЪРВО КЛАСИРАНЕ, Дентална медицина - ЖЕНИ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "39,93 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Първо класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 30.53,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1E2qz1zDJp3ur17UvMexk0IXxEXzHjtQg/view?usp=sharing",
+      "title": "ПЪРВО КЛАСИРАНЕ, Дентална медицина - МЪЖЕ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "30.53 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Първо класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 30.75,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/190qQgVrVMS57SnuS8EYxoVif_WfJ4HDh/view?usp=sharing",
+      "title": "ТРЕТО КЛАСИРАНЕ, ФАРМАЦИЯ - ЖЕНИ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "30.75 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Трето класиране за специалностите „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "Second ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 30.91,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1bxNrz969z3L2tqO0jebE1k7hMm8WfjoP/view?usp=sharing",
+      "title": "ВТОРО КЛАСИРАНЕ, Фармация - ЖЕНИ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "30,91 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Второ класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 31.87,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/13P7Xw-eP3sRoDdcqqEoQQYM2wpxui8s_/view?usp=sharing",
+      "title": "ПЪРВО КЛАСИРАНЕ, Фармация - ЖЕНИ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "31.87 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Първо класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 25.0,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/1sS4WcxOYyqEDo014c68tYlkBYjqcr0HN/view?usp=sharing",
+      "title": "ПЪРВО КЛАСИРАНЕ, Фармация - МЪЖЕ, МУ-София (списък, 2026/2027 г.)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "25.00 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Първо класиране за специалностите „Медицина“, „Дентална медицина“ и „Фармация“ за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "First ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 33.88,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/108Z98XWMgxtXhUsUl9ASkk0cwJMQcLxu/view?usp=sharing",
+      "title": "Обучение срещу заплащане 2026, Първо класиране, Медицина, МУ-София (списък)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "33.88 1 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Класиране за обучение срещу заплащане за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "First ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 32.83,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/16nLCWm4QlFVbDMZOQU_vxTKpwldciuh9/view?usp=sharing",
+      "title": "Обучение срещу заплащане 2026, Първо класиране, Дентална медицина, МУ-София (списък)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "32.83 1 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Класиране за обучение срещу заплащане за учебната 2026/2027 г."
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "First ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 25.51,
+    "evidence": [
+     {
+      "url": "https://drive.google.com/file/d/15xsXhrdm1q9pPcmLIz6vujLJvZg_JzSF/view?usp=sharing",
+      "title": "Обучение срещу заплащане 2026, Първо класиране, Фармация, МУ-София (списък)",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "25.51 1 Общо основание"
+     },
+     {
+      "url": "https://etr0.mu-sofia.bg",
+      "title": "Класирания за учебната 2026/2027 г., МУ-София",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Класиране за обучение срещу заплащане за учебната 2026/2027 г."
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+    "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Сбор от оценките от проведен ДЗИ по БЕЛ и утроените оценки от положените кандидат- студентски изпити по биология и химия. Максимален бал: 42.00."
+   },
+   {
+    "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+    "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Минималният бал за участие в класирането е 24.00."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "mus-nursing-midwifery",
+  "universityId": "mu-sofia",
+  "specialties": [
+   "Медицинска сестра",
+   "Акушерка"
+  ],
+  "fieldIds": [
+   "health"
+  ],
+  "programmeIds": [
+   "mus-nursing"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 18,
+  "options": [
+   {
+    "id": "oral",
+    "label": "Bulgarian and the oral exam",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "other",
+        "name": "Устен изпит"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "If your diploma has both a matura grade and a school grade in Bulgarian, the matura grade counts.",
+   "If you have no matura grade in Bulgarian, the school grade in your diploma counts.",
+   "This is for the Faculty of Public Health in Sofia. The Vratsa branch uses the same formula with its own dates."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+    "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "За специалности „Медицинска сестра“ и „Акушерка“ на ОКС „бакалавър“, редовна форма на обучение, състезателният бал се образува от оценката по български език от ДЗИ (или оценката по български език от курса на обучение от дипломата за средно образование) + удвоената оценка от устния изпит. Максимален бал 18."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "mus-physiotherapy-physician-assistant",
+  "universityId": "mu-sofia",
+  "specialties": [
+   "Кинезитерапия",
+   "Лекарски асистент"
+  ],
+  "fieldIds": [
+   "health"
+  ],
+  "programmeIds": [
+   "mus-physiotherapy"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "biology-exam",
+    "label": "Biology matura or test",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "entrance_exam",
+        "subject": "biology"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "biology-diploma",
+    "label": "Biology grade from the diploma",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "biology"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "The rule doubles the Biology grade and first multiplies a matura or test grade by 1.5. That is why we show 3 times.",
+   "With the Biology grade from the diploma the most you can get is 18.",
+   "If you have separate certificates for the two stages of high school, use the Biology grade from the first stage, up to grade 10.",
+   "If your diploma has both a matura grade and a school grade in Bulgarian, the matura grade counts.",
+   "If you have no matura grade in Bulgarian, the school grade in your diploma counts."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+    "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "удвоената оценка по биология*"
+   },
+   {
+    "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+    "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "оценката по биология от ДЗИ, умножена по коефициент 1.5 (максимален бал 24)"
+   },
+   {
+    "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+    "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "оценката от положен писмен изпит – тест по биология, умножена по коефициент 1.5 (максимален бал 24)"
+   },
+   {
+    "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+    "title": "График изпити, класиране – прием 2027/2028, МУ-София",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "оценката по биология от дипломата за средно образование (максимален бал 18)"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "mup-medicine-dentistry-pharmacy",
+  "universityId": "mu-plovdiv",
+  "specialties": [
+   "Медицина",
+   "Дентална медицина",
+   "Фармация"
+  ],
+  "fieldIds": [
+   "medicine",
+   "health"
+  ],
+  "programmeIds": [
+   "mup-medicine",
+   "mup-dental-medicine",
+   "mup-pharmacy"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 42,
+  "options": [
+   {
+    "id": "exams",
+    "label": "Matura in Bulgarian and two entrance exams",
+    "terms": [
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology",
+        "min": 3
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "chemistry",
+        "min": 3
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "This is the 2026/2027 rule. The 2027/2028 one is not published yet.",
+   "The published minimum score is 21.00.",
+   "An entrance exam grade below 3.00 is a fail and you are not ranked.",
+   "Women and men are ranked separately, so the lowest admitted score is different for each.",
+   "If your diploma has both a matura grade and a school grade in Bulgarian, the matura grade counts.",
+   "If you finished school before the matura exams existed, the old school-leaving exam grade in Bulgarian counts.",
+   "If you went to school abroad, other rules apply to the Bulgarian grade. Ask the university.",
+   "Winners (laureates) of national or international olympiads in Biology or Chemistry get 6.00 for that exam.",
+   "Later rankings only fill places left free, so their lowest scores are usually lower."
+  ],
+  "cutoffs": [
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 38.23,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицина 33.15 38.23 34.23"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 33.15,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицина 33.15 38.23 34.23"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "Third ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 34.23,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицина 33.15 38.23 34.23"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 37.17,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Дентална медицина 28.75 37.17 34.31"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 28.75,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Дентална медицина 28.75 37.17 34.31"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "Third ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 34.31,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Дентална медицина 28.75 37.17 34.31"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 34.55,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Фармация 22.57 34.55 23.17"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 22.57,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Фармация 22.57 34.55 23.17"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "Third ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 23.17,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Фармация 22.57 34.55 23.17"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 38.59,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицина 33.91 38.59 35.69"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 33.91,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицина 33.91 38.59 35.69"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицина",
+    "round": "First ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 35.69,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицина 33.91 38.59 35.69"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 37.52,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Дентална медицина 31.45 37.52 34.58"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 31.45,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Дентална медицина 31.45 37.52 34.58"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Дентална медицина",
+    "round": "First ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 34.58,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Дентална медицина 31.45 37.52 34.58"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 35.62,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Фармация 27.40 35.62 28.63"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 27.4,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Фармация 27.40 35.62 28.63"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Фармация",
+    "round": "First ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 28.63,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Фармация 27.40 35.62 28.63"
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpavochnikBEO_2026_print_compressed.pdf",
+    "title": "Справочник за кандидат-студенти в специалности с обучение на български език 2026, МУ-Пловдив",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "„Магистър“ е сбор от утроената оценка от конкурсния изпит по биология, утроената оценка от конкурс- ния изпит по химия и оценката от ДЗИ по български език и литература. Максималният бал е 42.00, а минималният – 21.00."
+   },
+   {
+    "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpavochnikBEO_2026_print_compressed.pdf",
+    "title": "Справочник за кандидат-студенти в специалности с обучение на български език 2026, МУ-Пловдив",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "при оценка от кандидатстудентския изпит, по-ниска от среден (3,00), не се формира бал за участие в класиране."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "mup-nursing-midwifery-physician-assistant",
+  "universityId": "mu-plovdiv",
+  "specialties": [
+   "Медицинска сестра",
+   "Акушерка",
+   "Лекарски асистент"
+  ],
+  "fieldIds": [
+   "health"
+  ],
+  "programmeIds": [
+   "mup-nursing"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 36,
+  "options": [
+   {
+    "id": "ethics",
+    "label": "Ethics exam and matura in Bulgarian",
+    "terms": [
+     {
+      "weight": 4,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "other",
+        "name": "Етика",
+        "min": 3
+       }
+      ]
+     },
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "This is the 2026/2027 rule. The 2027/2028 one is not published yet.",
+   "The published minimum score is 18.00.",
+   "An entrance exam grade below 3.00 is a fail and you are not ranked.",
+   "Only if places stay free, people without the exam are ranked by twice the matura grade in Bulgarian plus twice the diploma grades in Biology and Chemistry. We do not calculate that.",
+   "Some past lowest scores, mostly for men, may come from that second way.",
+   "The scores are for Plovdiv. The branch in Pazardzhik has its own ranking.",
+   "If your diploma has both a matura grade and a school grade in Bulgarian, the matura grade counts.",
+   "If you finished school before the matura exams existed, the old school-leaving exam grade in Bulgarian counts.",
+   "If you went to school abroad, other rules apply to the Bulgarian grade. Ask the university."
+  ],
+  "cutoffs": [
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицинска сестра",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 25.92,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицинска сестра 21.20* 25.92* 25.50*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицинска сестра",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 21.2,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицинска сестра 21.20* 25.92* 25.50*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицинска сестра",
+    "round": "Third ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 25.5,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицинска сестра 21.20* 25.92* 25.50*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Акушерка",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 26.38,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Акушерка - 26.38* 28.28*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Акушерка",
+    "round": "Third ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 28.28,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Акушерка - 26.38* 28.28*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Лекарски асистент",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 30.7,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Лекарски асистент 30.20 30.70* 25.92*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Лекарски асистент",
+    "round": "Third ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 30.2,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Лекарски асистент 30.20 30.70* 25.92*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Лекарски асистент",
+    "round": "Third ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 25.92,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_Third_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Трето класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Лекарски асистент 30.20 30.70* 25.92*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицинска сестра",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 26.54,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицинска сестра 21.20* 26.54* 26.20*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицинска сестра",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 21.2,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицинска сестра 21.20* 26.54* 26.20*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Медицинска сестра",
+    "round": "First ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 26.2,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Медицинска сестра 21.20* 26.54* 26.20*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Акушерка",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 27.74,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Акушерка - 27.74* 28.28*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Акушерка",
+    "round": "First ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 28.28,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Акушерка - 27.74* 28.28*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Лекарски асистент",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "women",
+    "studyMode": "full_time",
+    "score": 31.64,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Лекарски асистент 19.96* 31.64* 25.92*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Лекарски асистент",
+    "round": "First ranking",
+    "quota": "state",
+    "group": "men",
+    "studyMode": "full_time",
+    "score": 19.96,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Лекарски асистент 19.96* 31.64* 25.92*"
+     }
+    ]
+   },
+   {
+    "academicYear": "2026/27",
+    "specialty": "Лекарски асистент",
+    "round": "First ranking",
+    "quota": "paid",
+    "group": "all",
+    "studyMode": "full_time",
+    "score": 25.92,
+    "evidence": [
+     {
+      "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/07/Min_Score_First_Ranking_2026_compressed.pdf",
+      "title": "КСК 2026: Минимални балове след Първо класиране, МУ-Пловдив",
+      "tier": 1,
+      "checkedAt": "2026-12-24",
+      "excerpt": "Лекарски асистент 19.96* 31.64* 25.92*"
+     }
+    ]
+   }
+  ],
+  "evidence": [
+   {
+    "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpavochnikBEO_2026_print_compressed.pdf",
+    "title": "Справочник за кандидат-студенти в специалности с обучение на български език 2026, МУ-Пловдив",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "е сбор от учетворената оценка от конкурсния изпит по етика и удвоената оценка от ДЗИ по български език и литература. Максималният бал е 36.00, а минималният – 18.00."
+   },
+   {
+    "url": "https://mu-plovdiv.bg/wp-content/uploads/2026/02/SpavochnikBEO_2026_print_compressed.pdf",
+    "title": "Справочник за кандидат-студенти в специалности с обучение на български език 2026, МУ-Пловдив",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "при оценка от кандидатстудентския изпит, по-ниска от среден (3,00), не се формира бал за участие в класиране."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "muv-medicine-dentistry-pharmacy",
+  "universityId": "mu-varna",
+  "specialties": [
+   "Медицина",
+   "Дентална медицина",
+   "Фармация"
+  ],
+  "fieldIds": [
+   "medicine",
+   "health"
+  ],
+  "programmeIds": [
+   "muv-medicine",
+   "muv-dental-medicine",
+   "muv-pharmacy"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 42,
+  "options": [
+   {
+    "id": "exams",
+    "label": "Matura in Bulgarian and two entrance exams",
+    "terms": [
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology",
+        "min": 3
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "chemistry",
+        "min": 3
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "This is the 2026/2027 rule. The 2027/2028 one is not published yet.",
+   "You need at least 25 to be ranked for a state-funded place.",
+   "An entrance exam grade below 3.00 is a fail and you are not ranked.",
+   "If you sit an exam more than once this year, the higher grade counts.",
+   "Women and men are ranked separately, so the lowest admitted score is different for each.",
+   "If your diploma has both a matura grade and a school grade in Bulgarian, the matura grade counts.",
+   "If you have no matura grade in Bulgarian, the school grade in your diploma counts.",
+   "If you went to school abroad, other rules apply to the Bulgarian grade. Ask the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.mu-varna.bg/BG/baloobrazuvane",
+    "title": "Образуване на бала и класиране за учебната 2026/2027 г., МУ-Варна",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "„Медицина\", „Дентална медицина\" и „Фармация\" се образува като сбор от: оценката от държавния зрелостен изпит по български език и литература и утроените оценки от конкурсните изпити по биология и химия в МУ-Варна."
+   },
+   {
+    "url": "https://www.mu-varna.bg/BG/baloobrazuvane",
+    "title": "Образуване на бала и класиране за учебната 2026/2027 г., МУ-Варна",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Максималният бал е 42,00, а минималният бал за участие в класирането за обучение по държавна поръчка е 25."
+   },
+   {
+    "url": "https://www.mu-varna.bg/BG/baloobrazuvane",
+    "title": "Образуване на бала и класиране за учебната 2026/2027 г., МУ-Варна",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Кандидат-студенти, които имат слаба оценка по един или два от конкурсните изпити, не формират бал и не участват в класиране"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "muv-nursing-midwifery-physiotherapy",
+  "universityId": "mu-varna",
+  "specialties": [
+   "Медицинска сестра",
+   "Акушерка",
+   "Кинезитерапия"
+  ],
+  "fieldIds": [
+   "health"
+  ],
+  "programmeIds": [
+   "muv-nursing"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "biology-test",
+    "label": "Matura in Bulgarian and the Biology test",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology",
+        "min": 3
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "This is the 2026/2027 rule. The 2027/2028 one is not published yet.",
+   "An entrance exam grade below 3.00 is a fail and you are not ranked.",
+   "If you sit an exam more than once this year, the higher grade counts.",
+   "Women and men are ranked separately, so the lowest admitted score is different for each.",
+   "If your diploma has both a matura grade and a school grade in Bulgarian, the matura grade counts.",
+   "If you finished school before the matura exams existed, the old school-leaving exam grade in Bulgarian counts.",
+   "If you went to school abroad, other rules apply to the Bulgarian grade. Ask the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.mu-varna.bg/BG/baloobrazuvane",
+    "title": "Образуване на бала и класиране за учебната 2026/2027 г., МУ-Варна",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "се образува като сбор от: оценката от държавния зрелостен изпит по български език и литература и утроената оценка от конкурсния изпит тест по биология в МУ-Варна. Максималният бал е 24,00."
+   },
+   {
+    "url": "https://www.mu-varna.bg/BG/baloobrazuvane",
+    "title": "Образуване на бала и класиране за учебната 2026/2027 г., МУ-Варна",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Кандидат-студенти, които имат слаба оценка по един или два от конкурсните изпити, не формират бал и не участват в класиране"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "mupl-medicine-pharmacy",
+  "universityId": "mu-pleven",
+  "specialties": [
+   "Медицина",
+   "Фармация"
+  ],
+  "fieldIds": [
+   "medicine",
+   "health"
+  ],
+  "programmeIds": [
+   "mupl-medicine",
+   "mupl-pharmacy"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 42,
+  "options": [
+   {
+    "id": "exams",
+    "label": "Matura in Bulgarian and two entrance exams",
+    "terms": [
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology",
+        "min": 3
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "chemistry",
+        "min": 3
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "You need at least 24.00 to be ranked.",
+   "An entrance exam grade below 3.00 is a fail and you are not ranked.",
+   "If you sit an exam more than once this year, the higher grade counts.",
+   "Women and men are ranked separately, so the lowest admitted score is different for each.",
+   "If you went to school abroad, other rules apply to the Bulgarian grade. Ask the university.",
+   "Winners (laureates) of national or international olympiads in Biology or Chemistry get 6.00 for that exam."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "се образува като сбор от оценката от държавния зрелостен изпит по български език и литература от дипломата за средно образование и утроените оценки от конкурсните работи по биология и химия."
+   },
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Максималният състезателен бал е 42,00 единици. В класирането не участват кандидат- студенти с бал по-нисък от 24,00 единици."
+   },
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "От участие в класирането отпадат кандидатите, които не са се явили на изпит или са получили оценка „Слаб 2”."
+   },
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "на лауреатите се признава оценка отличен 6,00 за този от тях, който е в съответствие с предмета на олимпиадата"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "mupl-veterinary-medicine",
+  "universityId": "mu-pleven",
+  "specialties": [
+   "Ветеринарна медицина"
+  ],
+  "fieldIds": [
+   "medicine"
+  ],
+  "programmeIds": [
+   "mupl-veterinary-medicine"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "biology",
+    "label": "Matura in Bulgarian and Biology",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology",
+        "min": 3
+       },
+       {
+        "kind": "matura",
+        "subject": "biology",
+        "name": "профилирана подготовка"
+       },
+       {
+        "kind": "matura",
+        "subject": "other",
+        "name": "Държавен изпит за ветеринарен техник"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "You need at least 12.00 to be ranked.",
+   "Only a profile-level matura in Biology counts. A general-level one does not.",
+   "An entrance exam grade below 3.00 is a fail and you are not ranked.",
+   "Women and men are ranked separately, so the lowest admitted score is different for each.",
+   "If you went to school abroad, other rules apply to the Bulgarian grade. Ask the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "медицина” се образува като сбор от оценката от държавния зрелостен изпит по български език и литература от дипломата за средно образование и утроената оценка от конкурсната работа по биология/държавния зрелостен изпит по биология профилирана подготовка/държавния изпит за придобиване на професионална квалификация „ветеринарен техник“."
+   },
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Максималният състезателен бал е 24,00 единици. В класирането не участват кандидат- студенти с бал по-нисък от 12,00 единици."
+   },
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "От участие в класирането отпадат кандидатите, които не са се явили на изпит или са получили оценка „Слаб 2”."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "mupl-nursing-midwifery-physiotherapy",
+  "universityId": "mu-pleven",
+  "specialties": [
+   "Медицинска сестра",
+   "Акушерка",
+   "Кинезитерапия"
+  ],
+  "fieldIds": [
+   "health"
+  ],
+  "programmeIds": [
+   "mupl-nursing"
+  ],
+  "academicYear": "2027/28",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "biology",
+    "label": "Matura in Bulgarian and Biology",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology",
+        "min": 3
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "other-matura",
+    "label": "Matura in Bulgarian and a second matura in another subject",
+    "terms": [
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     },
+     {
+      "weight": 2.1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "mathematics"
+       },
+       {
+        "kind": "matura",
+        "subject": "chemistry"
+       },
+       {
+        "kind": "matura",
+        "subject": "physics"
+       },
+       {
+        "kind": "matura",
+        "subject": "informatics"
+       },
+       {
+        "kind": "matura",
+        "subject": "information-technology"
+       },
+       {
+        "kind": "matura",
+        "subject": "geography"
+       },
+       {
+        "kind": "matura",
+        "subject": "history"
+       },
+       {
+        "kind": "matura",
+        "subject": "philosophy"
+       },
+       {
+        "kind": "matura",
+        "subject": "foreign-language"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "You need at least 10.00 to be ranked.",
+   "A second matura in a subject other than Biology is multiplied by 3 and then by 0.7. That is why we show 2.1 times.",
+   "Only women can apply for Midwifery in Pleven.",
+   "An entrance exam grade below 3.00 is a fail and you are not ranked.",
+   "If you sit an exam more than once this year, the higher grade counts.",
+   "Women and men are ranked separately, so the lowest admitted score is different for each.",
+   "If you went to school abroad, other rules apply to the Bulgarian grade. Ask the university."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Оценка от ДЗИ по български език и литература с коефициент 1;"
+   },
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "В зависимост от избора на кандидата се използва утроената оценка от изпита по биология, с коефициент 1 или втория ДЗИ, като ако ДЗИ е по биология е с коефициент 1, ако е по друг предмет е с коефициент 0,7."
+   },
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Максималният бал е 24,00 единици, а минималният – 10,00 единици."
+   },
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "От участие в класирането отпадат кандидатите, които не са се явили на изпит или са получили оценка „Слаб 2”."
+   },
+   {
+    "url": "https://www.mu-pleven.bg/forms/PL10-Pravilnik_zapriemnastudenti-2026.pdf",
+    "title": "Правилник за прием на студенти в МУ-Плевен за учебната 2027/2028 г.",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "За специалност „Акушерка” не се допуска кандидатстване на мъже."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "trakia-medicine",
+  "universityId": "trakia",
+  "specialties": [
+   "Медицина"
+  ],
+  "fieldIds": [
+   "medicine"
+  ],
+  "programmeIds": [
+   "trakia-medicine"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 42,
+  "options": [
+   {
+    "id": "exams",
+    "label": "Matura in Bulgarian and two entrance exams",
+    "terms": [
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology",
+        "min": 3
+       }
+      ]
+     },
+     {
+      "weight": 3,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "chemistry",
+        "min": 3
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "bulgarian"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "This is the 2026/2027 rule. The 2027/2028 one is not published yet.",
+   "You need at least 24.00 to be ranked.",
+   "An entrance exam grade below 3.00 is a fail and you are not ranked.",
+   "If you sit an exam more than once this year, the higher grade counts.",
+   "Women and men are ranked separately, so the lowest admitted score is different for each.",
+   "If you went to school abroad, other rules apply to the Bulgarian grade. Ask the university.",
+   "The university does not publish a maximum. 42.00 is what you get with 6.00 everywhere."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://trakia-uni.bg/wp-content/uploads/2026/08/SPRAV_2026-2027_26.08.26.pdf",
+    "title": "Справочник за кандидат-студенти 2026/2027, Тракийски университет",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "За специалност „Медицина” състезателният бал се образува от утроените оценки от конкурсните изпити по биология и по химия и оценката от държавния зрелостен изпит по български език и литература."
+   },
+   {
+    "url": "https://trakia-uni.bg/wp-content/uploads/2026/08/SPRAV_2026-2027_26.08.26.pdf",
+    "title": "Справочник за кандидат-студенти 2026/2027, Тракийски университет",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "В класирането участват кандидати с бал не по-нисък от 24,00."
+   },
+   {
+    "url": "https://trakia-uni.bg/wp-content/uploads/2026/08/SPRAV_2026-2027_26.08.26.pdf",
+    "title": "Справочник за кандидат-студенти 2026/2027, Тракийски университет",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "участват кандидат-студенти с оценки от изпитите/тестовете минимум среден (3,00) или с оценки от ДЗИ."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "trakia-veterinary-medicine",
+  "universityId": "trakia",
+  "specialties": [
+   "Ветеринарна медицина"
+  ],
+  "fieldIds": [
+   "medicine"
+  ],
+  "programmeIds": [
+   "trakia-veterinary-medicine"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 24,
+  "options": [
+   {
+    "id": "biology",
+    "label": "Biology exam or matura and two diploma grades",
+    "terms": [
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology",
+        "min": 3
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "matura",
+        "subject": "other",
+        "name": "Държавен изпит за ветеринарен техник"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "biology"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_subject",
+        "subject": "chemistry"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "This is the 2026/2027 rule. The 2027/2028 one is not published yet.",
+   "An entrance exam grade below 3.00 is a fail and you are not ranked.",
+   "If you sit an exam more than once this year, the higher grade counts.",
+   "If your main grade is from an exam and you also have a matura in Biology or Chemistry, the matura replaces the diploma grade. We use the diploma grades, so your real score can differ a little.",
+   "If a grade is missing from your diploma, the one from your certificate for the first stage of high school counts.",
+   "The university does not publish a maximum. 24.00 is what you get with 6.00 everywhere."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://trakia-uni.bg/wp-content/uploads/2026/08/SPRAV_2026-2027_26.08.26.pdf",
+    "title": "Справочник за кандидат-студенти 2026/2027, Тракийски университет",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "За специалност „Ветеринарна медицина” балът се образува от удвоената оценка от изпита по биология или ДЗИ по биология или оценката от държавен изпит за придобиване на професионална квалификация (ЗДИППК) от професионалните гимназии по ветеринарна медицина плюс оценките по биология и химия от дипломата за средно образование"
+   },
+   {
+    "url": "https://trakia-uni.bg/wp-content/uploads/2026/08/SPRAV_2026-2027_26.08.26.pdf",
+    "title": "Справочник за кандидат-студенти 2026/2027, Тракийски университет",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "участват кандидат-студенти с оценки от изпитите/тестовете минимум среден (3,00) или с оценки от ДЗИ."
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ },
+ {
+  "id": "ltu-veterinary-medicine",
+  "universityId": "ltu",
+  "specialties": [
+   "Ветеринарна медицина"
+  ],
+  "fieldIds": [
+   "medicine"
+  ],
+  "programmeIds": [
+   "ltu-veterinary-medicine"
+  ],
+  "academicYear": "2026/27",
+  "maxScore": 30,
+  "options": [
+   {
+    "id": "exam",
+    "label": "University Biology exam",
+    "terms": [
+     {
+      "weight": 2,
+      "anyOf": [
+       {
+        "kind": "entrance_exam",
+        "subject": "biology"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "biology",
+        "name": "профилирана подготовка"
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "biology"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "chemistry"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "chemistry"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "profile-matura",
+    "label": "Profile-level Biology matura or veterinary technician exam",
+    "terms": [
+     {
+      "weight": 1.8,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "biology",
+        "name": "профилирана подготовка"
+       },
+       {
+        "kind": "matura",
+        "subject": "other",
+        "name": "Държавен изпит за ветеринарен техник"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "biology",
+        "name": "профилирана подготовка"
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "biology"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "chemistry"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "chemistry"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "general-matura",
+    "label": "General-level Biology matura",
+    "terms": [
+     {
+      "weight": 1.5,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "biology"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "diploma_average"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "biology",
+        "name": "профилирана подготовка"
+       },
+       {
+        "kind": "matura",
+        "subject": "biology"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "biology"
+       }
+      ]
+     },
+     {
+      "weight": 1,
+      "anyOf": [
+       {
+        "kind": "matura",
+        "subject": "chemistry"
+       },
+       {
+        "kind": "diploma_subject",
+        "subject": "chemistry"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "This is the 2026/2027 rule. The 2027/2028 one is not published yet.",
+   "In the Biology and Chemistry parts, a matura grade must be used if you have one, even if your diploma grade is higher. We use the higher one, so check this.",
+   "If you finished school before 2022, any Biology matura counts 1.5 times.",
+   "If a grade is missing from your diploma, the one from your certificate for the first stage of high school counts."
+  ],
+  "cutoffs": [],
+  "evidence": [
+   {
+    "url": "https://ltu.bg/%D0%BF%D1%80%D0%B8%D0%B5%D0%BC/%D0%B1%D0%B0%D0%BB%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%B5/",
+    "title": "Балообразуване, ЛТУ",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "С оценка от изпит по Биология в ЛТУ – умножена с коефициент 2; С оценка от ДЗИ по Биология (профил) - умножена с коефициент 1,8; С оценка от държавен изпит за придобиване на професионална квалификация \"ветеринарен техник\" с коефициент 1,8; С оценка от ДЗИ по Биология (общообразователен) - умножена с коефициент 1,5;"
+   },
+   {
+    "url": "https://ltu.bg/%D0%BF%D1%80%D0%B8%D0%B5%D0%BC/%D0%B1%D0%B0%D0%BB%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%B5/",
+    "title": "Балообразуване, ЛТУ",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "Оценката от ДЗИ по Химия (при липса на оценка от положен зрелостен изпит се взема оценката по Химия от дипломата за средно образование"
+   },
+   {
+    "url": "https://ltu.bg/%D0%BF%D1%80%D0%B8%D0%B5%D0%BC/%D0%B1%D0%B0%D0%BB%D0%BE%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D1%83%D0%B2%D0%B0%D0%BD%D0%B5/",
+    "title": "Балообразуване, ЛТУ",
+    "tier": 1,
+    "checkedAt": "2026-12-24",
+    "excerpt": "МАКСИМАЛЕН БАЛ: 30"
+   }
+  ],
+  "status": "sourced",
+  "checkedAt": "2026-12-24"
+ }
+]

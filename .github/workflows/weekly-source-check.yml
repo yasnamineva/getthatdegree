@@ -1,0 +1,48 @@
+# Opens every official page again, updates what changed, tests the result and publishes it.
+# Needs the repository secret ANTHROPIC_API_KEY. Vercel deploys when main changes.
+name: Weekly source check
+
+on:
+  schedule:
+    - cron: "0 3 * * 1" # Mondays, 05:00 or 06:00 in Sofia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-source-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: npm ci
+      - name: AI key is set
+        run: test -n "$ANTHROPIC_API_KEY" || { echo "Add the repository secret ANTHROPIC_API_KEY."; exit 1; }
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      - name: Check the official pages
+        run: node scripts/recheck-sources.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      # Nothing is published unless all of these pass.
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - name: Publish
+        run: |
+          # Vercel publishes a private repository only for commits by a project member, so not as a bot.
+          git config user.name "$(git log -1 --format=%an)"
+          git config user.email "$(git log -1 --format=%ae)"
+          git add src/data src/i18n/bg/records-auto.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Weekly check of official sources"
+          git push

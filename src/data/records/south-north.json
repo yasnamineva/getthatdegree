@@ -1,0 +1,2953 @@
+[
+  {
+    "programmeId": "bocconi-bemacs",
+    "officialTitle": "Management and Computer Science (BMACS)",
+    "award": "BSc in Management and Computer Science",
+    "degreeLevel": "bachelor",
+    "campus": "Milan",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://www.unibocconi.it/en/programs/bachelor-science/management-and-computer-science",
+    "admissionsUrl": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+    "applicationPortal": {
+      "name": "Bocconi Apply2B",
+      "url": "https://apply.unibocconi.it/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives access to bachelor studies in the country it comes from, awarded after at least 12 years of education.",
+        "mandatory": "required",
+        "applicantCategory": "International applicants (non-Italian secondary school)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/secondary-school-diplomas",
+            "title": "Bocconi: Secondary school diplomas",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The diploma must be awarded after at least 12 years of education (starting from the first year of primary school)"
+          }
+        ]
+      },
+      {
+        "id": "selection-test",
+        "type": "admission_test",
+        "summary": "You must already have a score from the Bocconi online test, the SAT or the ACT before you apply; it counts for 55% of the selection.",
+        "mandatory": "required",
+        "applicantCategory": "International applicants (non-Italian secondary school)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "1. Selection test score — 55%"
+          },
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Before submitting your online application, you must have already taken a selection test (Bocconi online test, SAT or ACT) and have also obtained your test score."
+          }
+        ],
+        "value": {
+          "admissionTest": "Bocconi online test, SAT or ACT"
+        }
+      },
+      {
+        "id": "gpa-selection",
+        "type": "selection",
+        "summary": "Applicants are ranked for a limited number of places: 55% test score and 45% grades from the third-last and second-last school years.",
+        "mandatory": "required",
+        "applicantCategory": "International applicants (non-Italian secondary school)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "2. Third-last and second-last year GPA — 45 %"
+          },
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The evaluation of applicants is based solely on these two elements."
+          }
+        ]
+      },
+      {
+        "id": "english-b2",
+        "type": "language",
+        "summary": "You must meet the B2 English requirement to enrol, for example IELTS Academic 6.5 with at least 6.0 in every section, C1 Advanced or B2 First 173, C2 Proficiency 180, TOEFL iBT 4.5 (88) or Duolingo 110.",
+        "mandatory": "required",
+        "applicantCategory": "Admitted students, programmes taught in English",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/english-certificates-accepted-enrollment",
+            "title": "Bocconi: English certificates accepted for enrollment",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "English certificates for enrollment to programs taught in English (B2)"
+          },
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/english-certificates-accepted-enrollment",
+            "title": "Bocconi: English certificates accepted for enrollment",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "6.5 with at least 6.0 in every section"
+          },
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "check the list of certificates and diplomas accepted to fulfil the English requirement for enrollment, in case of admission."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "at least 6.0 in every section"
+            },
+            {
+              "test": "cambridge",
+              "min": 173,
+              "components": "B2 First or C1 Advanced; C2 Proficiency needs 180"
+            },
+            {
+              "test": "duolingo",
+              "min": 110
+            }
+          ]
+        }
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload the final-grade transcripts for your third-last and second-last school years, issued by the school and translated into English or Italian.",
+        "mandatory": "required",
+        "applicantCategory": "International applicants (non-Italian secondary school)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/gpa-and-high-school-curriculum",
+            "title": "Bocconi: GPA and high school curriculum",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Transcripts must be officially issued by the school and translated in English or Italian. A school translation with stamp and signature will be accepted."
+          },
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/gpa-and-high-school-curriculum",
+            "title": "Bocconi: GPA and high school curriculum",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "if you are graduating in the Summer of 2027, you will need to provide transcripts from the Summer of 2025 and the Summer of 2026"
+          }
+        ],
+        "value": {
+          "responsible": "school",
+          "format": "Official school transcript with English or Italian translation"
+        }
+      },
+      {
+        "id": "test-report",
+        "type": "document",
+        "summary": "Upload at least one selection test score report.",
+        "mandatory": "required",
+        "applicantCategory": "International applicants (non-Italian secondary school)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Test score report (at least one)"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "final-diploma",
+        "type": "document",
+        "summary": "If admitted, upload a copy of your final diploma by the end of July.",
+        "mandatory": "conditional",
+        "condition": "Only after you are admitted",
+        "applicantCategory": "Admitted students",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/secondary-school-diplomas",
+            "title": "Bocconi: Secondary school diplomas",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "By the end of July preceding the start of the academic year of enrollment ( by the end of August for British qualifications) students will need to upload a copy of their final diploma through the Apply2B portal"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "minimum-age",
+        "type": "other",
+        "summary": "If you are not an Italian citizen or resident, you must be at least 17 on 1 September 2027, and you need an appointed guardian until you turn 18.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants who are not Italian citizens and not resident in Italy",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "who will be under the age of 17 as of 1 September 2027 (born after 1 September 2010), cannot be considered for admission"
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition and fees, first year, before any waiver",
+        "feeCategory": "First-year BSc and Law students (one standard fee)",
+        "appliesToBulgarian": true,
+        "amount": 17700,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "This is the full price. Partial waivers of 20%, 40%, 60% or 80% exist; you apply for them separately. The page is marked \"Being updated\".",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/fees",
+            "title": "Bocconi: Bachelor fees a.y. 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "For 2027-28 a.y., for students enrolled to their first year in a Bachelor of Science or Law programme, tuition and fees at Bocconi are set at € 17,700 per year."
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "All applicants",
+        "appliesToBulgarian": true,
+        "amount": 100,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "Not refunded.",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "For every application you want to submit, an application fee of €100 is required"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "early-close",
+        "label": "Early Session: application deadline",
+        "type": "application_close",
+        "date": "2026-09-29",
+        "time": "15:00",
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "International applicants (non-Italian secondary school)",
+        "status": "confirmed",
+        "note": "This round is closed.",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Early Session 2 - 29 September 2026 (3:00pm Italian time)"
+          }
+        ]
+      },
+      {
+        "id": "winter-open",
+        "label": "Winter Session: applications open",
+        "type": "application_open",
+        "date": "2026-11-25",
+        "time": null,
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "International applicants (non-Italian secondary school)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Winter Session 25 November 2026 - 26 January 2027 (3:00pm Italian time)"
+          }
+        ]
+      },
+      {
+        "id": "winter-test-booking",
+        "label": "Winter Session: last day to book the Bocconi online test",
+        "type": "test_booking",
+        "date": "2027-01-19",
+        "time": null,
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "International applicants (non-Italian secondary school)",
+        "status": "confirmed",
+        "note": "The last test date is 21 January 2027, if places are left.",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "may book one or more test attempts on the dedicated web testing platform from 13 July 2026 to 19 January 2027"
+          }
+        ]
+      },
+      {
+        "id": "winter-close",
+        "label": "Winter Session: application deadline",
+        "type": "application_close",
+        "date": "2027-01-26",
+        "time": "15:00",
+        "timezone": "Europe/Rome",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "International applicants (non-Italian secondary school)",
+        "status": "confirmed",
+        "note": "Second and last round for international applicants. The test score and application fee must be in by then.",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Winter Session 25 November 2026 - 26 January 2027 (3:00pm Italian time)"
+          }
+        ]
+      },
+      {
+        "id": "winter-results",
+        "label": "Winter Session: results",
+        "type": "decision",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "International applicants (non-Italian secondary school)",
+        "status": "unverified",
+        "note": "Bocconi only says \"mid March 2027\", not an exact day.",
+        "evidence": [
+          {
+            "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/application-and-admissions/admissions",
+            "title": "Bocconi: Bachelor admissions 2027-28",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "26 January 2027 (3:00pm Italian time) mid March 2027"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/deadlines-and-procedure-ay-2027-28",
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Bocconi no longer lists \"Economics, Management and Computer Science (BEMACS)\" for 2027-28. The old web address now opens \"Management and Computer Science (BMACS)\" and the course code is the same (TR10R), so it looks like a new name for the same degree, but no page we read says so outright. Ask Bocconi to confirm.",
+      "Requirements, fees and dates here are the shared Bocconi rules for all Undergraduate School bachelors in 2027-28.",
+      "Does a Bulgarian diploma need any extra statement? The \"Diploma requirements\" attachment was not read.",
+      "The English certificate page does not show which academic year it covers."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "unibo-business-economics",
+    "officialTitle": "Business and Economics (CLaBE)",
+    "award": "Laurea (first cycle degree), class L-18",
+    "degreeLevel": "bachelor",
+    "campus": "Bologna",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://corsi.unibo.it/1cycle/CLaBE",
+    "admissionsUrl": "https://corsi.unibo.it/1cycle/CLaBE/how-to-enrol",
+    "applicationPortal": {
+      "name": "Studenti Online",
+      "url": "https://studenti.unibo.it/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need a school diploma earned after at least 12 years of schooling that gives access to university in Italy (2026/27 rules).",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a qualification obtained abroad",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://corsi.unibo.it/1cycle/CLaBE/how-to-enrol",
+            "title": "University of Bologna: Business and Economics, how to enrol",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Qualification obtained abroad at the end of a school period of at least twelve years, granting access to university training in Italy"
+          }
+        ]
+      },
+      {
+        "id": "sat",
+        "type": "admission_test",
+        "summary": "You must take the digital SAT to apply; no minimum score is required (2026/27 call).",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://corsi.unibo.it/1cycle/CLaBE/how-to-enrol",
+            "title": "University of Bologna: Business and Economics, how to enrol",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Completing the test is necessary to apply to CLABE."
+          },
+          {
+            "url": "https://corsi.unibo.it/1cycle/CLaBE/how-to-enrol",
+            "title": "University of Bologna: Business and Economics, how to enrol",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Ranking is in descending order, based solely on the score obtained in the SAT. No minimum score is required."
+          }
+        ],
+        "value": {
+          "admissionTest": "SAT"
+        }
+      },
+      {
+        "id": "ranking",
+        "type": "selection",
+        "summary": "Places are limited and are given only by SAT score; in 2026/27 EU applicants had 85 places in the first round and 60 in the second.",
+        "mandatory": "required",
+        "applicantCategory": "EU and EU-assimilated citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://corsi.unibo.it/1cycle/CLaBE/how-to-enrol",
+            "title": "University of Bologna: Business and Economics, how to enrol",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "85 places for EU and EU-assimilated citizens"
+          },
+          {
+            "url": "https://corsi.unibo.it/1cycle/CLaBE/how-to-enrol",
+            "title": "University of Bologna: Business and Economics, how to enrol",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "intake: 60 places for EU and EU-assimilated citizens"
+          }
+        ]
+      },
+      {
+        "id": "english-b2",
+        "type": "language",
+        "summary": "You need English at B2 level or higher, and taking the SAT counts as proof (2026/27 call).",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://corsi.unibo.it/s/3394/p/en/enrolling-clabe/clabe-clame-call-for-applications-2025_26-1.pdf",
+            "title": "University of Bologna: CLABE-CLAME call for applications 2026/2027 (English translation)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A good proficiency (B2 level at least) in English is required. Candidates are considered to have met the language requirement by taking the SAT Test since it is held in English."
+          }
+        ]
+      },
+      {
+        "id": "sat-report",
+        "type": "document",
+        "summary": "The College Board must send your official SAT score to the University of Bologna before the deadline of the round (2026/27 call).",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://corsi.unibo.it/s/3394/p/en/enrolling-clabe/clabe-clame-call-for-applications-2025_26-1.pdf",
+            "title": "University of Bologna: CLABE-CLAME call for applications 2026/2027 (English translation)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "you can be admitted to the selection procedure only if your SAT score has been received by the University of Bologna within the deadline established for each intake"
+          }
+        ],
+        "value": {
+          "responsible": "test_provider",
+          "format": "Sent directly by the College Board"
+        }
+      },
+      {
+        "id": "diploma-original",
+        "type": "document",
+        "summary": "To enrol, provide your original school diploma, translated and with confirmation that it is authentic.",
+        "mandatory": "conditional",
+        "condition": "Only when you enrol after being selected",
+        "applicantCategory": "Students enrolling with a foreign qualification",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/enrolling-in-first-or-single-cycle-degree-programme-foreign-qualification",
+            "title": "University of Bologna: enrolling with a foreign qualification",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "your original secondary school diploma, translated and supported by confirmation of authenticity"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Original with translation and confirmation of authenticity; exemptions exist"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-max",
+        "kind": "tuition",
+        "label": "Highest yearly contribution (you may pay less, depending on family income)",
+        "feeCategory": "Income-based fee: maximum for first cycle programmes",
+        "appliesToBulgarian": true,
+        "amount": 2040,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "This is the maximum, not a typical fee. The fee depends on family income; first-year students at or below €27,000 on the income indicator pay only the fixed €157.04. The fixed part is extra. Business and Economics is not in the list of first cycle programmes with a higher maximum, so the standard maximum applies. The 2027/28 amounts are not published.",
+        "evidence": [
+          {
+            "url": "https://www.unibo.it/en/attachments/Tabellaimportimassimi2627.pdf",
+            "title": "University of Bologna: maximum all-inclusive contribution 2026/2027 (Italian)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Corsi di primo ciclo: 2.040,00 €"
+          },
+          {
+            "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines",
+            "title": "University of Bologna: fees and exemptions 2026/27",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If you submit the required documentation and meet the criteria, you pay less. If you do not submit it or you are not entitled to an exemption, you pay the full amount."
+          }
+        ],
+        "isMaximum": true
+      },
+      {
+        "id": "fixed-instalment",
+        "kind": "other",
+        "label": "Fixed yearly instalment, paid by everyone",
+        "feeCategory": "All students",
+        "appliesToBulgarian": true,
+        "amount": 157.04,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "Paid on top of the income-based part. The 2027/28 amount is not published.",
+        "evidence": [
+          {
+            "url": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines",
+            "title": "University of Bologna: fees and exemptions 2026/27",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Since the fixed instalment is always due, the amount to be paid each year ranges from a minimum of €157.04 to a maximum that varies depending on the programme you enrol on."
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Selection fee",
+        "feeCategory": "All applicants",
+        "appliesToBulgarian": true,
+        "amount": 20,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2026/27",
+        "status": "sourced",
+        "note": "From the 2026/27 call. Not refunded.",
+        "evidence": [
+          {
+            "url": "https://corsi.unibo.it/1cycle/CLaBE/how-to-enrol",
+            "title": "University of Bologna: Business and Economics, how to enrol",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Pay the €20 fee through the PagoPA platform."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "first-selection-close",
+        "label": "First selection: application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "EU applicants with a foreign diploma",
+        "status": "unverified",
+        "note": "The 2027/28 call is not published yet. The page still shows the dates for 2026/27.",
+        "evidence": [
+          {
+            "url": "https://corsi.unibo.it/1cycle/CLaBE/how-to-enrol",
+            "title": "University of Bologna: Business and Economics, how to enrol",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "First selection: 10 February 2026 to 4 May 2026, 1:00pm"
+          }
+        ]
+      },
+      {
+        "id": "second-selection-close",
+        "label": "Second selection: application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "EU applicants with a foreign diploma",
+        "status": "unverified",
+        "note": "The 2027/28 call is not published yet. The page still shows the dates for 2026/27.",
+        "evidence": [
+          {
+            "url": "https://corsi.unibo.it/1cycle/CLaBE/how-to-enrol",
+            "title": "University of Bologna: Business and Economics, how to enrol",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Second selection: 5 May 2026 to 3 July 2026, 1:00pm"
+          }
+        ]
+      },
+      {
+        "id": "extraordinary-selection-close",
+        "label": "Extraordinary selection: application deadline (only if places are left)",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "EU applicants with a foreign diploma",
+        "status": "unverified",
+        "note": "The 2027/28 call is not published yet. The page still shows the dates for 2026/27.",
+        "evidence": [
+          {
+            "url": "https://corsi.unibo.it/1cycle/CLaBE/how-to-enrol",
+            "title": "University of Bologna: Business and Economics, how to enrol",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Any extraordinary selection: 3 September 2026 to 11 September 2026, 1:00 pm"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": "https://www.unibo.it/en/study/enrolment-fees-and-other-procedures/degree-programmes/tuition-fees-and-exemptions/fees-and-exemptions-amounts-deadlines",
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "The 2027/28 call for applications was not published on 23 December 2026. Check again from January 2027: last cycle the first round opened on 10 February.",
+      "Will the 2027/28 selection still use only the SAT, and from which date will SAT results count?",
+      "Which income documents does a Bulgarian family have to provide, and by when, for 2027/28?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "cbs-ibp",
+    "officialTitle": "BSc in International Business and Politics",
+    "award": "Bachelor of Science (BSc)",
+    "degreeLevel": "bachelor",
+    "campus": "Copenhagen",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/bsc-international-business-and-politics",
+    "admissionsUrl": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+    "applicationPortal": {
+      "name": "optagelse.dk",
+      "url": "https://www.optagelse.dk/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "A Bulgarian Diploma za Sredno Obrazovanie counts as equal to a Danish upper secondary exam (assessment for the 2026 round).",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The following convertible upper secondary exams are equivalent to a Danish upper secondary exam: Diploma za (Zavarsheno) Sredno Obrazovanie / za Sredno Obrazovanie"
+          },
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The following assessments are only valid for the 2026 admission round."
+          }
+        ]
+      },
+      {
+        "id": "english-b",
+        "type": "subject",
+        "summary": "You need English at Danish level B with a grade of at least 6.0, which CBS matches to English as first foreign language (556 classes) with a Bulgarian grade of 5.31.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "English B: English as first foreign language (556 classes)"
+          },
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Danish grade6.0 = local grade 5,31"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "English"
+          ]
+        }
+      },
+      {
+        "id": "mathematics-b",
+        "type": "subject",
+        "summary": "You need Mathematics at Danish level B, which CBS matches to Mathematics studied as a profiled subject (профилирана подготовка), passed with at least 3.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Mathematics B: Mathematics studied as a specialised subject ( Профилирана подготовка)"
+          },
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Danish grade 2.0 = local grade 3"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "social-b",
+        "type": "subject",
+        "summary": "You need History, Social Studies or a similar subject at Danish level B, which CBS matches to at least 200 classes of History and/or Social Studies in grades 10 to 12.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Social Studies B: Minimum total number of 200 classes (in History and / or Social Studies) in years 10, 11 and 12"
+          }
+        ]
+      },
+      {
+        "id": "english-a",
+        "type": "language",
+        "summary": "You must also have English at Danish level A, either from school (first foreign language with 556 classes plus intensive study with 648 classes) or with an accepted test.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants to English-taught programmes",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "English as first foreign language (556 classes) and English Intense Study (648 classes)."
+          },
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/bsc-international-business-and-politics",
+            "title": "CBS: BSc in International Business and Politics",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Language requirement: A"
+          }
+        ]
+      },
+      {
+        "id": "english-a-test",
+        "type": "language",
+        "summary": "If school English is not enough for level A, you can use IELTS Academic 7.0 with at least 6.0 in each part, TOEFL iBT 5 with 4.5 in each part (new scale), or Cambridge C1 Advanced 185 or C2 Proficiency 200.",
+        "mandatory": "conditional",
+        "condition": "If your school English does not count as level A. IELTS and TOEFL only work if you already have English level B with at least 6.0; a Cambridge exam covers both.",
+        "applicantCategory": "Applicants to English-taught programmes",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "an overall score of at least 7.0 and a minimum score of 6.0 for each of the four different sections"
+          },
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You can only take a language test to fulfil the language requirement English level A if you have already passed English level B with a minimum grade of 6.0."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 7.0,
+              "components": "at least 6.0 in each section"
+            },
+            {
+              "test": "cambridge",
+              "min": 185,
+              "components": "C1 Advanced; C2 Proficiency needs 200"
+            }
+          ]
+        }
+      },
+      {
+        "id": "quota-1",
+        "type": "selection",
+        "summary": "In Quota 1 you are ranked only by your diploma average, converted to the Danish scale.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants whose diploma average can be converted",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Quota 1: You are only assessed on the GPA from your upper secondary exam."
+          },
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Since we can convert your GPA to the Danish scale, you can be assessed in both Quota 1 and Quota 2."
+          }
+        ]
+      },
+      {
+        "id": "quota-2",
+        "type": "selection",
+        "summary": "In Quota 2 CBS looks at your motivational essay, your activities after school and your grades in the required subjects; Bulgarian technical and business diplomas are assessed only in Quota 2.",
+        "mandatory": "conditional",
+        "condition": "If you apply in Quota 2, or your diploma is technical or specialises in business",
+        "applicantCategory": "Quota 2 applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Quota 2: We make an overall assessment based on:"
+          },
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "As we cannot directly convert your GPA or any of your other grades to the Danish grading scale, you can only be assessed in Quota 2."
+          }
+        ]
+      },
+      {
+        "id": "diploma-transcript",
+        "type": "document",
+        "summary": "Upload your diploma and a grade transcript for years 10, 11 and 12.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Grade transcript for years 10, 11 and 12"
+          }
+        ],
+        "value": {
+          "responsible": "school",
+          "format": "Official diploma and transcript, with a translation if relevant"
+        }
+      },
+      {
+        "id": "motivational-essay",
+        "type": "document",
+        "summary": "For Quota 2, upload a motivational essay that you wrote yourself.",
+        "mandatory": "conditional",
+        "condition": "If you want to be assessed in Quota 2",
+        "applicantCategory": "Quota 2 applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Your motivational essay(s) must be uploaded to your application in the application portal optagelse.dk by the application deadline 15 March 12.00 noon."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "File name must include \"Motivational Essay\""
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No tuition for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "EU/EEA and Swiss citizens do not need to pay the application fee or tuition fees."
+          }
+        ]
+      },
+      {
+        "id": "application-fee-eu",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "once",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No application fee for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "EU/EEA and Swiss citizens do not need to pay the application fee or tuition fees."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "quota-1-close",
+        "label": "Quota 1: application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "International upper secondary exam, EU/EEA citizen",
+        "status": "unverified",
+        "note": "CBS says this deadline is the same every year: 15 March at 12:00 noon CET. No CBS page read gives it with the year 2027, so check before you rely on it. With a non-Danish diploma, Quota 1 also closes in March, not in July.",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Please be aware that the application deadline for bachelor programmes in Denmark is always 15 March, 12:00 noon (CET)"
+          },
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Quota 1 15 March 12.00 CET"
+          }
+        ]
+      },
+      {
+        "id": "quota-2-close",
+        "label": "Quota 2: application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "International upper secondary exam, EU/EEA citizen",
+        "status": "unverified",
+        "note": "CBS says this deadline is the same every year: 15 March at 12:00 noon CET. No CBS page read gives it with the year 2027, so check before you rely on it. The essay and proof of activities are due at the same time.",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Please be aware that the application deadline for bachelor programmes in Denmark is always 15 March, 12:00 noon (CET)"
+          },
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Quota 2 15 March 12.00 CET"
+          }
+        ]
+      },
+      {
+        "id": "final-diploma",
+        "label": "Upload your final diploma, transcript and language test results",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Applicants who finish school after the application deadline",
+        "status": "unverified",
+        "note": "CBS gives 5 July at 12:00 noon CET without a year. Confirm it for 2027.",
+        "evidence": [
+          {
+            "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
+            "title": "CBS: Application and admission, bachelor",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You have until 5 July at 12.00 noon CET to upload the required documentation."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "CBS publishes deadlines without a year. Confirm 15 March 2027 (both quotas) and 5 July 2027 on optagelse.dk or with CBS.",
+      "The Bulgarian diploma assessment is valid only for the 2026 round. CBS says an updated one comes before the next round opens.",
+      "No page read says outright that the programme takes students in September 2027, though CBS lists 2027 admission events for it.",
+      "Two CBS news pages about the deadlines returned an error (403) and were not read."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "lund-development-studies",
+    "officialTitle": "Development Studies - Bachelor of Science Programme",
+    "award": "Bachelor of Science in Development Studies",
+    "degreeLevel": "bachelor",
+    "campus": "Lund",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "Autumn 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV",
+    "admissionsUrl": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV/how-to-apply",
+    "applicationPortal": {
+      "name": "University Admissions in Sweden",
+      "url": "https://www.universityadmissions.se/"
+    },
+    "requirements": [
+      {
+        "id": "general-entry",
+        "type": "academic",
+        "summary": "You need a completed secondary school diploma that gives general entry to higher education; the Bulgarian diploma meets this.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/bulgaria/",
+            "title": "University Admissions in Sweden: Bulgaria, documents for bachelor applicants",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "A Secondary School Certificate meets the general criteria."
+          }
+        ]
+      },
+      {
+        "id": "social-studies",
+        "type": "subject",
+        "summary": "You need Social Studies equal to the Swedish upper secondary course Social Studies 1b.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV",
+            "title": "Lund University: Development Studies, Bachelor of Science Programme",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "General requirements and studies equivalent to Swedish Upper Secondary School courses English 6/English level 2 and Social Studies 1b or 1a1+1a2/Social Studies level 1b or level 1a2"
+          }
+        ]
+      },
+      {
+        "id": "english-6",
+        "type": "language",
+        "summary": "You need English equal to the Swedish course English 6, which you can meet in school with profiled English as first modern language or B2 English in the national exam.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian diploma from 2022 or later",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/bulgaria/",
+            "title": "University Admissions in Sweden: Bulgaria, documents for bachelor applicants",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "you graduated from upper secondary school in 2022 or later and studied an advanced English course \"профилирана подготовка\" (as your first modern language), or you passed English at B2 level in your national examination"
+          }
+        ]
+      },
+      {
+        "id": "english-6-test",
+        "type": "language",
+        "summary": "If school English does not count, you can use IELTS Academic 6.5 with no part below 5.5, TOEFL iBT 4.5 with no part below 4 (new scale), PTE Academic 62 with writing 61, or Cambridge C1 Advanced 180.",
+        "mandatory": "conditional",
+        "condition": "If you cannot show the English level with your school studies",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+            "title": "University Admissions in Sweden: English language requirements",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "For English 6/English Level 2*: an overall score of 6.5 and no section below 5.5"
+          },
+          {
+            "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+            "title": "University Admissions in Sweden: English language requirements",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "C1 Advanced (CAE), minimum overall score 180"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "no section below 5.5"
+            },
+            {
+              "test": "cambridge",
+              "min": 180,
+              "components": "C1 Advanced"
+            },
+            {
+              "test": "pte",
+              "min": 62,
+              "components": "writing 61"
+            }
+          ]
+        }
+      },
+      {
+        "id": "selection-gpa",
+        "type": "selection",
+        "summary": "In the first round all places go by diploma average; in the second round 66% go by diploma average and 34% by the Swedish national aptitude test.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV",
+            "title": "Lund University: Development Studies, Bachelor of Science Programme",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "In the early international admissions round seats are allocated entirely through the general average (GPA) of your higher secondary school leaving certificate."
+          },
+          {
+            "url": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV",
+            "title": "Lund University: Development Studies, Bachelor of Science Programme",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "66 %, The Swedish national university aptitude test: 34 %"
+          }
+        ]
+      },
+      {
+        "id": "diploma-doc",
+        "type": "document",
+        "summary": "Send your diploma with final grades and the certificate for the completed first stage of high school, in Bulgarian with an official English or Swedish translation.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian diploma from 2022 or later",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/bulgaria/",
+            "title": "University Admissions in Sweden: Bulgaria, documents for bachelor applicants",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "please submit your secondary school diploma with final school grades transcript (Диплома за средно образование)"
+          },
+          {
+            "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/bulgaria/",
+            "title": "University Admissions in Sweden: Bulgaria, documents for bachelor applicants",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Exams completed in 2022 and later require Certificate of Completed First Stage of High School Education"
+          },
+          {
+            "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/country-instructions/bulgaria/",
+            "title": "University Admissions in Sweden: Bulgaria, documents for bachelor applicants",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must also provide an official translation* of your documents."
+          }
+        ],
+        "value": {
+          "responsible": "school",
+          "format": "Original language plus official translation into English or Swedish"
+        }
+      },
+      {
+        "id": "id-doc",
+        "type": "document",
+        "summary": "Send a copy of your passport or ID card.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV/how-to-apply",
+            "title": "Lund University: how to apply, Development Studies",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "passport/ID card and"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "Citizens of the EU, EEA and Switzerland",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "SEK",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "No tuition for EU citizens. You must prove your citizenship.",
+        "evidence": [
+          {
+            "url": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV",
+            "title": "Lund University: Development Studies, Bachelor of Science Programme",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "There are no tuition fees for citizens of the European Union (EU), the European Economic Area (EEA) and Switzerland."
+          }
+        ]
+      },
+      {
+        "id": "application-fee-eu",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Citizens of the EU, EEA and Switzerland",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "SEK",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "No application fee for EU citizens, but you must send proof of citizenship by the document deadline.",
+        "evidence": [
+          {
+            "url": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV/how-to-apply",
+            "title": "Lund University: how to apply, Development Studies",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "There is no application fee for citizens of: the European Union (EU)"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "round-1-open",
+        "label": "First round: applications open",
+        "type": "application_open",
+        "date": "2026-10-16",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "First admissions round (international applicants)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions in Sweden: autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "16 October 2026 Application round opens"
+          }
+        ]
+      },
+      {
+        "id": "round-1-close",
+        "label": "First round: application deadline",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "First admissions round (international applicants)",
+        "status": "confirmed",
+        "note": "You make one application for all Swedish universities. First round: if you finish school in 2027 you cannot send a final transcript in time, so your chance of a place is limited.",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions in Sweden: autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "15 January 2027 Application deadline"
+          },
+          {
+            "url": "https://www.lunduniversity.lu.se/study/development-studies-bachelor-of-science-programme-SGUTV",
+            "title": "Lund University: Development Studies, Bachelor of Science Programme",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Autumn Semester 2027 Apply by 15 January."
+          }
+        ]
+      },
+      {
+        "id": "round-1-documents",
+        "label": "First round: documents and proof of EU citizenship",
+        "type": "document_upload",
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "First admissions round (international applicants)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions in Sweden: autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "1 February Deadline to document fee exempt status 1 February Supporting documentation deadline"
+          }
+        ]
+      },
+      {
+        "id": "round-1-results",
+        "label": "First round: results",
+        "type": "decision",
+        "date": "2027-04-08",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "First admissions round (international applicants)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions in Sweden: autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "8 April Admissions results published for Bachelor's"
+          }
+        ]
+      },
+      {
+        "id": "round-2-open",
+        "label": "Second round: applications open",
+        "type": "application_open",
+        "date": "2027-03-15",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Second admissions round (EU/EEA citizens can apply)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions in Sweden: autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "15 March 2027 Application round opens"
+          }
+        ]
+      },
+      {
+        "id": "round-2-close",
+        "label": "Second round: application deadline",
+        "type": "application_close",
+        "date": "2027-04-15",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Second admissions round (EU/EEA citizens can apply)",
+        "status": "confirmed",
+        "note": "University Admissions points students in their final school year to this round. Check in March that this programme is open in it; you find it on antagning.se.",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions in Sweden: autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "15 March 2027 Application round opens 15 April Application deadline"
+          },
+          {
+            "url": "https://www.lunduniversity.lu.se/study/admission-degree-studies/applying-studies-when-apply",
+            "title": "Lund University: when to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "In general, the international Bachelor's programmes open in both rounds."
+          }
+        ]
+      },
+      {
+        "id": "round-2-diploma",
+        "label": "Second round: final diploma, if you finish school in spring 2027",
+        "type": "document_upload",
+        "date": "2027-07-05",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Applicants finishing school in an EU/EEA country this spring",
+        "status": "confirmed",
+        "note": "All other documents should go in with your application.",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions in Sweden: autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If you're completing your upper secondary studies this spring semester in an IB/EB programme or according to the curriculum of an EU/EEA country (other than Sweden) or Switzerland, you have until 5 July to submit documentation"
+          }
+        ]
+      },
+      {
+        "id": "round-2-results",
+        "label": "Second round: results",
+        "type": "decision",
+        "date": "2027-07-09",
+        "time": null,
+        "timezone": "Europe/Stockholm",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Second admissions round (EU/EEA citizens can apply)",
+        "status": "confirmed",
+        "note": "You must reply to an offer by 16 July.",
+        "evidence": [
+          {
+            "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+            "title": "University Admissions in Sweden: autumn semester dates",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "9 July Admissions results published"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Lund says its international bachelors generally open in both rounds and describes how this programme selects in the later round, but the second round for autumn 2027 is not open yet. Confirm in March 2027.",
+      "Which Bulgarian school subject covers the Swedish Social Studies requirement? The Bulgaria page does not say."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "helsinki-science",
+    "officialTitle": "Bachelor's Programme in Science",
+    "award": "Bachelor of Science (BSc)",
+    "degreeLevel": "bachelor",
+    "campus": "Helsinki, Kumpula campus",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "Autumn 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme",
+    "admissionsUrl": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme/admissions",
+    "applicationPortal": {
+      "name": "Studyinfo",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000039769"
+    },
+    "requirements": [
+      {
+        "id": "eligibility",
+        "type": "academic",
+        "summary": "You need a school qualification that gives access to higher education in the country where you took it, completed by 31 August 2027.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with education completed outside Finland",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/eligibility-higher-education",
+            "title": "University of Helsinki: eligibility for higher education",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Education completed outside Finland that provides eligibility for equivalent higher education in the relevant country"
+          },
+          {
+            "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094902/valintaperuste",
+            "title": "Studyinfo: admission criteria, Bachelor's Programme in Science, admission group 1, 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The relevant degree must be completed by 31 August 2027."
+          }
+        ]
+      },
+      {
+        "id": "sat-act",
+        "type": "admission_test",
+        "summary": "You must take the SAT (total at least 1200, Math at least 550) or the ACT (average at least 25, Math at least 23), no more than two years before the application deadline.",
+        "mandatory": "required",
+        "applicantCategory": "Admission group 1 (diploma other than Finnish, IB, EB, or RP/DIA taken in Finland)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094902/valintaperuste",
+            "title": "Studyinfo: admission criteria, Bachelor's Programme in Science, admission group 1, 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You can be considered for admission only if the sum of the scores for the required sections is at least 1200 (SAT), or the average of the scores for the required sections is at least 25 (ACT)."
+          },
+          {
+            "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094902/valintaperuste",
+            "title": "Studyinfo: admission criteria, Bachelor's Programme in Science, admission group 1, 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Math – minimum score of 550."
+          }
+        ],
+        "value": {
+          "admissionTest": "SAT or ACT"
+        }
+      },
+      {
+        "id": "ranking",
+        "type": "selection",
+        "summary": "Up to 30 applicants are admitted in group 1, ranked by total SAT or ACT score; the final cut-off is set after the deadline and can be higher than the minimum.",
+        "mandatory": "required",
+        "applicantCategory": "Admission group 1 (diploma other than Finnish, IB, EB, or RP/DIA taken in Finland)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094902/valintaperuste",
+            "title": "Studyinfo: admission criteria, Bachelor's Programme in Science, admission group 1, 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Up to 30 applicants can be admitted in admission group 1 based on SAT or ACT tests."
+          },
+          {
+            "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094902/valintaperuste",
+            "title": "Studyinfo: admission criteria, Bachelor's Programme in Science, admission group 1, 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "those admitted must achieve the minimum score separately determined by the Dean of the Faculty after the application deadline"
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You must prove your English, for example with IELTS Academic 6.5 with at least 6.0 in every part, TOEFL iBT 4.5 with at least 4 in every part (new scale), PTE Academic 68 with writing 61, or a pass in C1 Advanced or C2 Proficiency.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes/proving-your-english-language-skills",
+            "title": "University of Helsinki: proving your English language skills",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Overall score 6.5, with a minimum score of 6.0 in all the sections."
+          },
+          {
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes/proving-your-english-language-skills",
+            "title": "University of Helsinki: proving your English language skills",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "C1 Advanced (formerly CAE): Pass levels A, B or C"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "at least 6.0 in every section"
+            }
+          ]
+        }
+      },
+      {
+        "id": "school-transcript",
+        "type": "document",
+        "summary": "If you are still at school, upload a stamped certificate or transcript for the current year showing which diploma you are working towards and when you will finish.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants graduating in spring or summer 2027, admission group 1",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes/required-application-enclosures",
+            "title": "University of Helsinki: required application enclosures",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must submit a transcript of studies (from the current school year) or another certificate provided by the school indicating the qualification you are pursuing"
+          }
+        ],
+        "value": {
+          "responsible": "school",
+          "format": "With official stamp and name, signature and job title of the school representative; authorised translation if not in English, Finnish or Swedish"
+        }
+      },
+      {
+        "id": "test-scores",
+        "type": "document",
+        "summary": "SAT or ACT results must be sent to the university directly by the College Board or ACT.",
+        "mandatory": "required",
+        "applicantCategory": "Admission group 1 (diploma other than Finnish, IB, EB, or RP/DIA taken in Finland)",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes/required-application-enclosures",
+            "title": "University of Helsinki: required application enclosures",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The University of Helsinki must receive the results of the SAT or ACT tests directly from the test organiser (College Board and ACT)."
+          }
+        ],
+        "value": {
+          "responsible": "test_provider",
+          "format": "SAT code 0483, ACT code 8225"
+        }
+      },
+      {
+        "id": "id-copy",
+        "type": "document",
+        "summary": "Upload a copy of your passport or ID card to show that you do not have to pay tuition.",
+        "mandatory": "required",
+        "applicantCategory": "EU/EEA and Swiss citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes/required-application-enclosures",
+            "title": "University of Helsinki: required application enclosures",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Until proven otherwise, all applicants will be considered subject to a tuition fee."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Ordinary copy; the document must be valid on 1 August 2027"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA citizens and citizens of Switzerland",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "No tuition for EU citizens. You must upload proof of citizenship.",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme/admissions",
+            "title": "University of Helsinki: Science admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "EU/EEA citizens or citizens of Switzerland are not liable to pay tuition fees."
+          }
+        ]
+      },
+      {
+        "id": "application-fee-eu",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Finnish or EU citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "The €100 national application fee is only for non-EU/EEA citizens.",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme/admissions",
+            "title": "University of Helsinki: Science admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The fee is not collected from applicants who have: a Finnish or EU citizenship"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "group-1-open",
+        "label": "Admission group 1: applications open",
+        "type": "application_open",
+        "date": "2027-01-05",
+        "time": "08:00",
+        "timezone": "Europe/Helsinki",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Admission group 1 (diploma other than Finnish, IB, EB, or RP/DIA taken in Finland)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme",
+            "title": "University of Helsinki: Bachelor's Programme in Science",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Admission group 1 Begins: 05 Jan 2027 at 08:00 (UTC+02:00)"
+          }
+        ]
+      },
+      {
+        "id": "group-1-close",
+        "label": "Admission group 1: application deadline",
+        "type": "application_close",
+        "date": "2027-01-19",
+        "time": "23:59",
+        "timezone": "Europe/Helsinki",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Admission group 1 (diploma other than Finnish, IB, EB, or RP/DIA taken in Finland)",
+        "status": "confirmed",
+        "note": "With a Bulgarian diploma you must use this period. The March period (9 to 23 March 2027) is only for Finnish, IB, EB and some German diplomas or Open University studies.",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme",
+            "title": "University of Helsinki: Bachelor's Programme in Science",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Ends: 19 Jan 2027 at 23:59 (UTC+02:00)"
+          },
+          {
+            "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094902/valintaperuste",
+            "title": "Studyinfo: admission criteria, Bachelor's Programme in Science, admission group 1, 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "application period: 5 – 19 January 2027"
+          }
+        ]
+      },
+      {
+        "id": "group-1-documents",
+        "label": "Admission group 1: documents, English proof and SAT or ACT results",
+        "type": "document_upload",
+        "date": "2027-01-26",
+        "time": "23:59",
+        "timezone": "Europe/Helsinki",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Admission group 1 (diploma other than Finnish, IB, EB, or RP/DIA taken in Finland)",
+        "status": "confirmed",
+        "note": "The test organiser must have delivered your scores by this date.",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes/required-application-enclosures",
+            "title": "University of Helsinki: required application enclosures",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If you apply in admission group 1, please submit your enclosures no later than 26 January 2027 at 23:59 (UTC+2)"
+          }
+        ]
+      },
+      {
+        "id": "group-1-results",
+        "label": "Admission group 1: results",
+        "type": "decision",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Admission group 1 (diploma other than Finnish, IB, EB, or RP/DIA taken in Finland)",
+        "status": "unverified",
+        "conflict": "Studyinfo says 14 April 2027; the University of Helsinki website says 16 April 2027 at the latest.",
+        "evidence": [
+          {
+            "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094902/valintaperuste",
+            "title": "Studyinfo: admission criteria, Bachelor's Programme in Science, admission group 1, 2027",
+            "tier": 2,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applicants in admission group 1 will be informed of the admission results by email as well as in the My Studyinfo service by 14 April 2027."
+          },
+          {
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes",
+            "title": "University of Helsinki: apply to Bachelor's programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Admission group 1: latest by 16 Apr 2027"
+          }
+        ]
+      },
+      {
+        "id": "accept-place",
+        "label": "Accept your study place",
+        "type": "enrolment",
+        "date": "2027-07-13",
+        "time": "23:59",
+        "timezone": "Europe/Helsinki",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Admitted applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes",
+            "title": "University of Helsinki: apply to Bachelor's programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If you are offered a study place, you must accept it no later than 13 July 2027 at 23.59 local Finnish time."
+          }
+        ]
+      },
+      {
+        "id": "final-diploma",
+        "label": "Send your final diploma",
+        "type": "document_upload",
+        "date": "2027-08-31",
+        "time": "23:59",
+        "timezone": "Europe/Helsinki",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Conditionally admitted applicants, admission group 1",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes/required-application-enclosures",
+            "title": "University of Helsinki: required application enclosures",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "You must submit a copy of your certificate by 31 August 2027, 23.59 (UTC+3)."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Results date for admission group 1: 14 April (Studyinfo) or 16 April 2027 (university website)?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "kuleuven-philosophy",
+    "officialTitle": "Bachelor of Philosophy (Leuven)",
+    "award": "Bachelor of Arts",
+    "degreeLevel": "bachelor",
+    "campus": "Leuven",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/CQ_50311099.htm",
+    "admissionsUrl": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55540651/toelatingsvoorwaarden",
+    "applicationPortal": {
+      "name": "KU Leuven application",
+      "url": "https://www.kuleuven.be/english/apply/application-instructions/apply-to-kuleuven"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need a high school diploma that gives access to university in your home country.",
+        "mandatory": "required",
+        "applicantCategory": "Students with a degree obtained outside the Flemish Community",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55540651/toelatingsvoorwaarden",
+            "title": "KU Leuven: Bachelor of Philosophy, admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The Institute of Philosophy considers applications from all students holding a high school diploma that gives access to university-level education in their home country."
+          }
+        ]
+      },
+      {
+        "id": "file-review",
+        "type": "other",
+        "summary": "The Board of Admissions decides after reading your whole application file and looks at your academic potential.",
+        "mandatory": "required",
+        "applicantCategory": "Students with a degree obtained outside the Flemish Community",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55540651/toelatingsvoorwaarden",
+            "title": "KU Leuven: Bachelor of Philosophy, admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Students may be admitted by the Board of Admissions upon consideration of their complete application file."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need one accepted English test: IELTS Academic 6.5 with no part below 5.5, TOEFL iBT 90 with no part below 18 (or the equivalent on the new scale), Cambridge C1 Advanced 176 with no part below 162, or C2 Proficiency.",
+        "mandatory": "required",
+        "applicantCategory": "Students with a degree obtained outside the Flemish Community",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55540651/toelatingsvoorwaarden",
+            "title": "KU Leuven: Bachelor of Philosophy, admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "- Academic IELTS. Minimum score: 6.5 (with no subscore below 5.5)"
+          },
+          {
+            "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55540651/toelatingsvoorwaarden",
+            "title": "KU Leuven: Bachelor of Philosophy, admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "- ESOL Cambridge: C1 Advanced (CAE) 176 (with no subscore below 162), or C2 Proficiency"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "no subscore below 5.5"
+            },
+            {
+              "test": "cambridge",
+              "min": 176,
+              "components": "C1 Advanced, no subscore below 162; or C2 Proficiency"
+            }
+          ]
+        }
+      },
+      {
+        "id": "assignment",
+        "type": "document",
+        "summary": "Submit the Institute of Philosophy's academic reading and writing assignment with your application.",
+        "mandatory": "required",
+        "applicantCategory": "Students with a degree obtained outside the Flemish Community",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55540651/toelatingsvoorwaarden",
+            "title": "KU Leuven: Bachelor of Philosophy, admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "applicants must also include the academic reading and writing assignment from the Institute of Philosophy in their application"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload your diploma and school transcripts, or official intermediate transcripts if you have not finished school yet; documents issued in Bulgarian do not need a translation.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kuleuven.be/english/apply/requested-documents",
+            "title": "KU Leuven: requested documents",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If you still need to graduate at the time of your application, you can upload your official intermediate transcripts."
+          },
+          {
+            "url": "https://www.kuleuven.be/english/apply/requested-documents",
+            "title": "KU Leuven: requested documents",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "If your documents were not officially issued in English, Dutch, French, German, Spanish, Italian, Portuguese, Bulgarian, Polish, or Ukrainian, you must provide a translation"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "motivation-letter",
+        "type": "document",
+        "summary": "Upload a motivation letter, about one A4 page.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kuleuven.be/english/apply/requested-documents",
+            "title": "KU Leuven: requested documents",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Motivation letter (recommended length: one A4-page)"
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "About one A4 page"
+        }
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a CV.",
+        "mandatory": "required",
+        "applicantCategory": "Bachelor applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kuleuven.be/english/apply/requested-documents",
+            "title": "KU Leuven: requested documents",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Curriculum Vitae (CV)"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eea",
+        "kind": "tuition",
+        "label": "Tuition for a standard 60-credit year",
+        "feeCategory": "EEA nationality",
+        "appliesToBulgarian": true,
+        "amount": 1229.7,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "Read from the data behind the official fee calculator. Fees can be indexed each year. Another KU Leuven page still says the 2027-2028 fees are being revised.",
+        "evidence": [
+          {
+            "url": "https://icts.kuleuven.be/apps/tuitionfees",
+            "title": "KU Leuven: tuition fee calculator (data behind the page)",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "\"name\":\"Philosophy\",\"degree_type\":\"Bachelor\",\"EEA_fee\":\"1229.70\",\"NON_EEA_fee\":\"11889.40\",\"academic_year\":\"2027-2028\""
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Per application",
+        "appliesToBulgarian": null,
+        "amount": null,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": null,
+        "status": "conflicting",
+        "note": "KU Leuven pages disagree: €90 on the application costs page, €120 in a faculty FAQ. Some exemptions exist.",
+        "evidence": [
+          {
+            "url": "https://www.kuleuven.be/english/study/life-at-ku-leuven/money-matters/application_costs",
+            "title": "KU Leuven: application costs",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application fee: €90 per application"
+          },
+          {
+            "url": "https://www.kuleuven.be/opleidingen/programmes/feb/frequently-asked-questions",
+            "title": "KU Leuven Faculty of Economics and Business: FAQ",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "you will have to pay the application fee (€120) twice"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": "2027-06-01",
+        "time": null,
+        "timezone": "Europe/Brussels",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "EEA citizens with a non-Flemish diploma",
+        "status": "confirmed",
+        "note": "For EEA citizens. Late applications are not evaluated. The 1 March deadline is for non-EEA citizens.",
+        "evidence": [
+          {
+            "url": "https://icts.kuleuven.be/apps/tuitionfees/application-windows",
+            "title": "KU Leuven: application window tool",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applications for the academic year 2027-2028 open on 8 October 2026. The deadline to apply for this programme is: 1 June"
+          },
+          {
+            "url": "https://hiw.kuleuven.be/en/apply",
+            "title": "KU Leuven Institute of Philosophy: apply",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The deadlines for 2027-2028 applications are:"
+          },
+          {
+            "url": "https://hiw.kuleuven.be/en/apply",
+            "title": "KU Leuven Institute of Philosophy: apply",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "1 June for EEA applicants and non-EEA applicants living in Belgium with a residence permit."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": "https://www.kuleuven.be/scholarships",
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Application fee: €90 or €120, and does an EEA bachelor applicant pay it?",
+      "A Faculty of Economics FAQ says the 2027-2028 tuition fees are still being revised. The calculator already shows a 2027-2028 amount for this programme; check that it is final.",
+      "By when must a student finishing school in 2027 upload the final diploma?",
+      "The fee and deadline come from the data behind KU Leuven's official tools. Check both in the tools themselves."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "sciences-po-undergraduate",
+    "officialTitle": "Bachelor of Arts, Sciences Po Undergraduate College",
+    "award": "Sciences Po Bachelor's degree in social sciences and humanities",
+    "degreeLevel": "bachelor",
+    "campus": "Dijon, Le Havre, Menton, Nancy, Poitiers or Reims (the Paris programme is only for French secondary education)",
+    "teachingLanguages": [
+      "English",
+      "French"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.sciencespo.fr/college/en/",
+    "admissionsUrl": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+    "applicationPortal": {
+      "name": "Sciences Po admissions",
+      "url": "https://admission.sciencespo.fr/"
+    },
+    "requirements": [
+      {
+        "id": "pathway",
+        "type": "academic",
+        "summary": "You must be finishing a non-French secondary school diploma; the type of diploma decides the pathway, not your nationality, so a Bulgarian diploma goes through international admissions and not Parcoursup.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The international admission pathway is designed for all candidates who are preparing to sit for a non-French secondary school certificate or diploma."
+          },
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "what matters in the choice of the pathway is the type of secondary school diploma, not the candidate’s nationality"
+          }
+        ]
+      },
+      {
+        "id": "no-subjects",
+        "type": "subject",
+        "summary": "There are no required school subjects.",
+        "mandatory": "optional",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "There are no specific subject requirements."
+          }
+        ]
+      },
+      {
+        "id": "file-evaluation",
+        "type": "selection",
+        "summary": "Your file is marked out of 50 on final school results, academic progress and written answers, and you need the minimum mark set that year to go on to the interview.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The three marks are totalled to give a mark out of 50. In order to proceed to the next step, candidates must obtain a mark equal to or higher than a minimum mark defined by Sciences Po each year."
+          }
+        ]
+      },
+      {
+        "id": "interview",
+        "type": "interview",
+        "summary": "If your file passes, you have an online interview of about 25 minutes, marked out of 50.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Candidates who have obtained the necessary mark will be invited to an interview, which is the fourth and final evaluation for admission."
+          },
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The interview lasts approximately 25 minutes and involves three stages."
+          }
+        ]
+      },
+      {
+        "id": "language-level",
+        "type": "language",
+        "summary": "You need C1 level in the language of the programme: English for Le Havre, Menton (English track) and Reims, French for the others; Dijon, Nancy and Poitiers also accept French B1 with English C1.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants, depending on campus",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/language-requirements/",
+            "title": "Sciences Po: language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Classes on Le Havre campus are taught in English. Applicants must have a command of the English language equivalent to a European C1 level."
+          },
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/language-requirements/",
+            "title": "Sciences Po: language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Attaching proof of language proficiency (such as language tests) at the time of application is entirely optional."
+          }
+        ]
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload official transcripts for the last three school years, including the first grades of the current year if you have them.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/documents/",
+            "title": "Sciences Po: required documents",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "All official academic transcripts for the last three years of secondary education (including all available grades for the current year)"
+          }
+        ],
+        "value": {
+          "responsible": "school",
+          "format": "PDF, up to 2 MB per file"
+        }
+      },
+      {
+        "id": "references",
+        "type": "document",
+        "summary": "Two academic references from high school teachers or heads of school are required.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/documents/",
+            "title": "Sciences Po: required documents",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Two academic references from high school teachers or heads of school (mandatory)."
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a CV in French or English, depending on the language of the programme.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/documents/",
+            "title": "Sciences Po: required documents",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "CV/Résumé (in French or English, depending on the language of the programme)"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "id-copy",
+        "type": "document",
+        "summary": "Upload a copy of your passport or national identity card in Latin script.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/documents/",
+            "title": "Sciences Po: required documents",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Copy of your Passport or national identity card in Latin script"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eea-max",
+        "kind": "tuition",
+        "label": "Highest yearly tuition (you may pay less, down to €0, depending on family income)",
+        "feeCategory": "Tax residence in the European Economic Area, first enrolment: income-based, €0 to €15,090",
+        "appliesToBulgarian": true,
+        "amount": 15090,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "This is the maximum of the income scale, not a typical fee. It depends on where your family pays tax (Bulgaria is in the EEA) and on family income, not on citizenship. Use the official calculator.",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/students/en/fees-funding/tuition-fees/",
+            "title": "Sciences Po: tuition fees 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Tuition fees are calculated according to the resources of the tax household to which the student depends on and from €0 to €15,090."
+          },
+          {
+            "url": "https://www.sciencespo.fr/students/en/fees-funding/tuition-fees/",
+            "title": "Sciences Po: tuition fees 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Please note that nationality is not taken into consideration in the tuition fees calculation."
+          }
+        ],
+        "isMaximum": true
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "All applicants except refugees",
+        "appliesToBulgarian": true,
+        "amount": 150,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Application fee: €150 (this fee is non-refundable)."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "round-1-close",
+        "label": "First deadline, for results in mid-January",
+        "type": "application_close",
+        "date": "2026-11-04",
+        "time": "23:59",
+        "timezone": "Europe/Paris",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "confirmed",
+        "note": "This deadline has passed. You can apply only once, so choose one of the remaining dates.",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "if you apply no later than 4 November 2026, you will have your admissions results mid-January 2027"
+          },
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Deadlines always refer to Paris time (11.59pm)."
+          }
+        ]
+      },
+      {
+        "id": "round-2-close",
+        "label": "Second deadline, for results at the beginning of April",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "23:59",
+        "timezone": "Europe/Paris",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "confirmed",
+        "note": "Interviews for this group: 8 to 19 March 2027.",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "if you apply by 13 January 2027, you will have your admissions results at the beginning of April 2027"
+          },
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Deadlines always refer to Paris time (11.59pm)."
+          }
+        ]
+      },
+      {
+        "id": "boutmy-scholarship",
+        "label": "Émile Boutmy Scholarship: apply in your application file",
+        "type": "scholarship",
+        "date": "2027-01-13",
+        "time": "23:59",
+        "timezone": "Europe/Paris",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Eligible applicants from foreign secondary schools",
+        "status": "unverified",
+        "note": "Check who can get it first; we haven't confirmed that EU students qualify.",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Deadline for applying for the Émile Boutmy Scholarship: 13 January 2027"
+          }
+        ]
+      },
+      {
+        "id": "final-close",
+        "label": "Final deadline, for results in early May",
+        "type": "application_close",
+        "date": "2027-03-01",
+        "time": "23:59",
+        "timezone": "Europe/Paris",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Applicants with a non-French secondary school diploma",
+        "status": "confirmed",
+        "note": "Interviews for this group: 13 to 23 April 2027.",
+        "evidence": [
+          {
+            "url": "https://www.sciencespo.fr/en/news/candidates-all-you-need-to-know-about-undergraduate-admissions-through-the-international-admiss/",
+            "title": "Sciences Po: international admissions for the September 2027 intake",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applications are open and will close on 1 March 2027, 11:59pm (Paris time)."
+          },
+          {
+            "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+            "title": "Sciences Po: international undergraduate admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "if you apply before March 1, 2027, you will have the results in early May 2027"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/",
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "The interview calendar gives date ranges only; results are given as \"mid-January\", \"beginning of April\" and \"early May\", without exact days.",
+      "Which scholarships can a Bulgarian (EU) student get? Not checked."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  },
+  {
+    "programmeId": "charles-general-medicine",
+    "officialTitle": "General Medicine",
+    "award": "MUDr. (Medicinae Universae Doctor), a long-cycle Master’s degree",
+    "degreeLevel": "bachelor",
+    "campus": "Prague, First Faculty of Medicine. Other Charles University medical faculties have their own fees, dates and exams.",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 6,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "Autumn 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://en.lf1.cuni.cz/all-study-programmes",
+    "admissionsUrl": "https://en.lf1.cuni.cz/new-how-to-apply",
+    "applicationPortal": {
+      "name": "Charles University Student Information System (SIS)",
+      "url": "https://is.cuni.cz/studium/eng/prijimacky/index.php"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need completed secondary education that gives access to university, and it must be formally recognised in the Czech Republic.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with foreign secondary education",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/new-before-applying",
+            "title": "First Faculty of Medicine: before applying",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The key requirement is that your final secondary-school qualification provides access to university education and can be formally recognised in the Czech Republic."
+          }
+        ]
+      },
+      {
+        "id": "no-minimum-grades",
+        "type": "subject",
+        "summary": "There are no minimum school grades or required school subjects for the standard entrance exam.",
+        "mandatory": "optional",
+        "applicantCategory": "Applicants to English-taught programmes, any nationality",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/new-before-applying",
+            "title": "First Faculty of Medicine: before applying",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "There are no minimum school grades or specific secondary-school subjects required to take the standard entrance examination."
+          }
+        ]
+      },
+      {
+        "id": "written-exam",
+        "type": "admission_test",
+        "summary": "You must pass Round 1, a written in-person exam in Biology, Chemistry and General Science (Physics and reasoning).",
+        "mandatory": "required",
+        "applicantCategory": "Applicants to English-taught programmes, any nationality",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/admission-20262027",
+            "title": "First Faculty of Medicine: admissions 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Round 1 is an in-person, multiple-choice examination covering three subject areas: Biology Chemistry General Science – Physics and logical, analytical, critical and creative reasoning"
+          },
+          {
+            "url": "https://en.lf1.cuni.cz/admission-20262027",
+            "title": "First Faculty of Medicine: admissions 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Only one entrance examination attempt is permitted per academic year"
+          }
+        ],
+        "value": {
+          "admissionTest": "First Faculty of Medicine entrance examination (Round 1)"
+        }
+      },
+      {
+        "id": "mmi",
+        "type": "interview",
+        "summary": "Round 2 is five short online interviews (MMI), and this score decides your final exam result.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants to English-taught programmes, any nationality",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/admission-20262027",
+            "title": "First Faculty of Medicine: admissions 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The MMI consists of five short interviews with different examiners."
+          },
+          {
+            "url": "https://en.lf1.cuni.cz/admission-20262027",
+            "title": "First Faculty of Medicine: admissions 2027/2028",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Your MMI score determines your final entrance examination result."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You do not need an English certificate; your English is assessed during the interviews.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants to English-taught programmes, any nationality",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/new-before-applying",
+            "title": "First Faculty of Medicine: before applying",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Your English-language proficiency is assessed during the Multiple Mini Interviews (MMIs). You do not need to submit a separate English-language certificate, such as IELTS or TOEFL."
+          }
+        ]
+      },
+      {
+        "id": "proof-of-education",
+        "type": "document",
+        "summary": "If you pass, send legalised proof of your completed secondary education and have it recognised.",
+        "mandatory": "conditional",
+        "condition": "After you pass the entrance exam, before you enrol",
+        "applicantCategory": "Applicants who passed the entrance exam",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/for-admitted-students",
+            "title": "First Faculty of Medicine: for admitted students",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Submit the required legalised educational documents by 31 August 2027."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Legalisation and recognition rules depend on the country"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "English-taught General Medicine, same for all nationalities",
+        "appliesToBulgarian": true,
+        "amount": 24250,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "EU citizens pay this too. The full first-year fee is due before you enrol.",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/all-study-programmes",
+            "title": "First Faculty of Medicine: study programmes for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "For both General Medicine and Dentistry, the tuition fee for the academic year 2027/2028 is 24,250 EUR per year"
+          },
+          {
+            "url": "https://en.lf1.cuni.cz/new-before-applying",
+            "title": "First Faculty of Medicine: before applying",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "The published tuition fees and admission requirements for the English-taught programmes apply regardless of nationality."
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "All applicants",
+        "appliesToBulgarian": true,
+        "amount": 285,
+        "currency": "EUR",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/new-how-to-apply",
+            "title": "First Faculty of Medicine: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Pay the €285 application fee using the payment instructions generated after submission."
+          }
+        ]
+      },
+      {
+        "id": "assessment-fee",
+        "kind": "other",
+        "label": "Fee for assessing your foreign school education",
+        "feeCategory": "Admitted students with foreign secondary education",
+        "appliesToBulgarian": null,
+        "amount": 990,
+        "currency": "CZK",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "It is not clear whether every Bulgarian diploma needs this assessment.",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/for-admitted-students",
+            "title": "First Faculty of Medicine: for admitted students",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Pay the assessment fee of 990 CZK (Czech crowns, not euros)."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-open",
+        "label": "Applications open",
+        "type": "application_open",
+        "date": "2026-11-01",
+        "time": null,
+        "timezone": "Europe/Prague",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Applicants to English-taught programmes, any nationality",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/new-how-to-apply",
+            "title": "First Faculty of Medicine: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applications are open from 1 November 2026 to 30 April 2027."
+          }
+        ]
+      },
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": "2027-04-30",
+        "time": null,
+        "timezone": "Europe/Prague",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Applicants to English-taught programmes, any nationality",
+        "status": "confirmed",
+        "note": "The application only counts once the fee is paid.",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/new-how-to-apply",
+            "title": "First Faculty of Medicine: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Applications are open from 1 November 2026 to 30 April 2027."
+          }
+        ]
+      },
+      {
+        "id": "exam-prague",
+        "label": "Entrance exam in Prague (Round 1)",
+        "type": "selection",
+        "date": "2027-05-25",
+        "time": null,
+        "timezone": "Europe/Prague",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Applicants to English-taught programmes, any nationality",
+        "status": "confirmed",
+        "note": "You can sit the exam only once per year.",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/all-study-programmes",
+            "title": "First Faculty of Medicine: study programmes for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Entrance examination in Prague 25 May 2027"
+          }
+        ]
+      },
+      {
+        "id": "exam-prague-extra",
+        "label": "Additional entrance exam date in Prague (Round 1)",
+        "type": "selection",
+        "date": "2027-06-04",
+        "time": null,
+        "timezone": "Europe/Prague",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Applicants to English-taught programmes, any nationality",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/all-study-programmes",
+            "title": "First Faculty of Medicine: study programmes for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Additional examination date in Prague 4 June 2027"
+          }
+        ]
+      },
+      {
+        "id": "education-documents",
+        "label": "Send proof of completed secondary education",
+        "type": "document_upload",
+        "date": "2027-08-31",
+        "time": null,
+        "timezone": "Europe/Prague",
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "Applicants who passed the entrance exam",
+        "status": "confirmed",
+        "note": "If your exam is in August or September, the date is your enrolment day.",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/new-before-applying",
+            "title": "First Faculty of Medicine: before applying",
+            "tier": 1,
+            "checkedAt": "2026-12-23",
+            "excerpt": "Proof of completed secondary education must be provided by 31 August 2027."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "These details are for the First Faculty of Medicine only; the Third Faculty, for example, charges CZK 440,000 a year.",
+      "The programme is a six-year Master’s degree entered straight after school. We list it with bachelor's programmes because you can apply straight from school.",
+      "What exactly does a Bulgarian diploma need for recognition and legalisation in the Czech Republic?",
+      "The official conditions in the university system (is.cuni.cz) could not be opened, so we haven't read them."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-23"
+  }
+]

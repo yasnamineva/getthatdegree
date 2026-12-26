@@ -1,5 +1,6 @@
 # Opens every official page again, updates what changed, tests the result and publishes it.
-# Needs the repository secret ANTHROPIC_API_KEY. Vercel deploys when main changes.
+# Signs in to the Claude API without a stored key: the IDs below are not secret, and only this
+# repository's main branch is accepted (Claude Console, Workload identity). Vercel deploys when main changes.
 name: Weekly source check
 
 on:
@@ -9,6 +10,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write # lets the run prove to the Claude API which repository it is
 
 concurrency:
   group: weekly-source-check
@@ -25,14 +27,12 @@ jobs:
           cache: npm
       - run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - run: npm ci
-      - name: AI key is set
-        run: test -n "$ANTHROPIC_API_KEY" || { echo "Add the repository secret ANTHROPIC_API_KEY."; exit 1; }
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Check the official pages
         run: node scripts/recheck-sources.mjs
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_FEDERATION_RULE_ID: fdrl_01RufLNZcwZXMumsK65ThBVe
+          ANTHROPIC_ORGANIZATION_ID: a51a2b15-9c84-80e0-8000-05c00696fe94
+          ANTHROPIC_SERVICE_ACCOUNT_ID: svac_01XixgrPvdfVRC6McPCd3vbx
       # Nothing is published unless all of these pass.
       - run: npm run typecheck
       - run: npm test

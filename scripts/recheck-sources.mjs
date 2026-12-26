@@ -5,13 +5,14 @@
 //    page and suggests the new value. scripts/lib/recheck.mjs decides if it counts.
 // 3. A value without support two runs in a row stops being shown as a fact.
 // A page we can't open changes nothing: its older check date stays visible.
-// Needs ANTHROPIC_API_KEY for step 2; without it, nothing is changed or withdrawn.
+// Step 2 needs a sign-in (scripts/lib/ai-client.mjs); without it, nothing is changed or withdrawn.
 // .github/workflows/weekly-source-check.yml runs this every Monday, then tests and publishes.
 
 import { createHash } from "node:crypto";
 import { appendFile, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import Anthropic from "@anthropic-ai/sdk";
+import { aiClient, stopsTheRun } from "./lib/ai-client.mjs";
 import { readPages } from "./lib/pages.mjs";
 import { applyAnswer, compareQuotes, DAY, GRACE_DAYS, MAX_LOST_SHARE, questionsByPage, refreshRecordDates, withdraw } from "./lib/recheck.mjs";
 import { readRecordFiles, writeRecordFile } from "./lib/records-files.mjs";
@@ -119,8 +120,7 @@ export async function recheck({ records, state, pages, client, today, maxPages =
             judged.set(url, { questions, answers });
             knownPages[url] = page.hash;
           } catch (error) {
-            // Our own problem (no credit, wrong key) would repeat on every page.
-            if (error instanceof Anthropic.AuthenticationError || error instanceof Anthropic.PermissionDeniedError || error instanceof Anthropic.BadRequestError) throw error;
+            if (stopsTheRun(error)) throw error;
             report.failed.push([url, error instanceof Anthropic.APIError ? `AI error ${error.status}` : error.message]);
           }
         }
@@ -183,7 +183,7 @@ async function main() {
   const state = await json(stateFile);
   const today = new Date().toISOString().slice(0, 10);
   const pages = await readPages(records.flatMap((r) => [...r.requirements, ...r.fees, ...r.dates].flatMap((x) => x.evidence.map((e) => e.url))));
-  const client = process.argv.includes("--no-ai") || !process.env.ANTHROPIC_API_KEY ? null : new Anthropic();
+  const client = process.argv.includes("--no-ai") ? null : aiClient();
   const result = await recheck({ records, state, pages, client, today });
   const text = describe(result.report);
   console.log(text);

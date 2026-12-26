@@ -1,4 +1,4 @@
-// Signs the weekly check in to the Claude API.
+// Signs the source check in to the Claude API.
 // On GitHub there is no stored key: each run proves which repository it is with a
 // short-lived token from GitHub (Workload Identity Federation). On your own computer
 // it uses ANTHROPIC_API_KEY.

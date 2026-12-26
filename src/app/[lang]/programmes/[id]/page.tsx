@@ -19,8 +19,11 @@ import { getField } from "@/lib/fields";
 import { formatDate } from "@/lib/format";
 import { teachingLanguage } from "@/lib/matching";
 import { exchangeRates, toEur, tuitionFee } from "@/lib/records";
+import type { Locale } from "@/i18n/config";
 import type { T } from "@/i18n/translate";
 import { getLocale, getT } from "@/i18n/server";
+import { guideForRequirement } from "@/lib/guides";
+import { scholarshipsFor } from "@/lib/scholarships";
 import { pageMeta, programmeIsForSearch } from "@/lib/seo";
 import { StartApplicationButton } from "./start-application-button";
 import { ScoreLink } from "./score-link";
@@ -70,6 +73,7 @@ export default async function ProgrammePage({ params }: PageProps<"/[lang]/progr
   const record = programme.record;
 
   const similar = similarProgrammes(programmes, programme);
+  const funding = scholarshipsFor(university.id, university.country, programme.level, programme.fieldId).slice(0, 4);
   const facts = [
     [t("Level"), programme.level === "bachelor" ? t("Bachelor") : t("Master")],
     ...(record?.award ? [[t("Degree"), record.award && t(record.award)]] : []),
@@ -109,6 +113,19 @@ export default async function ProgrammePage({ params }: PageProps<"/[lang]/progr
             <Sourced record={record} programmeId={programme.id} tuition={tuitionText(programme, t, locale)} status={programme.status} t={t} locale={locale} />
           ) : (
             <NotVerified url={programme.sourceUrl} university={university.name} t={t} />
+          )}
+          {funding.length > 0 && (
+            <Section title={t("Scholarships to look into")}>
+              <ul className="mt-5 divide-y divide-line border-y border-line">
+                {funding.map((s) => (
+                  <li key={s.id} className="py-4">
+                    <Link href={`/scholarships/${s.id}`} className="font-semibold hover:text-primary">{t(s.name)}</Link>
+                    <p className="mt-1 text-sm">{t(s.who!)}</p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-4 text-sm"><Link href="/scholarships" className="font-semibold text-primary underline underline-offset-2">{t("All scholarships")}</Link></p>
+            </Section>
           )}
           <ProgrammeOutcomes programmeId={programme.id} />
           {similar.length > 0 && (
@@ -205,7 +222,7 @@ type SourcedProps = {
   tuition: string;
   status: "verified" | "needs-review" | "unverified";
   t: T;
-  locale: string;
+  locale: Locale;
 };
 
 function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedProps) {
@@ -245,7 +262,7 @@ function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedPro
             <VerificationBadge status={status} />
             <span className="text-muted">{t("Official pages read on {date}", { date: formatDate(record.checkedAt, locale) })}</span>
           </div>
-          <p className="mt-3 text-sm">{t("Every value links to the official page it comes from. We open these pages again every week. Check the source before you rely on it.")}</p>
+          <p className="mt-3 text-sm">{t("Every value links to the official page it comes from. We open these pages again at least once a month. Check the source before you rely on it.")}</p>
         </div>
       </Section>
 
@@ -267,6 +284,7 @@ function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedPro
                 {r.condition && <p className="mt-1 text-sm">{t("When it applies: {condition}", { condition: t(r.condition) })}</p>}
                 <p className="mt-1 text-sm text-muted">{t("For: {who}", { who: t(r.applicantCategory) })}</p>
                 <div className="mt-3"><SourceLine evidence={r.evidence} /></div>
+                <GuideLink requirement={r} t={t} locale={locale} />
               </li>
             ))}
           </ul>
@@ -286,6 +304,7 @@ function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedPro
                     <span className="text-xs text-muted">{t("For: {who}", { who: t(r.applicantCategory) })}</span>
                   </div>
                   <div className="mt-2"><SourceLine evidence={r.evidence} /></div>
+                  <GuideLink requirement={r} t={t} locale={locale} />
                 </li>
               ))}
             </ul>
@@ -354,6 +373,17 @@ function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedPro
         <div className="mt-6"><Button href="/compare" variant="outline">{t("Compare with other programmes")}</Button></div>
       </Section>
     </>
+  );
+}
+
+function GuideLink({ requirement, t, locale }: { requirement: RequirementRecord; t: T; locale: Locale }) {
+  const guide = guideForRequirement(requirement);
+  if (!guide) return null;
+  return (
+    <p className="mt-3 text-sm">
+      {t("Guide with an example")}:{" "}
+      <Link href={`/guides/${guide.slug}`} className="font-semibold text-primary underline underline-offset-2">{guide.content[locale].title}</Link>
+    </p>
   );
 }
 

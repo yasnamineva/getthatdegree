@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { decode, holds, htmlToText } from "../scripts/lib/pages.mjs";
 import { applyAnswer, compareQuotes, numbersIn, quoteHasDate, withdraw } from "../scripts/lib/recheck.mjs";
-import { recheck } from "../scripts/recheck-sources.mjs";
+import { answersFromWork, recheck } from "../scripts/recheck-sources.mjs";
 import { checkRecord } from "@/lib/record-quality";
 import { date, evidence, fee, record, requirement } from "./fixtures";
 
@@ -30,7 +30,7 @@ describe("reading official pages", () => {
   });
 });
 
-describe("the weekly check", () => {
+describe("the source check", () => {
   const tuition = (over = {}) => fee({ amount: 2600, currency: "EUR", period: "year", academicYear: "2026/27", status: "sourced", note: "2026/27 fee.", evidence: [proof("Tuition is €2,600 per year")], ...over });
   const run = (r: ReturnType<typeof record>, text: string, reply?: object, from: typeof state = state, on = today) => {
     const client = reply && { beta: { messages: { stream: () => ({ finalMessage: async () => ({ stop_reason: "end_turn", usage: { input_tokens: 1, output_tokens: 1 }, content: [{ type: "text", text: JSON.stringify({ answers: [reply] }) }] }) }) } } };
@@ -55,6 +55,21 @@ describe("the weekly check", () => {
     expect(report.changed).toHaveLength(1);
     expect(r.fees[0]).toMatchObject({ amount: 2694, academicYear: "2027/28", evidence: [{ checkedAt: today, excerpt: "Tuition 2027/28: €2,694 per year" }] });
     expect(r.fees[0].note).toBeUndefined();
+  });
+
+  it("takes answers from a file under the same rules, and leaves a page without answers for later", async () => {
+    const text = "Tuition 2027/28: €2,694 per year";
+    const fact = { kind: "fee" };
+    const questions = [{ id: "q1", ask: fact }];
+    const good = answer({ quote: text, amount: 2694, currency: "EUR", period: "year", academicYear: "2027/28" });
+    expect(answersFromWork([{ url, facts: [{ fact, answer: good }] }]).answer(url, questions).get("q1")).toEqual(good);
+    expect(() => answersFromWork([{ url, facts: [{ fact, answer: null }] }]).answer(url, questions)).toThrow("not answered yet");
+    const r = only({ fees: [tuition()] });
+    const others = Array.from({ length: 5 }, (_, i) => requirement({ id: `other-${i}`, evidence: [proof("More about studying here.")] }));
+    r.requirements = others;
+    const { report } = await recheck({ records: [r], state, pages: new Map([[url, page(text)]]), client: answersFromWork([]), today });
+    expect(report.failed).toEqual([[url, "not answered yet"]]);
+    expect(r.fees[0].amount).toBe(2600);
   });
 
   it("refuses answers the page doesn't support", async () => {

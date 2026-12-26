@@ -1657,5 +1657,33 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Pjazza_Antoine_de_Paule_Paola_Malta_2014_1.jpg"
+  },
+  "guide-letter": {
+    "title": "A person writing on a notebook",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/a-person-writing-on-a-notebook-5303510/"
+  },
+  "guide-portfolio": {
+    "title": "Printed designs and drawings over the work table",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/printed-designs-and-drawings-over-the-work-table-6614747/"
+  },
+  "guide-reference": {
+    "title": "Teacher discussing her lesson with her student",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/teacher-discussing-her-lesson-with-her-student-6929180/"
+  },
+  "guide-essay": {
+    "title": "Student doing her homework",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/student-doing-her-homework-6929275/"
   }
 }

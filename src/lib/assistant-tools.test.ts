@@ -65,7 +65,7 @@ const withRecord = programmes.filter((p) => p.record);
 describe("get_programme", () => {
   it("gives sourced values with their status, source and checked date", () => {
     const p = read("get_programme", { id: "uva-psychology" });
-    expect(p.dataStatus).toContain("checked again automatically every week");
+    expect(p.dataStatus).toContain("checked again automatically at least once a month");
     expect(p.fees[0]).toMatchObject({ amount: 2601, currency: "EUR", status: "sourced", note: "Lower for small incomes." });
     expect(p.fees[0].amountMeaning).toContain("up to");
     expect(p.fees[0].academicYear).toContain("doesn't state the year");

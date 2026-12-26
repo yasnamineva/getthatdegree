@@ -19,6 +19,7 @@ export const moreNavGroups: { title: string; links: NavLink[] }[] = [
       { label: "Admission score", href: "/score" },
       { label: "Careers", href: "/careers" },
       { label: "Compare", href: "/compare" },
+      { label: "My plan", href: "/plan" },
       { label: "Deadlines", href: "/deadlines" },
       { label: "Offers", href: "/offers" },
       { label: "Before you leave", href: "/departure" },
@@ -27,6 +28,7 @@ export const moreNavGroups: { title: string; links: NavLink[] }[] = [
   {
     title: "Prepare",
     links: [
+      { label: "Application guides", href: "/guides" },
       { label: "Next Steps", href: "/nextsteps" },
       { label: "Key Topics", href: "/keytopics" },
       { label: "Test Prep", href: "/tests" },

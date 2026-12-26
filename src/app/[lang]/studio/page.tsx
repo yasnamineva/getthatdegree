@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { AppHero } from "@/components/hero";
+import Link from "@/components/link";
 import { Container } from "@/components/ui";
 import { StudioHome } from "./studio-home";
 import { getLocale, getT } from "@/i18n/server";
@@ -22,6 +23,9 @@ export default async function StudioPage() {
       <section className="!bg-sand">
         <Container className="py-12 md:py-16">
           <StudioHome />
+          <p className="mt-10">
+            <Link href="/guides" className="font-semibold text-primary underline underline-offset-2">{t("Read the guides first: letter, CV, portfolio, interview")}</Link>
+          </p>
         </Container>
       </section>
     </>

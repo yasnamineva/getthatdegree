@@ -219,7 +219,7 @@ export function Results() {
                   <ul className="space-y-3 text-sm">
                     {scholarships.map((s) => (
                       <li key={s.scholarship.id} className="leading-[1.4]">
-                        <span className="font-semibold">{s.scholarship.name}</span>
+                        <Link href={`/scholarships/${s.scholarship.id}`} className="font-semibold hover:text-primary">{t(s.scholarship.name)}</Link>
                         <span className="block text-xs text-muted">{t(s.reasons[0])}</span>
                       </li>
                     ))}

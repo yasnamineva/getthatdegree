@@ -216,6 +216,12 @@ export const studentActions = {
       savedCareers: s.savedCareers.includes(id) ? s.savedCareers.filter((c) => c !== id) : [...s.savedCareers, id],
     }));
   },
+  toggleScholarship(id: string) {
+    write((s) => ({ ...s, savedScholarships: s.savedScholarships.includes(id) ? s.savedScholarships.filter((x) => x !== id) : [...s.savedScholarships, id] }));
+  },
+  setScholarshipDocument(id: string, documentId: string, ready: boolean) {
+    write((s) => ({ ...s, scholarshipDocuments: { ...s.scholarshipDocuments, [`${id}:${documentId}`]: ready } }));
+  },
   saveOffer(programmeId: string, offer: OfferDetails) {
     write((s) => ({ ...s, offers: { ...s.offers, [programmeId]: offer } }));
   },

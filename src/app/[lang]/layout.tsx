@@ -1,6 +1,7 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Onest, Playfair_Display } from "next/font/google";
 import { Assistant } from "@/components/assistant";
+import { OfflinePlan } from "@/components/install-app";
 import { MotionObserver } from "@/components/motion-observer";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -19,6 +20,8 @@ export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
 }
 
+export const viewport: Viewport = { themeColor: "#1d4e89" };
+
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
   return {
@@ -27,6 +30,7 @@ export async function generateMetadata(): Promise<Metadata> {
       default: t("GetThatDegree — University admissions, organised"),
       template: "%s · GetThatDegree",
     },
+    appleWebApp: { capable: true, title: "GetThatDegree", statusBarStyle: "default" },
     description: t("Find the right universities, understand requirements, organise documents and manage every deadline in one place."),
   };
 }
@@ -39,6 +43,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
       <main className="flex-1 overflow-x-clip bg-background">{children}</main>
       <SiteFooter />
       <MotionObserver />
+      <OfflinePlan />
       <Assistant />
     </AuthProvider>
   );

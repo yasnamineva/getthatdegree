@@ -5,6 +5,7 @@
 // couldn't source read "not verified", and every lookup returns the pages the
 // chat lists as sources with the date they were checked.
 
+import { makeT } from "@/i18n/translate";
 import { scoreFormulas } from "@/lib/scores";
 import { getStudentRole, studentRoles } from "@/lib/agents/roles";
 import { costFacts, dataStatus, deadlineFacts, languageFact, missingFacts, NOT_VERIFIED, programmeFacts } from "@/lib/agents/programme-facts";
@@ -17,7 +18,7 @@ import { effectiveDateStatus, type Evidence } from "@/lib/evidence";
 import { fields } from "@/lib/fields";
 import { tuitionFee } from "@/lib/records";
 import { getRoute } from "@/lib/routes";
-import { scholarships } from "@/lib/scholarships";
+import { awardText, conditionsOf, deadlineOf, documentsOf, openToBulgarians, scholarships } from "@/lib/scholarships";
 import type { FieldId, LanguageTestId, Programme, ProfileDetails, StudyLevel } from "@/lib/types";
 
 /** `checkedAt`: ISO date the page was read; absent when the page has no dated check. */
@@ -78,7 +79,7 @@ export const assistantTools = [
   },
   {
     name: "search_scholarships",
-    description: "Search scholarships, grants and loans in the database. All filters optional. Returns eligibility, coverage, the usual deadline period and the official link. Conditions change every year, so this year's must be checked there.",
+    description: "Search scholarships, grants and loans in the database. All filters optional. Returns who can apply, conditions, documents, the amount, the deadline (open, passed, waiting for the next round, or unknown) and the official link.",
     input_schema: {
       type: "object" as const,
       properties: {
@@ -434,8 +435,10 @@ export function runAssistantTool(name: string, input: Record<string, unknown>, t
       const country = str(input.country);
       const level = str(input.level);
       const field = str(input.field);
+      const today = new Date().toISOString().slice(0, 10);
+      const plain = makeT({});
       const hits = scholarships
-        .map((s) => ({ s, score: score(`${s.name} ${s.provider} ${s.eligibility} ${s.coverage} ${s.countries.join(" ")}`, q) }))
+        .map((s) => ({ s, score: score(`${s.name} ${s.provider} ${s.who ?? ""} ${s.covers ?? ""} ${s.countries.join(" ")}`, q) }))
         .filter(
           ({ s, score }) =>
             score >= 0.5 &&
@@ -449,10 +452,31 @@ export function runAssistantTool(name: string, input: Record<string, unknown>, t
       if (hits.length === 0) return { content: "No scholarships match. Try fewer filters.", sources: [] };
       return {
         content: data({
-          note: "General descriptions, not checked against this year's call. Conditions and deadlines must be confirmed on the official page. An award is never guaranteed.",
-          scholarships: hits.map((s) => ({ ...s, lastVerified: undefined, status: undefined, deadline: undefined, usualDeadlinePeriod: s.deadline })),
+          note: "Each fact is quoted from an official page on the date in checkedOn. Conditions change every round: tell the student to confirm on the official page. An award is never guaranteed.",
+          scholarships: hits.map((s) => ({
+            id: s.id,
+            name: s.name,
+            provider: s.provider,
+            kind: s.kind,
+            countries: s.countries,
+            levels: s.levels,
+            fields: s.fields,
+            openToBulgarianCitizens: openToBulgarians(s),
+            basis: s.basis,
+            who: s.who,
+            covers: s.covers,
+            amount: awardText(s, plain, "en") ?? NOT_VERIFIED,
+            deadline: deadlineOf(s, today),
+            conditions: conditionsOf(s).map((r) => r.summary),
+            documents: documentsOf(s).map((r) => r.summary),
+            officialPage: s.url,
+            checkedOn: s.checkedAt,
+          })),
         }),
-        sources: [{ path: "/scholarships", label: "Scholarship finder" }, ...hits.slice(0, 4).map((s) => ({ path: s.url, label: s.name, external: true }))],
+        sources: [
+          { path: "/scholarships", label: "Scholarship finder" },
+          ...hits.slice(0, 4).map((s) => (s.who ? { path: `/scholarships/${s.id}`, label: s.name, checkedAt: s.checkedAt } : { path: s.url, label: s.name, external: true })),
+        ],
       };
     }
 

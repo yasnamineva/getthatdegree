@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { getUniversity, programmes } from "@/lib/catalog";
-import { onlyAt, scholarships, scholarshipsAt } from "@/lib/scholarships";
+import { elsewhereOnly, scholarships, scholarshipsAt } from "@/lib/scholarships";
 import { activeCount, countryCounts, feeRange, findProgrammes, groupByUniversity, noFilters, readFilters, similarProgrammes, writeFilters, type FinderContext, type Filters } from "@/lib/finder";
 
 const ctx: FinderContext = { today: "2026-12-23", euCitizen: true, shortlist: ["tue-computer-science"], t: (k) => (k === "Netherlands" ? "Нидерландия" : k) };
@@ -104,10 +104,8 @@ describe("finder", () => {
   });
 
   it("names real universities and scholarships in the single-university list", () => {
-    for (const [award, university] of Object.entries(onlyAt)) {
-      expect(scholarships.some((s) => s.id === award), award).toBe(true);
-      if (university) expect(getUniversity(university).id).toBe(university);
-    }
+    for (const id of elsewhereOnly) expect(scholarships.some((s) => s.id === id), id).toBe(true);
+    for (const s of scholarships) if (s.universityId) expect(getUniversity(s.universityId).country, s.id).toBe(s.countries[0]);
   });
 
   it("shows a university only the scholarships that can be used there", () => {

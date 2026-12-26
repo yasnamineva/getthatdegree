@@ -9,6 +9,7 @@ import { getField } from "@/lib/fields";
 import { tuitionText } from "@/lib/budget";
 import { formatDate } from "@/lib/format";
 import { getLocale, getT } from "@/i18n/server";
+import { scholarshipsIn } from "@/lib/scholarships";
 import { pageMeta } from "@/lib/seo";
 import { teachingLanguage } from "@/lib/matching";
 import { NextDeadline } from "./next-deadline";
@@ -40,6 +41,7 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
   const t = await getT();
   const locale = await getLocale();
   const programmes = programmesInCountry(country.name);
+  const funding = scholarshipsIn(country.name);
   const competition = t(country.difficulty);
   const facts: [string, string][] = [
     [t("Tuition, EU/EEA citizens"), t("{range} per year", { range: formatRange(country.tuitionEu, locale) })],
@@ -115,6 +117,20 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
               </ul>
             )}
           </section>
+
+          {funding.length > 0 && (
+            <section>
+              <h2 className="font-serif text-2xl font-bold">{t("Scholarships and funding")}</h2>
+              <ul className="mt-5 divide-y divide-line border-y border-line">
+                {funding.map((s) => (
+                  <li key={s.id} className="py-4">
+                    <Link href={`/scholarships/${s.id}`} className="font-semibold hover:text-primary">{t(s.name)}</Link>
+                    <p className="mt-1 text-sm">{t(s.who!)}</p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
         </div>
 
         <aside className="space-y-6 md:sticky md:top-24 md:self-start">

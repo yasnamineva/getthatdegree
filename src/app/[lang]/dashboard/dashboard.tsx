@@ -1,10 +1,12 @@
 "use client";
 
 import Link from "@/components/link";
+import { InstallApp } from "@/components/install-app";
+import { MyScholarships } from "@/components/my-scholarships";
 import { OutcomePrompt } from "@/components/outcome-prompt";
 import { Button } from "@/components/ui";
 import { getProgramme, getUniversity } from "@/lib/catalog";
-import { datesToConfirm, deadlineKindLabels, deadlinesFor } from "@/lib/deadlines";
+import { datesToConfirm, deadlineKindLabels, deadlinesFor, scholarshipDeadlines } from "@/lib/deadlines";
 import { daysBetween, formatDate } from "@/lib/format";
 import { getPackage } from "@/lib/packages";
 import {
@@ -52,8 +54,9 @@ export function Dashboard() {
   const mine = [...new Set([...state.shortlist, ...state.applications.map((a) => a.programmeId)])];
   const toConfirm = today ? datesToConfirm(mine, today).length : 0;
   const firstName = state.profile.name.trim().split(" ")[0];
-  const upcoming = deadlinesFor(mine)
+  const upcoming = [...deadlinesFor(mine), ...scholarshipDeadlines(state.savedScholarships)]
     .filter((d) => !today || d.date >= today)
+    .sort((a, b) => a.date.localeCompare(b.date))
     .slice(0, 6);
 
   return (
@@ -80,6 +83,10 @@ export function Dashboard() {
       {today && <BalancePanel state={state} today={today} />}
 
       <ParentSuggestions />
+
+      <MyScholarships />
+
+      <InstallApp />
 
       <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
         <div className={`${cardClass} min-w-0 md:col-span-1`}>
@@ -118,7 +125,7 @@ export function Dashboard() {
                   <li key={`${d.programme.id}-${d.id}`} className="flex items-center justify-between gap-4 py-2.5 text-sm">
                     <div className="min-w-0">
                       <p className="truncate font-semibold">{t(d.label)}</p>
-                      <p className="truncate text-muted">{d.programme.name}</p>
+                      <p className="truncate text-muted">{t(d.programme.name)}</p>
                     </div>
                     <div className="shrink-0 text-right">
                       <p className="font-serif font-bold">{formatDate(d.date, locale)}</p>

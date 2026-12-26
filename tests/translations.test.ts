@@ -1,7 +1,33 @@
 import { readdirSync, readFileSync } from "node:fs";
 import { expect, it } from "vitest";
 import bg from "@/i18n/bg";
+import { scholarships } from "@/lib/scholarships";
+import { guides } from "@/lib/guides";
 import admin from "@/i18n/bg/admin";
+
+it("the scholarships, guides and plan are fully translated", () => {
+  const files = [
+    ...["scholarships", "guides", "plan"].flatMap((d) => readdirSync(`src/app/[lang]/${d}`, { recursive: true }).map((f) => `src/app/[lang]/${d}/${f}`)).filter((f) => f.endsWith(".tsx")),
+    ...["my-scholarships", "scholarship-deadline", "save-scholarship", "guide-exercise", "install-app"].map((f) => `src/components/${f}.tsx`),
+    "src/lib/scholarships.ts",
+  ];
+  const keys = files.flatMap((f) => [...readFileSync(f, "utf8").matchAll(/\bt\(\s*"([^"]+)"/g)].map((m) => m[1]));
+  const facts = scholarships.flatMap((s) => [s.who, s.covers, ...s.countries, ...[...s.awards, ...s.dates].map((x) => x.label), ...s.dates.map((d) => d.note), ...s.requirements.map((r) => r.summary)]).filter((x) => x !== undefined);
+  const missing = [...keys, ...facts].filter((k) => !(k in bg));
+  expect([...new Set(missing)]).toEqual([]);
+});
+
+it("every guide has the same parts in both languages, and titles that fit in search results", () => {
+  for (const { slug, content } of guides) {
+    const shape = (g: typeof content.bg) => [g.sections.length, ...g.sections.map((s) => [s.text?.length, s.list?.length, s.source?.url]), g.mistakes.length, g.example.weak?.notes.length, g.example.good.notes.length];
+    expect(shape(content.bg), slug).toEqual(shape(content.en));
+    expect(content.bg.example.good.text, slug).toBe(content.en.example.good.text);
+    for (const g of Object.values(content)) {
+      expect(g.searchTitle.length, g.searchTitle).toBeLessThanOrEqual(60);
+      expect(g.description.length, g.description).toBeLessThanOrEqual(170);
+    }
+  }
+});
 
 it("the console and the reminder email are fully translated", () => {
   const known = { ...bg, ...admin };

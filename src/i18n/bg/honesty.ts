@@ -2,15 +2,15 @@
 import type { Messages } from "../translate";
 
 const honesty: Messages = {
-  "Every value links to the official page it comes from. We open these pages again every week. Check the source before you rely on it.": "Всяка стойност води към официалната страница, от която е взета. Отваряме тези страници отново всяка седмица. Провери източника, преди да разчиташ на нея.",
+  "Every value links to the official page it comes from. We open these pages again at least once a month. Check the source before you rely on it.": "Всяка стойност води към официалната страница, от която е взета. Отваряме тези страници отново поне веднъж месечно. Провери източника, преди да разчиташ на нея.",
   "Link": "Източник",
   "Every value keeps the exact words and a link to the official page it comes from, so you can check it yourself.": "До всяка стойност стоят точният текст и връзка към официалната страница, за да можеш да провериш сам(а).",
   "Each record shows its source link, academic year and the date it was last checked.": "Всеки запис показва източника, учебната година и датата на последната проверка.",
-  "Every week AI opens the same official pages again and updates what has changed. If a page can't be opened, the older check date stays, and we flag dates checked more than a month ago.": "Всяка седмица AI отваря отново същите официални страници и обновява промененото. Ако някоя страница не се отвори, остава старата дата на проверка, а датите, проверени преди повече от месец, се отбелязват.",
-  "Automatic every week, against the official pages": "Автоматично всяка седмица, по официалните страници",
+  "At least once a month AI opens the same official pages again and updates what has changed. If a page can't be opened, the older check date stays, and we flag dates checked more than a month ago.": "Поне веднъж месечно AI отваря отново същите официални страници и обновява промененото. Ако някоя страница не се отвори, остава старата дата на проверка, а датите, проверени преди повече от месец, се отбелязват.",
+  "Automatic at least once a month, against the official pages": "Автоматично поне веднъж месечно, по официалните страници",
   "From official pages": "От официални страници",
   "We'll check it against the official page.": "Ще го сверим с официалната страница.",
-  "It needs Supabase and one database migration. The weekly check of the official pages works without it.": "Нужни са Supabase и една миграция на базата. Седмичната проверка на официалните страници работи и без тях.",
+  "It needs Supabase and one database migration. The regular check of the official pages works without it.": "Нужни са Supabase и една миграция на базата. Редовната проверка на официалните страници работи и без тях.",
   "Searchable, with a source for every requirement we show": "С търсене и източник за всяко показано изискване",
   "Information you can trace": "Информация, която можеш да проследиш",
   "Every requirement, fee and deadline we show links to its official source and the date we checked it. If we couldn't confirm something, we say so.": "Всяко изискване, такса и краен срок, които показваме, водят към официалния източник и датата на проверката. Ако не сме успели да потвърдим нещо, казваме го.",

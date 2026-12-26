@@ -12,7 +12,7 @@ export async function generateMetadata(): Promise<Metadata> {
 const comparison = [
   ["Initial assessment", "Mostly human", "AI-assisted"],
   ["University research", "Mostly manual", "Searchable, with a source for every requirement we show"],
-  ["Requirement checking", "Human-led", "Automatic every week, against the official pages"],
+  ["Requirement checking", "Human-led", "Automatic at least once a month, against the official pages"],
   ["Calendar creation", "Manual", "Automated"],
   ["Document checklists", "Manual", "Generated from structured requirements"],
   ["Progress tracking", "Human follow-up", "Student dashboard"],

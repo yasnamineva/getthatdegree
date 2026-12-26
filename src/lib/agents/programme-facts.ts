@@ -19,7 +19,7 @@ export function dataStatus(p: Programme, today: string) {
   if (!r) return "no sourced data yet: requirements, fees and dates are not verified";
   if (r.status === "withdrawn" || r.status === "archived" || r.activeForIntake === false) return "this programme is not confirmed to take students for this intake";
   if (isStaleRecord(r.checkedAt, today)) return "sourced, but the check is old: confirm everything on the official page";
-  return isHumanVerified(r, today) ? "sourced and reviewed by a person" : "sourced from official pages, which are checked again automatically every week";
+  return isHumanVerified(r, today) ? "sourced and reviewed by a person" : "sourced from official pages, which are checked again automatically at least once a month";
 }
 
 /** The catalogue falls back to an assumed language; the model must see that it isn't sourced. */

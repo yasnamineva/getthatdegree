@@ -153,8 +153,8 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
               <ul className="mt-5 divide-y divide-line border-y border-line">
                 {funding.map((s) => (
                   <li key={s.id} className="py-4">
-                    <a href={s.url} target="_blank" rel="noreferrer" className="font-semibold hover:text-primary">{t(s.name)} ↗</a>
-                    <p className="mt-1 text-sm">{t(s.eligibility)}</p>
+                    <Link href={`/scholarships/${s.id}`} className="font-semibold hover:text-primary">{t(s.name)}</Link>
+                    <p className="mt-1 text-sm">{t(s.who!)}</p>
                   </li>
                 ))}
               </ul>

@@ -2,9 +2,10 @@
 
 import { useState } from "react";
 import Link from "@/components/link";
+import { MyScholarships } from "@/components/my-scholarships";
 import { downloadCalendar, RemindersPanel } from "@/components/reminders-panel";
 import { programmes } from "@/lib/catalog";
-import { datesToConfirm, deadlineKindLabels, deadlinesFor, taskItems, type DeadlineItem } from "@/lib/deadlines";
+import { datesToConfirm, deadlineHref, deadlineKindLabels, deadlinesFor, scholarshipDeadlines, taskItems, type DeadlineItem } from "@/lib/deadlines";
 import { daysBetween, formatDate, formatMonth } from "@/lib/format";
 import { useHydrated, useStudent } from "@/lib/student-store";
 import { datedTasks, taskTitle } from "@/lib/tasks";
@@ -46,11 +47,12 @@ export function DeadlineCalendar() {
   if (!hydrated || !today) return <div className="h-[420px] animate-pulse rounded-[18px] bg-sand" />;
 
   const mine = [...new Set([...shortlist, ...applications.map((a) => a.programmeId)])];
-  const activeView = mine.length === 0 ? "all" : view;
+  const activeView = mine.length + state.savedScholarships.length === 0 ? "all" : view;
   const ids = activeView === "mine" ? mine : programmes.map((p) => p.id);
   const withTasks = activeView === "mine" && showTasks && applications.length > 0;
   const everything = [
     ...deadlinesFor(ids),
+    ...scholarshipDeadlines(state.savedScholarships),
     ...(withTasks ? taskItems(datedTasks(state, today).map((task) => ({ ...task, title: taskTitle(task, t) }))) : []),
   ].sort((a, b) => a.date.localeCompare(b.date));
   const items = everything.filter((d) => d.date >= today);
@@ -67,11 +69,11 @@ export function DeadlineCalendar() {
                 key={v}
                 type="button"
                 aria-pressed={activeView === v}
-                disabled={v === "mine" && mine.length === 0}
+                disabled={v === "mine" && mine.length + state.savedScholarships.length === 0}
                 onClick={() => setView(v)}
                 className={`rounded-[4px] px-4 py-2 text-base font-semibold disabled:cursor-not-allowed disabled:opacity-40 ${activeView === v ? "bg-primary text-white" : "hover:text-primary"}`}
               >
-                {v === "mine" ? t("My programmes ({n})", { n: mine.length }) : t("All programmes")}
+                {v === "mine" ? t("My plan ({n})", { n: mine.length + state.savedScholarships.length }) : t("All programmes")}
               </button>
             ))}
           </div>
@@ -93,7 +95,7 @@ export function DeadlineCalendar() {
           </div>
         </div>
 
-        {mine.length === 0 && (
+        {mine.length + state.savedScholarships.length === 0 && (
           <p className="mb-8 text-sm text-muted">
             {t("You haven't shortlisted any programmes yet, so dates for all programmes are shown.")}{" "}
             <Link href="/universities" className="text-primary underline underline-offset-2">
@@ -123,6 +125,8 @@ export function DeadlineCalendar() {
           </div>
         )}
       </div>
+
+      <MyScholarships />
 
       {open.length > 0 && (
         <section aria-labelledby="open-dates">
@@ -227,8 +231,8 @@ function Months({ items, today, locale }: { items: DeadlineItem[]; today: string
                       )}
                     </div>
                     <p className="mt-1.5 font-semibold">{t(d.label)}</p>
-                    <Link href={`/programmes/${d.programme.id}`} className="text-sm text-muted hover:text-primary">
-                      {d.programme.name} · {d.universityName}
+                    <Link href={deadlineHref(d)} className="text-sm text-muted hover:text-primary">
+                      {t(d.programme.name)} · {t(d.universityName)}
                     </Link>
                     <DateFacts item={d} today={today} />
                   </div>

@@ -45,7 +45,7 @@ async function Gate({ children }: { children: (session: Open) => Promise<ReactNo
     return (
       <div className="space-y-8">
         <Message icon="alert" title={t("The review console isn't set up yet")}>
-          <p>{t("It needs Supabase and one database migration. The weekly check of the official pages works without it.")}</p>
+          <p>{t("It needs Supabase and one database migration. The regular check of the official pages works without it.")}</p>
           <ol className="mt-4 list-decimal space-y-2 pl-5">
             <li>{t("Add the Supabase keys from .env.example to the server.")}</li>
             <li>{t("Run the migration 20261223120000_admissions_data.sql.")}</li>

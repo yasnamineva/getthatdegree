@@ -1,4 +1,4 @@
-// Opens official pages and turns them into plain text for the weekly check.
+// Opens official pages and turns them into plain text for the source check.
 
 import { execFile } from "node:child_process";
 import { mkdtemp, rm, writeFile } from "node:fs/promises";

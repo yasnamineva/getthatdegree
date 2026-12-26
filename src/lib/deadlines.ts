@@ -4,6 +4,7 @@
 
 import { getProgramme, getUniversity } from "@/lib/catalog";
 import { isStaleDate, type DateRecord, type DateType } from "@/lib/evidence";
+import { getScholarship } from "@/lib/scholarships";
 import type { T } from "@/i18n/translate";
 import type { Programme } from "@/lib/types";
 
@@ -18,7 +19,10 @@ export type DeadlineItem = {
   label: string;
   date: string;
   kind: DateType | "task";
-  programme: Programme;
+  /** What the date belongs to. For a scholarship: `scholarship-<id>` and its name. */
+  programme: Pick<Programme, "id" | "name">;
+  /** Page on this site that explains it; a programme's own page when missing. */
+  href?: string;
   universityName: string;
   /** "HH:MM", only when the source states it. */
   time: string | null;
@@ -57,6 +61,32 @@ export function deadlinesFor(programmeIds: string[]): DeadlineItem[] {
     .flatMap(confirmedDates)
     .sort((a, b) => a.date.localeCompare(b.date));
 }
+
+/** Dates of the scholarships in the student's plan, in the same shape as programme dates. */
+export function scholarshipDeadlines(ids: string[]): DeadlineItem[] {
+  return ids.flatMap((id) => {
+    const s = getScholarship(id);
+    if (!s) return [];
+    return s.dates.filter(isConfirmedDate).map((d) => ({
+      id: d.id,
+      label: d.label,
+      date: d.date!,
+      kind: d.type,
+      programme: { id: `scholarship-${s.id}`, name: s.name },
+      href: `/scholarships/${s.id}`,
+      universityName: s.provider,
+      time: d.time,
+      timezone: d.timezone,
+      intake: d.intake,
+      applicantCategory: d.applicantCategory,
+      note: d.note,
+      sourceUrl: d.evidence[0].url,
+      checkedAt: d.evidence[0].checkedAt,
+    }));
+  });
+}
+
+export const deadlineHref = (d: DeadlineItem) => d.href ?? `/programmes/${d.programme.id}`;
 
 /** The next confirmed date that hasn't passed. */
 export function nextDeadline(programme: Programme, today: string) {
@@ -208,7 +238,7 @@ export function toIcs(items: DeadlineItem[], stamp: string, t: T = (key, vars) =
       `DTSTAMP:${compact(stamp)}T000000Z`,
       `DTSTART;VALUE=DATE:${compact(d.date)}`,
       `DTEND;VALUE=DATE:${compact(nextDay(d.date))}`,
-      `SUMMARY:${escapeIcs(`[${own ? t("Suggested") : t("Official")}] ${own ? d.label : t(d.label)} — ${d.programme.name}`)}`,
+      `SUMMARY:${escapeIcs(`[${own ? t("Suggested") : t("Official")}] ${own ? d.label : t(d.label)} — ${t(d.programme.name)}`)}`,
       `DESCRIPTION:${escapeIcs(description.join("\n"))}`,
       "END:VEVENT",
     ]

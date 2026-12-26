@@ -14,7 +14,7 @@ const workflow = [
   { title: "Structure", text: "Information is extracted into structured records per programme, intake and applicant category." },
   { title: "Link", text: "Every value keeps the exact words and a link to the official page it comes from, so you can check it yourself." },
   { title: "Publish", text: "Each record shows its source link, academic year and the date it was last checked." },
-  { title: "Monitor", text: "Every week AI opens the same official pages again and updates what has changed. If a page can't be opened, the older check date stays, and we flag dates checked more than a month ago." },
+  { title: "Monitor", text: "At least once a month AI opens the same official pages again and updates what has changed. If a page can't be opened, the older check date stays, and we flag dates checked more than a month ago." },
 ];
 
 const principles = [

@@ -80,6 +80,10 @@ export type StudentState = {
   documentStatusBefore: Record<string, string>;
   careerPrefs: CareerPrefs | null;
   savedCareers: string[];
+  /** Scholarships in the student's plan, by id (src/data/scholarships.json). */
+  savedScholarships: string[];
+  /** Scholarship documents that are ready, keyed `${scholarshipId}:${documentId}`. */
+  scholarshipDocuments: Record<string, boolean>;
   /** Offer details per programme (M12), keyed by programmeId. */
   offers: Record<string, OfferDetails>;
   /** How much each factor counts in the decision helper. */
@@ -111,6 +115,8 @@ export const emptyState: StudentState = {
   documentStatusBefore: {},
   careerPrefs: null,
   savedCareers: [],
+  savedScholarships: [],
+  scholarshipDocuments: {},
   offers: {},
   decisionWeights: null,
   departure: {},

@@ -1,0 +1,195 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import type { ReactNode } from "react";
+import { ChecklistExercise, InterviewExercise, LetterExercise } from "@/components/guide-exercise";
+import Link from "@/components/link";
+import { PhotoHero } from "@/components/photo-hero";
+import { Container } from "@/components/ui";
+import type { GuideExample } from "@/data/guides/types";
+import { getLocale, getT } from "@/i18n/server";
+import { getUniversity, programmes } from "@/lib/catalog";
+import { formatDate } from "@/lib/format";
+import { getGuide, guides, guidesFor, programmesAsking } from "@/lib/guides";
+import { scholarshipsWithPage } from "@/lib/scholarships";
+import { pageMeta, siteUrl } from "@/lib/seo";
+import { siteName } from "@/lib/site";
+
+export function generateStaticParams() {
+  return guides.map((g) => ({ slug: g.slug }));
+}
+
+// Sent as one finished page, with no loading placeholder, so the text is in the HTML for search engines too.
+export const instant = false;
+
+export async function generateMetadata({ params }: PageProps<"/[lang]/guides/[slug]">): Promise<Metadata> {
+  const { slug } = await params;
+  const guide = getGuide(slug);
+  const t = await getT();
+  const locale = await getLocale();
+  if (!guide) return { title: t("Application guides") };
+  const text = guide.content[locale];
+  return pageMeta(t, locale, `/guides/${slug}`, text.searchTitle, { description: text.description, index: true });
+}
+
+const SHOWN = 12;
+
+export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[slug]">) {
+  const guide = getGuide((await params).slug);
+  if (!guide) notFound();
+  const t = await getT();
+  const locale = await getLocale();
+  const g = guide.content[locale];
+  const needs = programmesAsking(guide, programmes);
+  // One per university first, so the list shows how much the rules differ.
+  const seen = new Set<string>();
+  const shown = needs.filter(({ programme }) => !seen.has(programme.universityId) && seen.add(programme.universityId)).slice(0, SHOWN);
+  const funding = scholarshipsWithPage.filter((s) => guidesFor(s).includes(guide)).slice(0, 6);
+  const others = guides.filter((x) => x !== guide);
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: g.title,
+    description: g.description,
+    inLanguage: locale,
+    dateModified: guide.updated,
+    mainEntityOfPage: `${siteUrl}/${locale}/guides/${guide.slug}`,
+    image: `${siteUrl}/photos/${guide.photo}.webp`,
+    author: { "@type": "Organization", name: siteName, url: siteUrl },
+    publisher: { "@type": "Organization", name: siteName, url: siteUrl },
+  };
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replaceAll("<", "\\u003c") }} />
+      <PhotoHero photo={guide.photo}>
+        <Link href="/guides" className="text-sm font-semibold text-muted hover:text-primary">← {t("Application guides")}</Link>
+        <h1 className="mt-6 font-serif text-3xl font-semibold leading-tight md:text-[46px]">{g.title}</h1>
+        <p className="mt-4 max-w-2xl text-lg leading-[1.6]">{g.lead}</p>
+        <p className="mt-5 text-sm text-muted">{t("Updated {date}", { date: formatDate(guide.updated, locale) })}</p>
+      </PhotoHero>
+
+      <Container className="grid grid-cols-1 gap-12 py-14 md:grid-cols-[minmax(0,1fr)_280px] md:py-20">
+        <article className="min-w-0 space-y-14">
+          {g.sections.map((s) => (
+            <Section key={s.heading} title={s.heading}>
+              {s.text?.map((p) => <p key={p} className="mt-4 text-lg leading-[1.7]">{p}</p>)}
+              {s.list && (
+                <ul className="mt-4 space-y-2.5 text-lg leading-[1.6]">
+                  {s.list.map((x) => (
+                    <li key={x} className="flex gap-3">
+                      <span aria-hidden className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
+                      <span className="min-w-0">{x}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {s.source && <p className="mt-3 text-sm text-muted">{t("Source")}: <a href={s.source.url} target="_blank" rel="noreferrer" className="font-semibold text-primary underline underline-offset-2">{s.source.label} ↗</a></p>}
+            </Section>
+          ))}
+
+          <Section title={t("Example")} id="example">
+            <p className="mt-4 rounded-[18px] bg-sand px-5 py-4 text-sm">{g.example.intro}</p>
+            <div className="mt-6 space-y-8">
+              {g.example.weak && <Example x={g.example.weak} />}
+              <Example x={g.example.good} strong />
+            </div>
+          </Section>
+
+          <section id="exercise" className="scroll-mt-28 rounded-[24px] bg-sand p-6 md:p-8">
+            <p className="text-sm font-semibold text-plum">{t("Exercise")}</p>
+            <h2 className="mt-1 font-serif text-2xl font-semibold md:text-[28px]">{g.exercise.heading}</h2>
+            <p className="mt-3 leading-[1.7]">{g.exercise.text}</p>
+            {guide.exercise.kind === "letter" ? (
+              <LetterExercise kind={guide.exercise.letter} />
+            ) : guide.exercise.kind === "checklist" ? (
+              <ChecklistExercise items={guide.exercise.items} href={guide.exercise.href} />
+            ) : (
+              <InterviewExercise />
+            )}
+          </section>
+
+          <Section title={t("Common mistakes")}>
+            <ul className="mt-4 space-y-2.5 text-lg leading-[1.6]">
+              {g.mistakes.map((m) => (
+                <li key={m} className="flex gap-3">
+                  <span aria-hidden className="font-bold text-primary">×</span>
+                  <span className="min-w-0">{m}</span>
+                </li>
+              ))}
+            </ul>
+          </Section>
+
+          {shown.length > 0 && (
+            <Section title={t("What real programmes ask for")} id="programmes">
+              <p className="mt-3 text-muted">{t("From the official pages of programmes in our catalogue. {n} of them ask for this.", { n: needs.length })}</p>
+              <ul className="mt-5 divide-y divide-line border-y border-line">
+                {shown.map(({ programme, requirement }) => (
+                  <li key={programme.id} className="py-4">
+                    <Link href={`/programmes/${programme.id}`} className="font-semibold hover:text-primary">{programme.name}, {t(getUniversity(programme.universityId).name)}</Link>
+                    <p className="mt-1 leading-[1.6]">{t(requirement.summary)}</p>
+                    <p className="mt-1 text-sm text-muted">
+                      <a href={requirement.evidence[0].url} target="_blank" rel="noreferrer" className="text-primary underline underline-offset-2">{t("Official page")} ↗</a> · {t("checked {date}", { date: formatDate(requirement.evidence[0].checkedAt, locale) })}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+            </Section>
+          )}
+
+          {funding.length > 0 && (
+            <Section title={t("Scholarships that ask for it")}>
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                {funding.map((s) => (
+                  <li key={s.id} className="rounded-[18px] border border-line p-4"><Link href={`/scholarships/${s.id}`} className="font-semibold hover:text-primary">{t(s.name)}</Link></li>
+                ))}
+              </ul>
+            </Section>
+          )}
+        </article>
+
+        <aside className="space-y-8 md:sticky md:top-24 md:self-start">
+          <nav aria-label={t("On this page")}>
+            <h2 className="font-serif text-lg font-bold">{t("On this page")}</h2>
+            <ul className="mt-3 space-y-2 text-sm font-semibold text-primary">
+              <li><a href="#example" className="hover:text-primary-hover">{t("Example")}</a></li>
+              <li><a href="#exercise" className="hover:text-primary-hover">{t("Exercise")}</a></li>
+              {shown.length > 0 && <li><a href="#programmes" className="hover:text-primary-hover">{t("What real programmes ask for")}</a></li>}
+            </ul>
+          </nav>
+          <div>
+            <h2 className="font-serif text-lg font-bold">{t("Other guides")}</h2>
+            <ul className="mt-3 space-y-2 text-sm">
+              {others.map((x) => <li key={x.slug}><Link href={`/guides/${x.slug}`} className="font-semibold text-primary hover:text-primary-hover">{x.content[locale].title}</Link></li>)}
+            </ul>
+          </div>
+        </aside>
+      </Container>
+    </>
+  );
+}
+
+function Section({ title, id, children }: { title: string; id?: string; children: ReactNode }) {
+  return (
+    <section id={id} className="scroll-mt-28">
+      <h2 className="font-serif text-2xl font-semibold md:text-[28px]">{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+function Example({ x, strong = false }: { x: GuideExample["good"]; strong?: boolean }) {
+  return (
+    <div>
+      <h3 className="font-serif text-xl font-bold">{x.label}</h3>
+      <div lang="en" className={`mt-3 whitespace-pre-line rounded-[18px] border bg-background p-5 leading-[1.7] md:p-6 ${strong ? "border-primary" : "border-line"}`}>{x.text}</div>
+      <ul className="mt-4 space-y-2">
+        {x.notes.map((n) => (
+          <li key={n} className="flex gap-3 leading-[1.6]">
+            <span aria-hidden className={`font-bold ${strong ? "text-primary" : "text-muted"}`}>{strong ? "✓" : "×"}</span>
+            <span className="min-w-0">{n}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}

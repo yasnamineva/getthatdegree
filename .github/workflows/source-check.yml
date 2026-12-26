@@ -1,19 +1,19 @@
 # Opens every official page again, updates what changed, tests the result and publishes it.
-# Signs in to the Claude API without a stored key: the IDs below are not secret, and only this
-# repository's main branch is accepted (Claude Console, Workload identity). Vercel deploys when main changes.
-name: Weekly source check
+# Signs in to the AI API without a stored key: the IDs below are not secret, and only this
+# repository's main branch is accepted (API console, Workload identity). Vercel deploys when main changes.
+name: Monthly source check
 
 on:
   schedule:
-    - cron: "0 3 * * 1" # Mondays, 05:00 or 06:00 in Sofia
+    - cron: "0 3 1 * *" # The 1st of every month, 05:00 or 06:00 in Sofia
   workflow_dispatch:
 
 permissions:
   contents: write
-  id-token: write # lets the run prove to the Claude API which repository it is
+  id-token: write # lets the run prove to the AI API which repository it is
 
 concurrency:
-  group: weekly-source-check
+  group: source-check
 
 jobs:
   check:
@@ -44,5 +44,5 @@ jobs:
           git config user.email "$(git log -1 --format=%ae)"
           git add src/data src/i18n/bg/records-auto.json
           git diff --cached --quiet && exit 0
-          git commit -m "Weekly check of official sources"
+          git commit -m "Check of official sources"
           git push

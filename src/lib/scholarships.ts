@@ -1,546 +1,138 @@
-// Scholarships, grants and funding schemes relevant to Bulgarian and other EU
-// students (M10). Only well-established schemes are listed. Amounts are given
-// only where widely published; otherwise "see source". Eligibility rules
-// change every cycle, so every record is "needs-review" until checked.
+// Scholarships, grants, loans and aid for Bulgarian students. The facts live in
+// src/data/scholarships.json: every condition, amount and date carries its
+// official page and an exact quote, and the source check reads them again.
 
 import { getProgramme, getUniversity } from "@/lib/catalog";
+import { money } from "@/lib/budget";
+import data from "@/data/scholarships.json";
 import { makeT, type T } from "@/i18n/translate";
+import type { DateRecord, FeeRecord, RequirementRecord } from "@/lib/evidence";
 import type { StudentState } from "@/lib/student-store";
-import type { FieldId, StudyLevel, VerificationStatus } from "@/lib/types";
+import type { FieldId, StudyLevel } from "@/lib/types";
 
 export type ScholarshipKind = "scholarship" | "grant" | "loan" | "aid";
 
 /** Who can apply, by citizenship. */
 export type Citizenship = "any" | "eu" | "non-eu" | "bulgarian";
 
+/** Money for the student. A null amount means the label says it in words, e.g. "Full tuition". */
+export type Award = Omit<FeeRecord, "period"> & { period: FeeRecord["period"] | "month" };
+
+/** `last`: the deadline of the previous round, kept until the next one is published. */
+export type ScholarshipDate = DateRecord & { last?: string };
+
 export type Scholarship = {
   id: string;
   name: string;
   provider: string;
   kind: ScholarshipKind;
-  /** Destination countries (University.country names). */
+  /** Destination countries (University.country names), or "Multiple EU countries". */
   countries: string[];
+  /** Set when, of the universities we list, it can be used at this one only. */
+  universityId?: string;
   levels: StudyLevel[];
   fields: FieldId[] | "any";
   citizenship: Citizenship;
   basis: "merit" | "need" | "merit-need";
-  eligibility: string;
-  coverage: string;
-  /** Typical deadline, e.g. "December"; always check the source. */
-  deadline: string;
+  /** Missing for the ones Bulgarians can't use: we list them only so nobody loses time. */
+  who?: string;
+  covers?: string;
+  /** Where to apply, or the official page that explains it. */
   url: string;
-  lastVerified: string;
-  status: VerificationStatus;
+  /** Study year of the next round we follow, e.g. "2027/28". */
+  round?: string;
+  checkedAt?: string;
+  requirements: RequirementRecord[];
+  awards: Award[];
+  dates: ScholarshipDate[];
 };
 
-const reviewed = { lastVerified: "2026-10-30", status: "needs-review" as const };
+export const scholarships = data as unknown as Scholarship[];
 
-/** Awards for one university only, by catalogue id; null when we don't list that university. */
-export const onlyAt: Record<string, string | null> = {
-  "tu-delft-excellence": "tu-delft",
-  "leiden-excellence": "leiden",
-  "amsterdam-merit": "uva",
-  "eth-esop": "eth",
-  "epfl-excellence": null,
-  "bocconi-merit": "bocconi",
-  "polimi-merit": "polimi",
-  "kuleuven-science": "ku-leuven",
-  clarendon: "oxford",
-  "rhodes-global": "oxford",
-  "gates-cambridge": "cambridge",
-  "us-need-blind": null,
-  "knight-hennessy": null,
-  "toronto-pearson": "toronto",
-  "ubc-international-scholars": "ubc",
+const byId = new Map(scholarships.map((s) => [s.id, s]));
+export const getScholarship = (id: string) => byId.get(id);
+
+export const openToBulgarians = (s: Scholarship) => s.citizenship !== "non-eu";
+
+export const documentsOf = (s: Scholarship) => s.requirements.filter((r) => r.type === "document" && r.status === "sourced");
+export const conditionsOf = (s: Scholarship) => s.requirements.filter((r) => r.type !== "document" && r.status === "sourced");
+const shownAwards = (s: Scholarship) => s.awards.filter((a) => a.status === "sourced");
+
+const awardPeriods: Record<NonNullable<Award["period"]>, string> = {
+  year: "{amount} per year",
+  semester: "{amount} per semester",
+  month: "{amount} per month",
+  total: "{amount} in total",
+  once: "{amount}, paid once",
 };
+
+/** The amount alone, or null when the source gives it in words. */
+export function awardAmount(a: Award, t: T, locale: string) {
+  if (a.amount === null || !a.currency) return null;
+  const text = t(awardPeriods[a.period ?? "total"], { amount: money(a.amount, a.currency, locale) });
+  return a.isMaximum ? t("up to {amount}", { amount: text }) : text;
+}
+
+/** One line for cards and facts: what the student gets. */
+export function awardText(s: Scholarship, t: T, locale: string) {
+  const shown = shownAwards(s);
+  const words = shown.find((a) => a.amount === null);
+  if (words) return t(words.label);
+  const first = shown[0];
+  return first ? awardAmount(first, t, locale) : null;
+}
+
+export type DeadlineState =
+  | { kind: "open" | "passed"; date: string }
+  /** The new round isn't announced yet. */
+  | { kind: "waiting"; last: string }
+  | { kind: "unknown" };
+
+/** The nearest closing date still ahead, else what we know about the last one. */
+export function deadlineOf(s: Scholarship, today: string): DeadlineState {
+  const closing = s.dates.filter((d) => d.type === "application_close");
+  const dates = closing.filter((d) => d.status === "confirmed" && d.date).map((d) => d.date!).sort();
+  const next = dates.find((d) => d >= today);
+  if (next) return { kind: "open", date: next };
+  if (dates.length) return { kind: "passed", date: dates.at(-1)! };
+  const last = closing.map((d) => d.last).filter((d): d is string => Boolean(d)).sort().at(-1);
+  return last ? { kind: "waiting", last } : { kind: "unknown" };
+}
+
+/** Soonest deadline first, then those without a published date. */
+export function byDeadline(today: string) {
+  const rank = (s: Scholarship) => {
+    const d = deadlineOf(s, today);
+    return d.kind === "open" ? d.date : d.kind === "unknown" ? "9998" : `9999${d.kind === "waiting" ? d.last.slice(5) : d.date.slice(5)}`;
+  };
+  return (a: Scholarship, b: Scholarship) => rank(a).localeCompare(rank(b));
+}
+
+/** Enough official facts to answer "can I get it, how much is it, when do I apply". The rest stays in the list only. */
+export function scholarshipIsForSearch(s: Scholarship) {
+  if (!openToBulgarians(s) || !s.who) return false;
+  const closing = s.dates.some((d) => d.type === "application_close" && (d.date || d.last));
+  return conditionsOf(s).length >= 2 && (closing || shownAwards(s).length > 0);
+}
+
+/** Every open scholarship has its own page, also the ones that are not offered to search engines. */
+export const scholarshipsWithPage = scholarships.filter((s) => openToBulgarians(s) && s.who);
 
 /** Funding a Bulgarian student at this university could look into, for the levels we list there. */
 export function scholarshipsAt(universityId: string, country: string, levels: StudyLevel[]) {
-  return scholarships.filter(
-    (s) =>
-      s.countries.includes(country) &&
-      s.citizenship !== "non-eu" &&
-      s.levels.some((l) => levels.includes(l)) &&
-      (!(s.id in onlyAt) || onlyAt[s.id] === universityId),
-  );
+  return scholarshipsWithPage
+    .filter((s) => s.countries.includes(country) && s.levels.some((l) => levels.includes(l)) && (!s.universityId || s.universityId === universityId) && (s.universityId || !elsewhereOnly.has(s.id)))
+    .sort((a, b) => Number(Boolean(b.universityId)) - Number(Boolean(a.universityId)));
 }
 
-export const scholarships: Scholarship[] = [
-  // Europe-wide
-  {
-    id: "erasmus-mundus",
-    name: "Erasmus Mundus Joint Masters scholarships",
-    provider: "European Commission",
-    kind: "scholarship",
-    countries: ["Multiple EU countries"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Apply to an Erasmus Mundus Joint Master programme; selection by the consortium.",
-    coverage: "Tuition, travel and a monthly allowance for the full programme.",
-    deadline: "October to January (per programme)",
-    url: "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
-    ...reviewed,
-  },
-  {
-    id: "erasmus-plus-exchange",
-    name: "Erasmus+ study exchange grant",
-    provider: "European Commission, via your home university",
-    kind: "grant",
-    countries: ["Multiple EU countries"],
-    levels: ["bachelor", "master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "For students already enrolled at a participating university, for a semester or year abroad.",
-    coverage: "Monthly grant towards living costs during the exchange; see source.",
-    deadline: "Set by your home university (often February–March)",
-    url: "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students",
-    ...reviewed,
-  },
-  // Germany
-  {
-    id: "daad-graduate",
-    name: "DAAD Study Scholarships for Graduates",
-    provider: "DAAD",
-    kind: "scholarship",
-    countries: ["Germany"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Graduates from many countries (including Bulgaria) for a master's in Germany; check the DAAD database for your country.",
-    coverage: "Monthly stipend, insurance and travel allowance; see source.",
-    deadline: "Usually October–November for the next year",
-    url: "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
-    ...reviewed,
-  },
-  {
-    id: "deutschlandstipendium",
-    name: "Deutschlandstipendium",
-    provider: "German federal government and private sponsors, via universities",
-    kind: "scholarship",
-    countries: ["Germany"],
-    levels: ["bachelor", "master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Students (or admitted applicants) at participating German universities, regardless of nationality.",
-    coverage: "EUR 300 per month, usually for one year and renewable.",
-    deadline: "Set by each university (often spring or summer)",
-    url: "https://www.deutschlandstipendium.de/deutschlandstipendium/en/home/home_node.html",
-    ...reviewed,
-  },
-  // Netherlands
-  {
-    id: "holland-scholarship",
-    name: "Holland Scholarship",
-    provider: "Dutch Ministry of Education and Dutch universities",
-    kind: "scholarship",
-    countries: ["Netherlands"],
-    levels: ["bachelor", "master"],
-    fields: "any",
-    citizenship: "non-eu",
-    basis: "merit",
-    eligibility: "Only for students from outside the EEA: Bulgarian and other EU citizens are not eligible.",
-    coverage: "EUR 5,000 one-off in the first year.",
-    deadline: "1 February or 1 May (per university)",
-    url: "https://www.studyinnl.org/finances/holland-scholarship",
-    ...reviewed,
-  },
-  {
-    id: "nl-tuition-loan",
-    name: "Dutch tuition fee loan (collegegeldkrediet)",
-    provider: "DUO",
-    kind: "loan",
-    countries: ["Netherlands"],
-    levels: ["bachelor", "master"],
-    fields: "any",
-    citizenship: "eu",
-    basis: "need",
-    eligibility: "EU/EEA students under 30 at a Dutch institution paying the statutory fee.",
-    coverage: "Loan covering the statutory tuition fee; repaid after graduation.",
-    deadline: "Apply after enrolment",
-    url: "https://duo.nl/particulier/international-student/",
-    ...reviewed,
-  },
-  {
-    id: "tu-delft-excellence",
-    name: "Justus & Louise van Effen Excellence Scholarship",
-    provider: "TU Delft",
-    kind: "scholarship",
-    countries: ["Netherlands"],
-    levels: ["master"],
-    fields: ["engineering", "computing", "architecture", "natural-sciences", "mathematics"],
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Excellent international applicants to TU Delft master's programmes; check nationality rules.",
-    coverage: "Tuition and living costs; see source.",
-    deadline: "December",
-    url: "https://www.tudelft.nl/en/education/practical-matters/scholarships",
-    ...reviewed,
-  },
-  {
-    id: "leiden-excellence",
-    name: "Leiden Excellence Scholarship (LExS)",
-    provider: "Leiden University",
-    kind: "scholarship",
-    countries: ["Netherlands"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "non-eu",
-    basis: "merit",
-    eligibility: "Excellent non-EEA master's applicants.",
-    coverage: "Partial or full tuition waiver; see source.",
-    deadline: "February",
-    url: "https://www.universiteitleiden.nl/en/scholarships",
-    ...reviewed,
-  },
-  {
-    id: "amsterdam-merit",
-    name: "Amsterdam Merit Scholarship",
-    provider: "University of Amsterdam",
-    kind: "scholarship",
-    countries: ["Netherlands"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "non-eu",
-    basis: "merit",
-    eligibility: "Excellent non-EU master's applicants.",
-    coverage: "See source.",
-    deadline: "January",
-    url: "https://www.uva.nl/en/education/master-s/scholarships--tuition/scholarships-and-loans/amsterdam-merit-scholarship/amsterdam-merit-scholarships.html",
-    ...reviewed,
-  },
-  // Switzerland
-  {
-    id: "eth-esop",
-    name: "ETH Excellence Scholarship & Opportunity Programme (ESOP)",
-    provider: "ETH Zurich",
-    kind: "scholarship",
-    countries: ["Switzerland"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Outstanding applicants to ETH Zurich master's programmes, any nationality.",
-    coverage: "Living and study costs plus a tuition waiver; see source.",
-    deadline: "Together with the master's application (November–December)",
-    url: "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
-    ...reviewed,
-  },
-  {
-    id: "epfl-excellence",
-    name: "EPFL Excellence Fellowships",
-    provider: "EPFL",
-    kind: "scholarship",
-    countries: ["Switzerland"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Excellent applicants to EPFL master's programmes.",
-    coverage: "See source.",
-    deadline: "December",
-    url: "https://www.epfl.ch/education/master/admission/excellence-fellowships/",
-    ...reviewed,
-  },
-  // Nordics
-  {
-    id: "si-global-professionals",
-    name: "Swedish Institute Scholarships for Global Professionals",
-    provider: "Swedish Institute",
-    kind: "scholarship",
-    countries: ["Sweden"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "non-eu",
-    basis: "merit",
-    eligibility: "Only for citizens of eligible non-EU countries with work experience: EU citizens are not eligible.",
-    coverage: "Tuition, living costs, insurance and travel grant.",
-    deadline: "February",
-    url: "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/",
-    ...reviewed,
-  },
-  {
-    id: "dk-government",
-    name: "Danish Government Scholarships",
-    provider: "Danish Ministry of Higher Education, via universities",
-    kind: "scholarship",
-    countries: ["Denmark"],
-    levels: ["bachelor", "master"],
-    fields: "any",
-    citizenship: "non-eu",
-    basis: "merit",
-    eligibility: "Only for non-EU/EEA students who pay tuition. EU students study tuition-free.",
-    coverage: "Full or partial tuition waiver, sometimes a living grant.",
-    deadline: "With the university application",
-    url: "https://studyindenmark.dk/study-options/tuition-fees-scholarships",
-    ...reviewed,
-  },
-  {
-    id: "fi-university-scholarships",
-    name: "Finnish university scholarships for fee-paying students",
-    provider: "Finnish universities (e.g. University of Helsinki, Aalto)",
-    kind: "scholarship",
-    countries: ["Finland"],
-    levels: ["bachelor", "master"],
-    fields: "any",
-    citizenship: "non-eu",
-    basis: "merit",
-    eligibility: "Students required to pay tuition (non-EU/EEA). EU students do not pay tuition.",
-    coverage: "50–100% tuition waiver; see source.",
-    deadline: "With the application (January)",
-    url: "https://www.studyinfinland.fi/scholarships",
-    ...reviewed,
-  },
-  // Italy
-  {
-    id: "it-dsu",
-    name: "Italian regional right-to-study grants (DSU)",
-    provider: "Regional agencies (e.g. ER.GO Emilia-Romagna, DSU Lombardia)",
-    kind: "grant",
-    countries: ["Italy"],
-    levels: ["bachelor", "master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "need",
-    eligibility: "Based on family income and assets (ISEE or equivalent for foreign students).",
-    coverage: "Tuition exemption, cash grant and often housing or meals.",
-    deadline: "Usually July–September",
-    url: "https://www.er-go.it/index.php?id=6721",
-    ...reviewed,
-  },
-  {
-    id: "bocconi-merit",
-    name: "Bocconi Merit Awards for international students",
-    provider: "Bocconi University",
-    kind: "scholarship",
-    countries: ["Italy"],
-    levels: ["bachelor", "master"],
-    fields: ["business", "economics", "law", "social-sciences", "computing"],
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "International applicants with excellent academic records.",
-    coverage: "Tuition waiver and/or cash award; see source.",
-    deadline: "With the application",
-    url: "https://www.unibocconi.it/en/applying-bocconi/scholarships-and-financial-aid",
-    ...reviewed,
-  },
-  {
-    id: "polimi-merit",
-    name: "Politecnico di Milano Gold and Platinum Scholarships",
-    provider: "Politecnico di Milano",
-    kind: "scholarship",
-    countries: ["Italy"],
-    levels: ["master"],
-    fields: ["engineering", "architecture", "arts-design", "computing"],
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Excellent international master's applicants.",
-    coverage: "Tuition waiver plus a cash award; see source.",
-    deadline: "With the application",
-    url: "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
-    ...reviewed,
-  },
-  // France, Belgium, Ireland
-  {
-    id: "eiffel",
-    name: "Eiffel Excellence Scholarship",
-    provider: "French Ministry for Europe and Foreign Affairs / Campus France",
-    kind: "scholarship",
-    countries: ["France"],
-    levels: ["master"],
-    fields: ["engineering", "computing", "economics", "law", "social-sciences", "natural-sciences", "mathematics", "business"],
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Non-French students nominated by a French higher-education institution; age limits apply.",
-    coverage: "Monthly allowance, travel and insurance; see source.",
-    deadline: "January (submitted by the institution)",
-    url: "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
-    ...reviewed,
-  },
-  {
-    id: "kuleuven-science",
-    name: "Science@Leuven Scholarship",
-    provider: "KU Leuven",
-    kind: "scholarship",
-    countries: ["Belgium"],
-    levels: ["master"],
-    fields: ["natural-sciences", "mathematics", "computing"],
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Excellent international applicants to selected science master's programmes.",
-    coverage: "See source.",
-    deadline: "March",
-    url: "https://www.kuleuven.be/english/admissions/scholarships",
-    ...reviewed,
-  },
-  {
-    id: "goi-ies",
-    name: "Government of Ireland International Education Scholarship",
-    provider: "Higher Education Authority (Ireland)",
-    kind: "scholarship",
-    countries: ["Ireland"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "non-eu",
-    basis: "merit",
-    eligibility: "Only for non-EU/EEA students.",
-    coverage: "Stipend and tuition waiver for one year; see source.",
-    deadline: "March",
-    url: "https://hea.ie/policy/internationalisation/goi-ies/",
-    ...reviewed,
-  },
-  // United Kingdom
-  {
-    id: "clarendon",
-    name: "Clarendon Fund Scholarships",
-    provider: "University of Oxford",
-    kind: "scholarship",
-    countries: ["United Kingdom"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "All graduate applicants are considered automatically if they apply by the January deadline.",
-    coverage: "Full fees and a living grant.",
-    deadline: "December–January (graduate application deadline)",
-    url: "https://www.ox.ac.uk/clarendon",
-    ...reviewed,
-  },
-  {
-    id: "gates-cambridge",
-    name: "Gates Cambridge Scholarship",
-    provider: "Gates Cambridge Trust",
-    kind: "scholarship",
-    countries: ["United Kingdom"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Applicants from outside the UK to full-time postgraduate degrees at Cambridge.",
-    coverage: "Full cost of study and living.",
-    deadline: "October or December (depending on round)",
-    url: "https://www.gatescambridge.org/apply/",
-    ...reviewed,
-  },
-  {
-    id: "rhodes-global",
-    name: "Rhodes Scholarship (Global)",
-    provider: "Rhodes Trust",
-    kind: "scholarship",
-    countries: ["United Kingdom"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Postgraduate study at Oxford for applicants from countries without their own Rhodes constituency.",
-    coverage: "Full fees and a living stipend.",
-    deadline: "Usually summer of the year before entry",
-    url: "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
-    ...reviewed,
-  },
-  // North America
-  {
-    id: "us-need-blind",
-    name: "Need-blind, full-need financial aid for international students",
-    provider: "A few US colleges (e.g. Harvard, MIT, Yale, Princeton, Amherst, Dartmouth)",
-    kind: "aid",
-    countries: ["United States"],
-    levels: ["bachelor"],
-    fields: "any",
-    citizenship: "any",
-    basis: "need",
-    eligibility: "Admission decided without regard to ability to pay; aid meets full demonstrated need. Requires CSS Profile and financial documents.",
-    coverage: "Up to the full cost of attendance, depending on family income.",
-    deadline: "November (early) or January (regular), with the application",
-    url: "https://educationusa.state.gov/your-5-step-path-to-us-study/finance-your-studies",
-    ...reviewed,
-  },
-  {
-    id: "fulbright-bulgaria",
-    name: "Fulbright graduate study grants for Bulgarian citizens",
-    provider: "Bulgarian-American Fulbright Commission",
-    kind: "scholarship",
-    countries: ["United States"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "bulgarian",
-    basis: "merit",
-    eligibility: "Bulgarian citizens with a bachelor's degree, for graduate study in the US.",
-    coverage: "Tuition, living stipend, insurance and travel; see source.",
-    deadline: "Check source (annual competition)",
-    url: "https://www.fulbright.bg",
-    ...reviewed,
-  },
-  {
-    id: "knight-hennessy",
-    name: "Knight-Hennessy Scholars",
-    provider: "Stanford University",
-    kind: "scholarship",
-    countries: ["United States"],
-    levels: ["master"],
-    fields: "any",
-    citizenship: "any",
-    basis: "merit",
-    eligibility: "Applicants to any Stanford graduate programme, any nationality, within a few years of their first degree.",
-    coverage: "Full cost of attendance.",
-    deadline: "October",
-    url: "https://knight-hennessy.stanford.edu",
-    ...reviewed,
-  },
-  {
-    id: "toronto-pearson",
-    name: "Lester B. Pearson International Scholarship",
-    provider: "University of Toronto",
-    kind: "scholarship",
-    countries: ["Canada"],
-    levels: ["bachelor"],
-    fields: "any",
-    citizenship: "non-eu",
-    basis: "merit",
-    eligibility: "International secondary-school students nominated by their school; exceptional academics and leadership.",
-    coverage: "Tuition, books, fees and residence for four years.",
-    deadline: "November (school nomination), then January",
-    url: "https://future.utoronto.ca/pearson/about/",
-    ...reviewed,
-  },
-  {
-    id: "ubc-international-scholars",
-    name: "UBC International Scholars Program",
-    provider: "University of British Columbia",
-    kind: "scholarship",
-    countries: ["Canada"],
-    levels: ["bachelor"],
-    fields: "any",
-    citizenship: "non-eu",
-    basis: "merit-need",
-    eligibility: "International students with strong academics and leadership who show financial need.",
-    coverage: "Need-based award covering part or all of tuition and living costs.",
-    deadline: "November–December",
-    url: "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/",
-    ...reviewed,
-  },
-  // Bulgaria
-  {
-    id: "bg-state-scholarships",
-    name: "Merit and social scholarships at Bulgarian state universities",
-    provider: "Bulgarian state universities (Ministry of Education and Science funding)",
-    kind: "scholarship",
-    countries: ["Bulgaria"],
-    levels: ["bachelor", "master"],
-    fields: "any",
-    citizenship: "eu",
-    basis: "merit-need",
-    eligibility: "Full-time students in state-funded places; awarded each semester for grades and/or family income.",
-    coverage: "Monthly stipend set by each university; see source.",
-    deadline: "Each semester (set by the university)",
-    url: "https://www.mon.bg",
-    ...reviewed,
-  },
-];
+/** For one university or a few that this catalogue doesn't list or doesn't name, so never offered on another university's page. */
+export const elsewhereOnly = new Set(["paris-saclay-masters", "stirling-europe", "us-need-blind", "mit-aid", "knight-hennessy"]);
+
+/** For one programme: also by field. */
+export const scholarshipsFor = (universityId: string, country: string, level: StudyLevel, field: FieldId) =>
+  scholarshipsAt(universityId, country, [level]).filter((s) => s.fields === "any" || s.fields.includes(field));
+
+export const scholarshipsIn = (country: string) => scholarshipsWithPage.filter((s) => s.countries.includes(country));
 
 // ---------------------------------------------------------------------------
 // Matching (M10). Scores scholarships against the student's profile, wizard
@@ -580,7 +172,7 @@ export function matchScholarships(state: StudentState, t: T = english): Scholars
   const average = state.details.averageGrade ?? state.wizard?.averageGrade;
 
   const matches: ScholarshipMatch[] = [];
-  for (const s of scholarships) {
+  for (const s of scholarshipsWithPage) {
     if (!eligibleByCitizenship(s, euCitizen, bulgarian)) continue;
     if (level && !s.levels.includes(level)) continue;
 
@@ -623,4 +215,4 @@ export function matchScholarships(state: StudentState, t: T = english): Scholars
   return matches.sort((a, b) => b.score - a.score);
 }
 
-export const scholarshipCountries = [...new Set(scholarships.flatMap((s) => s.countries))].sort();
+export const scholarshipCountries = [...new Set(scholarshipsWithPage.flatMap((s) => s.countries))].sort();

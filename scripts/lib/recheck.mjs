@@ -1,4 +1,4 @@
-// The rules of the weekly check. Nothing here touches the network, so tests can
+// The rules of the source check. Nothing here touches the network, so tests can
 // cover every decision. The AI only suggests; a suggestion counts when its exact
 // quote is on the official page and the quote itself carries the new value.
 
@@ -10,6 +10,7 @@ export const GRACE_DAYS = 6;
 /** More missing quotes than this means our reading broke, not the universities' pages. */
 export const MAX_LOST_SHARE = 0.25;
 
+const periods = ["year", "semester", "total", "once"];
 const sections = ["requirements", "fees", "dates"];
 const locales = ["en", "bg", "de", "fr", "it", "es", "nl", "sv", "da", "fi", "cs"];
 const months = Array.from({ length: 12 }, (_, m) => {
@@ -32,6 +33,9 @@ export function numbersIn(text) {
   return found;
 }
 
+/** The numbers a sentence of ours claims: "25 000", "25,000" and "25.000" are one number, not two. */
+export const claimedNumbers = (text) => numbersIn(text.replace(/(\d)[.,'’ \u00a0\u202f](?=\d{3}(\D|$))/g, "$1"));
+
 export function quoteHasDate(quote, iso) {
   const [year, month, day] = iso.split("-").map(Number);
   const text = quote.toLowerCase();
@@ -52,7 +56,7 @@ const isIso = (v) => typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) && n
 function carries(section, item, quote) {
   if (section === "fees") return item.amount !== null && numbersIn(quote).has(item.amount);
   if (section === "dates") return item.date !== null && numbersIn(quote).has(Number(item.date.slice(8)));
-  const needed = [...numbersIn(item.summary)];
+  const needed = [...claimedNumbers(item.summary)];
   return needed.length > 0 && needed.every((n) => numbersIn(quote).has(n));
 }
 
@@ -91,6 +95,7 @@ export function compareQuotes(records, pages, today, withdrawn = []) {
 }
 
 const claim = ({ record, section, item }) => ({
+  ...(record.kind === "scholarship" && { about: "a scholarship: a fee here is the money the student receives" }),
   programme: record.officialTitle,
   intake: record.intake,
   academicYear: record.academicYear,
@@ -142,7 +147,7 @@ export function applyAnswer({ record, section, item, evidence }, answer, page, u
 
   if (section === "fees") {
     const { amount, currency, period } = answer;
-    if (typeof amount !== "number" || amount <= 0 || !/^[A-Z]{3}$/.test(currency ?? "") || !["year", "semester", "total", "once"].includes(period)) return no("the new fee is incomplete");
+    if (typeof amount !== "number" || amount <= 0 || !/^[A-Z]{3}$/.test(currency ?? "") || !(record.kind === "scholarship" ? ["month", ...periods] : periods).includes(period)) return no("the new fee is incomplete");
     if (!numbersIn(quote).has(amount)) return no("the new quote doesn't carry the amount");
     if (item.amount !== null && (item.currency !== currency || item.period !== period)) return no("the fee is now in another currency or period");
     if (item.amount !== null && (amount > item.amount * 2 || amount < item.amount / 2)) return no("the fee changed by more than half");
@@ -157,6 +162,7 @@ export function applyAnswer({ record, section, item, evidence }, answer, page, u
     const { date } = answer;
     const start = Number(record.academicYear.slice(0, 4));
     if (!isIso(date) || date < `${start - 1}-06-01` || date > `${start + 1}-06-30`) return no("the new date isn't for this intake");
+    if (item.last && date <= item.last) return no("that is the deadline we already know has passed");
     if (!quoteHasDate(quote, date)) return no("the new quote doesn't carry the full date");
     const before = item.date ?? "none";
     Object.assign(item, { date, time: null, timezone: null, status: "confirmed", evidence: [proof] });
@@ -167,7 +173,7 @@ export function applyAnswer({ record, section, item, evidence }, answer, page, u
   const { summaryEn, summaryBg } = answer;
   if (!summaryEn || !summaryBg || summaryEn.length > 320 || summaryBg.length > 400 || !/[а-я]/i.test(summaryBg)) return no("the new wording is incomplete");
   const allowed = numbersIn(quote);
-  for (const text of [summaryEn, summaryBg]) for (const n of numbersIn(text)) if (!allowed.has(n)) return no(`the new wording has a number the quote doesn't: ${n}`);
+  for (const text of [summaryEn, summaryBg]) for (const n of claimedNumbers(text)) if (!allowed.has(n)) return no(`the new wording has a number the quote doesn't: ${n}`);
   item.summary = summaryEn;
   translations[summaryEn] = summaryBg;
   item.status = "sourced";
@@ -209,3 +215,28 @@ export function refreshRecordDates(records, today) {
     if (checks.length) record.checkedAt = checks.sort()[0];
   }
 }
+
+/**
+ * Scholarships come round every year. Once every closing date of a round has
+ * passed, the record moves to the next round and its dates wait for the page to
+ * publish them; the old date stays as `last`.
+ */
+export function rollOver(scholarships, today) {
+  for (const s of scholarships) {
+    const closing = s.dates.filter((d) => d.type === "application_close" && d.date);
+    if (closing.length === 0 || closing.some((d) => d.date >= today)) continue;
+    const next = Number(s.round.slice(0, 4)) + 1;
+    s.round = `${next}/${String(next + 1).slice(2)}`;
+    for (const d of s.dates) {
+      if (!d.date) continue;
+      Object.assign(d, { last: d.date, date: null, time: null, status: "unverified", academicYear: s.round, intake: s.round });
+      delete d.note;
+    }
+  }
+}
+
+/** Scholarships in the shape the check works on. The arrays are shared, so its changes land in the originals. */
+export const scholarshipRecords = (scholarships) =>
+  scholarships
+    .filter((s) => s.requirements.length > 0)
+    .map((s) => ({ kind: "scholarship", programmeId: `scholarship:${s.id}`, officialTitle: s.name, intake: s.round, academicYear: s.round, checkedAt: s.checkedAt, requirements: s.requirements, fees: s.awards, dates: s.dates }));

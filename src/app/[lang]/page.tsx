@@ -25,7 +25,7 @@ const destinations = ["Bulgaria", "Netherlands", "Germany", "United Kingdom", "I
 const questions = [
   { q: "Is GetThatDegree free?", a: "Searching, comparing and planning are free, for all Bulgarian universities and one country abroad at a time. You pay only if you want to apply in several countries or have a person check your work." },
   { q: "Do universities pay you?", a: "No. A university can't pay to appear higher, to be recommended or to invite you." },
-  { q: "Where does the information come from?", a: "From the universities' own pages. Next to a requirement, fee or date you'll find the page and the day we read it. Our team has yet to review most records, and we mark those." },
+  { q: "Where does the information come from?", a: "From the universities' own pages. Next to a requirement, fee or date you'll find the page and the day we read it. We read those pages again at least once a month." },
   { q: "Do you send my application?", a: "No. You send it yourself on the official portal. We give you the list of documents and dates." },
   { q: "Can you tell me if I'll get in?", a: "No one can promise that. We show whether you meet the published requirements and, for some Bulgarian programmes, the lowest scores from past years." },
 ];
@@ -58,7 +58,7 @@ export default async function Home() {
               {t("Find the university")} <span className="accent md:whitespace-nowrap">{t("that fits you")}</span>
             </h1>
             <p className="mt-4 max-w-md text-[17px] leading-[1.55] text-muted">{t("Compare programmes in Bulgaria and abroad, with the official source next to every fee and date we found.")}</p>
-            <div className="mt-7 flex flex-wrap items-center gap-3">
+            <div className="mt-7 flex flex-wrap items-center gap-3 md:pr-16">
               <Button href="/wizard">{t("Find my match")}</Button>
               <Link href="/universities" className="inline-flex min-h-[50px] items-center gap-2 rounded-full px-4 font-semibold hover:text-primary">
                 <svg aria-hidden viewBox="0 0 20 20" className="h-5 w-5 text-primary" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round"><path d="M3 17V8l7-4 7 4v9M3 17h14M8 17v-4h4v4M10 8.2v.1" strokeLinecap="round" /></svg>
@@ -79,8 +79,8 @@ export default async function Home() {
             </div>
           </div>
           <div className="relative">
-            <Photo id="home-campus" eager sizes="(min-width: 1220px) 560px, (min-width: 768px) 46vw, 100vw" className="h-[380px] rounded-[26px] md:h-[600px]" />
-            <Photo id="campus-students" sizes="260px" className="!absolute bottom-6 left-0 h-[130px] w-[170px] rounded-[18px] border-[5px] border-white md:bottom-10 md:-left-[120px] md:h-[195px] md:w-[250px]" />
+            <Photo id="landing-college" eager sizes="(min-width: 1220px) 560px, (min-width: 768px) 46vw, 100vw" className="h-[380px] rounded-[26px] md:h-[600px]" />
+            <Photo id="landing-student" sizes="260px" className="!absolute bottom-6 left-0 h-[130px] w-[170px] rounded-[18px] border-[5px] border-white md:bottom-10 md:-left-[88px] md:h-[195px] md:w-[250px]" />
           </div>
         </Container>
       </section>
@@ -88,7 +88,7 @@ export default async function Home() {
       <section className="!bg-navy text-white">
         <Container className="grid gap-12 py-16 md:grid-cols-2 md:gap-x-14 md:py-20">
           <div className="flex flex-col">
-            <Photo id="graduates" sizes="(min-width: 768px) 560px, 100vw" className="photo-offset h-[320px] md:h-[500px]" />
+            <Photo id="landing-university" sizes="(min-width: 768px) 560px, 100vw" className="rounded-[26px] h-[320px] md:h-[500px]" />
             <dl className="mt-12 grid grid-cols-2 md:mt-auto md:pt-14">
               {[
                 { n: sourced, text: t("of programmes have requirements from an official page") },
@@ -107,7 +107,7 @@ export default async function Home() {
             <h2 className="mt-6 max-w-lg font-serif text-[32px] font-semibold leading-[1.15] md:text-[44px]">{t("No university can pay to be shown first")}</h2>
             <p className="mt-5 max-w-lg text-[17px] leading-[1.6] text-white/90">{t("Next to a requirement, fee or date you'll find the official page it comes from and the day we read it. If we couldn't confirm something, we leave it blank and tell you what to ask.")}</p>
             <Link href="/independence" className="mt-5 inline-flex items-center gap-2 font-semibold underline underline-offset-4 hover:no-underline">{t("See who pays us")} <DiagonalArrow /></Link>
-            <Photo id="caps" sizes="(min-width: 768px) 560px, 100vw" className="photo-offset mt-12 h-[300px] md:h-[440px]" />
+            <Photo id="landing-institute" sizes="(min-width: 768px) 560px, 100vw" className="mt-12 rounded-[26px] h-[300px] md:h-[440px]" />
           </div>
         </Container>
       </section>
@@ -131,7 +131,7 @@ export default async function Home() {
       </section>
 
       <section className="relative isolate !bg-navy">
-        <Photo id="lecture" sizes="100vw" className="!absolute inset-0 -z-10 max-md:!relative max-md:h-[260px] [&_img]:object-[50%_22%]" />
+        <Photo id="landing-exam" sizes="100vw" className="!absolute inset-0 -z-10 max-md:!relative max-md:h-[260px] [&_img]:object-[50%_70%]" />
         <Container className="py-6 md:py-20">
           <div className="max-w-[520px] rounded-[26px] border border-white/40 bg-navy/95 p-7 text-white md:p-9">
             <Link href="/score" aria-label={t("Work out my score")} className="flex h-14 w-14 items-center justify-center rounded-full bg-white text-primary hover:bg-page"><ArrowIcon className="h-6 w-6" /></Link>
@@ -147,7 +147,7 @@ export default async function Home() {
       </section>
 
       <section className="relative isolate !bg-navy">
-        <Photo id="campus" sizes="100vw" className="h-[280px] md:h-[520px]" />
+        <Photo id="landing-lawn" sizes="100vw" className="h-[280px] md:h-[520px]" />
         <span aria-hidden className="absolute inset-0 bg-black/25" />
         <Link href="/countries" className="absolute left-1/2 top-1/2 flex -translate-x-1/2 -translate-y-1/2 flex-col items-center gap-3 whitespace-nowrap font-semibold text-white">
           <span className="flex h-16 w-16 items-center justify-center rounded-full bg-white text-primary shadow-[0_0_0_10px_rgba(255,255,255,0.25)] transition-transform hover:scale-105 motion-reduce:transform-none"><ArrowIcon className="h-7 w-7" /></span>
@@ -216,7 +216,10 @@ export default async function Home() {
         <Container className="py-16 md:py-24">
           <Intro badge={t("Questions")} title={t("Frequently asked questions")} />
           <div className="mt-12 grid gap-8 md:grid-cols-[minmax(0,44%)_minmax(0,1fr)]">
-            <Photo id="library" sizes="(min-width: 768px) 520px, 100vw" className="h-[300px] rounded-[26px] md:h-[560px]" />
+            <div className="grid grid-cols-2 gap-4 self-start md:grid-cols-1">
+              <Photo id="landing-books" sizes="(min-width: 768px) 520px, 50vw" className="h-[190px] rounded-[26px] md:h-[272px]" />
+              <Photo id="landing-reading-room" sizes="(min-width: 768px) 520px, 50vw" className="h-[190px] rounded-[26px] md:h-[272px]" />
+            </div>
             <div>
               {questions.map((x, i) => (
                 <details key={x.q} open={i === 0} name="faq" className="group border-b border-line open:border open:border-line open:bg-sand">
@@ -235,6 +238,7 @@ export default async function Home() {
       </section>
 
       <CtaBand
+        photo="landing-caps"
         title={t("Not sure where to start?")}
         lead={t("Answer a few questions about your grades, budget and plans. You'll get programmes with the reasons they fit.")}
         actions={[{ label: t("Find my match"), href: "/wizard" }]}

@@ -78,7 +78,7 @@ export default async function AboutPage() {
         title={t("Want to know more?")}
         actions={[
           { label: t("Who pays us"), href: "/independence" },
-          { label: t("Talk to us"), href: "/advisers" },
+          { label: t("Write to us"), href: "/contact" },
           { label: t("Read the blog"), href: "/blog" },
         ]}
       />

@@ -53,6 +53,7 @@ export const moreNavGroups: { title: string; links: NavLink[] }[] = [
       { label: "Why GetThatDegree?", href: "/why" },
       { label: "Who pays us", href: "/independence" },
       { label: "About", href: "/about" },
+      { label: "Contact", href: "/contact" },
       { label: "Blog", href: "/blog" },
     ],
   },

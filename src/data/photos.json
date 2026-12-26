@@ -1,11 +1,4 @@
 {
-  "campus-students": {
-    "title": "University students walking together",
-    "author": "",
-    "licence": "Pexels",
-    "licenceUrl": "https://www.pexels.com/license/",
-    "page": "https://www.pexels.com/photo/university-students-walking-together-7973039/"
-  },
   "graduates": {
     "title": "Man and women wearing red and black academic gowns and black mortar boards",
     "author": "",
@@ -761,13 +754,6 @@
     "licence": "Pexels",
     "licenceUrl": "https://www.pexels.com/license/",
     "page": "https://www.pexels.com/photo/statue-du-major-davel-in-lausanne-16919749/"
-  },
-  "home-campus": {
-    "title": "Arts Building, McGill University, Aug 31 2022",
-    "author": "D. Benjamin Miller",
-    "licence": "CC0",
-    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "page": "https://commons.wikimedia.org/wiki/File:Arts_Building,_McGill_University,_Aug_31_2022.jpg"
   },
   "vse": {
     "title": "Rajská Building - University of Economics, Prague",
@@ -1685,5 +1671,68 @@
     "licence": "Pexels",
     "licenceUrl": "https://www.pexels.com/license/",
     "page": "https://www.pexels.com/photo/student-doing-her-homework-6929275/"
+  },
+  "landing-college": {
+    "title": "Brick college building with a stone tower in Cambridge",
+    "author": "publicdomainpictures",
+    "licence": "Pixabay",
+    "licenceUrl": "https://pixabay.com/service/license-summary/",
+    "page": "https://pixabay.com/photos/cambridge-17470/"
+  },
+  "landing-reading-room": {
+    "title": "Long library reading room with green lamps",
+    "author": "ajel",
+    "licence": "Pixabay",
+    "licenceUrl": "https://pixabay.com/service/license-summary/",
+    "page": "https://pixabay.com/photos/library-3898648/"
+  },
+  "landing-university": {
+    "title": "University building behind a lawn",
+    "author": "marcelkessler",
+    "licence": "Pixabay",
+    "licenceUrl": "https://pixabay.com/service/license-summary/",
+    "page": "https://pixabay.com/photos/university-4444808/"
+  },
+  "landing-institute": {
+    "title": "Modern building with glass walls",
+    "author": "tama66",
+    "licence": "Pixabay",
+    "licenceUrl": "https://pixabay.com/service/license-summary/",
+    "page": "https://pixabay.com/photos/architecture-1107956/"
+  },
+  "landing-exam": {
+    "title": "Students writing at their desks",
+    "author": "vidhyarthidarpan",
+    "licence": "Pixabay",
+    "licenceUrl": "https://pixabay.com/service/license-summary/",
+    "page": "https://pixabay.com/photos/education-4796952/"
+  },
+  "landing-lawn": {
+    "title": "Brick institute building behind a lawn",
+    "author": "nadinnandin",
+    "licence": "Pixabay",
+    "licenceUrl": "https://pixabay.com/service/license-summary/",
+    "page": "https://pixabay.com/photos/institute-7421918/"
+  },
+  "landing-books": {
+    "title": "Bookshelves full of books",
+    "author": "ahmadardity",
+    "licence": "Pixabay",
+    "licenceUrl": "https://pixabay.com/service/license-summary/",
+    "page": "https://pixabay.com/photos/book-2463779/"
+  },
+  "landing-student": {
+    "title": "Student reading on a computer in a library",
+    "author": "erwinbosman",
+    "licence": "Pixabay",
+    "licenceUrl": "https://pixabay.com/service/license-summary/",
+    "page": "https://pixabay.com/photos/woman-10494921/"
+  },
+  "landing-caps": {
+    "title": "Graduation caps against a blue sky",
+    "author": "OpenAI",
+    "licence": "Made with AI",
+    "licenceUrl": "",
+    "page": ""
   }
 }

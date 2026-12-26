@@ -15,7 +15,6 @@ const home: Messages = {
   "Any country": "Всяка държава",
   "Any level": "Всяко ниво",
   "{programmes} programmes, {universities} universities, {countries} countries.": "{programmes} програми, {universities} университета, {countries} държави.",
-  "Information comes from official pages; our team has yet to review it.": "Информацията е от официални страници, но екипът ни още не я е прегледал.",
   "Where do you want to study?": "Къде искаш да учиш?",
   "Browse by subject": "Разгледай по област",
   "Not sure? Take the free quiz": "Не знаеш? Направи безплатния тест",

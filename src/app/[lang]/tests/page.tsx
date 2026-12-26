@@ -51,7 +51,7 @@ export default async function TestsPage() {
         title={t("Not sure which tests your shortlist needs?")}
         actions={[
           { label: t("Run the University Wizard"), href: "/wizard" },
-          { label: t("Talk to an adviser"), href: "/advisers" },
+          { label: t("Write to us"), href: "/contact" },
         ]}
         tone="plum"
       />

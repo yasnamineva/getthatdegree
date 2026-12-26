@@ -41,7 +41,7 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
   const t = await getT();
   const locale = await getLocale();
   const programmes = programmesInCountry(country.name);
-  const funding = scholarshipsIn(country.name);
+  const funding = scholarshipsIn(country.name).filter((s) => country.name !== "United Kingdom" || s.basis !== "automatic");
   const competition = t(country.difficulty);
   const facts: [string, string][] = [
     [t("Tuition, EU/EEA citizens"), t("{range} per year", { range: formatRange(country.tuitionEu, locale) })],
@@ -121,6 +121,9 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
           {funding.length > 0 && (
             <section>
               <h2 className="font-serif text-2xl font-bold">{t("Scholarships and funding")}</h2>
+              {country.name === "United Kingdom" && (
+                <p className="mt-4"><Link href="/scholarships/uk-eu-discounts" className="font-semibold text-primary underline underline-offset-2">{t("Compare all UK universities with lower fees for EU students")}</Link></p>
+              )}
               <ul className="mt-5 divide-y divide-line border-y border-line">
                 {funding.map((s) => (
                   <li key={s.id} className="py-4">

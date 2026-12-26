@@ -74,11 +74,6 @@ const pricing: Messages = {
   // Advisers, why, about
   "AI guidance for everyone. Expert assistance when you need it, with a clear scope and the price agreed before we start.":
     "Насоки с ИИ за всеки. Експертна помощ, когато ти трябва, с ясен обхват и цена, уговорена предварително.",
-  "Adviser services aren't open yet, so this form doesn't send anything.": "Услугите на консултант още не са достъпни, затова тази форма не изпраща нищо.",
-  "Not sent": "Не е изпратено",
-  "This form isn't connected yet, so nobody has received your message. Please try again after we open adviser services.":
-    "Тази форма още не е свързана, затова никой не е получил съобщението ти. Опитай отново, когато отворим услугите на консултант.",
-  "Back to the form": "Обратно към формата",
   "Several checks together": "Няколко проверки заедно",
   "The Guided package puts three consultations, a shortlist check, a letter review and a full application review into one price.":
     "Пакетът „С консултант“ събира в една цена три консултации, проверка на списъка, преглед на писмо и преглед на цяла кандидатура.",
@@ -143,13 +138,6 @@ const pricing: Messages = {
   "Read the terms": "Прочетете условията",
 
   // Terms and refunds
-  "Free use and packages": "Безплатно ползване и пакети",
-  "Searching, matching and planning are free, including application plans for Bulgaria and one other country at a time. Plus and Guided are optional one-time purchases valid for one admissions cycle, normally up to 12 months. Moving from Plus to Guided costs the difference between the two prices. No payments are taken at the moment.":
-    "Търсенето, подборът и планирането са безплатни, включително плановете за кандидатстване в България и по една друга държава. „Плюс“ и „С консултант“ са еднократни покупки по желание, валидни за един кандидатстудентски сезон, обикновено до 12 месеца. Преминаването от „Плюс“ към „С консултант“ струва разликата между двете цени. В момента не приемаме плащания.",
-  "Only students, parents or guardians pay us, and only for optional packages and adviser services. We do not accept payment from universities for being listed, for their position in results, for recommendations or invitations, or for a student's application or enrolment. The page \"Who pays us\" explains this policy and what we would publish before any change.":
-    "Плащат ни само ученици, родители или настойници, и то само за пакети и консултантски услуги по желание. Не приемаме плащане от университети, за да бъдат показвани, за мястото им в резултатите, за препоръки или покани, нито за кандидатстването или записването на ученик. Страницата „Кой ни плаща“ обяснява тези правила и какво ще публикуваме преди евентуална промяна.",
-  "Before payments start": "Преди да започнат плащанията",
-  "No payments are taken at the moment. These rules will apply once packages can be bought.": "В момента не приемаме плащания. Тези правила ще важат, когато пакетите могат да се купуват.",
 };
 
 export default pricing;

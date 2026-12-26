@@ -5043,7 +5043,7 @@
     ],
     "fields": "any",
     "citizenship": "eu",
-    "basis": "merit",
+    "basis": "automatic",
     "who": "EU students starting a bachelor's in Stirling, Scotland.",
     "covers": "A discount on tuition every year.",
     "url": "https://www.stir.ac.uk/scholarships/general/undergraduate/europe-undergraduate-scholarship/",
@@ -5853,6 +5853,1570 @@
             "tier": 1,
             "checkedAt": "2026-12-26",
             "excerpt": "meeting 100% of demonstrated financial need with our aid"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "coventry-eu-bursary",
+    "name": "Coventry University EU Support Bursary",
+    "provider": "Coventry University",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "EU citizens living in the EU who start a full-time degree in Coventry.",
+    "covers": "The difference between the international and the UK fee, every year.",
+    "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/eu-support-bursary/",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "You must be an EU citizen and live in the EU.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/eu-support-bursary/",
+            "title": "Coventry University: EU Support Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "To be eligible, you must be an EU national and be domiciled in the EU."
+          }
+        ]
+      },
+      {
+        "id": "fee",
+        "type": "other",
+        "summary": "In Biomedical Science, for example, you pay £10,050 a year with the bursary and £19,680 without it.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.coventry.ac.uk/course-structure/ug/hls/biomedical-science-applied-biomedical-science-bsc/?term=2027-28",
+            "title": "Coventry University: Biomedical Science, fees 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "£10,050 per year with EU Support Bursary"
+          },
+          {
+            "url": "https://www.coventry.ac.uk/course-structure/ug/hls/biomedical-science-applied-biomedical-science-bsc/?term=2027-28",
+            "title": "Coventry University: Biomedical Science, fees 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "£19,680 per year without EU Support Bursary"
+          }
+        ]
+      },
+      {
+        "id": "years",
+        "type": "other",
+        "summary": "It covers all 3-4 years of a bachelor's if you start in 2026/27 or 2027/28.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/eu-support-bursary/",
+            "title": "Coventry University: EU Support Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "The bursary is valid for all 3-4 years of undergraduate study as long as you start your course in the 2026/27 or 2027/28 academic year."
+          }
+        ]
+      },
+      {
+        "id": "foundation",
+        "type": "other",
+        "summary": "Degrees with a Foundation Year don't count.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/eu-support-bursary/",
+            "title": "Coventry University: EU Support Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Students studying Degrees with a Foundation Year with us are not eligible."
+          }
+        ]
+      },
+      {
+        "id": "deposit",
+        "type": "other",
+        "summary": "You pay £8,000 to enrol: a £4,000 deposit for the visa letter and £4,000 before you enrol.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/eu-support-bursary/",
+            "title": "Coventry University: EU Support Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "You will still be required to pay £8,000 to enrol with us: a £4,000 deposit to receive your CAS letter and the additional £4,000 before you enrol."
+          }
+        ]
+      },
+      {
+        "id": "combine",
+        "type": "other",
+        "summary": "If you start in 2027/28, you can't combine it with another scholarship from the university.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/eu-support-bursary/",
+            "title": "Coventry University: EU Support Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "For students who enrol for the first time in 2027/28 , they cannot combine the EU Bursary with any other scholarships, bursaries, or awards"
+          }
+        ]
+      },
+      {
+        "id": "auto",
+        "type": "other",
+        "summary": "You don't apply for it separately: the university checks when you apply for the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/eu-support-bursary/",
+            "title": "Coventry University: EU Support Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "There is no application required as the bursary will be automatically credited to your tuition fee account after enrolment"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "The same fee as UK students",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "total",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/eu-support-bursary/",
+            "title": "Coventry University: EU Support Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "you can study one of our courses and pay UK fees"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "worcester-eu-fee",
+    "name": "University of Worcester: UK fee for EU students",
+    "provider": "University of Worcester",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "EU students starting a course in Worcester in 2026/27, 2027/28 or 2028/29.",
+    "covers": "You pay the same course fee as UK students.",
+    "url": "https://www.worc.ac.uk/study/fees-and-finance",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "It is for EU students who start in 2026/27, 2027/28 or 2028/29.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.worc.ac.uk/study/fees-and-finance",
+            "title": "University of Worcester: fees and finance",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "EU students starting their studies in the academic years 2026/27, 2027/28 and 2028/29 will pay the same course fees as home students"
+          }
+        ]
+      },
+      {
+        "id": "fee",
+        "type": "other",
+        "summary": "The full-time bachelor's fee is £10,050 a year from September 2027.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.worc.ac.uk/study/fees-and-finance",
+            "title": "University of Worcester: fees and finance",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "From September 2027 our standard annual undergraduate tuition fee for full time Home students is £10,050"
+          }
+        ]
+      },
+      {
+        "id": "except",
+        "type": "other",
+        "summary": "Medicine and teacher training (PGCE) with a government bursary are excluded.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.worc.ac.uk/study/fees-and-finance",
+            "title": "University of Worcester: fees and finance",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "with the exception of PGCE students who are in receipt of a DFE bursary, and Medicine MBChB students"
+          }
+        ]
+      },
+      {
+        "id": "loan",
+        "type": "other",
+        "summary": "There is no UK student loan for EU students, so you pay the fee yourself.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.worc.ac.uk/study/fees-and-finance",
+            "title": "University of Worcester: fees and finance",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Since August 2021 EU students studying in England have not been eligible for the home rate for course fees, or undergraduate, postgraduate and advanced learner financial support from Student Finance England."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "The same fee as UK students",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "total",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.worc.ac.uk/study/fees-and-finance",
+            "title": "University of Worcester: fees and finance",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "will pay the same course fees as home students"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "uca-creative-europe",
+    "name": "UCA Creative Europe Scholarship",
+    "provider": "University for the Creative Arts (UCA)",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": [
+      "arts-design",
+      "architecture",
+      "media",
+      "business"
+    ],
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "EU students starting a bachelor's in art, design or creative business at UCA.",
+    "covers": "The fee drops to the UK level for the whole course.",
+    "url": "https://www.uca.ac.uk/study-at-uca/fees-finance/undergraduate/",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "It is for EU students who start in 2027/28.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uca.ac.uk/study-at-uca/fees-finance/undergraduate/",
+            "title": "University for the Creative Arts: undergraduate fees 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "For 2027/28 entry EU students are eligible to the UCA Creative Europe Scholarship"
+          }
+        ]
+      },
+      {
+        "id": "fee",
+        "type": "other",
+        "summary": "For a three-year bachelor's, the EU fee for the first year is £10,050.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uca.ac.uk/study-at-uca/fees-finance/undergraduate/",
+            "title": "University for the Creative Arts: undergraduate fees 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "2027/28 EU tuition fees (Year 1) BA/BSc (Hons) three-year degree course £10,050"
+          }
+        ]
+      },
+      {
+        "id": "auto",
+        "type": "other",
+        "summary": "You don't apply for it separately: the university checks when you apply for the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uca.ac.uk/study-at-uca/fees-finance/undergraduate/",
+            "title": "University for the Creative Arts: undergraduate fees 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "The scholarship will be automatically awarded if you meet all the eligibility criteria. You do not need to complete an application form."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "The same fee as UK students",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "total",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uca.ac.uk/study-at-uca/fees-finance/undergraduate/",
+            "title": "University for the Creative Arts: undergraduate fees 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "this is a fee reduction to the equivalent of UK student fee for duration of the course"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "bournemouth-european-access",
+    "name": "Bournemouth European Access Scholarship",
+    "provider": "Bournemouth University",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "European citizens living in Europe who start in Bournemouth in September 2027.",
+    "covers": "The fee drops to a fixed amount. Later years may cost more.",
+    "url": "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/scholarships/european-access-scholarship",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "You must be a citizen of an EU or EEA country or Switzerland.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/scholarships/european-access-scholarship",
+            "title": "Bournemouth University: European Access Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Are a citizen of an EU or EEA member state or Switzerland"
+          }
+        ]
+      },
+      {
+        "id": "resident",
+        "type": "other",
+        "summary": "You must live there when you apply and when you enrol.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/scholarships/european-access-scholarship",
+            "title": "Bournemouth University: European Access Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "are ordinarily resident in an EU or EEA member state or Switzerland when you apply and enrol"
+          }
+        ]
+      },
+      {
+        "id": "fee",
+        "type": "other",
+        "summary": "You pay £12,075 for 2027/28.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/scholarships/european-access-scholarship",
+            "title": "Bournemouth University: European Access Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "your tuition fee will be automatically reduced to £12,075 for the 2027/28 academic year"
+          }
+        ]
+      },
+      {
+        "id": "later",
+        "type": "other",
+        "summary": "You keep it in later years, but the discount may change and fees may rise.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/scholarships/european-access-scholarship",
+            "title": "Bournemouth University: European Access Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "as future tuition fees have not yet been confirmed, the value of the fee reduction may change"
+          }
+        ]
+      },
+      {
+        "id": "auto",
+        "type": "other",
+        "summary": "You don't apply for it separately: the university checks when you apply for the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/scholarships/european-access-scholarship",
+            "title": "Bournemouth University: European Access Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "We'll assess your eligibility automatically when you apply."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "A lower fixed fee",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "total",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/scholarships/european-access-scholarship",
+            "title": "Bournemouth University: European Access Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "The European Access Scholarship reduces your tuition fee to £12,075 for the 2027/28 academic year"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "portsmouth-eu-scholarship",
+    "name": "University of Portsmouth EU Scholarship",
+    "provider": "University of Portsmouth",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "EU, EEA and Swiss citizens starting in Portsmouth or its London campus from September 2027.",
+    "covers": "A discount every year of a bachelor's, or on a master's fee.",
+    "url": "https://www.port.ac.uk/study/international-students/tuition-fees/tuition-fees-for-eu-students",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "For a bachelor's, you must be a citizen of the EU, EEA or Switzerland and have lived there for the last three years.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.port.ac.uk/study/international-students/tuition-fees/tuition-fees-for-eu-students",
+            "title": "University of Portsmouth: tuition fees for EU students",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "You must be an EU, EEA or Swiss national, have lived in the EU, EEA or Switzerland for the last three years, and be assessed as an international fee-paying student."
+          }
+        ]
+      },
+      {
+        "id": "fee",
+        "type": "other",
+        "summary": "For a bachelor's you pay between £12,300 and £14,450 a year, depending on the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.port.ac.uk/study/international-students/tuition-fees/tuition-fees-for-eu-students",
+            "title": "University of Portsmouth: tuition fees for EU students",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Eligible students will pay between £12,300 and £14,450 a year after the EU Scholarship, depending on their course."
+          }
+        ]
+      },
+      {
+        "id": "master",
+        "type": "other",
+        "summary": "For a master's the scholarship is £5,000 if you start in 2027/28.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.port.ac.uk/study/international-students/tuition-fees/tuition-fees-for-eu-students",
+            "title": "University of Portsmouth: tuition fees for EU students",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Eligible students can receive a £5,000 scholarship for 2027/28 entry"
+          }
+        ]
+      },
+      {
+        "id": "rise",
+        "type": "other",
+        "summary": "The fee may rise by up to 5% a year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.port.ac.uk/study/international-students/tuition-fees/tuition-fees-for-eu-students",
+            "title": "University of Portsmouth: tuition fees for EU students",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "the tuition fees may be subject to a maximum inflationary rise of 5% per annum"
+          }
+        ]
+      },
+      {
+        "id": "auto",
+        "type": "other",
+        "summary": "You don't apply for it separately: the university checks when you apply for the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.port.ac.uk/study/international-students/tuition-fees/tuition-fees-for-eu-students",
+            "title": "University of Portsmouth: tuition fees for EU students",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "If you are eligible, your scholarship is applied automatically. You do not need to submit a separate scholarship application."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "Fee discount",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 6500,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "isMaximum": true,
+        "evidence": [
+          {
+            "url": "https://www.port.ac.uk/study/international-students/tuition-fees/tuition-fees-for-eu-students",
+            "title": "University of Portsmouth: tuition fees for EU students",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "The EU Scholarship reduces the international tuition fee for your course by £5,000 or £6,500 and applies for the duration of your undergraduate course."
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "strathclyde-eu-engagement",
+    "name": "Strathclyde EU Engagement Scholarships",
+    "provider": "University of Strathclyde",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "EU citizens who pay for a full-time degree in Glasgow themselves.",
+    "covers": "A discount for each year of a bachelor's. Master's students get a different amount by course.",
+    "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipsundergraduatestudy/",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "You must be an EU citizen, live in the EEA, Switzerland or the UK, and pay for your studies yourself.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipsundergraduatestudy/",
+            "title": "University of Strathclyde: EU Engagement Scholarships, undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "EU nationals and their dependent family members who are self-funding"
+          },
+          {
+            "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipsundergraduatestudy/",
+            "title": "University of Strathclyde: EU Engagement Scholarships, undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "are resident in the European Economic Area, Switzerland or the UK at the time of application"
+          }
+        ]
+      },
+      {
+        "id": "engineering",
+        "type": "other",
+        "summary": "Engineering: £8,000 a year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipsundergraduatestudy/",
+            "title": "University of Strathclyde: EU Engagement Scholarships, undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "£8,000 per year for Faculty of Engineering courses"
+          }
+        ]
+      },
+      {
+        "id": "business",
+        "type": "other",
+        "summary": "Business: £6,000 a year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipsundergraduatestudy/",
+            "title": "University of Strathclyde: EU Engagement Scholarships, undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "£6,000 per year for Strathclyde Business School courses"
+          }
+        ]
+      },
+      {
+        "id": "humanities",
+        "type": "other",
+        "summary": "Humanities and social sciences: £5,000 a year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipsundergraduatestudy/",
+            "title": "University of Strathclyde: EU Engagement Scholarships, undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "£5,000 per year for Faculty of Humanities and Social Sciences courses"
+          }
+        ]
+      },
+      {
+        "id": "computing",
+        "type": "other",
+        "summary": "Computer science: £7,000 a year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipsundergraduatestudy/",
+            "title": "University of Strathclyde: EU Engagement Scholarships, undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "£7,000 for all full-time undergraduate degrees in the Department of Computer & Information Sciences"
+          }
+        ]
+      },
+      {
+        "id": "master",
+        "type": "other",
+        "summary": "For a master's it is between £5,000 and £12,000.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipspostgraduatetaughtcourses/",
+            "title": "University of Strathclyde: EU Engagement Scholarships, postgraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Value: £5,000 - £12,000"
+          }
+        ]
+      },
+      {
+        "id": "auto",
+        "type": "other",
+        "summary": "You don't apply for it separately: the university checks when you apply for the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipsundergraduatestudy/",
+            "title": "University of Strathclyde: EU Engagement Scholarships, undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "The scholarships will be automatically applied to eligible EU applicants."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "Fee discount",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 8000,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "isMaximum": true,
+        "evidence": [
+          {
+            "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipsundergraduatestudy/",
+            "title": "University of Strathclyde: EU Engagement Scholarships, undergraduate",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Value: £5,000 - £8,000 per year of study"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "glasgow-eu",
+    "name": "World Changers Glasgow Scholarship UG (EU)",
+    "provider": "University of Glasgow",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "universityId": "glasgow",
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "EU students starting a bachelor's in Glasgow in September 2027.",
+    "covers": "A discount every year, as long as you pass your exams.",
+    "url": "https://www.gla.ac.uk/scholarships/euwelcomeawardug/",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "You must have EU fee status. Bulgaria is on the list of countries.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gla.ac.uk/scholarships/euwelcomeawardug/",
+            "title": "University of Glasgow: World Changers Glasgow Scholarship UG (EU)",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "have EU fee status"
+          },
+          {
+            "url": "https://www.gla.ac.uk/scholarships/euwelcomeawardug/",
+            "title": "University of Glasgow: World Changers Glasgow Scholarship UG (EU)",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Austria Belgium Bulgaria Croatia"
+          }
+        ]
+      },
+      {
+        "id": "start",
+        "type": "other",
+        "summary": "It is for eligible bachelor's programmes that start in September 2027.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gla.ac.uk/scholarships/euwelcomeawardug/",
+            "title": "University of Glasgow: World Changers Glasgow Scholarship UG (EU)",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "be enrolled on an eligible undergraduate programme for September 2027 intake"
+          }
+        ]
+      },
+      {
+        "id": "combine",
+        "type": "other",
+        "summary": "You can't combine it with another University of Glasgow discount, except the one for alumni.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gla.ac.uk/scholarships/euwelcomeawardug/",
+            "title": "University of Glasgow: World Changers Glasgow Scholarship UG (EU)",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "UofG discounts and scholarships cannot be combined with one another or any external sponsorship discounts (with the exception of Alumni Discount)"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "Fee discount",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 5000,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gla.ac.uk/scholarships/euwelcomeawardug/",
+            "title": "University of Glasgow: World Changers Glasgow Scholarship UG (EU)",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "The scholarship is awarded as a tuition fee discount of £5,000 for every year of study"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "brunel-eu-bursary",
+    "name": "Brunel EU Undergraduate Bursary",
+    "provider": "Brunel University of London",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "EU citizens who need a visa and start a bachelor's at Brunel in London.",
+    "covers": "A discount for each year, but not for the placement year.",
+    "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "You must be an EU citizen living in the EU or the UK who needs a visa.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+            "title": "Brunel University of London: EU Undergraduate Bursary 2027/8",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "classed as EU National’s currently living in the UK and EU and require a visa"
+          }
+        ]
+      },
+      {
+        "id": "fee",
+        "type": "other",
+        "summary": "For example, a fee of £17,920 becomes £12,920.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+            "title": "Brunel University of London: EU Undergraduate Bursary 2027/8",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "£17,920 £12,920 £5,000"
+          }
+        ]
+      },
+      {
+        "id": "medicine",
+        "type": "other",
+        "summary": "Medicine and master's programmes are excluded.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+            "title": "Brunel University of London: EU Undergraduate Bursary 2027/8",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Applicants registering onto a postgraduate course"
+          },
+          {
+            "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+            "title": "Brunel University of London: EU Undergraduate Bursary 2027/8",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Applicants registering onto the Medicine MBBS course."
+          }
+        ]
+      },
+      {
+        "id": "placement",
+        "type": "other",
+        "summary": "You don't get it in the placement year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+            "title": "Brunel University of London: EU Undergraduate Bursary 2027/8",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Payment is not made in the placement year of any course."
+          }
+        ]
+      },
+      {
+        "id": "auto",
+        "type": "other",
+        "summary": "You don't apply for it separately: the university checks when you apply for the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+            "title": "Brunel University of London: EU Undergraduate Bursary 2027/8",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "No application is required. Applicants should apply for the programme in the usual way, eligibility will be automatically considered"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "Fee discount",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 5000,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
+            "title": "Brunel University of London: EU Undergraduate Bursary 2027/8",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "The Discount will amount to a fee reduction of £5,000 per year."
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "lancaster-eu",
+    "name": "Lancaster Undergraduate EU Scholarship",
+    "provider": "Lancaster University",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "EU, EEA and Swiss students starting a bachelor's in Lancaster in 2027.",
+    "covers": "A discount for each year on the campus in Lancaster.",
+    "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-eu-scholarship/",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "You must be a citizen of the EU, EEA or Switzerland, or have your permanent home there.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-eu-scholarship/",
+            "title": "Lancaster University: Undergraduate EU Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "are a national of, or your permanent home address is within, the European Union or the European Economic Area (including Switzerland)"
+          }
+        ]
+      },
+      {
+        "id": "offer",
+        "type": "academic",
+        "summary": "You must meet the conditions of your offer.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-eu-scholarship/",
+            "title": "Lancaster University: Undergraduate EU Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "You must meet or exceed the conditions of your offer to receive the scholarship."
+          }
+        ]
+      },
+      {
+        "id": "away",
+        "type": "other",
+        "summary": "You don't get it for a year abroad or a placement year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-eu-scholarship/",
+            "title": "Lancaster University: Undergraduate EU Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "The scholarship will not be awarded for any period of study undertaken away from the University"
+          }
+        ]
+      },
+      {
+        "id": "defer",
+        "type": "other",
+        "summary": "You can't move it to a later year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-eu-scholarship/",
+            "title": "Lancaster University: Undergraduate EU Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "This scholarship cannot be deferred to a future year of entry."
+          }
+        ]
+      },
+      {
+        "id": "combine",
+        "type": "other",
+        "summary": "You can combine it with the university's scholarship for excellent international students.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-eu-scholarship/",
+            "title": "Lancaster University: Undergraduate EU Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "the International Undergraduate Excellence Scholarship, or the Undergraduate International Study Centre Progression Scholarship, can be combined with the Undergraduate EU Scholarship"
+          }
+        ]
+      },
+      {
+        "id": "auto",
+        "type": "other",
+        "summary": "You don't apply for it separately: the university checks when you apply for the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-eu-scholarship/",
+            "title": "Lancaster University: Undergraduate EU Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "There is no separate application process for this scholarship. Eligible students will be identified automatically through their application."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "Fee discount",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 3000,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-eu-scholarship/",
+            "title": "Lancaster University: Undergraduate EU Scholarship",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "A £3,000 fee reduction scholarship, per year of study"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "greenwich-eu-bursary",
+    "name": "University of Greenwich EU Bursary",
+    "provider": "University of Greenwich",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "EU citizens living in the EU who start a full-time degree in Greenwich, London.",
+    "covers": "A discount for up to three years of a bachelor's, or once for a master's.",
+    "url": "https://www.gre.ac.uk/bursaries/eu-bursary",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "You must be an EU citizen living in an EU country. Bulgaria is named.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gre.ac.uk/bursaries/eu-bursary",
+            "title": "University of Greenwich: EU Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "You are an EU national domiciled in an EU member state (Austria, Belgium, Bulgaria,"
+          }
+        ]
+      },
+      {
+        "id": "total",
+        "type": "other",
+        "summary": "Over a whole bachelor's it is £10,500.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gre.ac.uk/bursaries/eu-bursary",
+            "title": "University of Greenwich: EU Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Undergraduate £10,500 (£3,500 for each year of studies)"
+          }
+        ]
+      },
+      {
+        "id": "campus",
+        "type": "other",
+        "summary": "You need an offer for a full-time degree on one of the main campuses.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gre.ac.uk/bursaries/eu-bursary",
+            "title": "University of Greenwich: EU Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "You have an offer to study a full-time taught degree at one our main campuses"
+          }
+        ]
+      },
+      {
+        "id": "combine",
+        "type": "other",
+        "summary": "You can't combine it with another award from the university.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gre.ac.uk/bursaries/eu-bursary",
+            "title": "University of Greenwich: EU Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Recipients of this award cannot access any other scholarship or bursary offered by the university."
+          }
+        ]
+      },
+      {
+        "id": "auto",
+        "type": "other",
+        "summary": "You don't apply for it separately: the university checks when you apply for the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gre.ac.uk/bursaries/eu-bursary",
+            "title": "University of Greenwich: EU Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "This bursary will be applied automatically , provided you meet the criteria."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "Fee discount",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 3500,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.gre.ac.uk/bursaries/eu-bursary",
+            "title": "University of Greenwich: EU Bursary",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "(£3,500 for each year of studies)"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "sunderland-eu",
+    "name": "University of Sunderland: EU fee reduction",
+    "provider": "University of Sunderland",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "New EU students starting in Sunderland in 2027/28.",
+    "covers": "A lower fee, depending on the course, and a small payment after you enrol.",
+    "url": "https://www.sunderland.ac.uk/how-do-i-pay-my-tuition-fees",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "It is for new EU students in 2027/28. How much you get depends on the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sunderland.ac.uk/how-do-i-pay-my-tuition-fees",
+            "title": "University of Sunderland: fees for European students",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "if you're a new EU student starting with us in 2027/28. The amount you receive depends on the course you're going to study."
+          }
+        ]
+      },
+      {
+        "id": "cashback",
+        "type": "other",
+        "summary": "You also get £1000 back for a bachelor's, or £500 for a master's, after you enrol.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sunderland.ac.uk/how-do-i-pay-my-tuition-fees",
+            "title": "University of Sunderland: fees for European students",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "This will be paid into your bank account after you enrol at the University. Undergraduate students will receive £1000, and postgraduate students will receive £500."
+          }
+        ]
+      },
+      {
+        "id": "full",
+        "type": "other",
+        "summary": "The full fee before the discount is the one for international students.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sunderland.ac.uk/how-do-i-pay-my-tuition-fees",
+            "title": "University of Sunderland: fees for European students",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "EU nationals will pay the same fees as international students for undergraduate study"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "Up to £6,000 off the fee",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "total",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.sunderland.ac.uk/how-do-i-pay-my-tuition-fees",
+            "title": "University of Sunderland: fees for European students",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "You may also be eligible for a tuition fee reduction of up to £6,000"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "westminster-eu-qualifications",
+    "name": "Westminster EU Qualifications Welcome Awards",
+    "provider": "University of Westminster",
+    "kind": "scholarship",
+    "countries": [
+      "United Kingdom"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "Anyone who enters a bachelor's in Westminster, London, with only an EU school diploma.",
+    "covers": "A discount in the first year only. After that you pay the full fee.",
+    "url": "https://www.westminster.ac.uk/study/fees-and-funding/fees/brexit-and-tuition-fees-for-eu-students/eu-qualifications-welcome-awards",
+    "round": "2027/28",
+    "checkedAt": "2026-12-26",
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You must be accepted only on an eligible EU qualification. Check that your diploma is on the university's list.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.westminster.ac.uk/study/fees-and-funding/fees/brexit-and-tuition-fees-for-eu-students/eu-qualifications-welcome-awards",
+            "title": "University of Westminster: EU Qualifications Welcome Awards",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Enter solely on the basis of an eligible EU qualification. See a list of eligible qualifications"
+          }
+        ]
+      },
+      {
+        "id": "start",
+        "type": "other",
+        "summary": "You must start a full-time bachelor's in the foundation or first year, in September 2027 or 2028.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.westminster.ac.uk/study/fees-and-funding/fees/brexit-and-tuition-fees-for-eu-students/eu-qualifications-welcome-awards",
+            "title": "University of Westminster: EU Qualifications Welcome Awards",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Commence a full-time undergraduate level course with us in September 2027 or September 2028 at level 3 (Foundation) or level 4 (first year)."
+          }
+        ]
+      },
+      {
+        "id": "first-year",
+        "type": "other",
+        "summary": "From the second year you pay the full fee.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.westminster.ac.uk/study/fees-and-funding/fees/brexit-and-tuition-fees-for-eu-students/eu-qualifications-welcome-awards",
+            "title": "University of Westminster: EU Qualifications Welcome Awards",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Students will be liable for full fees in subsequent years of study."
+          }
+        ]
+      },
+      {
+        "id": "auto",
+        "type": "other",
+        "summary": "You don't apply for it separately: the university checks when you apply for the course.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.westminster.ac.uk/study/fees-and-funding/fees/brexit-and-tuition-fees-for-eu-students/eu-qualifications-welcome-awards",
+            "title": "University of Westminster: EU Qualifications Welcome Awards",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "Students do not need to apply for the EU Qualifications Welcome Awards."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "First-year fee discount",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 4500,
+        "currency": "GBP",
+        "period": "once",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.westminster.ac.uk/study/fees-and-funding/fees/brexit-and-tuition-fees-for-eu-students/eu-qualifications-welcome-awards",
+            "title": "University of Westminster: EU Qualifications Welcome Awards",
+            "tier": 1,
+            "checkedAt": "2026-12-26",
+            "excerpt": "we will award a tuition fee reduction of £4,500 on the first year of your studies"
           }
         ]
       }

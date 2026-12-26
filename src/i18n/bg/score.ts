@@ -143,7 +143,6 @@ const score: Messages = {
   "Enter your grades and see your admission score with the university's own formula.": "Въведи оценките си и виж бала си по формулата на университета.",
   "Work out my score": "Изчисли бала ми",
   "Admission score calculator": "Калкулатор за кандидатстудентски бал",
-  "The grades you type into the score calculator stay in this browser tab and are not sent to us. They are saved to your profile only if you press the save button.": "Оценките, които въвеждаш в калкулатора за бал, остават в този раздел на браузъра и не се изпращат до нас. Записват се в профила ти само ако натиснеш бутона за запазване.",
 };
 
 export default score;

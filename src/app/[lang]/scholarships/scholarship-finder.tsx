@@ -8,7 +8,7 @@ import { MyScholarships } from "@/components/my-scholarships";
 import { SaveScholarship } from "@/components/save-scholarship";
 import { Notice } from "@/components/ui";
 import { fields, getField } from "@/lib/fields";
-import { awardText, byDeadline, deadlineOf, matchScholarships, openToBulgarians, scholarshipCountries, scholarships, scholarshipsWithPage, type Scholarship } from "@/lib/scholarships";
+import { awardText, byDeadline, deadlineOf, matchScholarships, openToBulgarians, scholarshipCountries, scholarships, scholarshipsWithPage, ukDiscounts, type Scholarship } from "@/lib/scholarships";
 import { useHydrated, useStudent } from "@/lib/student-store";
 import type { FieldId, StudyLevel } from "@/lib/types";
 import { daysBetween } from "@/lib/format";
@@ -16,7 +16,7 @@ import { useToday } from "@/lib/use-today";
 import { useLocale, useT } from "@/i18n/client";
 
 const selectClass = "select w-full rounded-[12px] border border-control bg-background px-3 py-2.5 text-sm focus:border-primary focus:outline-none";
-const basisLabels = { merit: "Merit", need: "Need-based", "merit-need": "Merit and need" };
+const basisLabels = { merit: "Merit", need: "Need-based", "merit-need": "Merit and need", automatic: "Automatic" };
 const kindLabels = { scholarship: "Scholarship", grant: "Grant", loan: "Loan", aid: "Financial aid" };
 const SOON_DAYS = 90;
 
@@ -28,7 +28,7 @@ export function ScholarshipFinder() {
   const [country, setCountry] = useState("");
   const [level, setLevel] = useState<StudyLevel | "">("");
   const [field, setField] = useState("");
-  const [basis, setBasis] = useState<"merit" | "need" | "">("");
+  const [basis, setBasis] = useState<"merit" | "need" | "automatic" | "">("");
   const [soon, setSoon] = useState(false);
   const [mine, setMine] = useState(false);
 
@@ -83,6 +83,10 @@ export function ScholarshipFinder() {
           {t("All scholarships ({n})", { n: filtered.length })}
         </h2>
         <p className="mt-2 text-muted">{t("The nearest deadline comes first.")}</p>
+        <p className="mt-4 rounded-[18px] bg-sand px-5 py-4">
+          {t("Going to the UK?")}{" "}
+          <Link href="/scholarships/uk-eu-discounts" className="font-semibold text-primary underline underline-offset-2">{t("Compare {n} universities with lower fees for EU students", { n: ukDiscounts.length })}</Link>
+        </p>
         <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           <label>
             <span className={labelClass}>{t("Destination")}</span>
@@ -119,7 +123,7 @@ export function ScholarshipFinder() {
           <fieldset>
             <legend className={labelClass}>{t("Basis")}</legend>
             <div className="flex flex-wrap gap-2">
-              {(["merit", "need"] as const).map((b) => (
+              {(["merit", "need", "automatic"] as const).map((b) => (
                 <Chip key={b} selected={basis === b} onClick={() => setBasis(basis === b ? "" : b)}>
                   {t(basisLabels[b])}
                 </Chip>

@@ -4,6 +4,7 @@ import { useId, useRef, useState } from "react";
 import { inputClass, labelClass, PrimaryButton, selectClass } from "@/components/form";
 import { Icon } from "@/components/icons";
 import { useT } from "@/i18n/client";
+import { operator } from "@/lib/operator";
 
 const fields = [
   { value: "requirements", label: "An entry requirement" },
@@ -109,7 +110,11 @@ export function ReportError({ programmeId }: { programmeId: string }) {
           {problem && <p role="alert" className="flex items-center gap-2 text-sm font-semibold text-plum"><Icon name="alert" className="h-4 w-4 shrink-0" /> {t(problem)}</p>}
           {state === "failed" && (
             <p role="alert" className="flex items-start gap-2 text-sm font-semibold text-plum">
-              <Icon name="alert" className="mt-0.5 h-4 w-4 shrink-0" /> {t("Your report didn't reach us. Your text is still here, so you can try again.")}
+              <Icon name="alert" className="mt-0.5 h-4 w-4 shrink-0" />
+              <span>
+                {t("Your report didn't reach us. Your text is still here, so you can try again.")} {t("Or write to us at")}{" "}
+                <a href={`mailto:${operator.email}`} className="underline underline-offset-2">{operator.email}</a>
+              </span>
             </p>
           )}
           {state === "sending" ? (

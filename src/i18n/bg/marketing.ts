@@ -168,15 +168,10 @@ const marketing: Messages = {
   "Document reviews": "Преглед на документи",
   "Detailed feedback on motivation letters, CVs and complete applications, with a fixed turnaround.":
     "Подробна обратна връзка за мотивационни писма, CV и цели кандидатури, в ясен срок.",
-  "Tell us what you need. Consultations included in your package are used first; anything else is quoted before we start.":
-    "Кажи ни от какво имаш нужда. Първо използваме консултациите, включени в пакета ти; за всичко останало получаваш цена, преди да започнем.",
   Name: "Име",
   Email: "Имейл",
   Service: "Услуга",
-  "Select a service": "Избери услуга",
   "Not sure yet": "Още не съм сигурен",
-  "What do you need help with?": "За какво ти трябва помощ?",
-  "Send request": "Изпрати заявката",
 
   // Signup / onboarding
   "Create your profile": "Създай профила си",

@@ -58,8 +58,6 @@ const common: Messages = {
   Shortlist: "Добави в списъка",
   Shortlisted: "В списъка",
   Loading: "Зареждане",
-  "Draft placeholder. This text has not been reviewed by a lawyer and is not in force.":
-    "Чернова. Този текст не е преглеждан от юрист и не е в сила.",
 
   // 404
   "Page not found": "Страницата не е намерена",

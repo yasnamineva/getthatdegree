@@ -110,8 +110,6 @@ const pilot: Messages = {
   "What happens to the data when a student leaves?": "Какво става с данните, когато ученик напусне?",
   "Staff stop seeing the plan straight away. Notes that staff wrote aren't deleted automatically yet, so when they are deleted has to be in the data agreement.":
     "Персоналът веднага спира да вижда плана. Бележките на персонала още не се изтриват автоматично, затова срокът за изтриването им трябва да е в споразумението за данните.",
-  "If we wrote to you, reply to that email. Our request form isn't connected yet, so a message sent there wouldn't reach us.":
-    "Ако сме ви писали, отговорете на същия имейл. Формата за заявки на сайта още не е свързана и съобщение през нея няма да стигне до нас.",
   "See it before you decide": "Разгледайте, преди да решите",
 
   // Class tools

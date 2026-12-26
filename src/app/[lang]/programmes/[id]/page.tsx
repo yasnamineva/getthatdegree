@@ -124,6 +124,9 @@ export default async function ProgrammePage({ params }: PageProps<"/[lang]/progr
                   </li>
                 ))}
               </ul>
+              {university.country === "United Kingdom" && (
+                <p className="mt-4 text-sm"><Link href="/scholarships/uk-eu-discounts" className="font-semibold text-primary underline underline-offset-2">{t("UK universities with lower fees for EU students")}</Link></p>
+              )}
               <p className="mt-4 text-sm"><Link href="/scholarships" className="font-semibold text-primary underline underline-offset-2">{t("All scholarships")}</Link></p>
             </Section>
           )}

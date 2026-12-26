@@ -3,6 +3,7 @@ import Link from "@/components/link";
 import { LogoMark } from "@/components/logo";
 import { ArrowIcon } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
+import { operator } from "@/lib/operator";
 import { footerNav, mainNav, moreNavGroups, siteName, type NavLink } from "@/lib/site";
 
 export async function SiteFooter() {
@@ -16,6 +17,7 @@ export async function SiteFooter() {
           <div>
             <p className="flex items-center gap-2.5 text-[20px] font-bold tracking-[-0.02em]"><LogoMark /> {siteName}</p>
             <p className="mt-4 max-w-[330px] text-[15px] leading-[1.6] text-white/85">{t("Find a university at home or abroad, with the official source next to fees and deadlines.")}</p>
+            <p className="mt-4 text-[15px]"><a href={`mailto:${operator.email}`} className="font-semibold underline underline-offset-4 hover:no-underline">{operator.email}</a></p>
           </div>
           <div>
             <p className="text-[18px] font-semibold">{t("Search programmes")}</p>

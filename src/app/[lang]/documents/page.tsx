@@ -66,8 +66,8 @@ export default async function DocumentsPage() {
       </section>
 
       <CtaBand
-        title={t("Need translations or an apostille handled for you?")}
-        actions={[{ label: t("Ask an adviser"), href: "/advisers" }]}
+        title={t("Not sure about a document?")}
+        actions={[{ label: t("Write to us"), href: "/contact" }]}
       />
     </>
   );

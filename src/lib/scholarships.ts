@@ -33,7 +33,8 @@ export type Scholarship = {
   levels: StudyLevel[];
   fields: FieldId[] | "any";
   citizenship: Citizenship;
-  basis: "merit" | "need" | "merit-need";
+  /** "automatic": a fee discount for everyone who meets the conditions, with no separate application. */
+  basis: "merit" | "need" | "merit-need" | "automatic";
   /** Missing for the ones Bulgarians can't use: we list them only so nobody loses time. */
   who?: string;
   covers?: string;
@@ -126,13 +127,16 @@ export function scholarshipsAt(universityId: string, country: string, levels: St
 }
 
 /** For one university or a few that this catalogue doesn't list or doesn't name, so never offered on another university's page. */
-export const elsewhereOnly = new Set(["paris-saclay-masters", "stirling-europe", "us-need-blind", "mit-aid", "knight-hennessy"]);
+export const elsewhereOnly = new Set(["paris-saclay-masters", "stirling-europe", "coventry-eu-bursary", "worcester-eu-fee", "uca-creative-europe", "bournemouth-european-access", "portsmouth-eu-scholarship", "strathclyde-eu-engagement", "brunel-eu-bursary", "lancaster-eu", "greenwich-eu-bursary", "sunderland-eu", "westminster-eu-qualifications", "us-need-blind", "mit-aid", "knight-hennessy"]);
 
 /** For one programme: also by field. */
 export const scholarshipsFor = (universityId: string, country: string, level: StudyLevel, field: FieldId) =>
   scholarshipsAt(universityId, country, [level]).filter((s) => s.fields === "any" || s.fields.includes(field));
 
 export const scholarshipsIn = (country: string) => scholarshipsWithPage.filter((s) => s.countries.includes(country));
+
+/** UK universities that lower their fee for EU students by themselves, compared on /scholarships/uk-eu-discounts. */
+export const ukDiscounts = scholarshipsWithPage.filter((s) => s.basis === "automatic" && s.countries.includes("United Kingdom")).sort((a, b) => a.provider.replace("University of ", "").localeCompare(b.provider.replace("University of ", "")));
 
 // ---------------------------------------------------------------------------
 // Matching (M10). Scores scholarships against the student's profile, wizard
@@ -202,11 +206,12 @@ export function matchScholarships(state: StudentState, t: T = english): Scholars
       score += 1;
       reasons.push(t("Reserved for Bulgarian citizens"));
     }
-    if (need === "essential" && s.basis !== "merit") {
+    if (need === "essential" && s.basis !== "merit" && s.basis !== "automatic") {
       score += 1;
       reasons.push(t("Need-based: considers family finances"));
     }
-    if (s.basis !== "need" && average !== undefined && average >= 5.5) {
+    if (s.basis === "automatic") score -= 1; // one of many, so it shouldn't push out awards that fit better
+    else if (s.basis !== "need" && average !== undefined && average >= 5.5) {
       score += 1;
       reasons.push(t("Merit-based, and your average is {average}", { average: average.toFixed(2) }));
     }

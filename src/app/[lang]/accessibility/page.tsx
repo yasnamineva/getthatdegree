@@ -12,9 +12,16 @@ export default function AccessibilityPage() {
   return (
     <LegalPage
       title="Accessibility Statement"
+      lead={"We want everyone to be able to use GetThatDegree. We build it to meet WCAG 2.2, level AA."}
       sections={[
-        { heading: "Our commitment", text: "We aim to meet WCAG 2.2 level AA across the platform." },
-        { heading: "Feedback", text: "If you find a barrier, tell us through the contact form on the advisers page and we will respond." },
+        { heading: "What we do", points: [
+          "The site can be used with a keyboard, and the element you are on is marked.",
+          "Pages have headings, labels and text that a screen reader can read.",
+          "Movement stops if you've asked your device for less motion.",
+          "You can enlarge the text in your browser.",
+        ] },
+        { heading: "What we haven't checked", text: "No outside expert has tested the site, and we haven't tested every page with a screen reader. Some pages may still have barriers. University websites and PDF files we link to are outside our control." },
+        { heading: "Found a barrier?", text: "Write to us at the address below. Tell us which page it is and what didn't work." },
       ]}
     />
   );

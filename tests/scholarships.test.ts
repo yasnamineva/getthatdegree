@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import data from "@/data/scholarships.json";
 import bg from "@/i18n/bg";
-import { deadlineOf, scholarshipIsForSearch, scholarships, scholarshipsAt, scholarshipsWithPage, type Scholarship } from "@/lib/scholarships";
+import { deadlineOf, scholarshipIsForSearch, scholarships, scholarshipsAt, scholarshipsWithPage, ukDiscounts, type Scholarship } from "@/lib/scholarships";
 import { programmes } from "@/lib/catalog";
 import { getGuide, programmesAsking } from "@/lib/guides";
 import { completeState } from "@/lib/student-state";
@@ -52,6 +52,17 @@ describe("which scholarships go where", () => {
   it("keeps awards of one university away from the others", () => {
     expect(scholarshipsAt("eth", "Switzerland", ["master"]).map((s) => s.id)).toContain("eth-esop");
     expect(scholarshipsAt("epfl", "Switzerland", ["master"]).map((s) => s.id)).not.toContain("eth-esop");
+  });
+
+  it("compares only UK discounts that a Bulgarian gets without a contest, each with a stated saving", () => {
+    expect(ukDiscounts.length).toBeGreaterThanOrEqual(12);
+    for (const s of ukDiscounts) expect([s.countries, s.citizenship, s.awards.length > 0, scholarshipIsForSearch(s)], s.id).toEqual([["United Kingdom"], "eu", true, true]);
+  });
+
+  it("offers a university's own discount only on that university's pages", () => {
+    const at = (id: string) => scholarshipsAt(id, "United Kingdom", ["bachelor"]).filter((s) => s.basis === "automatic").map((s) => s.id);
+    expect(at("glasgow")).toEqual(["glasgow-eu"]);
+    expect(at("york")).toEqual([]);
   });
 
   it("puts a saved scholarship's published date in the calendar, and never an old one", () => {

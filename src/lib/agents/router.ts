@@ -49,7 +49,7 @@ export const escalationGuidance: Record<Escalation, string> = {
   legal: "Legal or data-protection interpretation: don't interpret the law. Send them to a qualified person; for their own data here, to the GetThatDegree team.",
   equivalency: "Recognition of a qualification: only the university or the official recognition body decides. Say what the source states and send them there; offer request_human_review if our data looks wrong.",
   breach: "Possible data breach: tell them not to share or open the data further and to report it to the GetThatDegree team and a trusted adult now. Never ask for the exposed data.",
-  complaint: "A complaint about unfair or wrong guidance: take it seriously, don't argue, and offer request_human_review for a programme's data or an adviser (/advisers).",
+  complaint: "A complaint about unfair or wrong guidance: take it seriously, don't argue, and offer request_human_review for a programme's data or our email form (/contact).",
 };
 
 const MAX_ROLES = 4;

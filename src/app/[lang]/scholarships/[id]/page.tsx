@@ -15,7 +15,7 @@ import { requirementTypeLabels } from "@/lib/eligibility";
 import { getField } from "@/lib/fields";
 import { formatDate } from "@/lib/format";
 import { guidesFor } from "@/lib/guides";
-import { awardAmount, awardText, conditionsOf, documentsOf, getScholarship, scholarshipIsForSearch, scholarshipsWithPage, type Scholarship } from "@/lib/scholarships";
+import { awardAmount, awardText, conditionsOf, documentsOf, elsewhereOnly, getScholarship, scholarshipIsForSearch, scholarshipsWithPage, type Scholarship } from "@/lib/scholarships";
 import { pageMeta } from "@/lib/seo";
 
 export function generateStaticParams() {
@@ -30,7 +30,7 @@ const find = (id: string) => scholarshipsWithPage.find((s) => s.id === id);
 /** As many of the page's topics as fit in a search result. */
 function searchTitle(s: Scholarship, t: T) {
   const name = t(s.name);
-  const options = [t("{name}: conditions, amount, deadline", { name }), t("{name}: conditions", { name })];
+  const options = s.basis === "automatic" ? [t("{name}: who gets it, how much", { name }), t("{name}: who gets it", { name })] : [t("{name}: conditions, amount, deadline", { name }), t("{name}: conditions", { name })];
   return options.find((x) => x.length <= 62) ?? name;
 }
 
@@ -48,6 +48,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/scholarshi
 
 function heroPhoto(s: Scholarship) {
   if (s.universityId) return s.universityId;
+  // At one university we have no photo of: a famous building from the same country would look like its campus.
+  if (elsewhereOnly.has(s.id)) return "graduates";
   const country = s.countries.length === 1 ? getCountry(s.countries[0]) : undefined;
   return country ? `country-${country.id}` : "graduates";
 }
@@ -123,9 +125,13 @@ export default async function ScholarshipPage({ params }: PageProps<"/[lang]/sch
             </Section>
           )}
 
+          {s.basis === "automatic" && s.countries.includes("United Kingdom") && (
+            <p><Link href="/scholarships/uk-eu-discounts" className="font-semibold text-primary underline underline-offset-2">{t("Compare all UK universities with lower fees for EU students")}</Link></p>
+          )}
+
           <Section title={t("Deadlines")}>
             {dates.length === 0 ? (
-              <p className="mt-4 leading-[1.7]">{t("The official pages we read give no exact date for the next round. Check with whoever awards it before you plan around it.")}</p>
+              <p className="mt-4 leading-[1.7]">{s.basis === "automatic" ? t("There is no separate deadline. You apply for the course, and the discount comes with it.") : t("The official pages we read give no exact date for the next round. Check with whoever awards it before you plan around it.")}</p>
             ) : (
               <ul className="mt-5 space-y-3">
                 {dates.map((d) => (
@@ -170,7 +176,8 @@ export default async function ScholarshipPage({ params }: PageProps<"/[lang]/sch
             <h2 className="font-serif text-lg font-bold">{t("Where you can study with it")}</h2>
             <ul className="mt-3 divide-y divide-line overflow-hidden rounded-[18px] border border-line text-sm">
               {university && <li className="px-4 py-3"><Link href={`/universities/${university.id}`} className="font-semibold hover:text-primary">{t(university.name)}</Link></li>}
-              {places.map(({ name, country, programmes }) => (
+              {elsewhereOnly.has(s.id) && <li className="px-4 py-3 font-semibold">{t(s.provider)}</li>}
+              {!elsewhereOnly.has(s.id) && places.map(({ name, country, programmes }) => (
                 <li key={name} className="flex justify-between gap-4 px-4 py-3">
                   {country ? <Link href={`/countries/${country.id}`} className="font-semibold hover:text-primary">{t(name)}</Link> : <span>{t(name)}</span>}
                   {country && programmes > 0 && <span className="text-muted">{t("{n} programmes", { n: programmes })}</span>}

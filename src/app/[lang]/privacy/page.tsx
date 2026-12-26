@@ -12,15 +12,21 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
+      lead={"You can use the whole site without an account. What you enter stays in your own browser, and we don't see it."}
       sections={[
-        { heading: "What we collect", text: "Profile details, academic background, application preferences and the texts you write here. We don't ask for passport scans, identity numbers or document uploads." },
-        { heading: "Why we collect it", text: "To recommend programmes, generate your calendar and checklists, and deliver adviser services you request." },
-        { heading: "Results of your applications", text: "You can record what a university answered: the decision, the month, your admission score and whether you enrolled. This is optional. Without an account it stays in your browser and is not sent to us. With an account we store it with the rest of your plan, where a parent you linked and the counsellors of a school you joined can see it." },
-        { heading: "Admission score calculator", text: "The grades you type into the score calculator stay in this browser tab and are not sent to us. They are saved to your profile only if you press the save button." },
-        { heading: "Anonymous figures", text: "Separately, and only if you turn it on, we keep a reduced copy of your results to make figures about applications: programme, starting year, decision, month, grade band, type of diploma and rounded score. It has no name, email, school, city, date of birth or free text. This copy is not anonymous: it is linked to your account by an internal number so that you can delete it. You can turn it off any time in your account, and then we delete the copy. We also delete it if you delete your account, or if you are under 14 and your parent withdraws their consent." },
-        { heading: "What we publish", text: "Only rounded counts per programme and starting year, only when each group shown has at least 10 students, and only once per year. We don't recalculate them, so figures already published stay when someone withdraws. We always say that students reported the results themselves and that we haven't checked them." },
-        { heading: "Minors", text: "Some users may be under 18. We apply age-appropriate processes and parental involvement where required by law." },
-        { heading: "Your rights", text: "Under the GDPR you can access, correct, export or delete your data at any time. With an account you can do this on the Account page: download your plan and results as a file, stop sharing results, or delete them." },
+        { heading: "What stays in your browser", text: "Your browser keeps these so the site works between visits. They are not sent to us:", points: [
+          "Your profile, saved programmes and scholarships, plan, budget and letters.",
+          "Grades in the score calculator and answers in the career test. These disappear when you close the tab, unless you save them.",
+          "Pages for reading your plan offline, if you install the site on your phone.",
+        ] },
+        { heading: "How to delete it", text: "Clear the data for getthatdegree.com in your browser settings. We have no copy, so we can't restore it. On a shared computer, do this when you finish." },
+        { heading: "Cookies", text: "There is one cookie. It remembers the language you choose with the language button, for one year. We use no advertising, no visitor statistics and no tracking, so there is no cookie banner." },
+        { heading: "What our hosting company sees", text: "The site runs on servers of Vercel, a company in the United States. As with any website, its servers receive your IP address, browser type and the page you open. We need this to show you the site and keep it safe (legitimate interest, Art. 6(1)(f) GDPR). We don't make our own copy of these logs. Vercel takes part in the EU-U.S. Data Privacy Framework.", links: [{ label: "Vercel's privacy notice", href: "https://vercel.com/legal/privacy-notice" }] },
+        { heading: "If you write to us", text: "We use your email address and message only to answer you (legitimate interest, Art. 6(1)(f) GDPR). Our mailbox is hosted by Hostinger. We delete the messages when we no longer need them. Please don't send identity documents or diplomas." },
+        { heading: "What is not switched on yet", text: "Accounts, the AI assistant and coaches, error reports, email reminders and payments don't work yet, so they collect nothing. Before we switch on any of them, this page will say what data it uses, why, who receives it and how long we keep it. Where the law asks for your consent, we'll ask first." },
+        { heading: "If you are under 18", text: "You can use the site as it is now. When accounts open, anyone under 14 will need a parent's consent, as Bulgarian law requires." },
+        { heading: "Your rights", text: "Under the GDPR you can ask to see, correct, delete, limit or move your personal data, and you can object to its use. Write to the address at the bottom of this page. We make no automatic decisions about you. You can also complain to the data protection authority in your country. In Bulgaria that is:", links: [{ label: "Commission for Personal Data Protection, 2 Prof. Tsvetan Lazarov Blvd, Sofia 1592", href: "https://cpdp.bg/" }] },
+        { heading: "Links to other sites", text: "We link to universities and other official pages. When you open one, its own privacy policy applies." },
       ]}
     />
   );

@@ -12,12 +12,23 @@ export default function TermsPage() {
   return (
     <LegalPage
       title="Terms of Service"
+      lead={"These are the rules for using GetThatDegree. They are short because the site is free and sells nothing at the moment."}
       sections={[
-        { heading: "The service", text: "GetThatDegree provides tools, information and optional adviser services to help students manage university applications." },
-        { heading: "Free use and packages", text: "Searching, matching and planning are free, including application plans for Bulgaria and one other country at a time. Plus and Guided are optional one-time purchases valid for one admissions cycle, normally up to 12 months. Moving from Plus to Guided costs the difference between the two prices. No payments are taken at the moment." },
-        { heading: "Who pays us", text: "Only students, parents or guardians pay us, and only for optional packages and adviser services. We do not accept payment from universities for being listed, for their position in results, for recommendations or invitations, or for a student's application or enrolment. The page \"Who pays us\" explains this policy and what we would publish before any change." },
-        { heading: "No guarantee of admission", text: "Admission decisions are made solely by universities. We do not guarantee any admission outcome." },
-        { heading: "Third-party costs", text: "Application fees, exam fees, translations, legalisation, visa fees and deposits are not included unless stated otherwise." },
+        { heading: "What the site does", text: "It helps you find programmes and scholarships, compare them and plan your applications. We are not a university, an admissions office or an agent of one. You send your applications yourself." },
+        { heading: "Price", text: "Everything you can use now is free. The prices on the Packages page are plans. You can't buy anything yet, and choosing a package creates no contract and no debt." },
+        { heading: "Check before you decide", text: "We take facts from official pages, read them again at least once a month and show the source and date. Pages change and we can make mistakes. Before you apply, pay or miss a deadline, check the official page. If it says something different, the official page is right." },
+        { heading: "No guarantee of admission", text: "Only universities decide who gets in, and only funders decide who gets a scholarship. Matches and scores on this site are estimates, not promises. We don't give legal, visa or financial advice." },
+        { heading: "Who pays us", text: "Nobody pays us at the moment. We never take money from universities for a place in the results, a recommendation or a student." },
+        { heading: "Your texts", text: "What you write here is yours. It stays in your browser. Keep your own copy of anything important." },
+        { heading: "Fair use", text: "Please don't:", points: [
+          "try to break the site, get around its security or overload it;",
+          "copy the whole catalogue or sell it as your own;",
+          "use the site to deceive a university or another person.",
+        ] },
+        { heading: "Names, logos and photos", text: "Names of universities belong to them. Showing one doesn't mean it works with us or supports us. The authors and licences of the photos are on the Photo credits page." },
+        { heading: "Our responsibility", text: "We run the site with care, but we can't promise that it is always available or free of mistakes. Nothing here limits rights that the law gives you or our liability where the law doesn't allow it to be limited." },
+        { heading: "Changes to these rules", text: "We may change these rules, for example when payments start. The date at the top shows the last change. Paid services will have their own terms, which you'll see before you pay." },
+        { heading: "Law and complaints", text: "Bulgarian law applies. If you live in another EU country, you also keep the consumer protection of that country. For consumer complaints in Bulgaria, contact:", links: [{ label: "Commission for Consumer Protection", href: "https://kzp.bg/" }] },
       ]}
     />
   );

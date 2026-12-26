@@ -158,7 +158,8 @@ export default async function SchoolsPage() {
           ))}
         </div>
         <p className="mt-8 max-w-3xl leading-[1.7]">
-          {t("If we wrote to you, reply to that email. Our request form isn't connected yet, so a message sent there wouldn't reach us.")}
+          {t("Want to try it with a class?")}{" "}
+          <Link href="/contact" className="font-semibold text-primary underline underline-offset-2">{t("Write to us")}</Link>
         </p>
       </Container>
 

@@ -91,10 +91,6 @@ body {
 }
 
 /* Photograph with a pale edge showing behind its top left corner. */
-.photo-offset {
-  box-shadow: -7px -7px 0 0 rgba(255, 255, 255, 0.45);
-}
-
 .prose-link a {
   color: inherit;
   text-decoration: underline;

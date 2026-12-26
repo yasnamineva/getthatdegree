@@ -139,40 +139,14 @@ const content: Messages = {
   "Third-party service charges": "Такси за услуги на трети страни",
 
   // Legal pages
-  "The service": "Услугата",
-  "GetThatDegree provides tools, information and optional adviser services to help students manage university applications.":
-    "GetThatDegree предоставя инструменти, информация и консултантски услуги по избор, за да помага на учениците да управляват кандидатурите си за университет.",
   "No guarantee of admission": "Без гаранция за прием",
-  "Admission decisions are made solely by universities. We do not guarantee any admission outcome.":
-    "Решенията за прием се взимат единствено от университетите. Не гарантираме какъвто и да е резултат.",
   "Third-party costs": "Разходи към трети страни",
-  "Application fees, exam fees, translations, legalisation, visa fees and deposits are not included unless stated otherwise.":
-    "Таксите за кандидатстване и изпити, преводите, легализацията, визовите такси и депозитите не са включени, освен ако не е посочено друго.",
-  "What we collect": "Какви данни събираме",
   "Profile details, academic background, application preferences and documents you choose to upload.":
     "Данни от профила, образование, предпочитания за кандидатстване и документи, които решиш да качиш.",
-  "Why we collect it": "Защо ги събираме",
-  "To recommend programmes, generate your calendar and checklists, and deliver adviser services you request.":
-    "За да ти препоръчваме програми, да създаваме календара и списъците ти и да предоставяме консултантските услуги, които заявиш.",
-  Minors: "Непълнолетни",
-  "Some users may be under 18. We apply age-appropriate processes and parental involvement where required by law.":
-    "Част от потребителите може да са под 18 години. Прилагаме процеси, съобразени с възрастта, и участие на родителите, когато законът го изисква.",
   "Your rights": "Твоите права",
   "Under the GDPR you can access, correct, export or delete your data at any time.":
     "Съгласно GDPR можеш по всяко време да получиш достъп до данните си, да ги коригираш, изтеглиш или изтриеш.",
-  "Our commitment": "Нашият ангажимент",
-  "We aim to meet WCAG 2.2 level AA across the platform.": "Стремим се цялата платформа да отговаря на WCAG 2.2, ниво AA.",
   Feedback: "Обратна връзка",
-  "If you find a barrier, tell us through the contact form on the advisers page and we will respond.":
-    "Ако срещнеш пречка, пиши ни чрез формата за контакт на страницата с консултанти и ще ти отговорим.",
-  "Right of withdrawal": "Право на отказ",
-  "Consumer withdrawal rights apply as required by EU and Bulgarian law.": "Правото на отказ на потребителя се прилага според законодателството на ЕС и България.",
-  "Delivered services": "Вече предоставени услуги",
-  "Refunds take into account services already delivered, such as completed consultations and reviews.":
-    "При връщане на суми се отчитат вече предоставените услуги, като проведени консултации и прегледи.",
-  Deferral: "Отлагане",
-  "If you defer your studies, a defined extension policy applies instead of a refund.":
-    "Ако отложиш следването си, вместо връщане на суми се прилагат правила за удължаване.",
 };
 
 export default content;

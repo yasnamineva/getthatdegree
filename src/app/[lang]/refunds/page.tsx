@@ -12,11 +12,16 @@ export default function RefundsPage() {
   return (
     <LegalPage
       title="Refund Policy"
+      lead={"We don't take payments at the moment, so there is nothing to refund. If someone asks you to pay for GetThatDegree today, don't pay: it isn't us."}
       sections={[
-        { heading: "Before payments start", text: "No payments are taken at the moment. These rules will apply once packages can be bought." },
-        { heading: "Right of withdrawal", text: "Consumer withdrawal rights apply as required by EU and Bulgarian law." },
-        { heading: "Delivered services", text: "Refunds take into account services already delivered, such as completed consultations and reviews." },
-        { heading: "Deferral", text: "If you defer your studies, a defined extension policy applies instead of a refund." },
+        { heading: "When payments start", text: "The full rules will be here and beside the payment button before the first sale. By EU law they will include at least this:", points: [
+          "You can change your mind within 14 days of buying, without giving a reason.",
+          "You'll be able to withdraw with a button on the site.",
+          "We'll return the money within 14 days of hearing from you, in the way you paid.",
+          "If you asked us to start a service during those 14 days, you pay only for the part already done.",
+          "If a service was fully completed with your agreement, you can no longer withdraw from it.",
+        ] },
+        { heading: "Fees you pay to others", text: "Application fees, exams, translations, visas and deposits go straight to the university or company concerned. Ask them for a refund." },
       ]}
     />
   );

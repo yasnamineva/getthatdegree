@@ -22,6 +22,13 @@ describe("photos", () => {
         continue;
       }
       expect(c.author, id).toBeTruthy();
+      // Generated pictures have no licence or source page; the credits page says what they are.
+      if (c.licence === "Made with AI") continue;
+      // The Pixabay licence allows commercial use as well.
+      if (c.licence === "Pixabay") {
+        expect(c.page, id).toMatch(/^https:\/\/pixabay\.com\/photos\//);
+        continue;
+      }
       expect(c.licence, id).toMatch(/^(CC0|Public domain|CC BY(-SA)? \d\.\d)/i);
       expect(c.licence, id).not.toMatch(/NC|ND/);
       expect(c.page, id).toMatch(/^https:\/\/commons\.wikimedia\.org\//);

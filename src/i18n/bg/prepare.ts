@@ -224,8 +224,6 @@ const prepare: Messages = {
   "The usual order. Not every destination needs every step; the checklist above tells you which ones apply. Procedures change, so confirm with your school and the issuing office.":
     "Обичайният ред. Не всяка държава изисква всяка стъпка; списъкът по-горе показва кои важат за теб. Процедурите се менят, затова проверявай в училището и в институцията, която издава документа.",
   "What the terms mean": "Какво означават термините",
-  "Need translations or an apostille handled for you?": "Искаш някой да се погрижи за преводите и апостила?",
-  "Ask an adviser": "Попитай консултант",
 
   // Document forms and types
   Scan: "Сканирано копие",
@@ -384,7 +382,6 @@ const prepare: Messages = {
     "Таксите са приблизителни и често са в лева, паунди или долари; форматите и правилата се променят. Страницата на всеки изпит води към официалния източник.",
   "Not sure which tests your shortlist needs?": "Не си сигурен(на) какви изпити изискват програмите ти?",
   "Run the University Wizard": "Мини през Университетския помощник",
-  "Talk to an adviser": "Говори с консултант",
   "Shortlist programmes to see your tests": "Добави програми в списъка, за да видиш изпитите си",
   "We read the entry requirements of every programme you shortlist and work out the smallest set of tests that covers them, with the date you need to sit each one.":
     "Четем изискванията на всяка програма в списъка ти и намираме най-малкия набор от изпити, който ги покрива, с датата, до която трябва да се явиш на всеки.",

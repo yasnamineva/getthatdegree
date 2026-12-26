@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
+import { ContactForm } from "@/components/contact-form";
 import { PageHero } from "@/components/hero";
 import { Container, Notice, SectionHeading } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
 import { pageMeta } from "@/lib/seo";
-import { RequestForm } from "./request-form";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getT();
@@ -39,13 +39,13 @@ export default async function AdvisersPage() {
           <div>
             <SectionHeading
               title={t("Talk to us")}
-              lead={t("Tell us what you need. Consultations included in your package are used first; anything else is quoted before we start.")}
+              lead={t("Ask your question by email. It's free, and we aim to answer within 2 working days.")}
             />
             <div className="mt-6 [&>p]:bg-background">
-              <Notice>{t("Adviser services aren't open yet, so this form doesn't send anything.")}</Notice>
+              <Notice>{t("Paid adviser services can't be booked yet.")}</Notice>
             </div>
           </div>
-          <RequestForm />
+          <ContactForm />
         </Container>
       </section>
     </>

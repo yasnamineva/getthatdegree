@@ -46,7 +46,7 @@ export default async function NextStepsPage() {
         title={t("Ready when you are.")}
         actions={[
           { label: t("Create free profile"), href: "/signup" },
-          { label: t("Talk to us"), href: "/advisers" },
+          { label: t("Write to us"), href: "/contact" },
         ]}
       />
     </>

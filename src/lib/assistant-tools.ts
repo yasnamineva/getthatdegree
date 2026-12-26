@@ -7,6 +7,7 @@
 
 import { makeT } from "@/i18n/translate";
 import { scoreFormulas } from "@/lib/scores";
+import { getSubject, subjectsOf } from "@/lib/subjects";
 import { getStudentRole, studentRoles } from "@/lib/agents/roles";
 import { costFacts, dataStatus, deadlineFacts, languageFact, missingFacts, NOT_VERIFIED, programmeFacts } from "@/lib/agents/programme-facts";
 import { wrapData } from "@/lib/agents/prompt";
@@ -308,7 +309,7 @@ export function runAssistantTool(name: string, input: Record<string, unknown>, t
       const hits = programmes
         .map((p) => {
           const u = getUniversity(p.universityId);
-          return { p, u, s: score(`${p.name} ${p.field} ${p.fieldId} ${u.name} ${u.city} ${u.country}`, q) };
+          return { p, u, s: score(`${p.name} ${p.field} ${subjectsOf(p).map((id) => getSubject(id)!.label).join(" ")} ${p.fieldId} ${u.name} ${u.city} ${u.country}`, q) };
         })
         .filter(
           ({ p, u, s }) =>

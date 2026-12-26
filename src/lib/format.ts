@@ -36,6 +36,11 @@ export function formatNumber(n: number, locale?: string) {
   return Math.round(n).toLocaleString(formatOf(locale).tag);
 }
 
+/** Study length: keeps the half year, "3.5" or "3,5". */
+export function formatYears(n: number, locale?: string) {
+  return n.toLocaleString(formatOf(locale).tag, { maximumFractionDigits: 1 });
+}
+
 export function formatEur(amount: number, locale?: string) {
   if (amount === 0) return formatOf(locale).noTuition;
   return `€${formatNumber(amount, locale)}`;

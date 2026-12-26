@@ -9,7 +9,8 @@ import { degree, estimate, money, perYear, tuitionText, roundEstimate } from "@/
 import { getProgramme, getUniversity, programmes } from "@/lib/catalog";
 import type { RequirementRecord } from "@/lib/evidence";
 import { getField } from "@/lib/fields";
-import { formatDate } from "@/lib/format";
+import { yearsOf } from "@/lib/finder";
+import { formatDate, formatYears } from "@/lib/format";
 import { assessProgramme, teachingLanguage } from "@/lib/matching";
 import { getRoute } from "@/lib/routes";
 import { useHydrated, useStudent } from "@/lib/student-store";
@@ -124,7 +125,7 @@ export function Compare() {
     },
     { label: t("Location"), cells: facts.map((f) => `${t(f.u.city)}, ${t(f.u.country)}`) },
     { label: t("Field"), cells: facts.map((f) => t(getField(f.p.fieldId).label)) },
-    { label: t("Length"), cells: facts.map((f) => t("{n} years", { n: f.p.durationYears })) },
+    { label: t("Length"), cells: facts.map((f) => { const n = yearsOf(f.p); return n === null ? t("Not verified yet") : t("{n} years", { n: formatYears(n, locale) }); }) },
     { label: t("How to apply"), cells: facts.map((f) => f.p.record?.applicationPortal?.name ?? t(getRoute(f.p.routeId).name)) },
     {
       label: t("Official source"),

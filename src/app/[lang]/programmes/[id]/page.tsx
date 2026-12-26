@@ -16,7 +16,7 @@ import { getCountry } from "@/lib/countries";
 import { requirementTypeLabels } from "@/lib/eligibility";
 import type { FeeRecord, ProgrammeRecord, RequirementRecord } from "@/lib/evidence";
 import { getField } from "@/lib/fields";
-import { formatDate } from "@/lib/format";
+import { formatDate, formatYears } from "@/lib/format";
 import { teachingLanguage } from "@/lib/matching";
 import { exchangeRates, toEur, tuitionFee } from "@/lib/records";
 import type { Locale } from "@/i18n/config";
@@ -78,7 +78,7 @@ export default async function ProgrammePage({ params }: PageProps<"/[lang]/progr
     [t("Level"), programme.level === "bachelor" ? t("Bachelor") : t("Master")],
     ...(record?.award ? [[t("Degree"), record.award && t(record.award)]] : []),
     [t("Language"), teachingLanguage(programme, t)],
-    [t("Duration"), record && record.durationYears === null ? t("Not verified yet") : t("{n} years", { n: programme.durationYears })],
+    [t("Duration"), record && record.durationYears === null ? t("Not verified yet") : t("{n} years", { n: formatYears(programme.durationYears, locale) })],
     ...(record?.studyMode ? [[t("Study mode"), record.studyMode === "full_time" ? t("Full-time") : t("Part-time")]] : []),
     [t("Intake"), localizeIntake(programme.intake, t)],
     [t("Apply via"), t(record?.applicationPortal?.name ?? programme.applicationRoute)],

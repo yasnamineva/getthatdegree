@@ -22,15 +22,19 @@ import {
   noFilters,
   readFilters,
   sorts,
+  starts,
+  subjectCounts,
   writeFilters,
   yearsOf,
   type Filters,
   type Fit,
   type Sort,
+  type StartFilter,
   type UniversityGroup,
 } from "@/lib/finder";
-import { formatDate, formatNumber } from "@/lib/format";
+import { formatDate, formatYears } from "@/lib/format";
 import { assessProgramme, teachingLanguage } from "@/lib/matching";
+import { getSubject, subjects, subjectsOf } from "@/lib/subjects";
 import { useHydrated, useStudent } from "@/lib/student-store";
 import type { FieldId, Programme } from "@/lib/types";
 import { useToday } from "@/lib/use-today";
@@ -46,6 +50,18 @@ const sortLabels: Record<Sort, string> = {
   deadline: "Nearest deadline",
   name: "Name, A to Z",
 };
+
+const startLabels: Record<Exclude<StartFilter, "">, string> = {
+  autumn: "Autumn (August to October)",
+  aug: "August",
+  sep: "September",
+  oct: "October",
+  spring: "February or March",
+};
+
+const lengths = [...new Set(programmes.map(yearsOf))].filter((n) => n !== null).sort((a, b) => a - b);
+/** Subjects that occur in a field, wherever they are at home: data science is in both computing and mathematics. */
+const inField = (field: string) => new Set(programmes.filter((p) => p.fieldId === field).flatMap(subjectsOf));
 
 const selectClass = "select w-full rounded-[12px] border border-control bg-background px-3 py-2.5 text-sm focus:border-primary focus:outline-none";
 const languages = [...new Set(programmes.flatMap((p) => p.language.split(" / ")))].sort();
@@ -110,14 +126,24 @@ export function Finder({ countries, fields }: Props) {
     );
   }, [personal, today, student.wizard, student.details, student.assessment]);
 
-  const { found, counts } = useMemo(() => {
+  const { found, counts, perSubject } = useMemo(() => {
     const ctx = { today, euCitizen, shortlist: student.shortlist, t, fits };
     const live = { ...filters, q: query };
-    return { found: findProgrammes(programmes, live, ctx), counts: countryCounts(programmes, live, ctx) };
+    return { found: findProgrammes(programmes, live, ctx), counts: countryCounts(programmes, live, ctx), perSubject: subjectCounts(programmes, live, ctx) };
   }, [filters, query, today, euCitizen, student.shortlist, t, fits]);
   const groups = useMemo(() => groupByUniversity(found.results), [found]);
 
   const sortedCountries = useMemo(() => [...countries].sort((a, b) => t(a).localeCompare(t(b), locale)), [countries, t, locale]);
+  const subjectGroups = useMemo(() => {
+    const options = (list: typeof subjects) =>
+      list.map((s): [string, string] => [s.id, t(s.label)]).sort((a, b) => a[1].localeCompare(b[1], locale)).map(([id, name]): [string, string] => [id, `${name} (${perSubject.get(id) ?? 0})`]);
+    if (filters.field) {
+      const here = inField(filters.field);
+      return [{ label: "", options: options(subjects.filter((s) => here.has(s.id))) }];
+    }
+    return fields.map((f) => ({ label: t(f.label), options: options(subjects.filter((s) => s.fieldId === f.id)) }));
+  }, [fields, filters.field, perSubject, t, locale]);
+  const yearsLabel = (n: number) => t("{n} years", { n: formatYears(n, locale) });
   const byUniversity = filters.view === "universities";
   const total = byUniversity ? groups.length : found.results.length;
   const active = activeCount({ ...filters, q: query });
@@ -128,10 +154,13 @@ export function Finder({ countries, fields }: Props) {
     ...(query.trim() ? [{ label: `“${query.trim()}”`, clear: { q: "" } }] : []),
     ...filters.countries.map((c) => ({ label: t(c), clear: { countries: filters.countries.filter((x) => x !== c) } })),
     ...(filters.field ? [{ label: t(fields.find((f) => f.id === filters.field)?.label ?? filters.field), clear: { field: "" } }] : []),
+    ...(filters.subject ? [{ label: t(getSubject(filters.subject)!.label), clear: { subject: "" } }] : []),
     ...(filters.level ? [{ label: filters.level === "master" ? t("Master") : t("Bachelor"), clear: { level: "" } }] : []),
     ...(filters.language ? [{ label: t(filters.language), clear: { language: "" } }] : []),
     ...(filters.maxFee !== null ? [{ label: feeLabel(filters.maxFee), clear: { maxFee: null } }] : []),
     ...(filters.maxYears !== null ? [{ label: t("Up to {n} years", { n: filters.maxYears }), clear: { maxYears: null } }] : []),
+    ...(filters.years !== null ? [{ label: yearsLabel(filters.years), clear: { years: null } }] : []),
+    ...(filters.start ? [{ label: t("Starts in {when}", { when: t(startLabels[filters.start]).toLocaleLowerCase(locale) }), clear: { start: "" as const } }] : []),
     ...(filters.deadline ? [{ label: filters.deadline === "open" ? t("Deadline still ahead") : t("At least 30 days left"), clear: { deadline: "" as const } }] : []),
     ...(filters.sourced ? [{ label: t("Only with official information"), clear: { sourced: false } }] : []),
     ...(filters.shortlisted ? [{ label: t("Only my shortlist"), clear: { shortlisted: false } }] : []),
@@ -216,7 +245,8 @@ export function Finder({ countries, fields }: Props) {
                 })}
               </div>
             </fieldset>
-            <Select label={t("Field")} value={filters.field} onChange={(field) => apply({ field })} any={t("All")} options={fields.map((f) => [f.id, t(f.label)])} />
+            <Select label={t("Field")} value={filters.field} onChange={(field) => apply({ field, subject: field && filters.subject && !inField(field).has(filters.subject) ? "" : filters.subject })} any={t("All")} options={fields.map((f) => [f.id, t(f.label)])} />
+            <Select label={t("Subject")} value={filters.subject} onChange={(subject) => apply({ subject })} any={t("All")} groups={subjectGroups} />
             <Select label={t("Level")} value={filters.level} onChange={(level) => apply({ level })} any={t("All")} options={[["bachelor", t("Bachelor")], ["master", t("Master")]]} />
             <Select label={t("Teaching language")} value={filters.language} onChange={(language) => apply({ language })} any={t("All")} options={languages.map((l) => [l, t(l)])} />
             <Select
@@ -228,10 +258,20 @@ export function Finder({ countries, fields }: Props) {
             />
             <Select
               label={t("Length")}
-              value={filters.maxYears === null ? "" : String(filters.maxYears)}
-              onChange={(v) => apply({ maxYears: v === "" ? null : Number(v) })}
+              value={filters.years !== null ? `=${filters.years}` : filters.maxYears !== null ? String(filters.maxYears) : ""}
+              onChange={(v) => apply(v.startsWith("=") ? { years: Number(v.slice(1)), maxYears: null } : { years: null, maxYears: v === "" ? null : Number(v) })}
               any={t("Any")}
-              options={[2, 3, 4].map((n) => [String(n), t("Up to {n} years", { n })])}
+              groups={[
+                { label: t("At most"), options: [2, 3, 4, 5].map((n) => [String(n), t("Up to {n} years", { n })]) },
+                { label: t("Exactly"), options: lengths.map((n) => [`=${n}`, yearsLabel(n)]) },
+              ]}
+            />
+            <Select
+              label={t("Start of studies")}
+              value={filters.start}
+              onChange={(v) => apply({ start: v as StartFilter })}
+              any={t("Any")}
+              options={starts.map((s) => [s, t(startLabels[s])])}
             />
             <Select
               label={t("Application deadline")}
@@ -281,10 +321,10 @@ export function Finder({ countries, fields }: Props) {
           {(found.unconfirmed > 0 || filters.unknown) && (
             <p className="mt-4 rounded-[12px] border border-amber/60 bg-amber/10 px-4 py-3 text-sm">
               {filters.unknown
-                ? t("The list includes programmes where we haven't confirmed the fee, length or deadline you filter by.")
+                ? t("The list includes programmes where we haven't confirmed the fee, length, start or deadline you filter by.")
                 : found.unconfirmed === 1
-                  ? t("1 more programme might match, but we haven't confirmed its fee, length or deadline.")
-                  : t("{n} more programmes might match, but we haven't confirmed their fee, length or deadline.", { n: found.unconfirmed })}{" "}
+                  ? t("1 more programme might match, but we haven't confirmed its fee, length, start or deadline.")
+                  : t("{n} more programmes might match, but we haven't confirmed their fee, length, start or deadline.", { n: found.unconfirmed })}{" "}
               <button type="button" onClick={() => apply({ unknown: !filters.unknown })} className="font-semibold text-primary underline underline-offset-2">
                 {filters.unknown ? t("Hide them") : t("Show them too")}
               </button>
@@ -346,15 +386,17 @@ export function Finder({ countries, fields }: Props) {
   );
 }
 
-function Select({ label, value, onChange, any, options }: { label: string; value: string; onChange: (value: string) => void; any: string; options: [string, string][] }) {
+type OptionGroup = { label: string; options: [string, string][] };
+
+function Select({ label, value, onChange, any, options, groups = [] }: { label: string; value: string; onChange: (value: string) => void; any: string; options?: [string, string][]; groups?: OptionGroup[] }) {
+  const list = (items: [string, string][]) => items.map(([id, name]) => <option key={id} value={id}>{name}</option>);
   return (
     <label className="block">
       <span className="mb-1.5 block text-sm font-semibold text-muted">{label}</span>
       <select value={value} onChange={(e) => onChange(e.target.value)} className={selectClass}>
         <option value="">{any}</option>
-        {options.map(([id, name]) => (
-          <option key={id} value={id}>{name}</option>
-        ))}
+        {options && list(options)}
+        {groups.map((g) => (g.label ? <optgroup key={g.label} label={g.label}>{list(g.options)}</optgroup> : list(g.options)))}
       </select>
     </label>
   );
@@ -408,7 +450,7 @@ function ProgrammeCard({ programme: p, fit, euCitizen, today, comparing, full, o
           {next ? formatDate(next, locale) : today && p.deadlines.some((d) => d.kind === "application") ? t("Dates we found have passed") : t("Not verified yet")}
         </Fact>
         <Fact label={t("Language")}>{teachingLanguage(p, t)}</Fact>
-        <Fact label={t("Length")}>{years === null ? t("Not verified yet") : t("{n} years", { n: formatNumber(years, locale) })}</Fact>
+        <Fact label={t("Length")}>{years === null ? t("Not verified yet") : t("{n} years", { n: formatYears(years, locale) })}</Fact>
       </dl>
       <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-3">
         <Link href={`/programmes/${p.id}`} className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-white hover:bg-primary-hover">{t("See details")}</Link>

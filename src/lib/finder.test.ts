@@ -1,10 +1,14 @@
+import { formatYears } from "@/lib/format";
+import bg from "@/i18n/bg";
+import { subjects, subjectsOf } from "@/lib/subjects";
 import { describe, expect, it } from "vitest";
 import { getUniversity, programmes } from "@/lib/catalog";
 import { elsewhereOnly, scholarships, scholarshipsAt } from "@/lib/scholarships";
-import { activeCount, countryCounts, feeRange, findProgrammes, groupByUniversity, noFilters, readFilters, similarProgrammes, writeFilters, type FinderContext, type Filters } from "@/lib/finder";
+import { activeCount, countryCounts, feeRange, findProgrammes, groupByUniversity, noFilters, readFilters, similarProgrammes, startOf, subjectCounts, writeFilters, type FinderContext, type Filters } from "@/lib/finder";
 
 const ctx: FinderContext = { today: "2026-12-23", euCitizen: true, shortlist: ["tue-computer-science"], t: (k) => (k === "Netherlands" ? "Нидерландия" : k) };
 const find = (f: Partial<Filters>, c = ctx) => findProgrammes(programmes, { ...noFilters, ...f }, c);
+const unclearCount = () => programmes.filter((p) => startOf(p).season === null).length;
 const ids = (f: Partial<Filters>, c = ctx) => find(f, c).results.map((p) => p.id);
 
 describe("finder", () => {
@@ -53,6 +57,58 @@ describe("finder", () => {
     expect(ids({ maxYears: 3, unknown: true })).toContain("tudelft-aerospace");
   });
 
+  it("gives every programme a subject and every subject a programme", () => {
+    expect(programmes.filter((p) => subjectsOf(p).length === 0).map((p) => p.id)).toEqual([]);
+    const used = new Set(programmes.flatMap(subjectsOf));
+    expect(subjects.filter((s) => !used.has(s.id)).map((s) => s.id)).toEqual([]);
+    expect(new Set(subjects.map((s) => s.id)).size).toBe(subjects.length);
+    expect(subjects.filter((s) => !(s.label in bg)).map((s) => s.label)).toEqual([]);
+  });
+
+  it("reads subjects from the official title, not the broad field name", () => {
+    const of = (id: string) => subjectsOf(programmes.find((p) => p.id === id)!);
+    expect(of("tus-cybersecurity")).toEqual(["cyber-security"]);
+    expect(of("muv-dental-medicine")).toEqual(["dentistry"]);
+    expect(of("trakia-veterinary-medicine")).toEqual(["veterinary-medicine"]);
+    expect(of("hunimed-medicine")).toEqual(["medicine"]);
+    expect(of("stuttgart-ai-data-science").sort()).toEqual(["artificial-intelligence", "data-science"]);
+    expect(of("mcgill-mechanical-engineering")).toEqual(["mechanical-engineering"]);
+  });
+
+  it("filters by subject, counts them and finds them by name", () => {
+    expect(ids({ subject: "dentistry" })).toContain("semmelweis-dentistry");
+    expect(ids({ subject: "dentistry" })).not.toContain("semmelweis-medicine");
+    expect(ids({ subject: "data-science", field: "mathematics" })).toContain("wageningen-data-science");
+    const counts = subjectCounts(programmes, { ...noFilters, subject: "law", countries: ["Bulgaria"] }, ctx);
+    expect(counts.get("nursing")).toBe(ids({ subject: "nursing", countries: ["Bulgaria"] }).length);
+    const inBulgarian = { ...ctx, t: (k: string) => (bg as Record<string, string>)[k] ?? k };
+    expect(ids({ q: "киберсигурност естония" }, inBulgarian)).toEqual(["taltech-cyber-security"]);
+  });
+
+  it("filters by exact length", () => {
+    const results = find({ years: 3.5 }).results;
+    expect(results.length).toBeGreaterThan(5);
+    expect(results.every((p) => p.record?.durationYears === 3.5)).toBe(true);
+    expect([formatYears(3.5, "bg"), formatYears(3.5, "en"), formatYears(4, "bg")]).toEqual(["3,5", "3.5", "4"]);
+    expect(find({ years: 3 }).unconfirmed).toBe(programmes.filter((p) => p.record?.durationYears === null).length);
+  });
+
+  it("understands every way a start is written, and never guesses the month", () => {
+    const unclear = new Set(programmes.filter((p) => startOf(p).season === null).map((p) => p.intake));
+    expect([...unclear].sort()).toEqual(["2027 entry", "2027/28 academic year", "Academic year 2026/2027 (latest published rules)"]);
+    const all = programmes.length;
+    const { results, unconfirmed } = find({ start: "sep" });
+    expect(results.every((p) => p.intake.includes("September"))).toBe(true);
+    expect(results.length + unconfirmed).toBeLessThan(all);
+    expect(ids({ start: "sep" })).not.toContain("eth-mathematics");
+    expect(ids({ start: "sep", unknown: true })).toContain("eth-mathematics");
+    expect(ids({ start: "autumn" })).toContain("eth-mathematics");
+    expect(ids({ start: "spring" }).sort()).toEqual(expect.arrayContaining(["auckland-commerce", "melbourne-commerce"]));
+    expect(ids({ start: "aug" })).toContain("aarhus-business");
+    expect(ids({ start: "sep" })).toContain("aarhus-business");
+    expect(find({ start: "spring" }).results.length + find({ start: "autumn" }).results.length + unclearCount()).toBe(all);
+  });
+
   it("sorts fees and deadlines with unknown values last", () => {
     for (const [sort, value] of [
       ["fee", (id: string) => programmes.find((p) => p.id === id)!.tuitionEurPerYear],
@@ -73,11 +129,13 @@ describe("finder", () => {
   });
 
   it("survives a round trip through the URL and ignores rubbish", () => {
-    const f: Filters = { ...noFilters, view: "programmes", q: "art & design", countries: ["Italy", "United Kingdom"], field: "business", maxFee: 0, maxYears: 3, deadline: "open", unknown: true, sourced: true, sort: "fee" };
+    const f: Filters = { ...noFilters, view: "programmes", q: "art & design", countries: ["Italy", "United Kingdom"], field: "business", subject: "marketing", maxFee: 0, maxYears: 3, start: "sep", deadline: "open", unknown: true, sourced: true, sort: "fee" };
     expect(readFilters(new URLSearchParams(writeFilters(f)))).toEqual(f);
-    expect(readFilters(new URLSearchParams("fee=-1&years=x&sort=evil&deadline=1&view=z&country="))).toEqual(noFilters);
+    expect(readFilters(new URLSearchParams("fee=-1&years=x&length=3.7&start=may&subject=alchemy&sort=evil&deadline=1&view=z&country="))).toEqual(noFilters);
     expect(writeFilters(noFilters)).toBe("");
-    expect(activeCount(f)).toBe(8);
+    expect(activeCount(f)).toBe(10);
+    const exact = { ...noFilters, years: 3.5 };
+    expect(readFilters(new URLSearchParams(writeFilters(exact)))).toEqual(exact);
   });
 
   it("counts countries with their own filter ignored", () => {
@@ -100,6 +158,7 @@ describe("finder", () => {
     const to = programmes.find((p) => p.id === "tue-computer-science")!;
     const similar = similarProgrammes(programmes, to);
     expect(similar.length).toBeGreaterThan(0);
+    expect(similar.every((p) => subjectsOf(p).includes("computer-science"))).toBe(true);
     expect(similar.every((p) => p.fieldId === to.fieldId && p.universityId !== to.universityId)).toBe(true);
   });
 

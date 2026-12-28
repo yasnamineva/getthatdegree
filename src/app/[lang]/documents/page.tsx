@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
+import { FramedPhoto } from "@/components/framed-photo";
+import { Rows } from "@/components/rows";
 import { AppHero } from "@/components/hero";
 import { Container, CtaBand } from "@/components/ui";
 import { bulgarianSteps, formLabels } from "@/lib/documents";
@@ -17,7 +19,6 @@ export default async function DocumentsPage() {
   return (
     <>
       <AppHero photo="documents"
-        eyebrow={t("Documents")}
         title={t("The right papers, in the right form")}
         lead={t("What the official pages of your programmes ask for, and how to get Bulgarian school documents ready in time.")}
       />
@@ -33,18 +34,10 @@ export default async function DocumentsPage() {
           <p className="mt-3 max-w-2xl text-white/75">
             {t("The usual order, as general guidance. Get an apostille or a sworn translation only if the university or the issuing office asks for it.")}
           </p>
-          <ol className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-            {bulgarianSteps.map((s, i) => (
-              <li key={s.title} className="rounded-[18px] border border-white/15 bg-white/[0.06] p-5">
-                <div className="flex items-center gap-3">
-                  <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-cyan font-serif font-bold text-ink">{i + 1}</span>
-                  <span className="text-xs font-semibold uppercase tracking-[0.1em] text-cyan">{t(s.when)}</span>
-                </div>
-                <p className="mt-3 font-serif text-lg font-bold">{t(s.title)}</p>
-                <p className="mt-1 text-sm leading-[1.55] text-white/75">{t(s.detail)}</p>
-              </li>
-            ))}
-          </ol>
+          <div className="mt-10 grid gap-10 md:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] md:gap-16">
+            <Rows dark ordered items={bulgarianSteps.map((s) => ({ note: t(s.when), title: t(s.title), text: t(s.detail) }))} />
+            <div className="md:sticky md:top-28 md:self-start"><FramedPhoto photo="translations-apostilles" dark className="h-[280px] md:h-[460px]" /></div>
+          </div>
         </Container>
       </section>
 

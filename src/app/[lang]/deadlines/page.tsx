@@ -15,7 +15,6 @@ export default async function DeadlinesPage() {
   return (
     <>
       <AppHero photo="planner"
-        eyebrow={t("Organise")}
         title={t("Deadlines")}
         lead={t("Confirmed dates for your programmes, each with its official source, and a list of the ones still to confirm.")}
       />

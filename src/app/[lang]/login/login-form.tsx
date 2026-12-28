@@ -60,9 +60,8 @@ export function LoginForm() {
 
   if (!configured) {
     return (
-      <div className="mx-auto max-w-md rounded-[18px] border border-line bg-background p-8 text-center">
-        <Icon name="alert" className="mx-auto h-8 w-8 text-magenta" />
-        <p className="mt-4">{t("Accounts aren't switched on yet. Everything you do is saved in this browser for now.")}</p>
+      <div className="max-w-md rounded-[18px] bg-sand p-7">
+        <p>{t("Accounts aren't switched on yet. Everything you do is saved in this browser for now.")}</p>
         <Link href="/signup" className="mt-6 inline-block font-semibold text-primary underline underline-offset-4">
           {t("Continue without an account")}
         </Link>
@@ -71,14 +70,15 @@ export function LoginForm() {
   }
 
   return (
-    <div className="mx-auto max-w-md rounded-[18px] border border-line bg-background p-8 shadow-soft">
+    <div className="max-w-md">
       {state === "sent" ? (
-        <div className="step-in text-center">
-          <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-primary/[0.08] text-primary">
+        <div className="step-in">
+          <span className="flex h-14 w-14 items-center justify-center rounded-full bg-primary/[0.08] text-primary">
             <Icon name="check" className="h-7 w-7" />
           </span>
           <h2 className="mt-4 font-serif text-2xl font-bold">{t("Check your email")}</h2>
           <p className="mt-2 text-muted">{t("We sent a sign-in link to {email}. It works once and expires in an hour.", { email })}</p>
+          <p className="mt-2 text-sm text-muted">{t("Can't see it after a few minutes? Look in Spam and check the address above.")}</p>
           <button type="button" onClick={() => setState("idle")} className="mt-6 font-semibold text-primary hover:underline">
             {t("Use a different email")}
           </button>
@@ -88,7 +88,7 @@ export function LoginForm() {
           <button
             type="button"
             onClick={google}
-            className="flex h-12 w-full items-center justify-center gap-3 rounded-[18px] border border-line font-semibold transition-colors hover:bg-sand"
+            className="flex h-12 w-full items-center justify-center gap-3 rounded-full border border-control font-semibold transition-colors hover:bg-sand"
           >
             <svg aria-hidden viewBox="0 0 24 24" className="h-5 w-5">
               <path fill="#4285F4" d="M23 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.2a5.3 5.3 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.5z" />
@@ -98,7 +98,7 @@ export function LoginForm() {
             </svg>
             {t("Continue with Google")}
           </button>
-          <div className="my-6 flex items-center gap-3 text-xs uppercase tracking-[0.12em] text-muted">
+          <div className="my-6 flex items-center gap-3 text-sm text-muted">
             <span className="h-px flex-1 bg-black/15" />
             {t("or")}
             <span className="h-px flex-1 bg-black/15" />

@@ -14,8 +14,7 @@ export default async function DeparturePage() {
   const t = await getT();
   return (
     <>
-      <AppHero photo="students"
-        eyebrow={t("Decide")}
+      <AppHero photo="station-backpacks"
         title={t("Before you leave")}
         lead={t("Everything between accepting a place and your first week there: visa, health cover, housing, registration and money, for your destination.")}
       />

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
-import { Icon, IconBadge, type IconName } from "@/components/icons";
 import { AppHero } from "@/components/hero";
 import { ArrowIcon, Button, Container, VerificationBadge } from "@/components/ui";
 import { getUniversity, languageTestName } from "@/lib/catalog";
@@ -32,33 +31,32 @@ export default async function TestPage({ params }: PageProps<"/[lang]/tests/[id]
   const accepting = programmesAccepting(test);
   const t = await getT();
   const locale = await getLocale();
-  const facts: { icon: IconName; label: string; value: ReactNode }[] = [
-    { icon: "clock", label: t("Duration"), value: t(test.duration) },
-    { icon: "chart", label: t("Scoring"), value: t(test.scale) },
+  const facts: { label: string; value: ReactNode }[] = [
+    { label: t("Duration"), value: t(test.duration) },
+    { label: t("Scoring"), value: t(test.scale) },
     {
-      icon: "wallet",
       label: t("Fee"),
       value: test.costEur ? `≈ €${test.costEur}${test.costNote ? ` (${t(test.costNote)})` : ""}` : test.costNote ? t(test.costNote) : t("See official site"),
     },
-    { icon: "calendar", label: t("Results"), value: t(test.resultsNote) },
-    { icon: "award", label: t("Validity"), value: t(test.validity) },
-    { icon: "bookmark", label: t("Book ahead"), value: t("About {n} weeks before your preferred date", { n: Math.round(test.bookAheadDays / 7) }) },
+    { label: t("Results"), value: t(test.resultsNote) },
+    { label: t("Validity"), value: t(test.validity) },
+    { label: t("Book ahead"), value: t("About {n} weeks before your preferred date", { n: Math.round(test.bookAheadDays / 7) }) },
   ];
 
   return (
     <>
-      <AppHero eyebrow={`${t("Test Prep")} · ${t(test.language ?? kindLabels[test.kind])}`} title={test.name} lead={t(test.measures)}>
+      <AppHero photo={test.language ? "student-writing" : "landing-exam"} eyebrow={`${t("Test Prep")} · ${t(test.language ?? kindLabels[test.kind])}`} title={test.name} lead={t(test.measures)}>
         <div className="mt-8 flex flex-wrap gap-3">
           <a
             href={test.officialUrl}
             target="_blank"
             rel="noreferrer"
-            className="group inline-flex h-[45px] items-center gap-1 rounded-[12px] bg-white px-5 font-semibold text-primary transition-all duration-200 hover:tracking-[0.02em]"
+            className="group inline-flex h-[46px] items-center gap-1 rounded-full bg-primary px-6 font-semibold text-white transition-colors hover:bg-primary-hover"
           >
             {t("Official site")}
             <ArrowIcon className="h-[22px] w-[22px] -rotate-45 transition-transform group-hover:translate-x-0.5" />
           </a>
-          <Link href="/tests" className="inline-flex h-[46px] items-center rounded-[12px] border border-control bg-white px-6 font-semibold transition-colors hover:border-primary hover:text-primary">
+          <Link href="/tests" className="inline-flex h-[46px] items-center rounded-full border border-control bg-white px-6 font-semibold transition-colors hover:border-primary hover:text-primary">
             {t("All tests")}
           </Link>
         </div>
@@ -71,12 +69,9 @@ export default async function TestPage({ params }: PageProps<"/[lang]/tests/[id]
               <h2 className="font-serif text-2xl font-bold">{t("At a glance")}</h2>
               <dl className="mt-6 grid gap-6 sm:grid-cols-2">
                 {facts.map((f) => (
-                  <div key={f.label} className="flex gap-4">
-                    <IconBadge name={f.icon} />
-                    <div>
-                      <dt className="text-sm font-semibold">{f.label}</dt>
-                      <dd className="mt-0.5 text-sm leading-[1.5] text-foreground/80">{f.value}</dd>
-                    </div>
+                  <div key={f.label} className="border-t border-line pt-3">
+                    <dt className="text-[15px] text-muted">{f.label}</dt>
+                    <dd className="mt-0.5 font-semibold leading-[1.5]">{f.value}</dd>
                   </div>
                 ))}
               </dl>
@@ -91,8 +86,8 @@ export default async function TestPage({ params }: PageProps<"/[lang]/tests/[id]
 
           <aside className="space-y-5">
             <div className="navy-band rounded-[12px] p-6 text-white shadow-soft">
-              <h2 className="flex items-center gap-2 font-serif text-xl font-bold">
-                <Icon name="flag" className="h-5 w-5 text-cyan" /> {t("In Bulgaria")}
+              <h2 className="text-xl font-semibold">
+                {t("In Bulgaria")}
               </h2>
               <p className="mt-3 text-sm leading-[1.6] text-white/85">{t(test.inBulgaria)}</p>
             </div>

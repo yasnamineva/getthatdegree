@@ -46,7 +46,7 @@ export default async function PackagesPage() {
   const t = await getT();
   return (
     <>
-      <PageHero photo="planner" title={t("Packages")} lead={t("Searching and planning are free. Pay once only if you want to apply in several countries or have a person check the work.")} />
+      <PageHero photo="library-group" title={t("Packages")} lead={t("Searching and planning are free. Pay once only if you want to apply in several countries or have a person check the work.")} />
 
       <Container className="py-16 md:py-20">
         <PackageCards />

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Photo } from "@/components/photo";
 import { Container } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
 import { pageMeta } from "@/lib/seo";
@@ -13,16 +14,15 @@ export default async function SignupPage() {
   const t = await getT();
   return (
     <>
-      <section className="hero text-foreground">
-        <Container className="py-14 md:py-16">
-          <h1 className="font-serif text-3xl font-semibold md:text-5xl">{t("Create your free profile")}</h1>
-          <p className="mt-4 max-w-xl text-muted">
+      <Container className="grid gap-12 pb-16 pt-6 md:pb-20 md:pt-9 lg:grid-cols-[minmax(0,1fr)_minmax(0,38%)]">
+        <div>
+          <h1 className="intro-rise font-serif text-[34px] font-semibold leading-[1.15] md:text-[46px]">{t("Create your free profile")}</h1>
+          <p className="mt-4 max-w-xl text-lg leading-[1.55] text-muted">
             {t("Five short steps. Every answer except the study level can wait, and you can explore without a profile.")}
           </p>
-        </Container>
-      </section>
-      <Container className="py-14 md:py-20">
-        <Onboarding />
+          <div className="mt-10"><Onboarding /></div>
+        </div>
+        <Photo id="student-headphones" eager sizes="(min-width: 1024px) 38vw, 100vw" className="intro-photo !sticky top-24 hidden h-[640px] self-start rounded-[26px] lg:block" />
       </Container>
     </>
   );

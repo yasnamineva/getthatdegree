@@ -14,8 +14,7 @@ export default async function ProfilePage() {
   const t = await getT();
   return (
     <>
-      <AppHero
-        eyebrow={t("Applicant profile")}
+      <AppHero photo="laptop-shelves"
         title={t("Everything universities will ask you")}
         lead={t("Fill it in once. The wizard, your checklists and your CV all use it.")}
       />

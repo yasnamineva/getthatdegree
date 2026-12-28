@@ -17,7 +17,7 @@ export default async function GuidesPage() {
   const locale = await getLocale();
   return (
     <>
-      <PageHero photo="study-group" title={t("Application guides")} lead={t("How to write and prepare what universities ask for. Each guide has an example, an exercise and programmes that need it.")} />
+      <PageHero photo="library" title={t("Application guides")} lead={t("How to write and prepare what universities ask for. Each guide has an example, an exercise and programmes that need it.")} />
       <div className="bg-sand">
         <Container className="py-16 md:py-20">
           <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

@@ -14,7 +14,7 @@ export default async function CareerQuizPage() {
   const t = await getT();
   return (
     <>
-      <AppHero eyebrow={t("Careers")} title={t("What kind of work suits you?")} lead={t("Three quick questions about your values, how you like to work and how you want to study.")} />
+      <AppHero photo="group-table" title={t("What kind of work suits you?")} lead={t("Three quick questions about your values, how you like to work and how you want to study.")} />
       <section className="!bg-sand">
         <Container className="py-12 md:py-16">
           <CareerQuiz />

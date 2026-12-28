@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "@/components/link";
-import { Icon, type IconName } from "@/components/icons";
+import { FramedPhoto } from "@/components/framed-photo";
+import { AppHero } from "@/components/hero";
+import { Rows } from "@/components/rows";
 import { ArrowIcon, Button, Container, CtaBand } from "@/components/ui";
 import { fields, riasecLabels } from "@/lib/fields";
 import { motion } from "@/lib/motion";
@@ -14,10 +16,10 @@ export async function generateMetadata(): Promise<Metadata> {
   return pageMeta(t, await getLocale(), "/discover", t("Discover"));
 }
 
-const steps: { title: string; text: string; icon: IconName }[] = [
-  { title: "48 quick statements", text: "Rate everyday activities from \"dislike\" to \"love it\". There are no right answers.", icon: "pencil" },
-  { title: "Your favourite subjects", text: "Tell us which school subjects energise you. Universities often require them.", icon: "book" },
-  { title: "Your interest profile", text: "Your top three interest types, the fields that fit them, careers and real programmes.", icon: "sparkle" },
+const steps: { title: string; text: string }[] = [
+  { title: "48 quick statements", text: "Rate everyday activities from \"dislike\" to \"love it\". There are no right answers." },
+  { title: "Your favourite subjects", text: "Tell us which school subjects energise you. Universities often require them." },
+  { title: "Your interest profile", text: "Your top three interest types, the fields that fit them, careers and real programmes." },
 ];
 
 const codes: Riasec[] = ["R", "I", "A", "S", "E", "C"];
@@ -26,68 +28,50 @@ export default async function DiscoverPage() {
   const t = await getT();
   return (
     <>
-      <section className="hero">
-        <Container className="flex flex-col items-center pb-10 pt-14 text-center md:pb-14 md:pt-20">
-          <p {...motion("fold")} className="rounded-full bg-white px-3 py-1 text-sm font-semibold text-primary">
-            {t("Not sure what to study?")}
-          </p>
-          <h1 {...motion("fold")} className="mt-4 max-w-3xl font-serif text-[44px] font-semibold leading-[1.1] text-foreground md:text-[60px]">
-            {t("Discover what fits you")}
-          </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-[1.5] text-muted">
-            {t("A free, ten-minute interest assessment that turns what you enjoy into fields of study, careers and real programmes.")}
-          </p>
-          <div className="mt-10 flex flex-col items-center gap-4">
-            <Button href="/discover/assessment" motionProps={motion("fold", { delay: 300 })}>
-              {t("Start the assessment")}
-            </Button>
-            <ResultLink />
-          </div>
-        </Container>
-      </section>
+      <AppHero
+        photo="library-group"
+        inset="laboratory"
+        title={t("Discover what fits you")}
+        lead={t("A free, ten-minute interest assessment that turns what you enjoy into fields of study, careers and real programmes.")}
+      >
+        <div className="mt-8 flex flex-wrap items-center gap-5">
+          <Button href="/discover/assessment">{t("Start the assessment")}</Button>
+          <ResultLink />
+        </div>
+      </AppHero>
 
       <section>
-        <Container className="py-20 text-center">
-          <h2 className="font-serif text-[28px] font-semibold leading-[1.4] md:text-[36px]">{t("How it works")}</h2>
-          <ol className="mt-12 grid gap-12 md:grid-cols-3 md:gap-8">
-            {steps.map((s, i) => (
-              <li key={s.title} {...motion("fold", { delay: 200 + i * 150 })} className="flex flex-col items-center">
-                <span className="relative flex h-20 w-20 items-center justify-center rounded-full bg-primary/[0.07] text-primary">
-                  <Icon name={s.icon} className="h-10 w-10" />
-                  <span className="absolute -right-1 -top-1 flex h-7 w-7 items-center justify-center rounded-full bg-navy text-sm font-bold text-white">
-                    {i + 1}
-                  </span>
-                </span>
-                <h3 className="mt-6 font-serif text-xl font-bold">{t(s.title)}</h3>
-                <p className="mt-2 max-w-[260px] leading-[1.5] text-foreground/80">{t(s.text)}</p>
-              </li>
-            ))}
-          </ol>
+        <Container className="grid gap-10 py-16 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-16 md:py-20">
+          <FramedPhoto photo="garden-notes" className="h-[280px] md:h-[440px]" />
+          <div className="self-center">
+            <h2 className="font-serif text-[28px] font-semibold leading-[1.2] md:text-[38px]">{t("How it works")}</h2>
+            <div className="mt-6"><Rows ordered items={steps.map((s) => ({ title: t(s.title), text: t(s.text) }))} /></div>
+          </div>
         </Container>
       </section>
 
       <section className="navy-band text-white">
         <Container className="py-20 md:py-24">
-          <div className="mx-auto max-w-2xl text-center">
-            <h2 {...motion("fold")} className="font-serif text-[28px] font-semibold leading-[1.4] md:text-[36px]">
+          <div className="max-w-2xl">
+            <h2 {...motion("fold")} className="font-serif text-[28px] font-semibold leading-[1.2] md:text-[38px]">
               {t("Six ways of enjoying work")}
             </h2>
             <p className="mt-4 text-lg leading-[1.5] text-white/80">
               {t("The assessment uses the Holland (RIASEC) model, the most widely used framework for career interests. Most people are a mix of two or three types.")}
             </p>
           </div>
-          <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-10 grid gap-x-12 border-t border-white/25 md:grid-cols-2">
             {codes.map((c) => (
-              <li key={c} className="flex gap-4 rounded-[18px] border border-white/15 bg-white/[0.06] p-5 backdrop-blur-sm">
-                <span className="font-serif text-[44px] font-bold leading-none text-cyan">{c}</span>
+              <li key={c} className="flex items-baseline gap-5 border-b border-white/25 py-5">
+                <span className="w-8 shrink-0 font-serif text-[34px] font-semibold leading-none text-cyan">{c}</span>
                 <span>
-                  <span className="block font-serif text-lg font-bold">{t(riasecLabels[c].name)}</span>
-                  <span className="mt-1 block text-sm leading-[1.5] text-white/75">{t(riasecLabels[c].short)}</span>
+                  <span className="block text-[19px] font-semibold">{t(riasecLabels[c].name)}</span>
+                  <span className="mt-1 block leading-[1.5] text-white/80">{t(riasecLabels[c].short)}</span>
                 </span>
               </li>
             ))}
           </ul>
-          <p className="mx-auto mt-10 max-w-2xl text-center text-sm text-white/80">
+          <p className="mt-8 max-w-2xl text-sm text-white/80">
             {t("It helps you explore; it is not a test of ability or a psychological diagnosis. An adviser can talk your results through with you.")}
           </p>
         </Container>

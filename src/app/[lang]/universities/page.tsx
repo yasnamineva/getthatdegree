@@ -26,7 +26,7 @@ export default async function UniversitiesPage() {
   const byName = [...countries].sort((a, b) => t(a).localeCompare(t(b), locale));
   return (
     <>
-      <AppHero
+      <AppHero photo="cloisters" inset="landing-university"
         title={t("Find a university or programme")}
         lead={t("{programmes} programmes at {universities} universities in {countries} countries. Free to search, shortlist and compare.", {
           programmes: programmes.length,

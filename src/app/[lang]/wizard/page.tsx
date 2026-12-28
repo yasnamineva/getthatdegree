@@ -15,8 +15,7 @@ export default async function WizardPage() {
   const t = await getT();
   return (
     <>
-      <AppHero
-        eyebrow={t("University Wizard")}
+      <AppHero photo="students-talking"
         title={t("Find the universities that fit you")}
         lead={t("Eight short questions about your studies, destinations, budget and grades. You get a shortlist of programmes that fit, and the reasons why.")}
       />

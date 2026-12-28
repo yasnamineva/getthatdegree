@@ -4,6 +4,7 @@ import Link from "@/components/link";
 import { InstallApp } from "@/components/install-app";
 import { MyScholarships } from "@/components/my-scholarships";
 import { OutcomePrompt } from "@/components/outcome-prompt";
+import { Photo } from "@/components/photo";
 import { Button } from "@/components/ui";
 import { getProgramme, getUniversity } from "@/lib/catalog";
 import { datesToConfirm, deadlineKindLabels, deadlinesFor, scholarshipDeadlines } from "@/lib/deadlines";
@@ -40,10 +41,13 @@ export function Dashboard() {
 
   if (!state.profile) {
     return (
-      <div className="mx-auto max-w-lg py-16 text-center">
-        <h2 className="font-serif text-2xl font-bold">{t("No profile yet")}</h2>
-        <p className="mt-3 text-muted">{t("Create a free profile to get your application workspace, shortlist and calendar.")}</p>
-        <div className="mt-8"><Button href="/signup">{t("Create free profile")}</Button></div>
+      <div className="grid overflow-hidden rounded-[26px] bg-background md:grid-cols-2">
+        <div className="order-2 self-center p-7 md:order-1 md:p-12">
+          <h1 className="font-serif text-[30px] font-semibold leading-[1.15] md:text-[40px]">{t("No profile yet")}</h1>
+          <p className="mt-4 text-lg leading-[1.55] text-muted">{t("Create a free profile to get your application workspace, shortlist and calendar.")}</p>
+          <div className="mt-8"><Button href="/signup">{t("Create free profile")}</Button></div>
+        </div>
+        <Photo id="home-desk" eager sizes="(min-width: 768px) 590px, 100vw" className="order-1 h-60 md:order-2 md:h-[440px]" />
       </div>
     );
   }
@@ -61,17 +65,17 @@ export function Dashboard() {
 
   return (
     <div className="space-y-10">
-      <div className="flex flex-wrap items-end justify-between gap-4">
-        <div>
-          <p className="text-sm font-semibold text-plum">{t("Your workspace")}</p>
-          <h1 className="mt-2 font-serif text-3xl font-semibold md:text-4xl">{firstName ? t("Hi, {name}", { name: firstName }) : t("Hi")}</h1>
-          <p className="mt-2 text-muted">
+      <div className="navy-band grid overflow-hidden rounded-[26px] text-white md:grid-cols-[minmax(0,1fr)_minmax(0,42%)]">
+        <div className="self-center p-7 md:p-10">
+          <h1 className="font-serif text-3xl font-semibold md:text-4xl">{firstName ? t("Hi, {name}", { name: firstName }) : t("Hi")}</h1>
+          <p className="mt-3 text-white/80">
             {state.profile.level === "bachelor" ? t("Bachelor") : t("Master")}
             {state.profile.field && ` · ${state.profile.field.split(", ").map((f) => t(f)).join(", ")}`}
             {state.profile.intake && ` · ${t("Intake {year}", { year: state.profile.intake })}`}
           </p>
+          <div className="mt-7"><Button href="/wizard" variant="light">{t("Find programmes")}</Button></div>
         </div>
-        <Button href="/wizard" variant="outline">{t("Find programmes")}</Button>
+        <Photo id="home-desk" eager sizes="(min-width: 768px) 500px, 100vw" className="hidden md:block md:min-h-[260px]" />
       </div>
 
       <Journey state={state} />

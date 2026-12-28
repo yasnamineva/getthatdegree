@@ -61,6 +61,7 @@ const account: Messages = {
   "We've just sent you a link. Check your email, or ask for a new one in {seconds} seconds.": "Току-що ти изпратихме линк. Провери имейла си или поискай нов след {seconds} секунди.",
   "Too many sign-in emails were requested. Please try again in an hour.": "Поискани са твърде много имейли за вход. Опитай отново след час.",
   "You've asked a few times today already. Please try again tomorrow.": "Днес вече поиска няколко пъти. Опитай отново утре.",
+  "Can't see it after a few minutes? Look in Spam and check the address above.": "Не го виждаш след няколко минути? Погледни в „Спам“ и провери адреса по-горе.",
   "Use a different email": "Използвай друг имейл",
   "Check it before you save: you can't change it later.": "Провери я, преди да запазиш: после не можеш да я промениш.",
   "If it's wrong, write to {email} from the address of this account.": "Ако е грешна, пиши на {email} от имейла на този профил.",

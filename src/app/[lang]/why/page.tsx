@@ -33,7 +33,7 @@ export default async function WhyPage() {
   const t = await getT();
   return (
     <>
-      <PageHero photo="documents"
+      <PageHero photo="campus-students"
         title={t("Why GetThatDegree?")}
         lead={t("Traditional consultancies do most of the work by hand. We automate the routine parts so expert time goes where it matters.")}
       />

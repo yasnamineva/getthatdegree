@@ -16,7 +16,6 @@ export default async function CounsellorPage() {
   return (
     <>
       <AppHero photo="school"
-        eyebrow={t("For schools")}
         title={t("Your whole caseload in one view")}
         lead={t("A free dashboard for school counsellors and class teachers: who is on track, who needs help, and every deadline across the year group.")}
       />

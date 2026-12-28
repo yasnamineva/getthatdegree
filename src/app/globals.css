@@ -157,6 +157,7 @@ body {
   .intro-photo { animation: intro-photo 1300ms var(--ease) backwards; }
   .intro-photo img { animation: motion-settle 1700ms var(--ease) backwards; }
   .intro-banner img { animation: motion-settle 1900ms var(--ease) backwards; }
+  .intro-inset { animation: motion-rise 900ms var(--ease) 450ms backwards; }
   .intro-bar { animation: intro-bar 1000ms var(--ease) backwards; }
 
   .pulse-ring::before {

@@ -15,8 +15,7 @@ export default async function ComparePage() {
   const t = await getT();
   return (
     <>
-      <AppHero
-        eyebrow={t("Choose")}
+      <AppHero photo="steps-laptop"
         title={t("Compare side by side")}
         lead={t("Fit, requirements, costs, deadlines and the main thing to watch, for up to four programmes.")}
       />

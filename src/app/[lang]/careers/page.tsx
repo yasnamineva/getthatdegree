@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { FramedPhoto } from "@/components/framed-photo";
+import { Rows } from "@/components/rows";
 import { AppHero } from "@/components/hero";
 import { Container, CtaBand } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
@@ -31,8 +33,7 @@ export default async function CareersPage() {
   const t = await getT();
   return (
     <>
-      <AppHero photo="laboratory"
-        eyebrow={t("Careers")}
+      <AppHero photo="laboratory" inset="site-plans"
         title={t("Find work you'll love, with a future")}
         lead={t("Careers matched to your interests, values and grades, with an honest look at demand in Bulgaria and Europe and how AI is changing each job.")}
       />
@@ -44,18 +45,16 @@ export default async function CareersPage() {
 
       <section className="navy-band text-white">
         <Container className="py-16 md:py-20">
-          <h2 className="max-w-2xl font-serif text-[28px] font-semibold leading-[1.3] md:text-[36px]">{t("How we talk about AI and jobs")}</h2>
-          <p className="mt-4 max-w-2xl leading-[1.6] text-white/80">
-            {t("Nobody knows exactly what work will look like in 2035. We combine the best current studies, show where they disagree, and never tell you a job is doomed. Your interests always come first.")}
-          </p>
-          <dl className="mt-10 grid gap-4 md:grid-cols-3">
-            {concepts.map((c) => (
-              <div key={c.term} className="rounded-[18px] border border-white/15 bg-white/[0.06] p-6">
-                <dt className="font-serif text-xl font-bold text-cyan">{t(c.term)}</dt>
-                <dd className="mt-2 text-sm leading-[1.6] text-white/80">{t(c.text)}</dd>
-              </div>
-            ))}
-          </dl>
+          <div className="grid gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-16">
+            <FramedPhoto photo="computer-lab" dark className="h-[280px] md:h-[560px]" />
+            <div>
+              <h2 className="font-serif text-[28px] font-semibold leading-[1.2] md:text-[38px]">{t("How we talk about AI and jobs")}</h2>
+              <p className="mt-4 leading-[1.6] text-white/80">
+                {t("Nobody knows exactly what work will look like in 2035. We combine the best current studies, show where they disagree, and never tell you a job is doomed. Your interests always come first.")}
+              </p>
+              <div className="mt-8"><Rows dark items={concepts.map((c) => ({ title: t(c.term), text: t(c.text) }))} /></div>
+            </div>
+          </div>
           <p className="mt-10 text-sm text-white/80">
             {t("Sources")}:{" "}
             {careerMeta.sources.map((s, i) => (

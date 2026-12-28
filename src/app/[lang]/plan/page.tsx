@@ -14,7 +14,7 @@ export default async function PlanPage() {
   const t = await getT();
   return (
     <>
-      <AppHero title={t("My plan")} lead={t("Your dates, programmes and scholarships on one page. It also opens without internet.")} />
+      <AppHero photo="home-desk" title={t("My plan")} lead={t("Your dates, programmes and scholarships on one page. It also opens without internet.")} />
       <Container className="py-10 md:py-14">
         <Plan />
       </Container>

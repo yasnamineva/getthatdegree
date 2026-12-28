@@ -2,8 +2,9 @@
 
 import Link from "@/components/link";
 import { useRouter } from "next/navigation";
-import { Icon, IconBadge, type IconName } from "@/components/icons";
-import { ArrowIcon } from "@/components/ui";
+import { Photo } from "@/components/photo";
+import { Icon, type IconName } from "@/components/icons";
+import { ArrowSwap } from "@/components/ui";
 import { getProgramme, getUniversity } from "@/lib/catalog";
 import { formatDate } from "@/lib/format";
 import { studentActions, useHydrated, useStudent } from "@/lib/student-store";
@@ -44,44 +45,35 @@ export function StudioHome() {
 
   return (
     <div className="space-y-14">
-      <Link
-        href="/studio/cv"
-        className="navy-band group grid items-center gap-6 rounded-[12px] p-8 text-white shadow-soft transition-transform duration-200 md:grid-cols-[1fr_auto] md:p-10"
-      >
-        <div className="flex gap-5">
-          <IconBadge name="user" tone="white" />
-          <div>
-            <h2 className="font-serif text-[26px] font-bold leading-tight">{t("CV builder")}</h2>
-            <p className="mt-2 max-w-xl leading-[1.6] text-white/80">
-              {t("Your education, languages, tests and activities are already in your profile. Pick a template and download a clean PDF.")}
-            </p>
-          </div>
+      <Link href="/studio/cv" className="navy-band group grid overflow-hidden rounded-[18px] text-white md:grid-cols-[minmax(0,1fr)_minmax(0,42%)]">
+        <div className="order-2 p-7 md:order-1 md:p-11">
+          <h2 className="text-[26px] font-semibold leading-tight md:text-[32px]">{t("CV builder")}</h2>
+          <p className="mt-3 max-w-xl leading-[1.6] text-white/80">
+            {t("Your education, languages, tests and activities are already in your profile. Pick a template and download a clean PDF.")}
+          </p>
+          <span className="mt-7 inline-flex min-h-[46px] items-center gap-2 rounded-full bg-white px-6 font-semibold text-primary">
+            {t("Open CV builder")} <ArrowSwap />
+          </span>
         </div>
-        <span className="inline-flex h-[45px] items-center gap-1 justify-self-start rounded-[12px] bg-white px-5 font-semibold text-primary transition-all group-hover:tracking-[0.02em]">
-          {t("Open CV builder")} <ArrowIcon className="h-6 w-6" />
-        </span>
+        <Photo id="laptop-shelves" sizes="(min-width: 768px) 500px, 100vw" className="zoom order-1 h-52 md:order-2 md:h-full [&_img]:object-[50%_48%] md:min-h-[300px]" />
       </Link>
 
       <section>
         <h2 className="font-serif text-[28px] font-semibold">{t("Start a new document")}</h2>
-        <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {Object.values(formats).map((f, i) => (
-            <li key={f.kind} className="rise-in" style={{ "--i": i } as React.CSSProperties}>
-              <button
-                type="button"
-                onClick={() => create(f.kind)}
-                className="group flex h-full w-full flex-col items-start rounded-[12px] border border-line bg-background p-6 text-left transition-all duration-200 hover:shadow-[0_10px_24px_-12px_rgba(43,45,74,0.45)]"
-              >
-                <IconBadge name={kindIcons[f.kind]} />
-                <span className="mt-4 font-serif text-xl font-bold transition-colors group-hover:text-primary-hover">{t(f.label)}</span>
-                <span className="mt-2 flex-1 text-sm leading-[1.55] text-muted">{t(f.description)}</span>
-                <span className="mt-4 text-xs font-semibold uppercase tracking-[0.1em] text-plum">
+        <ul className="mt-6 border-t border-control/50">
+          {Object.values(formats).map((f) => (
+            <li key={f.kind} className="border-b border-control/50">
+              <button type="button" onClick={() => create(f.kind)} className="group grid w-full items-center gap-x-8 gap-y-1 py-5 text-left md:grid-cols-[minmax(0,4fr)_minmax(0,6fr)_130px_24px]">
+                <span className="text-[19px] font-semibold transition-colors group-hover:text-primary">{t(f.label)}</span>
+                <span className="leading-[1.55] text-muted">{t(f.description)}</span>
+                <span className="text-[15px] text-primary">
                   {f.maxChars
                     ? t("{n} characters", { n: f.maxChars.toLocaleString(locale === "bg" ? "bg-BG" : "en-GB") })
                     : f.maxWords
                       ? t("Up to {n} words", { n: f.maxWords })
                       : t("Varies")}
                 </span>
+                <span className="hidden text-primary md:block"><ArrowSwap className="h-5 w-5" /></span>
               </button>
             </li>
           ))}

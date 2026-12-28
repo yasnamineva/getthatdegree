@@ -14,8 +14,7 @@ export default async function AssessmentPage() {
   const t = await getT();
   return (
     <>
-      <AppHero
-        eyebrow={t("Discover")}
+      <AppHero photo="student-writing"
         title={t("Your interest assessment")}
         lead={t("About ten minutes. Your answers stay on this device until you finish.")}
       />

@@ -16,8 +16,7 @@ export default async function TestsPage() {
   const t = await getT();
   return (
     <>
-      <AppHero photo="seminar"
-        eyebrow={t("Test Prep")}
+      <AppHero photo="landing-exam"
         title={t("Which tests do you need?")}
         lead={t("Language certificates and admission tests that the official pages of your shortlisted programmes ask for.")}
       />

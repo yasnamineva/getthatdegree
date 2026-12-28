@@ -15,8 +15,7 @@ export default async function StudioPage() {
   const t = await getT();
   return (
     <>
-      <AppHero photo="books"
-        eyebrow={t("Writing Studio")}
+      <AppHero photo="garden-notes"
         title={t("Your words, made stronger")}
         lead={t("Build your CV from your profile and draft motivation letters and personal statements with guided prompts and instant feedback. We never write it for you.")}
       />

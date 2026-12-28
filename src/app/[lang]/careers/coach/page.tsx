@@ -17,8 +17,7 @@ export default async function CoachPage() {
   const t = await getT();
   return (
     <>
-      <AppHero
-        eyebrow={t("Career coach")}
+      <AppHero photo="meeting"
         title={t("Think it through, out loud")}
         lead={t("An AI coach that knows our career data and your quiz results. It asks good questions, explains your matches and is honest about AI and jobs. You decide.")}
       />

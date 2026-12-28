@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "@/components/link";
-import { Icon } from "@/components/icons";
+import { fieldPhotos } from "@/lib/field-photos";
 import { AppHero } from "@/components/hero";
 import { Button, Container, VerificationBadge } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
@@ -47,22 +47,22 @@ export default async function CareerPage({ params }: PageProps<"/[lang]/careers/
 
   return (
     <>
-      <AppHero eyebrow={t("Career")} title={t(c.title)} lead={t(c.summary)}>
+      <AppHero photo={fieldPhotos[c.fields[0]] ?? "group-table"} title={t(c.title)} lead={t(c.summary)}>
         <div className="mt-8 flex flex-wrap items-center gap-3">
           <SaveCareerButton id={c.id} />
-          <span className="rounded-full bg-white/15 px-3 py-1 text-sm">ISCO-08 {c.isco}</span>
-          <span className="rounded-full bg-white/15 px-3 py-1 text-sm">{t(c.studyYears)}</span>
+          <span className="text-[15px] text-muted">ISCO-08 {c.isco}</span>
+          <span className="text-[15px] text-muted">{t(c.studyYears)}</span>
         </div>
       </AppHero>
 
       <section className="!bg-sand">
         <Container className="grid gap-8 py-12 md:py-16 lg:grid-cols-[1fr_320px]">
           <div className="min-w-0 space-y-6">
-            <Card title={t("A typical day")} icon="clock">
+            <Card title={t("A typical day")}>
               <p className="leading-[1.7]">{t(c.day)}</p>
             </Card>
 
-            <Card title={t("How AI may change this job")} icon="sparkle">
+            <Card title={t("How AI may change this job")}>
               <TaskMixBar mix={taskMix(c)} compact />
               <ul className="mt-5 divide-y divide-line">
                 {c.tasks.map((task) => (
@@ -89,7 +89,7 @@ export default async function CareerPage({ params }: PageProps<"/[lang]/careers/
               </div>
             </Card>
 
-            <Card title={t("How to get there")} icon="cap">
+            <Card title={t("How to get there")}>
               <p className="leading-[1.7]">{t(c.studyYears)}</p>
               <div className="mt-4 flex flex-wrap gap-2">
                 {c.fields.map((f) => (
@@ -157,13 +157,10 @@ export default async function CareerPage({ params }: PageProps<"/[lang]/careers/
   );
 }
 
-function Card({ title, icon, children }: { title: string; icon: "clock" | "sparkle" | "cap"; children: React.ReactNode }) {
+function Card({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="rounded-[18px] border border-line bg-background p-6 sm:p-8">
-      <h2 className="flex items-center gap-3 font-serif text-2xl font-bold">
-        <Icon name={icon} className="h-6 w-6 text-primary" />
-        {title}
-      </h2>
+      <h2 className="text-2xl font-semibold">{title}</h2>
       <div className="mt-5">{children}</div>
     </section>
   );

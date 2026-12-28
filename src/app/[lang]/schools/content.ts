@@ -2,13 +2,11 @@
 // access rules in supabase/migrations/20261103120000_schools.sql as they are;
 // change both together. docs/pilot follows the same weeks.
 
-import type { IconName } from "@/components/icons";
-
-export const gets: { icon: IconName; title: string; text: string }[] = [
-  { icon: "chart", title: "One list of your students", text: "Who has started, who has a deadline soon and who may need help, by class." },
-  { icon: "calendar", title: "Every deadline together", text: "The next 90 days for all students, taken from the programmes they are applying to." },
-  { icon: "pencil", title: "Private notes", text: "Write down what you agreed with a student. Only staff who joined your school on GetThatDegree can read it." },
-  { icon: "book", title: "Paper and spreadsheets", text: "Print a class overview or a sheet with the join code, or export the list for Excel." },
+export const gets: { title: string; text: string }[] = [
+  { title: "One list of your students", text: "Who has started, who has a deadline soon and who may need help, by class." },
+  { title: "Every deadline together", text: "The next 90 days for all students, taken from the programmes they are applying to." },
+  { title: "Private notes", text: "Write down what you agreed with a student. Only staff who joined your school on GetThatDegree can read it." },
+  { title: "Paper and spreadsheets", text: "Print a class overview or a sheet with the join code, or export the list for Excel." },
 ];
 
 export const counsellorSees = [

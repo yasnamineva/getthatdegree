@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
+import { fieldPhotos } from "@/lib/field-photos";
 import { PageHero } from "@/components/hero";
 import { Button, Container, SectionHeading } from "@/components/ui";
 import { getUniversity, programmes } from "@/lib/catalog";
@@ -37,7 +38,7 @@ export default async function FieldPage({ params }: PageProps<"/[lang]/discover/
 
   return (
     <>
-      <PageHero photo="lecture" title={label} lead={t(field.description)} />
+      <PageHero photo={fieldPhotos[field.id]} title={label} lead={t(field.description)} />
       <Container className="grid gap-10 py-16 md:grid-cols-3 md:py-20">
         <div className="rounded-[18px] border border-line p-6">
           <h2 className="font-serif text-xl font-bold">{t("Who it suits")}</h2>

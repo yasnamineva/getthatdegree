@@ -19,8 +19,7 @@ export default async function MoneyPage() {
   const eur = (n: number) => (n === 0 ? t("Free") : t("about {amount}", { amount: money(n, "EUR", locale) }));
   return (
     <>
-      <AppHero photo="planner"
-        eyebrow={t("Money")}
+      <AppHero photo="budget"
         title={t("What will it cost?")}
         lead={t("Compare tuition, living costs and one-off expenses across your shortlist, and see how they fit your family budget.")}
       />

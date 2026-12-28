@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { FramedPhoto } from "@/components/framed-photo";
+import { Rows } from "@/components/rows";
 import { PageHero } from "@/components/hero";
 import { Container, CtaBand, SectionHeading } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
@@ -51,15 +53,10 @@ export default async function AboutPage() {
       <section className="bg-sand">
         <Container className="py-16 md:py-20">
           <SectionHeading title={t("How we verify information")} lead={t("A wrong deadline can cost a student a year. This is our process.")} />
-          <ol className="mt-10 grid gap-px bg-line md:grid-cols-5">
-            {workflow.map((step, i) => (
-              <li key={step.title} className="bg-sand p-5 md:bg-background">
-                <span className="font-serif text-sm font-bold text-plum">{String(i + 1).padStart(2, "0")}</span>
-                <h3 className="mt-2 font-serif text-lg font-bold">{t(step.title)}</h3>
-                <p className="mt-2 text-sm text-muted">{t(step.text)}</p>
-              </li>
-            ))}
-          </ol>
+          <div className="mt-10 grid gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-16">
+            <FramedPhoto photo="library-desks" className="h-[280px] md:h-[540px]" />
+            <Rows ordered items={workflow.map((s) => ({ title: t(s.title), text: t(s.text) }))} />
+          </div>
         </Container>
       </section>
 

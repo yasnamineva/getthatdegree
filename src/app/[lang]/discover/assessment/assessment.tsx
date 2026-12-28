@@ -98,9 +98,9 @@ function AssessmentForm() {
         }}
       >
         <div key={page} className="step-in p-6 sm:p-10">
-          <h1 className="font-serif text-[28px] font-semibold leading-[1.2] md:text-[34px]">
+          <h2 className="font-serif text-[28px] font-semibold leading-[1.2] md:text-[34px]">
             {isSubjects ? t("How do you feel about these subjects?") : t("How would you feel about…")}
-          </h1>
+          </h2>
           <p className="mt-3 text-muted">
             {isSubjects ? t("Skip any you don't take.") : t("Go with your first reaction. Ability doesn't matter here, only interest.")}
           </p>

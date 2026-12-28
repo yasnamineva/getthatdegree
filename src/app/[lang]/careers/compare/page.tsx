@@ -15,7 +15,7 @@ export default async function CompareCareersPage() {
   const t = await getT();
   return (
     <>
-      <AppHero eyebrow={t("Careers")} title={t("Compare careers side by side")} lead={t("Study route, demand, pay and how AI changes the work, for up to three careers.")} />
+      <AppHero photo="site-plans" title={t("Compare careers side by side")} lead={t("Study route, demand, pay and how AI changes the work, for up to three careers.")} />
       <section className="!bg-sand">
         <Container className="py-12 md:py-16">
           <Suspense fallback={<div className="h-[600px] animate-pulse rounded-[18px] bg-white/60" />}>

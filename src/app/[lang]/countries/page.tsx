@@ -26,8 +26,7 @@ export default async function CountriesPage() {
   const locale = await getLocale();
   return (
     <>
-      <AppHero photo="graduation"
-        eyebrow={t("Destinations")}
+      <AppHero photo="friends-map" inset="country-italy"
         title={t("Where could you study?")}
         lead={t("Compare where to study: tuition, living costs, how to apply and how competitive it is.")}
       />

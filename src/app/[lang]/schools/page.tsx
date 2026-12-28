@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
 import Link from "@/components/link";
+import { FramedPhoto } from "@/components/framed-photo";
+import { Rows } from "@/components/rows";
 import { PageHero } from "@/components/hero";
 import { Button, Container, CtaBand, Notice, SectionHeading } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
@@ -46,15 +48,10 @@ export default async function SchoolsPage() {
 
         <div className="mt-16">
           <SectionHeading title={t("What the school gets for free")} />
-          <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {gets.map((g) => (
-              <li key={g.title} className="rounded-[18px] border border-line p-6">
-                <Icon name={g.icon} className="h-7 w-7 text-primary" />
-                <h3 className="mt-4 text-lg font-bold">{t(g.title)}</h3>
-                <p className="mt-2 leading-[1.6] text-muted">{t(g.text)}</p>
-              </li>
-            ))}
-          </ul>
+          <div className="mt-8 grid gap-10 md:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] md:gap-16">
+            <Rows items={gets.map((g) => ({ title: t(g.title), text: t(g.text) }))} />
+            <FramedPhoto photo="guide-reference" className="h-[280px] md:h-[430px]" />
+          </div>
         </div>
       </Container>
 

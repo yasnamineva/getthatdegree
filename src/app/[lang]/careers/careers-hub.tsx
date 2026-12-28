@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import Link from "@/components/link";
 import { Icon } from "@/components/icons";
+import { Photo } from "@/components/photo";
 import { Button } from "@/components/ui";
 import { useT } from "@/i18n/client";
 import { careers, outlookLabels, valueLabels, type WorkValue } from "@/lib/careers";
@@ -46,14 +47,14 @@ export function CareersHub() {
     return (
       <div className="grid gap-6 md:grid-cols-2">
         <StartCard
-          step={1}
+          photo="garden-notes"
           title={t("Discover your interests")}
           text={t("48 quick statements about what you enjoy. Interests are the strongest signal for a good career fit.")}
           href="/discover/assessment"
           cta={t("Start Discover")}
         />
         <StartCard
-          step={2}
+          photo="group-table"
           title={t("Values and work style")}
           text={t("Three short questions about what matters to you, how you like to work and how you want to study.")}
           href="/careers/quiz"
@@ -170,16 +171,18 @@ export function CareersHub() {
   );
 }
 
-function StartCard({ step, title, text, href, cta }: { step: number; title: string; text: string; href: string; cta: string }) {
+function StartCard({ photo, title, text, href, cta }: { photo: string; title: string; text: string; href: string; cta: string }) {
   return (
-    <div className="flex flex-col rounded-[12px] border border-line bg-background p-8">
-      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-magenta font-serif text-lg font-bold text-white">{step}</span>
-      <h2 className="mt-4 font-serif text-2xl font-bold">{title}</h2>
-      <p className="mt-2 flex-1 leading-[1.6] text-muted">{text}</p>
-      <div className="mt-6">
-        <Button href={href} variant="solid">
-          {cta}
-        </Button>
+    <div className="flex flex-col overflow-hidden rounded-[18px] bg-background">
+      <Photo id={photo} sizes="(min-width: 768px) 580px, 100vw" className="h-56 md:h-64" />
+      <div className="flex flex-1 flex-col p-7 md:p-8">
+        <h2 className="text-2xl font-semibold">{title}</h2>
+        <p className="mt-2 flex-1 leading-[1.6] text-muted">{text}</p>
+        <div className="mt-6">
+          <Button href={href} variant="solid">
+            {cta}
+          </Button>
+        </div>
       </div>
     </div>
   );

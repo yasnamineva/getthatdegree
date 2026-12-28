@@ -14,7 +14,7 @@ export default async function KeyTopicsPage() {
   const t = await getT();
   return (
     <>
-      <PageHero photo="library"
+      <PageHero photo="first-shortlist"
         title={t("Key Topics")}
         lead={t("Explore the areas every applicant needs to get right, from choosing programmes to enrolling at your university")}
       />

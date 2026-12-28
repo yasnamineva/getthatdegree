@@ -77,10 +77,11 @@ export function SiteHeader() {
           <Logo />
         </div>
         {/* The blue bar starts with a curve, as if the white page folds over it. */}
-        <svg aria-hidden viewBox="0 0 72 72" preserveAspectRatio="none" className="intro-bar h-full w-[40px] shrink-0 text-primary sm:w-[52px] min-[1161px]:w-[72px]">
+        <div className="intro-bar flex">
+        <svg aria-hidden viewBox="0 0 72 72" preserveAspectRatio="none" className="h-full w-[40px] shrink-0 text-primary sm:w-[52px] min-[1161px]:w-[72px]">
           <path d="M0 0c22 0 28 14 34 36s14 36 38 36V0z" fill="currentColor" />
         </svg>
-        <div className="intro-bar -ml-px flex items-center gap-2 bg-primary pr-[max(12px,calc((100vw-1180px)/2))]">
+        <div className="-ml-px flex items-center gap-2 bg-primary pr-[max(12px,calc((100vw-1180px)/2))]">
         <nav aria-label={t("Main")} className="hidden lg:block">
           <ul className="flex items-center gap-1">
             {[{ label: "Home", href: "/" }, ...mainNav].map((link) => {
@@ -149,6 +150,7 @@ export function SiteHeader() {
               <path d={mobileOpen ? "M6 6l12 12M18 6L6 18" : "M4 7h16M4 12h16M4 17h16"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
             </svg>
           </button>
+        </div>
         </div>
         </div>
       </div>

@@ -53,7 +53,7 @@ export function numberProblem(a: Pick<Answers, "average" | "wantsCosts" | "budge
 export function Onboarding() {
   const hydrated = useHydrated();
   const state = useStudent();
-  if (!hydrated) return <div className="mx-auto h-[420px] max-w-2xl animate-pulse rounded-[18px] bg-sand" />;
+  if (!hydrated) return <div className="h-[420px] max-w-2xl animate-pulse rounded-[18px] bg-sand" />;
   return <Form saved={state} />;
 }
 
@@ -105,7 +105,7 @@ function Form({ saved }: { saved: StudentState }) {
   ];
 
   return (
-    <div className="mx-auto max-w-2xl">
+    <div className="max-w-2xl">
       <ol className="mb-10 grid grid-cols-5 gap-2" aria-label={t("Progress")}>
         {steps.map((label, i) => (
           <li key={label} aria-current={i === step ? "step" : undefined}>
@@ -331,7 +331,7 @@ function Facts({ title, icon, items }: { title: string; icon: "check" | "alert";
 function Done({ name }: { name: string }) {
   const t = useT();
   return (
-    <div className="navy-band mx-auto max-w-2xl rounded-[18px] p-8 text-white shadow-soft md:p-10" role="status">
+    <div className="navy-band max-w-2xl rounded-[18px] p-8 text-white shadow-soft md:p-10" role="status">
       <h2 className="font-serif text-[30px] font-semibold leading-tight">{name ? t("Saved, {name}", { name }) : t("Saved")}</h2>
       <p className="mt-3 max-w-lg leading-[1.6] text-white/85">
         {t("Your profile is saved in this browser. Searching and planning are free for Bulgaria and one country abroad at a time.")}

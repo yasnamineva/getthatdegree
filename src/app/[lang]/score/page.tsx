@@ -46,7 +46,7 @@ export default async function ScorePage() {
   ];
   return (
     <>
-      <AppHero photo="study-group"
+      <AppHero photo="lecture-seats"
         title={t("Work out your admission score (бал)")}
         lead={t("Enter your grades once and see your score at Bulgarian universities. We use the formula each university has published and link to it.")}
       />

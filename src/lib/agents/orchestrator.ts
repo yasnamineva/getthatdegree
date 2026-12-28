@@ -6,6 +6,7 @@
 import type Anthropic from "@anthropic-ai/sdk";
 import type { BetaMessageParam, BetaToolResultBlockParam } from "@anthropic-ai/sdk/resources/beta/messages/messages";
 import { assistantTools, catalogueOverview, runAssistantTool, type ProposedAction, type Source } from "@/lib/assistant-tools";
+import type { Usage } from "./budget";
 import { aiErrorCode, MODEL, type AiErrorCode } from "./model";
 import { commonSystemPrompt, INSTRUCTIONS_VERSION, studentSafetyRules, untrustedDataRules, wrapData } from "./prompt";
 import { checkAnswer, withoutUnconfirmed, type QaNote } from "./qa";
@@ -81,7 +82,7 @@ export function systemPrompt(plan: RoutePlan) {
   };
 }
 
-export async function runAssistant(client: Pick<Anthropic, "beta">, request: AssistantRequest, send: (event: AssistantEvent) => void) {
+export async function runAssistant(client: Pick<Anthropic, "beta">, request: AssistantRequest, send: (event: AssistantEvent) => void, spent?: (usage: Usage) => void) {
   const { today, messages: chat } = request;
   const userTexts = chat.filter((m) => m.role === "user").map((m) => m.content);
   const plan = routeRequest(userTexts, request.page);
@@ -129,6 +130,7 @@ export async function runAssistant(client: Pick<Anthropic, "beta">, request: Ass
         send({ type: "text", text });
       }
       const final = await stream.finalMessage();
+      if (final.usage) spent?.(final.usage);
       if (final.stop_reason === "refusal") problem = "refusal";
       cutOff = final.stop_reason === "max_tokens";
       if (final.stop_reason !== "tool_use") break;

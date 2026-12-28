@@ -1,11 +1,15 @@
-// Small in-memory limiter for the AI routes. Limits: counters live in one
-// server instance, so they reset on deploy and each serverless instance counts
-// separately; it slows abuse and accidents, it is not a hard quota. The IP comes
+// Limits for the AI routes. A flood stops at the counter in this server's
+// memory; the rest is counted in the database, across all servers. The IP comes
 // from proxy headers, which only a trusted host (e.g. Vercel) sets reliably. A
-// whole school can share one IP, so the numbers leave room for a class.
+// whole school can share one IP, so the numbers leave room for a class. The
+// ceiling on money is in budget.ts.
+
+import { tooMany } from "@/lib/server/shared-limiter";
 
 const WINDOW_MS = 10 * 60_000;
 const MAX_KEYS = 10_000;
+/** All AI routes together, per address and day. */
+const PER_DAY = 300;
 
 export const aiLimits = { assistant: 90, coach: 90, "essay-coach": 45, "counsellor-brief": 30 } as const;
 export type AiRoute = keyof typeof aiLimits;
@@ -34,9 +38,13 @@ export function hit(route: AiRoute, ip: string, now = Date.now()) {
 }
 
 /** A 429 response when the caller is over the limit, otherwise null. */
-export function rateLimited(route: AiRoute, request: Request): Response | null {
+export async function rateLimited(route: AiRoute, request: Request): Promise<Response | null> {
   const wait = hit(route, clientIp(request));
-  return wait ? Response.json({ error: "busy" }, { status: 429, headers: { "Retry-After": String(wait) } }) : null;
+  if (wait) return Response.json({ error: "busy" }, { status: 429, headers: { "Retry-After": String(wait) } });
+  return tooMany(request, [
+    { name: `ai.${route}`, max: aiLimits[route], windowSeconds: WINDOW_MS / 1000 },
+    { name: "ai.day", max: PER_DAY, windowSeconds: 86_400 },
+  ]);
 }
 
 export const resetRateLimits = () => hits.clear();

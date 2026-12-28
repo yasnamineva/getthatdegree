@@ -1,7 +1,8 @@
 import Link from "@/components/link";
 import type { ReactNode } from "react";
 import { Photo } from "@/components/photo";
-import type { motion } from "@/lib/motion";
+import { Words } from "@/components/words";
+import { motion } from "@/lib/motion";
 
 export function Container({ children, className = "" }: { children: ReactNode; className?: string }) {
   return <div className={`mx-auto max-w-[1220px] px-5 ${className}`}>{children}</div>;
@@ -20,6 +21,16 @@ export function DiagonalArrow({ className = "h-4 w-4" }: { className?: string })
     <svg aria-hidden viewBox="0 0 16 16" className={className} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
       <path d="M4 12l8-8M5.5 4H12v6.5" />
     </svg>
+  );
+}
+
+/** Diagonal arrow that flies out and comes back when its button or card (class "group") is pointed at. */
+export function ArrowSwap({ className = "h-4 w-4", deep = false }: { className?: string; deep?: boolean }) {
+  return (
+    <span aria-hidden className={`arrow-swap ${deep ? "deep" : ""} ${className}`}>
+      <DiagonalArrow className="h-full w-full" />
+      <DiagonalArrow className="h-full w-full" />
+    </span>
   );
 }
 
@@ -49,7 +60,7 @@ export function Button({ href, children, variant = "pill", arrow = variant === "
       className={`group inline-flex items-center justify-center gap-2 rounded-full py-2 text-center font-semibold transition-colors duration-200 ${buttonStyles[variant]}`}
     >
       {children}
-      {arrow && <DiagonalArrow className="h-4 w-4 shrink-0" />}
+      {arrow && <ArrowSwap />}
     </Link>
   );
 }
@@ -59,12 +70,12 @@ export function CtaBand({ title, lead, actions, photo = "caps" }: { title: strin
   return (
     <section className="!bg-transparent bg-[linear-gradient(to_bottom,white_45%,var(--primary-deep)_45%)] pt-10 md:pt-16">
       <Container>
-        <div className="relative isolate overflow-hidden rounded-[28px] bg-primary px-6 pb-10 pt-56 text-white shadow-soft md:px-14 md:py-20">
-          <Photo id={photo} sizes="(min-width: 1220px) 1180px, 100vw" className="!absolute inset-x-0 top-0 -z-10 h-64 md:h-full [&_img]:object-[50%_62%]" />
+        <div {...motion("fold")} className="relative isolate overflow-clip rounded-[28px] bg-primary px-6 pb-10 pt-56 text-white shadow-soft md:px-14 md:py-20">
+          <Photo id={photo} sizes="(min-width: 1220px) 1180px, 100vw" className="parallax !absolute inset-x-0 top-0 -z-10 h-64 md:h-full [&_img]:object-[50%_62%]" />
           {/* Dark enough under the words on every screen; clear over the graduates. */}
           <span aria-hidden className="absolute inset-x-0 top-0 -z-10 h-64 bg-[linear-gradient(to_bottom,rgb(29_78_137/0.1)_30%,var(--primary)_100%)] md:h-full md:bg-[linear-gradient(to_right,var(--primary)_0%,rgb(29_78_137/0.94)_38%,rgb(29_78_137/0.45)_64%,rgb(29_78_137/0.05)_100%)]" />
           <div className="max-w-[560px]">
-            <h2 className="font-serif text-[30px] font-bold leading-[1.15] md:text-[42px]">{title}</h2>
+            <Words as="h2" text={title} className="font-serif text-[30px] font-bold leading-[1.15] md:text-[46px]" />
             {lead && <p className="mt-4 max-w-lg text-white/90">{lead}</p>}
             <div className="mt-7 flex flex-wrap gap-3">
               {actions.map((a, i) => <Button key={a.href} href={a.href} variant={i === 0 ? "light" : "outlineLight"} arrow={i === 0}>{a.label}</Button>)}
@@ -86,7 +97,7 @@ export { VerificationBadge } from "@/components/verification-badge";
 
 export function SectionHeading({ title, lead, center = false }: { title: string; lead?: string; center?: boolean }) {
   return (
-    <div className={center ? "text-center" : ""}>
+    <div {...motion("fold")} className={center ? "text-center" : ""}>
       <h2 className="font-serif text-[28px] font-semibold leading-[1.2] md:text-[38px]">{title}</h2>
       {lead && <p className={`mt-3 text-base leading-[1.8] text-foreground ${center ? "mx-auto max-w-2xl" : "max-w-2xl"}`}>{lead}</p>}
     </div>

@@ -1,9 +1,13 @@
 import type { CSSProperties } from "react";
 
-// Entrance animation. Every type is the same short fade; the names are kept for callers.
+// Entrance animations; the movement itself is in globals.css.
 // Elements stay paused until <MotionObserver> sees them enter the viewport.
 
-export type MotionType = "fold" | "glide" | "expand";
+/**
+ * fold: rises into place. glide: comes in from the side. expand: a photograph is uncovered.
+ * draw: the lines of a drawing are drawn. grow: a bar fills. Titles use <Words>.
+ */
+export type MotionType = "fold" | "glide" | "expand" | "draw" | "grow";
 
 type MotionOptions = {
   /** Start delay in ms. */

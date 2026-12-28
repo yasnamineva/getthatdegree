@@ -20,7 +20,12 @@ export function LoginForm() {
   // Only same-site app paths, e.g. /counsellor; anything else falls back to the account page.
   const nextParam = params.get("next");
   const next = nextParam && /^\/[a-z0-9/-]*$/.test(nextParam) && !nextParam.startsWith("//") ? nextParam : "/account";
-  const [state, setState] = useState<"idle" | "sending" | "sent" | "error">(params.get("error") ? "error" : "idle");
+  const [state, setState] = useState<"idle" | "sending" | "sent">("idle");
+  const [problem, setProblem] = useState(
+    params.get("error")
+      ? t("This sign-in link didn't work. It may be used, out of date, or opened in a different browser. Ask for a new one below and open the newest email.")
+      : "",
+  );
 
   useEffect(() => {
     if (ready && user) router.replace(href(next));
@@ -32,11 +37,21 @@ export function LoginForm() {
     const supabase = getSupabase();
     if (!supabase || !email.trim()) return;
     setState("sending");
+    setProblem("");
     const { error } = await supabase.auth.signInWithOtp({
       email: email.trim(),
       options: { emailRedirectTo: callback(), data: { locale } },
     });
-    setState(error ? "error" : "sent");
+    if (!error) return setState("sent");
+    setState("idle");
+    const wait = error.message.match(/after (\d+) seconds?/)?.[1];
+    setProblem(
+      wait
+        ? t("We've just sent you a link. Check your email, or ask for a new one in {seconds} seconds.", { seconds: wait })
+        : error.status === 429
+          ? t("Too many sign-in emails were requested. Please try again in an hour.")
+          : t("That didn't work. Please try again."),
+    );
   }
 
   async function google() {
@@ -99,9 +114,9 @@ export function LoginForm() {
               <span className={labelClass}>{t("Email")}</span>
               <input type="email" required autoComplete="email" className={inputClass} value={email} onChange={(e) => setEmail(e.target.value)} />
             </label>
-            {state === "error" && (
+            {problem && (
               <p role="alert" className="text-sm font-semibold text-plum">
-                {t("That didn't work. Please try again.")}
+                {problem}
               </p>
             )}
             <PrimaryButton>{state === "sending" ? t("Sending…") : t("Email me a sign-in link")}</PrimaryButton>

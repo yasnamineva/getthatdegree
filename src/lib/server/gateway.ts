@@ -5,7 +5,7 @@
 
 import type { SupabaseClient } from "@supabase/supabase-js";
 import { ApiError, errorStatus, type ErrorCode } from "./errors";
-import { sha256, type IdempotencyStore, type Limiter } from "./limits";
+import { addressHash, sha256, type IdempotencyStore, type Limiter } from "./limits";
 
 export type Role = "student" | "parent" | "adviser" | "counsellor" | "researcher" | "support" | "admin";
 export type SessionUser = { id: string; aal: string; role: Role | null };
@@ -68,9 +68,6 @@ export type Context = {
 export type Result = { data: unknown; status?: number; page?: { limit: number; nextCursor: string | null; total: number } };
 
 type RouteArgs = { params: Promise<Record<string, string>> };
-
-/** The platform sets x-real-ip; the first x-forwarded-for hop is the fallback. Stored only as a hash. */
-const addressHash = (h: Headers) => sha256(`ip:${h.get("x-real-ip") ?? h.get("x-forwarded-for")?.split(",")[0].trim() ?? "unknown"}`).slice(0, 24);
 
 async function readBody(request: Request, max: number): Promise<{ raw: string; json: unknown }> {
   if (request.method === "GET" || request.method === "DELETE" || request.method === "HEAD") return { raw: "", json: undefined };

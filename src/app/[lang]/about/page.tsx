@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/hero";
 import { Container, CtaBand, SectionHeading } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
+import { features } from "@/lib/features";
 import { pageMeta } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -18,7 +19,7 @@ const workflow = [
 ];
 
 const principles = [
-  "AI explains and organises sourced information. It can make mistakes, so its answers show the sources for you to check.",
+  ...(features.aiChat ? ["AI explains and organises sourced information. It can make mistakes, so its answers show the sources for you to check."] : []),
   "We distinguish confirmed facts from estimates and information that still needs verification.",
   "Students and parents pay us, and only for optional help. Universities can't pay to be listed, ranked, recommended or to send invitations.",
   "We never guarantee admission. Universities make admission decisions.",
@@ -41,7 +42,7 @@ export default async function AboutPage() {
               {t("Applying to university, especially abroad, is complicated. Requirements differ by country, deadlines are scattered across systems and good advice is expensive.")}
             </p>
             <p>
-              {t("We combine self-service tools, admissions data with official sources and AI guidance with optional human expertise, so every student can manage their own applications.")}
+              {t("We combine self-service tools, admissions data with official sources and optional human expertise, so every student can manage their own applications.")}
             </p>
           </div>
         </div>

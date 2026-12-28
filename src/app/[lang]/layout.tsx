@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Onest, Playfair_Display } from "next/font/google";
-import { Assistant } from "@/components/assistant";
+import { AssistantLoader } from "@/components/assistant-loader";
 import { OfflinePlan } from "@/components/install-app";
 import { MotionObserver } from "@/components/motion-observer";
 import { SiteFooter } from "@/components/site-footer";
@@ -10,11 +10,12 @@ import { AuthProvider } from "@/lib/auth";
 import { locales } from "@/i18n/config";
 import { BulgarianProvider } from "@/i18n/providers";
 import { getLocale, getT } from "@/i18n/server";
+import { features } from "@/lib/features";
 import { siteUrl } from "@/lib/seo";
 import "../globals.css";
 
 const onest = Onest({ variable: "--font-onest", subsets: ["latin", "cyrillic"] });
-const playfair = Playfair_Display({ variable: "--font-playfair", style: "italic", subsets: ["latin", "cyrillic"] });
+const playfair = Playfair_Display({ variable: "--font-playfair", style: ["normal", "italic"], subsets: ["latin", "cyrillic"] });
 
 export function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -44,7 +45,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
       <SiteFooter />
       <MotionObserver />
       <OfflinePlan />
-      <Assistant />
+      {features.aiChat && <AssistantLoader />}
     </AuthProvider>
   );
   return (

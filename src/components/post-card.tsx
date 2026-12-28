@@ -12,9 +12,9 @@ export function PostCard({ post }: { post: Post; index?: number }) {
   return (
     <Link
       href={`/blog/${post.slug}`}
-      className="group flex h-full flex-col overflow-hidden rounded-[18px] border border-line bg-white transition-transform duration-300 hover:shadow-soft"
+      className="group flex h-full flex-col overflow-hidden rounded-[18px] border border-line bg-white transition-shadow duration-300 hover:shadow-soft"
     >
-      <Photo id={post.slug} className="aspect-[16/9]" />
+      <Photo id={post.slug} className="zoom aspect-[16/9]" />
       <div className="flex flex-1 flex-col p-5">
         <p className="text-sm text-muted">
           {t(post.tag)} · {formatDate(post.date, locale)}

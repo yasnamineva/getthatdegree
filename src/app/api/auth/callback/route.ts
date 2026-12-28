@@ -6,7 +6,10 @@ function safeNext(next: string | null) {
   return next && /^\/(bg|en)(\/[\w\-/?=&#%.]*)?$/.test(next) && !next.startsWith("//") ? next : "/bg/account";
 }
 
-/** Completes magic-link, invite and Google sign-ins (PKCE code exchange). */
+/**
+ * Completes sign-ins. Google and same-browser links bring a `code`. Links that open in any browser, like a
+ * parent's invite, bring a `token_hash`: the email templates in Supabase must link here with it.
+ */
 export async function GET(request: NextRequest) {
   const { searchParams, origin } = request.nextUrl;
   const next = safeNext(searchParams.get("next"));
@@ -14,6 +17,12 @@ export async function GET(request: NextRequest) {
   const supabase = await getServerSupabase();
   if (supabase && code) {
     const { error } = await supabase.auth.exchangeCodeForSession(code);
+    if (!error) return NextResponse.redirect(`${origin}${next}`);
+  }
+  const tokenHash = searchParams.get("token_hash");
+  const type = searchParams.get("type");
+  if (supabase && tokenHash && (type === "invite" || type === "email")) {
+    const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type });
     if (!error) return NextResponse.redirect(`${origin}${next}`);
   }
   const lang = next.slice(1, 3);

@@ -8,6 +8,9 @@ import { fromDb } from "./errors";
 
 export const sha256 = (s: string) => createHash("sha256").update(s).digest("hex");
 
+/** The platform sets x-real-ip; the first x-forwarded-for hop is the fallback. Stored only as a hash. */
+export const addressHash = (h: Headers) => sha256(`ip:${h.get("x-real-ip") ?? h.get("x-forwarded-for")?.split(",")[0].trim() ?? "unknown"}`).slice(0, 24);
+
 export type Limiter = { take(bucket: string, max: number, windowSeconds: number, shared: boolean): Promise<boolean> };
 
 export function memoryLimiter(now: () => number = Date.now) {

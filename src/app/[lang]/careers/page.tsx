@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { AppHero } from "@/components/hero";
 import { Container, CtaBand } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
+import { features } from "@/lib/features";
 import { pageMeta } from "@/lib/seo";
 import { careerMeta } from "@/lib/careers";
 import { CareersHub } from "./careers-hub";
@@ -70,7 +71,11 @@ export default async function CareersPage() {
         </Container>
       </section>
 
-      <CtaBand title={t("Not sure where to start? Talk it through with the AI career coach.")} actions={[{ label: t("Open the career coach"), href: "/careers/coach" }]} tone="plum" />
+      {features.aiChat ? (
+        <CtaBand title={t("Not sure where to start? Talk it through with the AI career coach.")} actions={[{ label: t("Open the career coach"), href: "/careers/coach" }]} tone="plum" />
+      ) : (
+        <CtaBand title={t("Not sure where to start?")} actions={[{ label: t("Take the career quiz"), href: "/careers/quiz" }]} tone="plum" />
+      )}
     </>
   );
 }

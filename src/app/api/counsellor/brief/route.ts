@@ -7,6 +7,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { aiErrorCode, MODEL } from "@/lib/agents/model";
 import { withCommonPrompt, wrapData } from "@/lib/agents/prompt";
 import { checkAnswer, qaMessages } from "@/lib/agents/qa";
+import { reserveAi } from "@/lib/agents/budget";
 import { rateLimited } from "@/lib/agents/rate-limit";
 import { caseloadRow } from "@/lib/caseload";
 import { getProgramme, getUniversity } from "@/lib/catalog";
@@ -46,7 +47,7 @@ const schema = {
 export type CounsellorBrief = { summary: string; risks: string[]; questions: string[]; nextSteps: string[] };
 
 export async function POST(request: Request) {
-  const limited = rateLimited("counsellor-brief", request);
+  const limited = await rateLimited("counsellor-brief", request);
   if (limited) return limited;
   const body = (await request.json().catch(() => ({}))) as { studentId?: unknown; schoolId?: unknown; locale?: unknown };
   if (typeof body.studentId !== "string" || typeof body.schoolId !== "string") return Response.json({ error: "bad_request" }, { status: 400 });
@@ -101,6 +102,9 @@ export async function POST(request: Request) {
     notes?.length ? `Counsellor's recent notes (newest first):\n${notes.map((n) => `- ${n.created_at.slice(0, 10)}: ${n.body}`).join("\n")}` : "No counsellor notes yet.",
   ].join("\n");
 
+  const budget = await reserveAi("counsellor-brief", facts.length);
+  if (budget instanceof Response) return budget;
+
   try {
     const client = new Anthropic();
     const stream = client.beta.messages.stream({
@@ -113,6 +117,7 @@ export async function POST(request: Request) {
       messages: [{ role: "user", content: `BRIEF LANGUAGE: ${locale === "bg" ? "Bulgarian" : "English"}\n\nSTUDENT FACTS:\n${wrapData(facts, "student facts and notes")}` }],
     });
     const final = await stream.finalMessage();
+    await budget.settle([final.usage]);
     const block = final.content.find((b) => b.type === "text");
     if (final.stop_reason !== "end_turn" || !block || block.type !== "text") return Response.json({ error: "error" }, { status: 502 });
     const brief = JSON.parse(block.text) as CounsellorBrief;

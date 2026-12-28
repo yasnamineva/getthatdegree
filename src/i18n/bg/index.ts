@@ -46,6 +46,8 @@ import recordsBgB from "./records-bg-b";
 import recordsBgC from "./records-bg-c";
 import recordsBgD from "./records-bg-d";
 import wNl from "./records-w-nl";
+import wNl2 from "./records-w-nl2";
+import wVia from "./records-w-via";
 import wUk from "./records-w-uk";
 import wNordic from "./records-w-nordic";
 import wDach from "./records-w-dach";
@@ -63,6 +65,6 @@ import recordsAuto from "./records-auto.json";
 // One file per area keeps parallel translation work conflict-free. Keys are
 // the English source strings; see src/i18n/translate.ts.
 // decide comes first so existing translations of shared words win.
-const bg: Messages = { ...admin, ...decide, ...common, ...marketing, ...content, ...choose, ...fields, ...countries, ...organise, ...prepare, ...money, ...careers, ...account, ...readiness, ...parents, ...assistant, ...coach, ...review, ...schools, ...agents, ...workflow, ...finder, ...home, ...seo, ...subjects, ...recordsA, ...recordsB, ...recordsC, ...recordsD, ...recordsE, ...recordsF, ...score, ...pricing, ...pilot, ...outcomes, ...origin, ...photos, ...recordsBgA, ...recordsBgB, ...recordsBgC, ...recordsBgD, ...wNl, ...wUk, ...wNordic, ...wDach, ...wSouth, ...wBg, ...wPl, ...wHu, ...wGr, ...wPt, ...wNo, ...wEu, ...wOv, ...scholarships, ...guides, ...recordsAuto, ...honesty, ...evidence, ...legal };
+const bg: Messages = { ...admin, ...decide, ...common, ...marketing, ...content, ...choose, ...fields, ...countries, ...organise, ...prepare, ...money, ...careers, ...account, ...readiness, ...parents, ...assistant, ...coach, ...review, ...schools, ...agents, ...workflow, ...finder, ...home, ...seo, ...subjects, ...recordsA, ...recordsB, ...recordsC, ...recordsD, ...recordsE, ...recordsF, ...score, ...pricing, ...pilot, ...outcomes, ...origin, ...photos, ...recordsBgA, ...recordsBgB, ...recordsBgC, ...recordsBgD, ...wNl, ...wUk, ...wNordic, ...wDach, ...wSouth, ...wBg, ...wPl, ...wHu, ...wGr, ...wPt, ...wNo, ...wEu, ...wOv, ...wNl2, ...wVia, ...scholarships, ...guides, ...recordsAuto, ...honesty, ...evidence, ...legal };
 
 export default bg;

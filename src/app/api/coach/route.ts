@@ -8,7 +8,9 @@ import Anthropic from "@anthropic-ai/sdk";
 import { aiErrorCode, MODEL } from "@/lib/agents/model";
 import { withCommonPrompt, wrapData } from "@/lib/agents/prompt";
 import { checkAnswer, withoutUnconfirmed } from "@/lib/agents/qa";
+import { reserveAi } from "@/lib/agents/budget";
 import { rateLimited } from "@/lib/agents/rate-limit";
+import { features } from "@/lib/features";
 import { careerMeta, careers } from "@/lib/careers";
 import { fields } from "@/lib/fields";
 import { programmes } from "@/lib/catalog";
@@ -77,10 +79,14 @@ function parseBody(body: unknown): { messages: ChatMessage[]; profile: string } 
 }
 
 export async function POST(request: Request) {
-  const limited = rateLimited("coach", request);
+  if (!features.aiChat) return Response.json({ error: "not_configured" }, { status: 503 });
+  const limited = await rateLimited("coach", request);
   if (limited) return limited;
   const parsed = parseBody(await request.json().catch(() => null));
   if (!parsed) return Response.json({ error: "bad_request" }, { status: 400 });
+
+  const budget = await reserveAi("coach", JSON.stringify(parsed).length);
+  if (budget instanceof Response) return budget;
 
   let stream;
   try {
@@ -120,6 +126,7 @@ export async function POST(request: Request) {
           }
         }
         const final = await stream.finalMessage();
+        await budget.settle([final.usage]);
         // The page turns this marker into a visible caution under the reply.
         const notes = checkAnswer(answer, {
           data: [careerData],

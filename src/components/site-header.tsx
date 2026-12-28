@@ -72,15 +72,15 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 bg-white print:hidden">
-      <div className="flex h-[72px] items-stretch">
+      <div className="flex h-[72px] items-stretch overflow-x-clip">
         <div className="flex flex-1 items-center pl-[max(16px,calc((100vw-1180px)/2))] pr-1 sm:pr-3">
           <Logo />
         </div>
         {/* The blue bar starts with a curve, as if the white page folds over it. */}
-        <svg aria-hidden viewBox="0 0 72 72" preserveAspectRatio="none" className="h-full w-[40px] shrink-0 text-primary sm:w-[52px] min-[1161px]:w-[72px]">
+        <svg aria-hidden viewBox="0 0 72 72" preserveAspectRatio="none" className="intro-bar h-full w-[40px] shrink-0 text-primary sm:w-[52px] min-[1161px]:w-[72px]">
           <path d="M0 0c22 0 28 14 34 36s14 36 38 36V0z" fill="currentColor" />
         </svg>
-        <div className="-ml-px flex items-center gap-2 bg-primary pr-[max(12px,calc((100vw-1180px)/2))]">
+        <div className="intro-bar -ml-px flex items-center gap-2 bg-primary pr-[max(12px,calc((100vw-1180px)/2))]">
         <nav aria-label={t("Main")} className="hidden lg:block">
           <ul className="flex items-center gap-1">
             {[{ label: "Home", href: "/" }, ...mainNav].map((link) => {
@@ -107,7 +107,7 @@ export function SiteHeader() {
                 </svg>
               </button>
               {moreOpen && (
-                <div className="absolute right-0 top-full mt-3 grid w-[640px] grid-cols-4 gap-x-2 rounded-[18px] border border-line bg-white p-5 shadow-soft">
+                <div className="menu-in absolute right-0 top-full mt-3 grid w-[640px] grid-cols-4 gap-x-2 rounded-[18px] border border-line bg-white p-5 shadow-soft">
                   {moreNavGroups.map((group) => (
                     <div key={group.title}>
                       <p className="px-2 pb-2 text-sm font-semibold text-plum">{t(group.title)}</p>
@@ -154,7 +154,7 @@ export function SiteHeader() {
       </div>
 
       {mobileOpen && (
-        <nav aria-label={t("Mobile")} className="max-h-[calc(100dvh-72px)] overflow-y-auto border-t border-line bg-white px-4 pb-8 pt-3 lg:hidden">
+        <nav aria-label={t("Mobile")} className="menu-in max-h-[calc(100dvh-72px)] overflow-y-auto border-t border-line bg-white px-4 pb-8 pt-3 lg:hidden">
           <ul>
             {mainNav.map((link) => (
               <li key={link.href}>

@@ -5,6 +5,7 @@ import Link from "@/components/link";
 import { Photo } from "@/components/photo";
 import { AppHero } from "@/components/hero";
 import { Container, Notice, SectionHeading } from "@/components/ui";
+import { motion } from "@/lib/motion";
 import { programmesInCountry } from "@/lib/catalog";
 import { countriesByRegion } from "@/lib/countries";
 import { englishLabels, formatRange } from "./format-range";
@@ -41,12 +42,12 @@ export default async function CountriesPage() {
               {g.countries.map((c) => {
                 const count = programmesInCountry(c.name).length;
                 return (
-                  <li key={c.id}>
+                  <li key={c.id} {...motion("fold")}>
                     <Link
                       href={`/countries/${c.id}`}
                       className="group flex h-full flex-col overflow-hidden rounded-[18px] border border-line bg-white transition-shadow hover:shadow-soft"
                     >
-                      <Photo id={`country-${c.id}`} className="h-48" />
+                      <Photo id={`country-${c.id}`} className="zoom h-48" />
                       <div className="flex flex-1 flex-col p-6">
                       <h3 className="font-serif text-2xl font-bold group-hover:text-primary-hover">{t(c.name)}</h3>
                       <p className="mt-1 text-sm text-plum first-letter:uppercase">{t(c.difficulty)}</p>

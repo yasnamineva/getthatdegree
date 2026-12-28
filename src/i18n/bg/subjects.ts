@@ -45,6 +45,10 @@ const subjects: Messages = {
   "Fashion Design": "Моден дизайн",
   "Teaching & Education": "Педагогика и образование",
   "Environment & Sustainability": "Екология и устойчивост",
+  "Physics & Astronomy": "Физика и астрономия",
+  "Public Health": "Обществено здраве",
+  "Art History & Culture": "История на изкуството и култура",
+  "Animation & Illustration": "Анимация и илюстрация",
   "Agriculture & Food": "Земеделие и храни",
 };
 

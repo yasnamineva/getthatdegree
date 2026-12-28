@@ -5,9 +5,9 @@ import { siteName } from "@/lib/site";
 export function LogoMark({ className = "h-9 w-[54px]" }: { className?: string }) {
   return (
     <svg aria-hidden viewBox="0 0 60 40" className={className} fill="none" stroke="currentColor" strokeWidth="5">
-      <path d="M19.4 19.6A10 10 0 1 0 21.5 27.5H12.5M30 12v28M40.5 20H45a8.75 8.75 0 0 1 0 17.5h-4.5z" />
-      <path d="M30 1l16 7-16 7-16-7z" fill="currentColor" stroke="none" />
-      <path d="M43.5 8.5V15" strokeWidth="2" />
+      <path d="M20 21.3A9.5 9.5 0 1 0 22.45 28.5H14M30.5 12v27.5M39 18h7.5a9.5 9.5 0 0 1 0 19H39z" />
+      <path d="M30.5 1l16 7-16 7-16-7z" fill="currentColor" stroke="none" />
+      <path d="M44 8.5V13" strokeWidth="2" />
     </svg>
   );
 }

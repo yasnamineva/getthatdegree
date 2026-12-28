@@ -2,6 +2,7 @@
 // the secret. GET returns the shared snapshot and its comments; POST adds a
 // comment. Expired or revoked links answer 404, like unknown ones.
 
+import { tooMany } from "@/lib/server/shared-limiter";
 import { getAdminSupabase } from "@/lib/supabase/admin";
 import { isToken, MAX_COMMENTS_PER_LINK, type ReviewSnapshot } from "@/lib/review";
 
@@ -17,9 +18,11 @@ async function openLink(token: string) {
   return { admin, link: usable ? link : null };
 }
 
-export async function GET(_request: Request, ctx: RouteContext<"/api/review/[token]">) {
+export async function GET(request: Request, ctx: RouteContext<"/api/review/[token]">) {
   const { token } = await ctx.params;
   if (!isToken(token)) return Response.json({ error: "not_found" }, { status: 404 });
+  const limited = await tooMany(request, [{ name: "review.read", max: 120, windowSeconds: 600 }]);
+  if (limited) return limited;
   const { admin, link } = await openLink(token);
   if (!admin) return Response.json({ error: "not_configured" }, { status: 503 });
   if (!link) return Response.json({ error: "not_found" }, { status: 404 });
@@ -44,6 +47,8 @@ export async function GET(_request: Request, ctx: RouteContext<"/api/review/[tok
 export async function POST(request: Request, ctx: RouteContext<"/api/review/[token]">) {
   const { token } = await ctx.params;
   if (!isToken(token)) return Response.json({ error: "not_found" }, { status: 404 });
+  const limited = await tooMany(request, [{ name: "review.comment", max: 30, windowSeconds: 600 }]);
+  if (limited) return limited;
   const body = (await request.json().catch(() => ({}))) as { quote?: unknown; comment?: unknown; author?: unknown };
   const comment = typeof body.comment === "string" ? body.comment.trim() : "";
   const author = typeof body.author === "string" ? body.author.trim() : "";

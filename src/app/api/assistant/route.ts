@@ -9,7 +9,9 @@
 
 import Anthropic from "@anthropic-ai/sdk";
 import { runAssistant, type AssistantRequest, type ChatMessage } from "@/lib/agents/orchestrator";
+import { reserveAi, type Usage } from "@/lib/agents/budget";
 import { rateLimited } from "@/lib/agents/rate-limit";
+import { features } from "@/lib/features";
 
 const MAX_TURNS = 30;
 const MAX_CHARS = { user: 4000, assistant: 12_000 };
@@ -47,7 +49,8 @@ function parseBody(body: unknown): AssistantRequest | null {
 }
 
 export async function POST(request: Request) {
-  const limited = rateLimited("assistant", request);
+  if (!features.aiChat) return Response.json({ error: "not_configured" }, { status: 503 });
+  const limited = await rateLimited("assistant", request);
   if (limited) return limited;
   const parsed = parseBody(await request.json().catch(() => null));
   if (!parsed) return Response.json({ error: "bad_request" }, { status: 400 });
@@ -59,14 +62,26 @@ export async function POST(request: Request) {
     return Response.json({ error: "not_configured" }, { status: 503 });
   }
 
+  const budget = await reserveAi("assistant", JSON.stringify(parsed).length);
+  if (budget instanceof Response) return budget;
+
   const encoder = new TextEncoder();
   let open = true;
   const body = new ReadableStream<Uint8Array>({
     async start(controller) {
       try {
-        await runAssistant(client, parsed, (event) => {
-          if (open) controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`));
-        });
+        let failed = false;
+        const usage: Usage[] = [];
+        await runAssistant(
+          client,
+          parsed,
+          (event) => {
+            if (event.type === "error") failed = true;
+            if (open) controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`));
+          },
+          (u) => usage.push(u),
+        );
+        if (!failed) await budget.settle(usage);
       } finally {
         if (open) controller.close();
       }

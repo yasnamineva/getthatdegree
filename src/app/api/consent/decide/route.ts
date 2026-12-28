@@ -1,3 +1,4 @@
+import { tooMany } from "@/lib/server/shared-limiter";
 import { getAdminSupabase } from "@/lib/supabase/admin";
 import { getServerSupabase } from "@/lib/supabase/server";
 
@@ -11,14 +12,18 @@ export async function POST(request: Request) {
   const uid = claims?.claims.sub;
   if (!uid) return Response.json({ error: "unauthorized" }, { status: 401 });
 
+  const limited = await tooMany(request, [{ name: "consent.decide", max: 30, windowSeconds: 3600, who: uid }]);
+  if (limited) return limited;
+
   const body = (await request.json().catch(() => ({}))) as { id?: unknown; decision?: unknown };
   if (typeof body.id !== "string" || (body.decision !== "granted" && body.decision !== "revoked")) {
     return Response.json({ error: "bad_request" }, { status: 400 });
   }
 
-  // Row-level security only shows a parent the requests sent to their own email.
-  const { data: consent } = await supabase.from("parental_consents").select("id, student_id").eq("id", body.id).maybeSingle();
-  if (!consent) return Response.json({ error: "not_found" }, { status: 404 });
+  const { data: consent } = await supabase.from("parental_consents").select("id, student_id, parent_email").eq("id", body.id).maybeSingle();
+  // The student sees the request too, so check who it was sent to.
+  const email = String(claims.claims.email ?? "").toLowerCase();
+  if (!consent || consent.student_id === uid || consent.parent_email.toLowerCase() !== email) return Response.json({ error: "not_found" }, { status: 404 });
 
   const { error } = await admin
     .from("parental_consents")

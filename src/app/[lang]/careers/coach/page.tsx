@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { redirect } from "next/navigation";
 import { AppHero } from "@/components/hero";
 import { Container } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
+import { features } from "@/lib/features";
 import { pageMeta } from "@/lib/seo";
 import { Coach } from "./coach";
 
@@ -11,6 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function CoachPage() {
+  if (!features.aiChat) redirect(`/${await getLocale()}/careers`);
   const t = await getT();
   return (
     <>

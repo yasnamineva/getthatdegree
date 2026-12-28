@@ -21,9 +21,13 @@ create function auth.jwt() returns jsonb language sql stable as $$ select coales
 create function auth.uid() returns uuid language sql stable as $$ select (auth.jwt() ->> 'sub')::uuid $$;
 create function auth.role() returns text language sql stable as $$ select auth.jwt() ->> 'role' $$;
 grant usage on schema auth, public to anon, authenticated, service_role;
--- Supabase's generous defaults, so a missing revoke shows up here.
+-- Older projects give the API roles everything on new tables, so a missing revoke
+-- shows up here. New ones give nothing: add -v strict=1 to find a missing grant.
+\if :{?strict}
+\else
 alter default privileges in schema public grant all on tables to anon, authenticated, service_role;
 alter default privileges in schema public grant execute on functions to anon, authenticated, service_role;
+\endif
 
 \ir ../supabase/migrations/20261031120000_initial.sql
 \ir ../supabase/migrations/20261101120000_parent_suggestions.sql
@@ -31,6 +35,9 @@ alter default privileges in schema public grant execute on functions to anon, au
 \ir ../supabase/migrations/20261103120000_schools.sql
 \ir ../supabase/migrations/20261223120000_admissions_data.sql
 \ir ../supabase/migrations/20261224120000_outcomes.sql
+\ir ../supabase/migrations/20261227120000_api_grants.sql
+\ir ../supabase/migrations/20261227130000_birth_date_lock.sql
+\ir ../supabase/migrations/20261227140000_abuse_limits.sql
 
 create schema t;
 grant usage on schema t to public;

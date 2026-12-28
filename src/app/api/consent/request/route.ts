@@ -1,4 +1,5 @@
 import { isUnderConsentAge } from "@/lib/consent-age";
+import { tooMany } from "@/lib/server/shared-limiter";
 import { getAdminSupabase } from "@/lib/supabase/admin";
 import { getServerSupabase } from "@/lib/supabase/server";
 
@@ -25,6 +26,15 @@ export async function POST(request: Request) {
 
   const { data: profile } = await supabase.from("profiles").select("birth_date").eq("id", uid).maybeSingle();
   if (!isUnderConsentAge(profile?.birth_date ?? null)) return Response.json({ error: "not_required" }, { status: 400 });
+
+  // Each request emails an address the student typed, so nobody can use it to flood a mailbox.
+  const day = 86_400;
+  const limited = await tooMany(request, [
+    { name: "consent.request.student", max: 3, windowSeconds: day, who: uid },
+    { name: "consent.request.parent", max: 3, windowSeconds: day, who: parentEmail },
+    { name: "consent.request.address", max: 30, windowSeconds: day },
+  ]);
+  if (limited) return limited;
 
   // One open request at a time: replace any earlier pending one.
   await admin.from("parental_consents").delete().eq("student_id", uid).eq("status", "pending");

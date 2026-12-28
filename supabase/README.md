@@ -2,8 +2,8 @@
 
 GetThatDegree runs without Supabase, saving everything in the browser. These steps switch on accounts, cloud sync, parental consent and the parent view.
 
-1. **Create a project** at supabase.com in an **EU region** (for example Frankfurt), because the data belongs to minors and must stay in the EU.
-2. **Run the migrations in order.** In **SQL Editor**, run `migrations/20261031120000_initial.sql`, then `migrations/20261101120000_parent_suggestions.sql`, then `migrations/20261102120000_review_links.sql` (teacher review links), then `migrations/20261103120000_schools.sql` (counsellor dashboard), then `migrations/20261223120000_admissions_data.sql` (data review, reminders, error reports, audit trail), then `migrations/20261224120000_outcomes.sql` (shared application results and their figures), then `migrations/20261224130000_school_safety.sql` (school checks, code changes, removing colleagues). With the Supabase CLI you can run `supabase link` and then `supabase db push` instead.
+1. **Create a project** at supabase.com in an **EU region** (for example Frankfurt), because the data belongs to minors and must stay in the EU. Leave **Automatically expose new tables** off: the migrations grant access themselves.
+2. **Run the migrations in order.** In **SQL Editor**, run `migrations/20261031120000_initial.sql`, then `migrations/20261101120000_parent_suggestions.sql`, then `migrations/20261102120000_review_links.sql` (teacher review links), then `migrations/20261103120000_schools.sql` (counsellor dashboard), then `migrations/20261223120000_admissions_data.sql` (data review, reminders, error reports, audit trail), then `migrations/20261224120000_outcomes.sql` (shared application results and their figures), then `migrations/20261224130000_school_safety.sql` (school checks, code changes, removing colleagues), then `migrations/20261227120000_api_grants.sql` (which roles may use which table), then `migrations/20261227130000_birth_date_lock.sql` (a birth date is entered once), then `migrations/20261227140000_abuse_limits.sql` (daily AI spending ceiling, storage limits per account). The AI features stay off until that last one has run. With the Supabase CLI you can run `supabase link` and then `supabase db push` instead.
 3. **Add the keys.** Copy `../.env.example` to `../.env.local` and fill it in from **Project Settings → API keys**:
    - `NEXT_PUBLIC_SUPABASE_URL`: the project URL.
    - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`: the publishable key. It's safe in the browser because row-level security protects the data.
@@ -11,6 +11,7 @@ GetThatDegree runs without Supabase, saving everything in the browser. These ste
 4. **Configure sign-in** under **Authentication**:
    - **URL Configuration:** set the Site URL (`http://localhost:3000` for local development) and add `http://localhost:3000/api/auth/callback` as a redirect URL. Add your production domain's callback too.
    - **Sign In / Providers:** leave Email on (magic links). For **Google**, add the OAuth client ID and secret from Google Cloud, using Supabase's callback URL as the authorised redirect.
+   - **Email templates:** paste `templates/sign-in.html` into both **Confirm sign up** (first sign-in) and **Magic link** (later ones), and `templates/parent-invite.html` into **Invite user**. They link to our callback with a `token_hash`. Supabase's own links don't work here for parents, or in a different browser. New free projects can only edit templates after custom SMTP is set up.
    - **Emails:** use custom SMTP for production. Supabase's built-in sender is heavily rate-limited, and parental-consent invites go out by email.
 5. **Restart** `npm run dev`. The header now shows **Sign in**.
 

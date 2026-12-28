@@ -1672,12 +1672,12 @@
     "licenceUrl": "https://www.pexels.com/license/",
     "page": "https://www.pexels.com/photo/student-doing-her-homework-6929275/"
   },
-  "landing-college": {
-    "title": "Brick college building with a stone tower in Cambridge",
-    "author": "publicdomainpictures",
-    "licence": "Pixabay",
-    "licenceUrl": "https://pixabay.com/service/license-summary/",
-    "page": "https://pixabay.com/photos/cambridge-17470/"
+  "home-campus": {
+    "title": "Arts Building, McGill University, Aug 31 2022",
+    "author": "D. Benjamin Miller",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Arts_Building,_McGill_University,_Aug_31_2022.jpg"
   },
   "landing-reading-room": {
     "title": "Long library reading room with green lamps",
@@ -1707,12 +1707,12 @@
     "licenceUrl": "https://pixabay.com/service/license-summary/",
     "page": "https://pixabay.com/photos/education-4796952/"
   },
-  "landing-lawn": {
-    "title": "Brick institute building behind a lawn",
-    "author": "nadinnandin",
-    "licence": "Pixabay",
-    "licenceUrl": "https://pixabay.com/service/license-summary/",
-    "page": "https://pixabay.com/photos/institute-7421918/"
+  "landing-court": {
+    "title": "Emmanuel College Front Court, Cambridge, UK - Diliff",
+    "author": "Diliff",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_College_Front_Court,_Cambridge,_UK_-_Diliff.jpg"
   },
   "landing-books": {
     "title": "Bookshelves full of books",
@@ -1721,12 +1721,12 @@
     "licenceUrl": "https://pixabay.com/service/license-summary/",
     "page": "https://pixabay.com/photos/book-2463779/"
   },
-  "landing-student": {
-    "title": "Student reading on a computer in a library",
-    "author": "erwinbosman",
-    "licence": "Pixabay",
-    "licenceUrl": "https://pixabay.com/service/license-summary/",
-    "page": "https://pixabay.com/photos/woman-10494921/"
+  "campus-students": {
+    "title": "University students walking together",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/university-students-walking-together-7973039/"
   },
   "landing-caps": {
     "title": "Graduation caps against a blue sky",
@@ -1734,5 +1734,19 @@
     "licence": "Made with AI",
     "licenceUrl": "",
     "page": ""
+  },
+  "via": {
+    "title": "VIA University College New Campus Horsens",
+    "author": "Theibguy",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:VIA_University_College_New_Campus_Horsens.jpg"
+  },
+  "via-animation": {
+    "title": "Domkirke towers Viborg Danemark",
+    "author": "Jebulon",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Domkirke_towers_Viborg_Danemark.jpg"
   }
 }

@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/hero";
 import { Container, CtaBand, SectionHeading } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
+import { features } from "@/lib/features";
+import { motion } from "@/lib/motion";
 import { pageMeta } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -10,13 +12,13 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const comparison = [
-  ["Initial assessment", "Mostly human", "AI-assisted"],
+  ["Initial assessment", "Mostly human", "Automatic, from your answers"],
   ["University research", "Mostly manual", "Searchable, with a source for every requirement we show"],
   ["Requirement checking", "Human-led", "Automatic at least once a month, against the official pages"],
   ["Calendar creation", "Manual", "Automated"],
   ["Document checklists", "Manual", "Generated from structured requirements"],
   ["Progress tracking", "Human follow-up", "Student dashboard"],
-  ["Routine questions", "Consultant", "AI assistant"],
+  ...(features.aiChat ? [["Routine questions", "Consultant", "AI assistant"]] : []),
   ["Complex questions", "Consultant", "Paid adviser, when you need one"],
 ];
 
@@ -24,7 +26,7 @@ const pillars = [
   { title: "Transparent pricing", text: "Searching and planning are free. Plus and Guided are one payment for one admissions cycle, with no monthly fees." },
   { title: "No money from universities", text: "Universities can't pay us to be listed, ranked or recommended. That leaves us free to show you any programme, whoever runs it." },
   { title: "Information you can trace", text: "Every requirement, fee and deadline we show links to its official source and the date we checked it. If we couldn't confirm something, we say so." },
-  { title: "Human help on demand", text: "AI handles routine work. Advisers step in for decisions that need expertise." },
+  { title: "Human help on demand", text: "The site handles routine work. Advisers step in for decisions that need expertise." },
 ];
 
 export default async function WhyPage() {
@@ -39,9 +41,8 @@ export default async function WhyPage() {
       <Container className="py-16 md:py-20">
         <ul className="grid gap-10 md:grid-cols-2">
           {pillars.map((p, i) => (
-            <li key={p.title} className="border-t-2 border-primary pt-5">
-              <span className="font-serif text-sm font-bold text-plum">{String(i + 1).padStart(2, "0")}</span>
-              <h2 className="mt-2 font-serif text-xl font-bold">{t(p.title)}</h2>
+            <li key={p.title} {...motion("fold", { delay: (i % 2) * 120 })} className="border-t-2 border-primary pt-5">
+              <h2 className="font-serif text-xl font-bold">{t(p.title)}</h2>
               <p className="mt-2 text-muted">{t(p.text)}</p>
             </li>
           ))}

@@ -3,6 +3,7 @@ import { PageHero } from "@/components/hero";
 import { Button, Container, CtaBand, SectionHeading } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
 import { formatDate } from "@/lib/format";
+import { features } from "@/lib/features";
 import { pageMeta } from "@/lib/seo";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -33,10 +34,9 @@ const orders = [
     title: "University Wizard",
     text: "First comes the fit label, from strong fit to not matching now. Within a label we add up points for subject, school results, language, budget, place and dates. If cost is your priority, budget counts double. Ties go to English-taught programmes if you asked for them, then to the lower yearly cost, then to the name.",
   },
-  {
-    title: "AI assistant",
-    text: "It searches the same catalogue. The closest match to your words comes first, then the lower known fee, then the name.",
-  },
+  ...(features.aiChat
+    ? [{ title: "AI assistant", text: "It searches the same catalogue. The closest match to your words comes first, then the lower known fee, then the name." }]
+    : []),
   {
     title: "Examples on the home page",
     text: "Our team picks the countries shown there. They are examples, not a ranking.",

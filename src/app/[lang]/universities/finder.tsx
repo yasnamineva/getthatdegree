@@ -429,8 +429,8 @@ function ProgrammeCard({ programme: p, fit, euCitizen, today, comparing, full, o
   const next = nextApplicationDate(p, today);
   const years = yearsOf(p);
   return (
-    <li className="overflow-hidden rounded-[18px] border border-line bg-background transition-shadow hover:shadow-soft sm:grid sm:grid-cols-[210px_minmax(0,1fr)]">
-      <Photo id={u.id} sizes="(min-width: 640px) 230px, 100vw" className="h-40 sm:h-full" />
+    <li className="group overflow-hidden rounded-[18px] border border-line bg-background transition-shadow hover:shadow-soft sm:grid sm:grid-cols-[210px_minmax(0,1fr)]">
+      <Photo id={u.id} sizes="(min-width: 640px) 230px, 100vw" className="zoom h-40 sm:h-full" />
       <div className="p-5 md:p-6">
       <div className="flex flex-wrap items-center gap-2 text-sm">
         <span className="font-semibold text-plum">{t(u.country)}</span>
@@ -474,7 +474,7 @@ function UniversityCard({ group: { university: u, programmes: list }, euCitizen,
   const sourced = list.filter((p) => p.record).length;
   return (
     <li className="group relative flex flex-col overflow-hidden rounded-[18px] border border-line bg-background transition-shadow hover:shadow-soft">
-      <Photo id={u.id} className="h-52" />
+      <Photo id={u.id} className="zoom h-52" />
       <div className="flex flex-1 flex-col p-5">
         <p className="flex items-center gap-1.5 text-sm text-muted">
           <Icon name="city" className="h-4 w-4 shrink-0" /> {t(u.city)}, {t(u.country)}

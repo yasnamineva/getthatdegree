@@ -14,4 +14,4 @@ export type PhotoCredit = {
 export const photoCredits: Record<string, PhotoCredit> = credits;
 
 /** Universities with no freely licensed photo: theirs shows the city, and the page says so. */
-export const cityPhotos = new Set(["ehl", "dit", "hunimed", "nsa", "uif", "nhh", "fh-wien", "nova-ims", "catolica-lisbon", "lusofona", "iseg", "tallinn-university", "khalifa", "metu", "euc", "mcast"]);
+export const cityPhotos = new Set(["ehl", "dit", "hunimed", "nsa", "uif", "nhh", "fh-wien", "nova-ims", "catolica-lisbon", "lusofona", "iseg", "tallinn-university", "khalifa", "metu", "euc", "mcast", "via-animation"]);

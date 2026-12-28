@@ -22,7 +22,7 @@ export default async function AdvisersPage() {
     <>
       <PageHero photo="meeting"
         title={t("Advisers")}
-        lead={t("AI guidance for everyone. Expert assistance when you need it, with a clear scope and the price agreed before we start.")}
+        lead={t("Search and planning tools for everyone. Expert assistance when you need it, with a clear scope and the price agreed before we start.")}
       />
       <Container className="py-16 md:py-20">
         <ul className="grid gap-10 md:grid-cols-3">

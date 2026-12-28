@@ -159,7 +159,7 @@ describe("rate limit", () => {
     const request = new Request("https://x.test", { headers: { "x-forwarded-for": "1.2.3.4, 5.6.7.8" } });
     expect(clientIp(request)).toBe("1.2.3.4");
     let response: Response | null = null;
-    for (let i = 0; i <= aiLimits["counsellor-brief"]; i++) response = rateLimited("counsellor-brief", request);
+    for (let i = 0; i <= aiLimits["counsellor-brief"]; i++) response = await rateLimited("counsellor-brief", request);
     expect(response?.status).toBe(429);
     expect(Number(response?.headers.get("Retry-After"))).toBeGreaterThan(0);
   });

@@ -8,6 +8,8 @@ import { OutcomeSharing } from "@/components/outcome-sharing";
 import { Button } from "@/components/ui";
 import { useLocale, useT } from "@/i18n/client";
 import { useAuth, type SyncStatus } from "@/lib/auth";
+import { formatDate } from "@/lib/format";
+import { operator } from "@/lib/operator";
 import { listShared, withdrawOutcomes } from "@/lib/outcomes";
 import { studentSync } from "@/lib/student-store";
 import { getSupabase } from "@/lib/supabase/browser";
@@ -184,6 +186,7 @@ function SchoolMembership() {
 
 function BirthDate() {
   const t = useT();
+  const locale = useLocale();
   const auth = useAuth();
   const [value, setValue] = useState(auth.profile?.birth_date ?? "");
   const [saving, setSaving] = useState(false);
@@ -203,21 +206,28 @@ function BirthDate() {
       <p className="text-sm text-muted">
         {missing
           ? t("We need your date of birth before we can save your data to your account. Under 14, a parent has to agree first.")
-          : t("Used only to apply the parental-consent rule.")}
+          : t("Used only to apply the parental-consent rule.")}{" "}
+        {missing
+          ? t("Check it before you save: you can't change it later.")
+          : t("If it's wrong, write to {email} from the address of this account.", { email: operator.email })}
       </p>
-      <form
-        onSubmit={(e) => {
-          e.preventDefault();
-          save();
-        }}
-        className="mt-5 flex flex-wrap items-end gap-3"
-      >
-        <label className="block">
-          <span className={labelClass}>{t("Date of birth")}</span>
-          <input type="date" required max={new Date().toISOString().slice(0, 10)} className={`${inputClass} w-56`} value={value} onChange={(e) => setValue(e.target.value)} />
-        </label>
-        <PrimaryButton>{saving ? t("Saving…") : t("Save")}</PrimaryButton>
-      </form>
+      {missing ? (
+        <form
+          onSubmit={(e) => {
+            e.preventDefault();
+            save();
+          }}
+          className="mt-5 flex flex-wrap items-end gap-3"
+        >
+          <label className="block">
+            <span className={labelClass}>{t("Date of birth")}</span>
+            <input type="date" required max={new Date().toISOString().slice(0, 10)} className={`${inputClass} w-56`} value={value} onChange={(e) => setValue(e.target.value)} />
+          </label>
+          <PrimaryButton>{saving ? t("Saving…") : t("Save")}</PrimaryButton>
+        </form>
+      ) : (
+        <p className="mt-4 font-semibold">{formatDate(auth.profile!.birth_date!, locale)}</p>
+      )}
     </Section>
   );
 }
@@ -227,7 +237,7 @@ function Consent() {
   const locale = useLocale();
   const auth = useAuth();
   const [email, setEmail] = useState("");
-  const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [state, setState] = useState<"idle" | "sending" | "sent" | "error" | "limit">("idle");
 
   async function request() {
     setState("sending");
@@ -236,7 +246,7 @@ function Consent() {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ parentEmail: email, locale }),
     });
-    if (!response.ok) return setState("error");
+    if (!response.ok) return setState(response.status === 429 ? "limit" : "error");
     setState("sent");
     await auth.refresh();
   }
@@ -272,9 +282,9 @@ function Consent() {
               <PrimaryButton>{state === "sending" ? t("Sending…") : auth.consent === "pending" ? t("Send again") : t("Ask for consent")}</PrimaryButton>
             </form>
           )}
-          {state === "error" && (
+          {(state === "error" || state === "limit") && (
             <p role="alert" className="mt-3 text-sm font-semibold text-plum">
-              {t("That didn't work. Check the email and try again.")}
+              {state === "limit" ? t("You've asked a few times today already. Please try again tomorrow.") : t("That didn't work. Check the email and try again.")}
             </p>
           )}
         </>

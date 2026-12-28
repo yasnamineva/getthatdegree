@@ -3,7 +3,8 @@
 /*
  * White and pale grey pages with deep blue bands, near-black bold headings,
  * pill-shaped buttons and large rounded photographs. Onest for all text;
- * Playfair Display italic (.accent) for one or two words in the main title.
+ * Playfair Display italic (.accent) for one or two words in the main title and
+ * upright (.serif) for large numbers and the name tabs on photographs.
  */
 :root {
   --background: #ffffff;
@@ -72,6 +73,9 @@ body {
     text-wrap: balance;
     letter-spacing: -0.02em;
   }
+  p {
+    text-wrap: pretty;
+  }
   main > * {
     background-color: var(--background);
   }
@@ -90,7 +94,6 @@ body {
   letter-spacing: -0.01em;
 }
 
-/* Photograph with a pale edge showing behind its top left corner. */
 .prose-link a {
   color: inherit;
   text-decoration: underline;
@@ -102,19 +105,132 @@ body {
 }
 
 /*
- * Entrance motion: a short, plain fade. Elements are hidden by the paused first
- * frame until <MotionObserver> plays them via the Web Animations API; the
- * scripting media query keeps no-JS visitors safe.
+ * Entrance motion. [data-motion] elements wait on the paused first frame until
+ * <MotionObserver> plays them; .intro-* play by themselves at the top of a page.
+ * Everything sits behind the scripting and reduced-motion queries, so a visitor
+ * without JavaScript, or who prefers less motion, simply sees the finished page.
  */
-@keyframes motion-fadeIn {
-  0% { opacity: 0; }
-  100% { opacity: 1; }
+:root {
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  interpolate-size: allow-keywords;
+}
+@keyframes motion-rise { from { opacity: 0; transform: translateY(var(--m-y, 34px)); } }
+@keyframes motion-glide { from { opacity: 0; transform: translateX(var(--m-x, 48px)); } }
+@keyframes motion-unveil { from { clip-path: inset(100% 0 0 0); } }
+@keyframes motion-settle { from { scale: 1.4; } }
+@keyframes motion-word { from { transform: translateY(115%); } }
+@keyframes motion-draw { from { stroke-dashoffset: 1; } }
+@keyframes motion-grow { from { transform: scaleX(0); } }
+@keyframes parallax { from { translate: 0 -7%; } to { translate: 0 7%; } }
+@keyframes float-up { from { translate: 0 70px; } to { translate: 0 -70px; } }
+/* The photo starts a little wider than the text on it, so no word is ever cut. */
+@keyframes widen { from { clip-path: inset(0 max(12px, calc(50% - 632px)) round 30px); } to { clip-path: inset(0 0 round 0); } }
+@keyframes marquee { to { transform: translateX(-50%); } }
+@keyframes pulse-ring { from { opacity: 0.55; transform: scale(1); } 75%, to { opacity: 0; transform: scale(1.75); } }
+
+/* One word of an animated title: it slides up from behind its own line. */
+.word {
+  display: inline-block;
+  overflow: clip;
+  vertical-align: bottom;
+  padding: 0.12em 0.07em 0.2em;
+  margin: -0.12em -0.07em -0.2em;
+}
+.word > span { display: inline-block; }
+
+/* The drawing animation needs pathLength="1" on the lines. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  [data-motion="fold"] { animation: motion-rise 800ms var(--ease) var(--m-delay, 1ms) backwards paused; }
+  [data-motion="glide"] { animation: motion-glide 900ms var(--ease) var(--m-delay, 1ms) backwards paused; }
+  /* The photograph inside moves, never the element itself: a fully covered or zero-width element doesn't count as seen. */
+  [data-motion="expand"] { background: transparent; }
+  [data-motion="expand"] img {
+    animation: motion-unveil 1100ms var(--ease) var(--m-delay, 1ms) backwards paused, motion-settle 1500ms var(--ease) var(--m-delay, 1ms) backwards paused;
+  }
+  [data-motion="words"] .word > span { animation: motion-word 900ms var(--ease) calc(var(--m-delay, 1ms) + var(--i) * 60ms) backwards paused; }
+  [data-motion="draw"] :is(path, circle) { stroke-dasharray: 1; animation: motion-draw 1500ms ease-in-out var(--m-delay, 1ms) backwards paused; }
+  [data-motion="grow"] > * { transform-origin: left; animation: motion-grow 1500ms var(--ease) var(--m-delay, 1ms) backwards paused; }
+
+  .intro-rise { animation: motion-rise 900ms var(--ease) var(--m-delay, 1ms) backwards; }
+  .intro-words .word > span { animation: motion-word 1000ms var(--ease) calc(var(--m-delay, 1ms) + var(--i) * 80ms) backwards; }
+  /* Starts partly open, so the main photo counts as loaded straight away. */
+  .intro-photo { animation: intro-photo 1300ms var(--ease) backwards; }
+  .intro-photo img { animation: motion-settle 1700ms var(--ease) backwards; }
+  .intro-banner img { animation: motion-settle 1900ms var(--ease) backwards; }
+  .intro-bar { animation: intro-bar 1000ms var(--ease) backwards; }
+
+  .pulse-ring::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: currentColor;
+    animation: pulse-ring 2.6s ease-out infinite;
+    z-index: -1;
+  }
+
+  /* Movement tied to scrolling. Browsers without it show the photo standing still. */
+  @supports (animation-timeline: view()) {
+    .parallax { view-timeline: --photo; }
+    .parallax img { scale: 1.17; animation: parallax linear both; animation-timeline: --photo; }
+    .parallax[data-motion="expand"] img {
+      animation: motion-unveil 1100ms var(--ease) var(--m-delay, 1ms) backwards paused, motion-settle 1500ms var(--ease) var(--m-delay, 1ms) backwards paused, parallax linear both;
+      animation-timeline: auto, auto, --photo;
+    }
+    :is(.intro-photo, .intro-banner).parallax img {
+      animation: motion-settle 1700ms var(--ease) backwards, parallax linear both;
+      animation-timeline: auto, --photo;
+    }
+    .float-up { animation: float-up linear both; animation-timeline: view(); }
+    .widen { animation: widen linear both; animation-timeline: view(); animation-range: entry 10% contain 0%; }
+  }
+}
+@keyframes intro-photo { from { clip-path: inset(14% 10% 14% 10% round 26px); } to { clip-path: inset(0 round 26px); } }
+@keyframes intro-bar { from { transform: translateX(60%); } }
+
+/* A strip that keeps moving; it stops under the pointer, on focus and with its button. */
+.marquee { overflow: hidden; }
+.marquee-track { display: flex; width: max-content; }
+@media (prefers-reduced-motion: no-preference) {
+  .marquee-track { animation: marquee var(--marquee, 70s) linear infinite; }
+  .marquee[data-stopped] .marquee-track,
+  .marquee:hover .marquee-track,
+  .marquee:focus-within .marquee-track { animation-play-state: paused; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; }
 }
 
-@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
-  [data-motion] {
-    animation: motion-fadeIn 500ms var(--m-delay, 1ms) ease-out backwards paused;
+/* Answers open smoothly where the browser supports it. */
+@media (prefers-reduced-motion: no-preference) {
+  .faq details::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition: block-size 420ms var(--ease), content-visibility 420ms allow-discrete;
   }
+  .faq details[open]::details-content { block-size: auto; }
+}
+
+/* The arrow leaves through one corner and comes back through the other. */
+.arrow-swap { position: relative; display: inline-block; overflow: hidden; flex-shrink: 0; }
+.arrow-swap > svg { display: block; transition: transform 380ms var(--ease); }
+.arrow-swap > svg + svg { position: absolute; inset: 0; transform: translate(-110%, 110%); }
+.group:hover > .arrow-swap > svg, .group:hover .arrow-swap.deep > svg { transform: translate(110%, -110%); }
+.group:hover > .arrow-swap > svg + svg, .group:hover .arrow-swap.deep > svg + svg { transform: none; }
+
+/* A photograph moves a little closer when its card is pointed at. */
+.group .zoom img { transition: transform 900ms var(--ease); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .group:hover .zoom img { transform: scale(1.06); }
+}
+
+/* Fine height lines on the blue bands. */
+.contours { background: url("/contours.svg") center / cover; }
+
+/* Numbers and the name tabs on photographs. */
+.serif {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-variant-numeric: lining-nums;
 }
 
 /* ---------------------------------------------------------------------------
@@ -186,7 +302,16 @@ body {
     transform: translateY(18px) scale(0.98);
   }
 }
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
 @media (prefers-reduced-motion: no-preference) {
+  .menu-in {
+    animation: menu-in 280ms var(--ease) both;
+  }
   .drawer-in {
     animation: drawer-in 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
   }

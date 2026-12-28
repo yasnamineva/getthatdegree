@@ -4,7 +4,7 @@ import { programmes, universities } from "@/lib/catalog";
 import { programmeIsForSearch } from "@/lib/seo";
 import { fields } from "@/lib/fields";
 /** Programmes added in groups: every shown text needs Bulgarian, and every record needs a known field and university. */
-it.each(["nl", "uk", "nordic", "dach", "south", "bg", "pl", "hu", "gr", "pt", "no", "eu", "ov"])("group %s is complete and translated", async (g) => {
+it.each(["nl", "uk", "nordic", "dach", "south", "bg", "pl", "hu", "gr", "pt", "no", "eu", "ov", "nl2", "via"])("group %s is complete and translated", async (g) => {
   const c = await import(`../src/lib/catalogue/w-${g}.ts`); const ids = new Set(c.drafts.map((d: { id: string }) => d.id));
   const mine = programmes.filter((p) => ids.has(p.id)); const need = new Set<string>();
   for (const p of mine) { const r = p.record!; if (!r) { throw new Error(`No record for ${p.id}`); }

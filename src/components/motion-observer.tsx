@@ -24,6 +24,13 @@ function savePlayed(played: Set<string>) {
   }
 }
 
+/** The entrance animations of an element and of the parts inside it, not those of a nested [data-motion]. */
+const entrances = (el: HTMLElement) =>
+  el.getAnimations({ subtree: true }).filter((a) => {
+    const target = a.effect instanceof KeyframeEffect ? a.effect.target : null;
+    return a instanceof CSSAnimation && a.animationName.startsWith("motion-") && target?.closest("[data-motion]") === el;
+  });
+
 /**
  * Plays each [data-motion] element's CSS entrance animation once, when it
  * first enters the viewport, and skips animations already played this
@@ -44,11 +51,11 @@ export function MotionObserver() {
 
     // Jump straight to the end state (already played, or re-shown after display:none).
     const finish = (el: HTMLElement) => {
-      el.getAnimations().forEach((a) => a.playState === "paused" && a.finish());
+      entrances(el).forEach((a) => a.playState === "paused" && a.finish());
     };
 
     const start = (el: HTMLElement) => {
-      const animations = el.getAnimations();
+      const animations = entrances(el);
       if (animations.length === 0) return; // not rendered (display:none) or reduced motion
       started.add(el);
       animations.forEach((a) => a.play());
@@ -74,7 +81,8 @@ export function MotionObserver() {
           else start(el);
         }
       },
-      { threshold: 0.01 },
+      // A little above the bottom edge, so the movement is seen and not missed.
+      { threshold: 0.01, rootMargin: "0px 0px -8% 0px" },
     );
 
     const scan = () => {

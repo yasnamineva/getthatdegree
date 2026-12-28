@@ -7,6 +7,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { aiErrorCode, MODEL } from "@/lib/agents/model";
 import { withCommonPrompt } from "@/lib/agents/prompt";
 import { checkAnswer } from "@/lib/agents/qa";
+import { reserveAi } from "@/lib/agents/budget";
 import { rateLimited } from "@/lib/agents/rate-limit";
 import { getProgramme, getUniversity } from "@/lib/catalog";
 import { COACH_FOCUSES, focusLabels, MAX_CHARS_FOR_COACH, verifiedComments, type CoachFeedback, type CoachFocus } from "@/lib/essay-coach";
@@ -75,10 +76,13 @@ function parseBody(body: unknown): Body | null {
 }
 
 export async function POST(request: Request) {
-  const limited = rateLimited("essay-coach", request);
+  const limited = await rateLimited("essay-coach", request);
   if (limited) return limited;
   const parsed = parseBody(await request.json().catch(() => null));
   if (!parsed) return Response.json({ error: "bad_request" }, { status: 400 });
+
+  const budget = await reserveAi("essay-coach", parsed.text.length);
+  if (budget instanceof Response) return budget;
 
   const format = formats[parsed.kind];
   const targets = parsed.programmeIds
@@ -110,6 +114,7 @@ export async function POST(request: Request) {
       messages: [{ role: "user", content: `${brief}\n\n<draft>\n${parsed.text.replace(/<(?=\/?draft)/gi, "< ")}\n</draft>` }],
     });
     const final = await stream.finalMessage();
+    await budget.settle([final.usage]);
     if (final.stop_reason === "refusal") return Response.json({ error: "refusal" }, { status: 422 });
     // Anything but a finished reply (cut short, schema not met): don't parse half an answer.
     if (final.stop_reason !== "end_turn") return Response.json({ error: "error" }, { status: 502 });

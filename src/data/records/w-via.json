@@ -1,0 +1,2297 @@
+[
+  {
+    "programmeId": "via-architectural-technology",
+    "officialTitle": "Architectural Technology and Construction Management",
+    "award": null,
+    "degreeLevel": "bachelor",
+    "campus": "Horsens",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3.5,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://en.via.dk/programmes/bachelor/architectural-technology",
+    "admissionsUrl": "https://en.via.dk/programmes/bachelor/admissions-eu",
+    "scholarshipsUrl": null,
+    "applicationPortal": {
+      "name": "optagelse.dk",
+      "url": "https://www.optagelse.dk/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives access to higher education.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/architectural-technology",
+            "title": "VIA University College: Architectural Technology and Construction Management",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Upper secondary school leaving certificate/high school exam"
+          }
+        ]
+      },
+      {
+        "id": "subjects",
+        "type": "subject",
+        "summary": "You need mathematics at Danish C level (125 hours).",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/architectural-technology",
+            "title": "VIA University College: Architectural Technology and Construction Management",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "A Mathematics C-level = 125 instructional hours of 60 minutes each"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You prove your English with 210 school hours in your last three years, or with a test: IELTS Academic 6.5, TOEFL iBT 4.5 on the new scale or Cambridge C1 Advanced 180.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/architectural-technology",
+            "title": "VIA University College: Architectural Technology and Construction Management",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "applicants need to document their English proficiency through a test."
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Min. 210 clock hours in total obtained during the final three years in Upper Secondary School."
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "IELTS (Academic) with a minimum average score of 6.5"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "TOEFL tests taken after 21 January 2026 with a minimum score of 4.5."
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "One of the following Cambridge English tests with an average score of at least 180 (C1-level)"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "average score"
+            },
+            {
+              "test": "toefl",
+              "min": 4.5,
+              "components": "new scale"
+            },
+            {
+              "test": "cambridge",
+              "min": 180,
+              "components": "C1 Advanced or C2 Proficiency"
+            }
+          ]
+        }
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your diploma and grade transcript, usually with a certified translation into Danish or English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/architectural-technology",
+            "title": "VIA University College: Architectural Technology and Construction Management",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Non-Danish applicants must include a copy of the original exam certificate and a transcript of records"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-hours",
+        "type": "document",
+        "summary": "VIA's verification form with the hours you had in each required subject, stamped and signed by your school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/architectural-technology",
+            "title": "VIA University College: Architectural Technology and Construction Management",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Applicants with non-Danish entry qualifications need to fill in a verification form to verify the hours of instruction of the subjects needed for the study programme"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/architectural-technology",
+            "title": "VIA University College: Architectural Technology and Construction Management",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the verification form must be stamped and signed by"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No tuition for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/tuition",
+            "title": "VIA University College: tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Students from the EU and EEA countries study are exempt from paying tuition fees in Denmark."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/architectural-technology",
+            "title": "VIA University College: Architectural Technology and Construction Management",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "International applicants must apply before 15 March at 12 noon"
+          }
+        ],
+        "note": "VIA gives 15 March at 12:00 noon without a year. Applications open on 1 February. Confirm it for 2027 on optagelse.dk."
+      },
+      {
+        "id": "final-diploma",
+        "label": "Upload your final diploma",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants who finish school after the application deadline",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/admissions-eu",
+            "title": "VIA University College: admissions for EU applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The deadline for uploading your final diploma at optagelse.dk is 5 July at 12 noon."
+          }
+        ],
+        "note": "VIA gives 5 July at 12:00 noon without a year. Confirm it for 2027."
+      }
+    ],
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-27",
+    "unresolvedQuestions": [
+      "Do the hours in your Bulgarian profile cover the Danish levels? Ask your school to fill in VIA's verification form and check with VIA before the deadline.",
+      "Will you start in summer or in winter? VIA gives places by preference and draws lots when one start is full.",
+      "VIA publishes most of its deadlines without a year. Confirm 15 March 2027 and 5 July 2027 on optagelse.dk or with VIA."
+    ]
+  },
+  {
+    "programmeId": "via-climate-supply-engineering",
+    "officialTitle": "Climate and Supply Engineering",
+    "award": "Bachelor of Engineering",
+    "degreeLevel": "bachelor",
+    "campus": "Horsens",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3.5,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+    "admissionsUrl": "https://en.via.dk/programmes/bachelor/admissions-eu",
+    "scholarshipsUrl": null,
+    "applicationPortal": {
+      "name": "optagelse.dk",
+      "url": "https://www.optagelse.dk/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives access to higher education.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Upper secondary school leaving certificate/high school exam"
+          }
+        ]
+      },
+      {
+        "id": "subjects",
+        "type": "subject",
+        "summary": "You need mathematics at Danish A level (375 hours), physics at B level (190 hours), chemistry at C level (75 hours) and English at B level (210 hours). Geoscience at A level can replace physics, and biotechnology at A level can replace chemistry.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Mathematics equivalent to a Danish A-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Physics equivalent to a Danish B-level or Geoscience equivalent to a Danish A-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "English equivalent to a Danish B-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "An A-level in Mathematics is 375 instructional hours of 60 minutes each"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Chemistry equivalent to a Danish C-level or Biotechnology equivalent to a Danish A-level"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics",
+            "Physics",
+            "Chemistry",
+            "English"
+          ]
+        }
+      },
+      {
+        "id": "subject-grades",
+        "type": "subject",
+        "summary": "You must have passed each required subject with at least 2.0 on the Danish scale, and the hours must come from your last three school years.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Each of the subjects above must be passed with a min. average of 2.0 on the Danish grading scale"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the instructional hours must be obtained during the last three years of Upper Secondary School."
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your diploma and grade transcript, usually with a certified translation into Danish or English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Non-Danish applicants must include a copy of the original exam certificate and a transcript of records"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-hours",
+        "type": "document",
+        "summary": "VIA's verification form with the hours you had in each required subject, stamped and signed by your school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Applicants with non-Danish entry qualifications need to fill in a verification form to verify the hours of instruction of the subjects needed for the study programme"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the verification form must be stamped and signed by"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No tuition for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/tuition",
+            "title": "VIA University College: tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Students from the EU and EEA countries study are exempt from paying tuition fees in Denmark."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/climate-supply-engineering",
+            "title": "VIA University College: Climate and Supply Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "International applicants must apply before 15 March at 12 noon"
+          }
+        ],
+        "note": "VIA gives 15 March at 12:00 noon without a year. Applications open on 1 February. Confirm it for 2027 on optagelse.dk."
+      },
+      {
+        "id": "final-diploma",
+        "label": "Upload your final diploma",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants who finish school after the application deadline",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/admissions-eu",
+            "title": "VIA University College: admissions for EU applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The deadline for uploading your final diploma at optagelse.dk is 5 July at 12 noon."
+          }
+        ],
+        "note": "VIA gives 5 July at 12:00 noon without a year. Confirm it for 2027."
+      }
+    ],
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-27",
+    "unresolvedQuestions": [
+      "Do the hours in your Bulgarian profile cover the Danish levels? Ask your school to fill in VIA's verification form and check with VIA before the deadline.",
+      "VIA publishes most of its deadlines without a year. Confirm 15 March 2027 and 5 July 2027 on optagelse.dk or with VIA."
+    ]
+  },
+  {
+    "programmeId": "via-global-business-engineering",
+    "officialTitle": "Global Business Engineering",
+    "award": "Bachelor of Engineering",
+    "degreeLevel": "bachelor",
+    "campus": "Horsens",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 4.5,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+    "admissionsUrl": "https://en.via.dk/programmes/bachelor/admissions-eu",
+    "scholarshipsUrl": null,
+    "applicationPortal": {
+      "name": "optagelse.dk",
+      "url": "https://www.optagelse.dk/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives access to higher education.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Upper secondary school leaving certificate/high school exam"
+          }
+        ]
+      },
+      {
+        "id": "subjects",
+        "type": "subject",
+        "summary": "You need mathematics at Danish B level (250 hours) and English at A level (335 hours).",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Mathematics equivalent to a Danish B-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "English equivalent to a Danish A-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "A B-level in Mathematics is 250 instructional hours of 60 minutes each"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "An A-level in English is 335 instructional hours of 60 minutes each"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics",
+            "English"
+          ]
+        }
+      },
+      {
+        "id": "subject-grades",
+        "type": "subject",
+        "summary": "You must have passed each required subject with at least 2.0 on the Danish scale, and the hours must come from your last three school years.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Each of the subjects above must be passed with a min. average of 2.0 on the Danish grading scale"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the instructional hours must be obtained during the last three years of Upper Secondary School."
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your diploma and grade transcript, usually with a certified translation into Danish or English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Non-Danish applicants must include a copy of the original exam certificate and a transcript of records"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-hours",
+        "type": "document",
+        "summary": "VIA's verification form with the hours you had in each required subject, stamped and signed by your school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Applicants with non-Danish entry qualifications need to fill in a verification form to verify the hours of instruction of the subjects needed for the study programme"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the verification form must be stamped and signed by"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No tuition for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/tuition",
+            "title": "VIA University College: tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Students from the EU and EEA countries study are exempt from paying tuition fees in Denmark."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/global-business-engineering",
+            "title": "VIA University College: Global Business Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "International applicants must apply before 15 March at 12 noon"
+          }
+        ],
+        "note": "VIA gives 15 March at 12:00 noon without a year. Applications open on 1 February. Confirm it for 2027 on optagelse.dk."
+      },
+      {
+        "id": "final-diploma",
+        "label": "Upload your final diploma",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants who finish school after the application deadline",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/admissions-eu",
+            "title": "VIA University College: admissions for EU applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The deadline for uploading your final diploma at optagelse.dk is 5 July at 12 noon."
+          }
+        ],
+        "note": "VIA gives 5 July at 12:00 noon without a year. Confirm it for 2027."
+      }
+    ],
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-27",
+    "unresolvedQuestions": [
+      "Do the hours in your Bulgarian profile cover the Danish levels? Ask your school to fill in VIA's verification form and check with VIA before the deadline.",
+      "VIA publishes most of its deadlines without a year. Confirm 15 March 2027 and 5 July 2027 on optagelse.dk or with VIA."
+    ]
+  },
+  {
+    "programmeId": "via-mechanical-engineering",
+    "officialTitle": "Mechanical Engineering",
+    "award": "Bachelor of Engineering",
+    "degreeLevel": "bachelor",
+    "campus": "Horsens",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3.5,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+    "admissionsUrl": "https://en.via.dk/programmes/bachelor/admissions-eu",
+    "scholarshipsUrl": null,
+    "applicationPortal": {
+      "name": "optagelse.dk",
+      "url": "https://www.optagelse.dk/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives access to higher education.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Upper secondary school leaving certificate/high school exam"
+          }
+        ]
+      },
+      {
+        "id": "subjects",
+        "type": "subject",
+        "summary": "You need mathematics at Danish A level (375 hours), physics at B level (190 hours), chemistry at C level (75 hours) and English at B level (210 hours). Geoscience at A level can replace physics, and biotechnology at A level can replace chemistry.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Mathematics equivalent to a Danish A-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Physics equivalent to a Danish B-level or Geoscience equivalent to a Danish A-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "English equivalent to a Danish B-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "An A-level in Mathematics is 375 instructional hours of 60 minutes each"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Chemistry equivalent to a Danish C-level or Biotechnology equivalent to a Danish A-level"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics",
+            "Physics",
+            "Chemistry",
+            "English"
+          ]
+        }
+      },
+      {
+        "id": "subject-grades",
+        "type": "subject",
+        "summary": "You must have passed each required subject with at least 2.0 on the Danish scale, and the hours must come from your last three school years.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Each of the subjects above must be passed with a min. average of 2.0 on the Danish grading scale"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the instructional hours must be obtained during the last three years of Upper Secondary School."
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your diploma and grade transcript, usually with a certified translation into Danish or English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Non-Danish applicants must include a copy of the original exam certificate and a transcript of records"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-hours",
+        "type": "document",
+        "summary": "VIA's verification form with the hours you had in each required subject, stamped and signed by your school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Applicants with non-Danish entry qualifications need to fill in a verification form to verify the hours of instruction of the subjects needed for the study programme"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the verification form must be stamped and signed by"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No tuition for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/tuition",
+            "title": "VIA University College: tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Students from the EU and EEA countries study are exempt from paying tuition fees in Denmark."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/mechanical-engineering",
+            "title": "VIA University College: Mechanical Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "International applicants must apply before 15 March at 12 noon"
+          }
+        ],
+        "note": "VIA gives 15 March at 12:00 noon without a year. Applications open on 1 February. Confirm it for 2027 on optagelse.dk."
+      },
+      {
+        "id": "final-diploma",
+        "label": "Upload your final diploma",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants who finish school after the application deadline",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/admissions-eu",
+            "title": "VIA University College: admissions for EU applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The deadline for uploading your final diploma at optagelse.dk is 5 July at 12 noon."
+          }
+        ],
+        "note": "VIA gives 5 July at 12:00 noon without a year. Confirm it for 2027."
+      }
+    ],
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-27",
+    "unresolvedQuestions": [
+      "Do the hours in your Bulgarian profile cover the Danish levels? Ask your school to fill in VIA's verification form and check with VIA before the deadline.",
+      "VIA publishes most of its deadlines without a year. Confirm 15 March 2027 and 5 July 2027 on optagelse.dk or with VIA."
+    ]
+  },
+  {
+    "programmeId": "via-software-technology-engineering",
+    "officialTitle": "Software Technology Engineering",
+    "award": "Bachelor of Engineering",
+    "degreeLevel": "bachelor",
+    "campus": "Horsens",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3.5,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": null,
+    "programmeUrl": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+    "admissionsUrl": "https://en.via.dk/programmes/bachelor/admissions-eu",
+    "scholarshipsUrl": null,
+    "applicationPortal": {
+      "name": "optagelse.dk",
+      "url": "https://www.optagelse.dk/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives access to higher education.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Upper secondary school leaving certificate/high school exam"
+          }
+        ]
+      },
+      {
+        "id": "subjects",
+        "type": "subject",
+        "summary": "You need mathematics at Danish A level (375 hours), physics at B level (190 hours) and English at B level (210 hours). Geoscience at A level can replace physics.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Mathematics equivalent to a Danish A-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Physics equivalent to a Danish B-level or Geoscience equivalent to a Danish A-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "English equivalent to a Danish B-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "An A-level in Mathematics is 375 instructional hours of 60 minutes each"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics",
+            "Physics",
+            "English"
+          ]
+        }
+      },
+      {
+        "id": "subject-grades",
+        "type": "subject",
+        "summary": "You must have passed each required subject with at least 2.0 on the Danish scale, and the hours must come from your last three school years.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Each of the subjects above must be passed with a min. average of 2.0 on the Danish grading scale"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the instructional hours must be obtained during the last three years of Upper Secondary School."
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your diploma and grade transcript, usually with a certified translation into Danish or English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Non-Danish applicants must include a copy of the original exam certificate and a transcript of records"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-hours",
+        "type": "document",
+        "summary": "VIA's verification form with the hours you had in each required subject, stamped and signed by your school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Applicants with non-Danish entry qualifications need to fill in a verification form to verify the hours of instruction of the subjects needed for the study programme"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the verification form must be stamped and signed by"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No tuition for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/tuition",
+            "title": "VIA University College: tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Students from the EU and EEA countries study are exempt from paying tuition fees in Denmark."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-technology-engineering",
+            "title": "VIA University College: Software Technology Engineering",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "International applicants must apply before 15 March at 12 noon"
+          }
+        ],
+        "note": "VIA gives 15 March at 12:00 noon without a year. Applications open on 1 February. Confirm it for 2027 on optagelse.dk."
+      },
+      {
+        "id": "final-diploma",
+        "label": "Upload your final diploma",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Applicants who finish school after the application deadline",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/admissions-eu",
+            "title": "VIA University College: admissions for EU applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The deadline for uploading your final diploma at optagelse.dk is 5 July at 12 noon."
+          }
+        ],
+        "note": "VIA gives 5 July at 12:00 noon without a year. Confirm it for 2027."
+      }
+    ],
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-27",
+    "unresolvedQuestions": [
+      "Do the hours in your Bulgarian profile cover the Danish levels? Ask your school to fill in VIA's verification form and check with VIA before the deadline.",
+      "Will you start in summer or in winter? VIA gives places by preference and draws lots when one start is full.",
+      "VIA publishes most of its deadlines without a year. Confirm 15 March 2027 and 5 July 2027 on optagelse.dk or with VIA."
+    ]
+  },
+  {
+    "programmeId": "via-software-cybersecurity",
+    "officialTitle": "Software Technology Engineering - Cybersecurity Specialisation",
+    "award": "Bachelor of Engineering",
+    "degreeLevel": "bachelor",
+    "campus": "Horsens",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3.5,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "February 2028",
+    "activeForIntake": true,
+    "programmeUrl": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+    "admissionsUrl": "https://en.via.dk/programmes/bachelor/admissions-eu",
+    "scholarshipsUrl": null,
+    "applicationPortal": {
+      "name": "optagelse.dk",
+      "url": "https://www.optagelse.dk/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need a secondary school diploma that gives access to higher education.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Upper secondary school leaving certificate/high school exam"
+          }
+        ]
+      },
+      {
+        "id": "subjects",
+        "type": "subject",
+        "summary": "You need mathematics at Danish A level (375 hours), physics at B level (190 hours) and English at B level (210 hours). Geoscience at A level can replace physics.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Mathematics equivalent to a Danish A-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Physics equivalent to a Danish B-level or Geoscience equivalent to a Danish A-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "English equivalent to a Danish B-level"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "An A-level in Mathematics is 375 instructional hours of 60 minutes each"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics",
+            "Physics",
+            "English"
+          ]
+        }
+      },
+      {
+        "id": "subject-grades",
+        "type": "subject",
+        "summary": "You must have passed each required subject with at least 2.0 on the Danish scale, and the hours must come from your last three school years.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Each of the subjects above must be passed with a min. average of 2.0 on the Danish grading scale"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the instructional hours must be obtained during the last three years of Upper Secondary School."
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your diploma and grade transcript, usually with a certified translation into Danish or English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Non-Danish applicants must include a copy of the original exam certificate and a transcript of records"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-hours",
+        "type": "document",
+        "summary": "VIA's verification form with the hours you had in each required subject, stamped and signed by your school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Applicants with non-Danish entry qualifications need to fill in a verification form to verify the hours of instruction of the subjects needed for the study programme"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "the verification form must be stamped and signed by"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No tuition for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/tuition",
+            "title": "VIA University College: tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Students from the EU and EEA countries study are exempt from paying tuition fees in Denmark."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": "2027-03-15",
+        "time": "12:00",
+        "timezone": "Europe/Copenhagen",
+        "academicYear": "2027/28",
+        "intake": "February 2028",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Applicants with foreign diplomas must apply by 15 March '27 at 12.00 noon to start studying in February '28."
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+            "title": "VIA University College: Software Technology Engineering - Cybersecurity Specialisation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Note! Apply in 2027 for study start in February 2028."
+          }
+        ],
+        "note": "Choose the winter start in optagelse.dk (code 49320) to get the cyber security specialisation."
+      },
+      {
+        "id": "final-diploma",
+        "label": "Upload your final diploma",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "February 2028",
+        "applicantCategory": "Applicants who finish school after the application deadline",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/admissions-eu",
+            "title": "VIA University College: admissions for EU applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The deadline for uploading your final diploma at optagelse.dk is 5 July at 12 noon."
+          }
+        ],
+        "note": "VIA gives 5 July at 12:00 noon without a year. Confirm it for 2027."
+      }
+    ],
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-27",
+    "unresolvedQuestions": [
+      "Do the hours in your Bulgarian profile cover the Danish levels? Ask your school to fill in VIA's verification form and check with VIA before the deadline.",
+      "VIA publishes most of its deadlines without a year. Confirm 15 March 2027 and 5 July 2027 on optagelse.dk or with VIA."
+    ]
+  },
+  {
+    "programmeId": "via-character-animation",
+    "officialTitle": "Character Animation",
+    "award": null,
+    "degreeLevel": "bachelor",
+    "campus": "Viborg",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3.25,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/character-animation",
+    "admissionsUrl": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply",
+    "scholarshipsUrl": null,
+    "applicationPortal": {
+      "name": "optagelse.dk",
+      "url": "https://www.optagelse.dk/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You can apply with a foreign secondary school diploma.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "You can apply based on a foreign upper secondary school certificate"
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You prove your English with 210 school hours in your last three years, or with a test: IELTS Academic 6.5, TOEFL iBT 4.5 on the new scale or Cambridge C1 Advanced 180.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "A Danish B-level in English is a min. of 210 study hours of 60 minutes each obtained during the final three years in upper secondary school."
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "IELTS (Academic) with a minimum average score of 6.5"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "TOEFL tests taken after 21 January 2026 with a minimum score of 4.5."
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "One of the following Cambridge English tests with an average score of at least 180 (C1-level)"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "average score"
+            },
+            {
+              "test": "toefl",
+              "min": 4.5,
+              "components": "new scale"
+            },
+            {
+              "test": "cambridge",
+              "min": 180,
+              "components": "C1 Advanced or C2 Proficiency"
+            }
+          ]
+        }
+      },
+      {
+        "id": "portfolio",
+        "type": "portfolio",
+        "summary": "You send a portfolio with a cover letter, a video introduction of up to 3 minutes and your own work, in one PDF and in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "A filled in official cover letter An active link to your video introduction, which serves as a motivational letter"
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Portfolio and video introduction must be in English."
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2/portfolio-requirements-character-animation",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Video introduction (max 3 minutes)"
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2/portfolio-requirements-character-animation",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Portfolio requirements for Character Animation - Admissions 2027"
+          }
+        ]
+      },
+      {
+        "id": "admission-test",
+        "type": "selection",
+        "summary": "Only the top 40 applicants are invited to an admission test and an interview. You hear by the end of April.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step5",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "We only invite the top 40 applicants for each programme to the admission test and interview."
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step5",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "By the end of April, you will receive"
+          }
+        ]
+      },
+      {
+        "id": "odds",
+        "type": "other",
+        "summary": "In 2026, 25 of 324 applicants got a place.",
+        "mandatory": "optional",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Character Animation 2026: 25 admitted of 324 applicants"
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your diploma and grade transcript, with a certified translation into Danish or English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "a state-authorised translation of their transcript of records in either Danish or English"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No tuition for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/tuition",
+            "title": "VIA University College: tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Students from the EU and EEA countries study are exempt from paying tuition fees in Denmark."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step3",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The application opens 1 February and closes 15 March at 12.00 noon"
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/character-animation",
+            "title": "The Animation Workshop: Character Animation",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "March 15, 12 noon"
+          }
+        ],
+        "note": "VIA gives 15 March at 12:00 noon without a year. Applications open on 1 February. Confirm it for 2027 on optagelse.dk."
+      },
+      {
+        "id": "final-diploma",
+        "label": "Upload your final diploma",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants who finish school after the application deadline",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The final deadline for submitting your diploma is 5 July at 12.00 noon."
+          }
+        ],
+        "note": "VIA gives 5 July at 12:00 noon without a year. Confirm it for 2027."
+      }
+    ],
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-27",
+    "unresolvedQuestions": [
+      "VIA publishes most of its deadlines without a year. Confirm 15 March 2027 and 5 July 2027 on optagelse.dk or with VIA.",
+      "How do the hours of English in your Bulgarian profile convert to Danish B level? Check with VIA, or take one of the tests."
+    ]
+  },
+  {
+    "programmeId": "via-computer-graphic-arts",
+    "officialTitle": "Computer Graphic Arts",
+    "award": null,
+    "degreeLevel": "bachelor",
+    "campus": "Viborg",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3.25,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/computer-graphic-arts",
+    "admissionsUrl": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply",
+    "scholarshipsUrl": null,
+    "applicationPortal": {
+      "name": "optagelse.dk",
+      "url": "https://www.optagelse.dk/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You can apply with a foreign secondary school diploma.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "You can apply based on a foreign upper secondary school certificate"
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You prove your English with 210 school hours in your last three years, or with a test: IELTS Academic 6.5, TOEFL iBT 4.5 on the new scale or Cambridge C1 Advanced 180.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "A Danish B-level in English is a min. of 210 study hours of 60 minutes each obtained during the final three years in upper secondary school."
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "IELTS (Academic) with a minimum average score of 6.5"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "TOEFL tests taken after 21 January 2026 with a minimum score of 4.5."
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "One of the following Cambridge English tests with an average score of at least 180 (C1-level)"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "average score"
+            },
+            {
+              "test": "toefl",
+              "min": 4.5,
+              "components": "new scale"
+            },
+            {
+              "test": "cambridge",
+              "min": 180,
+              "components": "C1 Advanced or C2 Proficiency"
+            }
+          ]
+        }
+      },
+      {
+        "id": "portfolio",
+        "type": "portfolio",
+        "summary": "You send a portfolio with a cover letter, a video introduction of up to 3 minutes and your own work, in one PDF and in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "A filled in official cover letter An active link to your video introduction, which serves as a motivational letter"
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Portfolio and video introduction must be in English."
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2/portfolio-requirements-computer-graphic-arts",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Video introduction (max 3 minutes)"
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2/portfolio-requirements-computer-graphic-arts",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Portfolio requirements for Computer Graphic Arts (2027)"
+          }
+        ]
+      },
+      {
+        "id": "admission-test",
+        "type": "selection",
+        "summary": "Only the top 40 applicants are invited to an admission test and an interview. You hear by the end of April.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step5",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "We only invite the top 40 applicants for each programme to the admission test and interview."
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step5",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "By the end of April, you will receive"
+          }
+        ]
+      },
+      {
+        "id": "odds",
+        "type": "other",
+        "summary": "In 2026, 26 of 146 applicants got a place.",
+        "mandatory": "optional",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Computer Graphic Arts 2026: 26 admitted of 146 applicants"
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your diploma and grade transcript, with a certified translation into Danish or English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "a state-authorised translation of their transcript of records in either Danish or English"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No tuition for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/tuition",
+            "title": "VIA University College: tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Students from the EU and EEA countries study are exempt from paying tuition fees in Denmark."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step3",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The application opens 1 February and closes 15 March at 12.00 noon"
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/computer-graphic-arts",
+            "title": "The Animation Workshop: Computer Graphic Arts",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "March 15, 12 noon"
+          }
+        ],
+        "note": "VIA gives 15 March at 12:00 noon without a year. Applications open on 1 February. Confirm it for 2027 on optagelse.dk."
+      },
+      {
+        "id": "final-diploma",
+        "label": "Upload your final diploma",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants who finish school after the application deadline",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The final deadline for submitting your diploma is 5 July at 12.00 noon."
+          }
+        ],
+        "note": "VIA gives 5 July at 12:00 noon without a year. Confirm it for 2027."
+      }
+    ],
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-27",
+    "unresolvedQuestions": [
+      "VIA publishes most of its deadlines without a year. Confirm 15 March 2027 and 5 July 2027 on optagelse.dk or with VIA.",
+      "How do the hours of English in your Bulgarian profile convert to Danish B level? Check with VIA, or take one of the tests."
+    ]
+  },
+  {
+    "programmeId": "via-graphic-storytelling",
+    "officialTitle": "Graphic Storytelling",
+    "award": null,
+    "degreeLevel": "bachelor",
+    "campus": "Viborg",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3.75,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "August 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/graphic-storytelling",
+    "admissionsUrl": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply",
+    "scholarshipsUrl": null,
+    "applicationPortal": {
+      "name": "optagelse.dk",
+      "url": "https://www.optagelse.dk/"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You can apply with a foreign secondary school diploma.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "You can apply based on a foreign upper secondary school certificate"
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You prove your English with 210 school hours in your last three years, or with a test: IELTS Academic 6.5, TOEFL iBT 4.5 on the new scale or Cambridge C1 Advanced 180.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "A Danish B-level in English is a min. of 210 study hours of 60 minutes each obtained during the final three years in upper secondary school."
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "IELTS (Academic) with a minimum average score of 6.5"
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "TOEFL tests taken after 21 January 2026 with a minimum score of 4.5."
+          },
+          {
+            "url": "https://en.via.dk/programmes/bachelor/english-proficiency-requirements",
+            "title": "VIA University College: English proficiency requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "One of the following Cambridge English tests with an average score of at least 180 (C1-level)"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "average score"
+            },
+            {
+              "test": "toefl",
+              "min": 4.5,
+              "components": "new scale"
+            },
+            {
+              "test": "cambridge",
+              "min": 180,
+              "components": "C1 Advanced or C2 Proficiency"
+            }
+          ]
+        }
+      },
+      {
+        "id": "portfolio",
+        "type": "portfolio",
+        "summary": "You send a portfolio with a cover letter, a video introduction of up to 3 minutes and your own work, in one PDF and in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "A filled in official cover letter An active link to your video introduction, which serves as a motivational letter"
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Portfolio and video introduction must be in English."
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step2/portfolio-requirements-graphic-storytelling",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Video introduction (max 3 minutes)"
+          }
+        ]
+      },
+      {
+        "id": "admission-test",
+        "type": "selection",
+        "summary": "Only the top 40 applicants are invited to an admission test and an interview. You hear by the end of April.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step5",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "We only invite the top 40 applicants for each programme to the admission test and interview."
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step5",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "By the end of April, you will receive"
+          }
+        ]
+      },
+      {
+        "id": "odds",
+        "type": "other",
+        "summary": "In 2025, 22 of 205 applicants got a place. The programme takes students only every second year; the next intake is 2027.",
+        "mandatory": "optional",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Graphic Storytelling 2025: 22 admitted of 205 applicants"
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/graphic-storytelling",
+            "title": "The Animation Workshop: Graphic Storytelling",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Once every odd-numbered year"
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step3",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Graphic Storytelling only admit students every other year. Next time is 2027."
+          }
+        ]
+      },
+      {
+        "id": "doc-diploma",
+        "type": "document",
+        "summary": "Your diploma and grade transcript, with a certified translation into Danish or English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Danish school diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "a state-authorised translation of their transcript of records in either Danish or English"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-eu",
+        "kind": "tuition",
+        "label": "Tuition",
+        "feeCategory": "EU/EEA and Swiss citizens",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "DKK",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "note": "No tuition for EU citizens. The page gives no academic year.",
+        "evidence": [
+          {
+            "url": "https://en.via.dk/programmes/bachelor/tuition",
+            "title": "VIA University College: tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "Students from the EU and EEA countries study are exempt from paying tuition fees in Denmark."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step3",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The application opens 1 February and closes 15 March at 12.00 noon"
+          },
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/graphic-storytelling",
+            "title": "The Animation Workshop: Graphic Storytelling",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "March 15, 12 noon"
+          }
+        ],
+        "note": "VIA gives 15 March at 12:00 noon without a year. Applications open on 1 February. Confirm it for 2027 on optagelse.dk."
+      },
+      {
+        "id": "final-diploma",
+        "label": "Upload your final diploma",
+        "type": "document_upload",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "August 2027",
+        "applicantCategory": "Applicants who finish school after the application deadline",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://animationworkshop.via.dk/programmes-and-courses/bachelor-programmes/how-to-apply/step1",
+            "title": "The Animation Workshop: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-27",
+            "excerpt": "The final deadline for submitting your diploma is 5 July at 12.00 noon."
+          }
+        ],
+        "note": "VIA gives 5 July at 12:00 noon without a year. Confirm it for 2027."
+      }
+    ],
+    "confidence": "medium",
+    "status": "needs_review",
+    "checkedAt": "2026-12-27",
+    "unresolvedQuestions": [
+      "VIA publishes most of its deadlines without a year. Confirm 15 March 2027 and 5 July 2027 on optagelse.dk or with VIA.",
+      "How do the hours of English in your Bulgarian profile convert to Danish B level? Check with VIA, or take one of the tests."
+    ]
+  }
+]

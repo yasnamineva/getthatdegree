@@ -11,6 +11,7 @@ import { ArrowIcon, ArrowSwap, Button, Container, CtaBand } from "@/components/u
 import { Words, WordSpans } from "@/components/words";
 import { getLocale, getT } from "@/i18n/server";
 import { posts } from "@/lib/blog";
+import { guides } from "@/lib/guides";
 import { countries, getUniversity, programmes, universities } from "@/lib/catalog";
 import { getCountry } from "@/lib/countries";
 import { fields } from "@/lib/fields";
@@ -55,6 +56,7 @@ export default async function Home() {
   const sourced = share(programmes.filter((p) => p.record?.requirements.some((r) => r.status === "sourced")).length);
   const withFee = share(programmes.filter((p) => p.record?.fees.some((f) => f.status === "sourced" && f.amount !== null)).length);
   const news = [
+    ...guides.filter((g) => g.closing).map((g) => ({ href: `/guides/${g.slug}`, label: formatDate(g.updated, locale), title: g.content[locale].title })),
     ...posts.slice(0, 3).map((p) => ({ href: `/blog/${p.slug}`, label: formatDate(p.date, locale), title: p.title })),
     ...keyTopics.slice(0, 2).map((k) => ({ href: `/keytopics#${k.slug}`, label: t("Key topic"), title: k.title })),
   ];

@@ -22,7 +22,7 @@ import { exchangeRates, toEur, tuitionFee } from "@/lib/records";
 import type { Locale } from "@/i18n/config";
 import type { T } from "@/i18n/translate";
 import { getLocale, getT } from "@/i18n/server";
-import { guideForRequirement } from "@/lib/guides";
+import { guideForRequirement, guides, programmesClosing, type Guide } from "@/lib/guides";
 import { scholarshipsFor } from "@/lib/scholarships";
 import { pageMeta, programmeIsForSearch } from "@/lib/seo";
 import { StartApplicationButton } from "./start-application-button";
@@ -229,6 +229,7 @@ type SourcedProps = {
 };
 
 function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedProps) {
+  const closingGuide = guides.find((g) => programmesClosing(g, [getProgramme(programmeId)!]).length > 0);
   const requirements = [...record.requirements].sort((a, b) => requirementOrder.indexOf(a.type) - requirementOrder.indexOf(b.type));
   const documents = requirements.filter((r) => r.type === "document");
   const required = requirements.filter((r) => r.mandatory === "required" && r.type !== "document");
@@ -287,7 +288,7 @@ function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedPro
                 {r.condition && <p className="mt-1 text-sm">{t("When it applies: {condition}", { condition: t(r.condition) })}</p>}
                 <p className="mt-1 text-sm text-muted">{t("For: {who}", { who: t(r.applicantCategory) })}</p>
                 <div className="mt-3"><SourceLine evidence={r.evidence} /></div>
-                <GuideLink requirement={r} t={t} locale={locale} />
+                <GuideLink requirement={r} closing={r.type === "selection" ? closingGuide : undefined} t={t} locale={locale} />
               </li>
             ))}
           </ul>
@@ -379,12 +380,12 @@ function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedPro
   );
 }
 
-function GuideLink({ requirement, t, locale }: { requirement: RequirementRecord; t: T; locale: Locale }) {
-  const guide = guideForRequirement(requirement);
+function GuideLink({ requirement, closing, t, locale }: { requirement: RequirementRecord; closing?: Guide; t: T; locale: Locale }) {
+  const guide = closing ?? guideForRequirement(requirement);
   if (!guide) return null;
   return (
     <p className="mt-3 text-sm">
-      {t("Guide with an example")}:{" "}
+      {guide.content[locale].example ? t("Guide with an example") : t("Guide")}:{" "}
       <Link href={`/guides/${guide.slug}`} className="font-semibold text-primary underline underline-offset-2">{guide.content[locale].title}</Link>
     </p>
   );

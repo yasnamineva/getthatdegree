@@ -3,6 +3,7 @@
 // guide: it comes from the sourced records, so the source check keeps it right.
 
 import cv from "@/data/guides/cv";
+import numerusFixus from "@/data/guides/numerus-fixus";
 import motivation from "@/data/guides/motivation-letter";
 import portfolio from "@/data/guides/portfolio";
 import recommendation from "@/data/guides/recommendation-letter";
@@ -10,7 +11,8 @@ import scholarshipEssay from "@/data/guides/scholarship-essay";
 import type { GuideContent } from "@/data/guides/types";
 import ucas from "@/data/guides/ucas-personal-statement";
 import interview from "@/data/guides/university-interview";
-import type { RequirementRecord } from "@/lib/evidence";
+import type { DateRecord, Evidence, RequirementRecord } from "@/lib/evidence";
+import { getUniversity } from "@/lib/catalog";
 import type { LetterKind, Programme } from "@/lib/types";
 
 export type GuideExercise =
@@ -28,11 +30,14 @@ export type Guide = {
   exercise: GuideExercise;
   /** Finds the requirements this guide helps with, in our English summaries. */
   asksFor?: RegExp;
+  /** Shows the programmes in one country that choose among applicants and close on this day. */
+  closing?: { country: string; date: string };
 };
 
 const updated = "2026-12-26";
 
 export const guides: Guide[] = [
+  { slug: "netherlands-numerus-fixus", photo: "country-netherlands", updated: "2026-12-28", content: numerusFixus, exercise: { kind: "checklist", items: "numerusFixus" }, closing: { country: "Netherlands", date: "2027-01-15" } },
   { slug: "motivation-letter", photo: "guide-letter", updated, content: motivation, exercise: { kind: "letter", letter: "motivation" }, asksFor: /motivation(al)? (letter|statement|essay)|letter of motivation|statement of purpose|personal letter/i },
   { slug: "portfolio", photo: "guide-portfolio", updated, content: portfolio, exercise: { kind: "checklist", items: "portfolio" }, asksFor: /portfolio/i },
   { slug: "cv", photo: "documents", updated, content: cv, exercise: { kind: "checklist", items: "cv", href: "/studio/cv" }, asksFor: /\bCV\b|résumé|\bresume\b/ },
@@ -62,6 +67,22 @@ export function programmesAsking(g: Guide, programmes: Programme[]): GuideNeed[]
   return programmes.flatMap((programme) => {
     const requirement = programme.record?.requirements.find((r) => asked(g, r));
     return requirement ? [{ programme, requirement }] : [];
+  });
+}
+
+export type Closing = { programme: Programme; selection: RequirementRecord; source: Evidence; next: (DateRecord & { date: string })[] };
+
+/** Programmes for a guide's `closing` table, with what follows the deadline. Only confirmed dates. */
+export function programmesClosing(g: Guide, programmes: Programme[]): Closing[] {
+  if (!g.closing) return [];
+  const { country, date } = g.closing;
+  return programmes.flatMap((programme) => {
+    if (getUniversity(programme.universityId).country !== country) return [];
+    const dates = programme.record?.dates.filter((d): d is DateRecord & { date: string } => d.status === "confirmed" && d.date !== null) ?? [];
+    const close = dates.find((d) => d.type === "application_close" && d.date === date);
+    const selection = programme.record?.requirements.find((r) => r.type === "selection" && r.status === "sourced");
+    if (!close || !selection) return [];
+    return [{ programme, selection, source: close.evidence[0], next: dates.filter((d) => d.date > date).sort((a, b) => a.date.localeCompare(b.date)) }];
   });
 }
 

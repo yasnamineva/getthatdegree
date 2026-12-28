@@ -7,6 +7,7 @@ import { getUniversity, programmesInCountry } from "@/lib/catalog";
 import { countryFacts, getCountryById } from "@/lib/countries";
 import { getField } from "@/lib/fields";
 import { tuitionText } from "@/lib/budget";
+import { guides } from "@/lib/guides";
 import { formatDate } from "@/lib/format";
 import { getLocale, getT } from "@/i18n/server";
 import { scholarshipsIn } from "@/lib/scholarships";
@@ -82,6 +83,13 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
               ))}
             </ul>
           </section>
+
+          {guides.filter((g) => g.closing?.country === country.name).map((g) => (
+            <Link key={g.slug} href={`/guides/${g.slug}`} className="group block rounded-[18px] bg-sand p-6">
+              <h2 className="font-serif text-xl font-bold group-hover:text-primary">{g.content[locale].title}</h2>
+              <p className="mt-2 leading-[1.6]">{g.content[locale].summary}</p>
+            </Link>
+          ))}
 
           <section>
             <div className="flex flex-wrap items-baseline justify-between gap-4">

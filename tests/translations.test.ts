@@ -2,7 +2,8 @@ import { readdirSync, readFileSync } from "node:fs";
 import { expect, it } from "vitest";
 import bg from "@/i18n/bg";
 import { scholarships } from "@/lib/scholarships";
-import { guides } from "@/lib/guides";
+import { programmes } from "@/lib/catalog";
+import { guides, programmesClosing } from "@/lib/guides";
 import admin from "@/i18n/bg/admin";
 
 it("the scholarships, guides and plan are fully translated", () => {
@@ -19,9 +20,9 @@ it("the scholarships, guides and plan are fully translated", () => {
 
 it("every guide has the same parts in both languages, and titles that fit in search results", () => {
   for (const { slug, content } of guides) {
-    const shape = (g: typeof content.bg) => [g.sections.length, ...g.sections.map((s) => [s.text?.length, s.list?.length, s.source?.url]), g.mistakes.length, g.example.weak?.notes.length, g.example.good.notes.length];
+    const shape = (g: typeof content.bg) => [g.sections.length, ...g.sections.map((s) => [s.text?.length, s.list?.length, s.source?.url]), g.mistakes.length, g.example?.weak?.notes.length, g.example?.good.notes.length];
     expect(shape(content.bg), slug).toEqual(shape(content.en));
-    expect(content.bg.example.good.text, slug).toBe(content.en.example.good.text);
+    expect(content.bg.example?.good.text, slug).toBe(content.en.example?.good.text);
     for (const g of Object.values(content)) {
       expect(g.searchTitle.length, g.searchTitle).toBeLessThanOrEqual(60);
       expect(g.description.length, g.description).toBeLessThanOrEqual(170);
@@ -35,4 +36,14 @@ it("the console and the reminder email are fully translated", () => {
   const files = [...readdirSync(dir, { recursive: true }).map((f) => dir + f).filter((f) => f.endsWith(".tsx")), "src/lib/server/reminder-email.ts"];
   const missing = files.flatMap((f) => [...readFileSync(f, "utf8").matchAll(/\bt\(\s*"([^"]+)"/g)].map((m) => m[1])).filter((k) => !(k in known));
   expect([...new Set(missing)]).toEqual([]);
+});
+
+it("the table of programmes that close soon is sourced and translated", () => {
+  const guide = guides.find((g) => g.closing)!;
+  const rows = programmesClosing(guide, programmes);
+  expect(rows.length).toBeGreaterThanOrEqual(10);
+  for (const r of rows) {
+    expect(r.source.url, r.programme.id).toMatch(/^https:/);
+    for (const text of [r.selection.summary, ...r.next.map((d) => d.label)]) expect(text in bg, text).toBe(true);
+  }
 });

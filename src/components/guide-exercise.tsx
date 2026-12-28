@@ -49,6 +49,16 @@ export function LetterExercise({ kind }: { kind: LetterKind }) {
 }
 
 const checklists: Record<string, string[]> = {
+  numerusFixus: [
+    "I have read the official page of each programme and written down its dates",
+    "I have a Studielink account and my identity is checked",
+    "I have chosen at most two programmes with limited places",
+    "I have sent the application in Studielink",
+    "I have opened the university's own portal and seen which documents it wants",
+    "My diploma or current grades are ready, with a translation if the university asks for one",
+    "I know the date of the test or the online task and I am free that day",
+    "I have also chosen a programme without a fixed number of places",
+  ],
   portfolio: [
     "I have written down the page limit, format and deadline of each programme",
     "I show 3 to 5 projects, and they are different from each other",

@@ -17,7 +17,7 @@ export type GuideText = {
   summary: string;
   lead: string;
   sections: GuideSection[];
-  example: GuideExample;
+  example?: GuideExample;
   exercise: { heading: string; text: string };
   mistakes: string[];
 };

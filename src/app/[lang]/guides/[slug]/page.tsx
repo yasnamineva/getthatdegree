@@ -8,8 +8,9 @@ import { Container } from "@/components/ui";
 import type { GuideExample } from "@/data/guides/types";
 import { getLocale, getT } from "@/i18n/server";
 import { getUniversity, programmes } from "@/lib/catalog";
+import { getCountry } from "@/lib/countries";
 import { formatDate } from "@/lib/format";
-import { getGuide, guides, guidesFor, programmesAsking } from "@/lib/guides";
+import { getGuide, guides, guidesFor, programmesAsking, programmesClosing } from "@/lib/guides";
 import { scholarshipsWithPage } from "@/lib/scholarships";
 import { pageMeta, siteUrl } from "@/lib/seo";
 import { siteName } from "@/lib/site";
@@ -32,6 +33,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/guides/[sl
 }
 
 const SHOWN = 12;
+const countryId = (name: string) => getCountry(name)!.id;
 
 export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[slug]">) {
   const guide = getGuide((await params).slug);
@@ -44,6 +46,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
   const seen = new Set<string>();
   const shown = needs.filter(({ programme }) => !seen.has(programme.universityId) && seen.add(programme.universityId)).slice(0, SHOWN);
   const funding = scholarshipsWithPage.filter((s) => guidesFor(s).includes(guide)).slice(0, 6);
+  const closing = programmesClosing(guide, programmes);
   const others = guides.filter((x) => x !== guide);
   const data = {
     "@context": "https://schema.org",
@@ -70,6 +73,30 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
 
       <Container className="grid grid-cols-1 gap-12 py-14 md:grid-cols-[minmax(0,1fr)_280px] md:py-20">
         <article className="min-w-0 space-y-14">
+          {guide.closing && closing.length > 0 && (
+            <Section title={t("{n} programmes that close on {date}", { n: closing.length, date: formatDate(guide.closing.date, locale) })} id="closing">
+              <p className="mt-3 text-muted">{t("From the official pages of programmes in our catalogue. There may be others, so check the page of any programme you like.")}</p>
+              <ul className="mt-5 divide-y divide-line border-y border-line">
+                {closing.map(({ programme, selection, source, next }) => (
+                  <li key={programme.id} className="py-5">
+                    <Link href={`/programmes/${programme.id}`} className="text-lg font-semibold hover:text-primary">{programme.name}, {t(getUniversity(programme.universityId).name)}</Link>
+                    <p className="mt-1 leading-[1.6]">{t(selection.summary)}</p>
+                    {next.length > 0 && (
+                      <dl className="mt-2 text-[15px] leading-[1.6]">
+                        {next.map((d) => (
+                          <div key={d.id} className="flex flex-wrap gap-x-2"><dt className="font-semibold">{formatDate(d.date, locale)}:</dt><dd>{t(d.label)}</dd></div>
+                        ))}
+                      </dl>
+                    )}
+                    <p className="mt-2 text-sm text-muted">
+                      <a href={source.url} target="_blank" rel="noreferrer" className="text-primary underline underline-offset-2">{t("Official page")} ↗</a> · {t("checked {date}", { date: formatDate(source.checkedAt, locale) })}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-5"><Link href={`/countries/${countryId(guide.closing.country)}`} className="font-semibold text-primary underline underline-offset-2">{t("All our programmes in {country}", { country: t(guide.closing.country) })}</Link></p>
+            </Section>
+          )}
           {g.sections.map((s) => (
             <Section key={s.heading} title={s.heading}>
               {s.text?.map((p) => <p key={p} className="mt-4 text-lg leading-[1.7]">{p}</p>)}
@@ -87,13 +114,13 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
             </Section>
           ))}
 
-          <Section title={t("Example")} id="example">
+          {g.example && <Section title={t("Example")} id="example">
             <p className="mt-4 rounded-[18px] bg-sand px-5 py-4 text-sm">{g.example.intro}</p>
             <div className="mt-6 space-y-8">
               {g.example.weak && <Example x={g.example.weak} />}
               <Example x={g.example.good} strong />
             </div>
-          </Section>
+          </Section>}
 
           <section id="exercise" className="scroll-mt-28 rounded-[24px] bg-sand p-6 md:p-8">
             <p className="text-sm font-semibold text-plum">{t("Exercise")}</p>
@@ -151,7 +178,8 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
           <nav aria-label={t("On this page")}>
             <h2 className="font-serif text-lg font-bold">{t("On this page")}</h2>
             <ul className="mt-3 space-y-2 text-sm font-semibold text-primary">
-              <li><a href="#example" className="hover:text-primary-hover">{t("Example")}</a></li>
+              {closing.length > 0 && <li><a href="#closing" className="hover:text-primary-hover">{t("Programmes and dates")}</a></li>}
+              {g.example && <li><a href="#example" className="hover:text-primary-hover">{t("Example")}</a></li>}
               <li><a href="#exercise" className="hover:text-primary-hover">{t("Exercise")}</a></li>
               {shown.length > 0 && <li><a href="#programmes" className="hover:text-primary-hover">{t("What real programmes ask for")}</a></li>}
             </ul>

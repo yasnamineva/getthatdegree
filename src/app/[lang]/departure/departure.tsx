@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useState } from "react";
 import Link from "@/components/link";
 import { Icon } from "@/components/icons";
@@ -48,7 +49,7 @@ export function Departure() {
           {accepted.length > 0 ? (
             <>
               <p className="text-sm font-semibold text-plum">{t("You accepted")}</p>
-              <p className="mt-1 font-serif text-2xl font-bold">{accepted.map((x) => x.programme.name).join(" · ")}</p>
+              <p className="mt-1 font-serif text-2xl font-bold">{accepted.map((x) => programmeName(x.programme, t)).join(" · ")}</p>
             </>
           ) : (
             <>
@@ -79,6 +80,19 @@ export function Departure() {
               {t(countryFacts.find((c) => c.id === id)!.name)}
             </Chip>
           ))}
+        </div>
+      )}
+
+      {!country && (
+        <div className="navy-band rounded-[26px] p-7 text-white md:p-12">
+          <ol className="grid gap-x-16 border-t border-white/25 md:grid-cols-2">
+            {stageOrder.map((stage) => (
+              <li key={stage} className="border-b border-white/25 py-5">
+                <p className="text-[15px] text-cyan">{t(stageLabels[stage].when)}</p>
+                <p className="mt-1 text-[19px] font-semibold leading-snug">{t(stageLabels[stage].title)}</p>
+              </li>
+            ))}
+          </ol>
         </div>
       )}
 

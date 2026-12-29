@@ -16,8 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 const groups = [
-  { title: "Bulgaria", lead: "Study at home, in Bulgarian or English.", countries: countriesByRegion.bulgaria },
-  { title: "Europe", lead: "EU tuition rights in most countries, plus the UK and Switzerland.", countries: countriesByRegion.europe },
+  { title: "Europe", lead: "Study at home or abroad. EU tuition rights in most countries, plus the UK and Switzerland.", countries: [...countriesByRegion.bulgaria, ...countriesByRegion.europe] },
   { title: "Beyond Europe", lead: "Higher costs, different systems and more scholarships to look for.", countries: countriesByRegion.global },
 ];
 
@@ -37,7 +36,7 @@ export default async function CountriesPage() {
         {groups.map((g) => (
           <section key={g.title}>
             <SectionHeading title={t(g.title)} lead={t(g.lead)} />
-            <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <ul className="mt-8 card-grid gap-6">
               {g.countries.map((c) => {
                 const count = programmesInCountry(c.name).length;
                 return (

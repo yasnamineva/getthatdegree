@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useState } from "react";
 import { OutcomeDialog } from "@/components/outcome-form";
 import { useT } from "@/i18n/client";
@@ -39,13 +40,13 @@ export function OutcomePrompt() {
           return (
             <li key={a.programmeId} className="flex flex-wrap items-center justify-between gap-3 py-3">
               <span className="min-w-0">
-                <span className="block font-semibold">{p.name}</span>
+                <span className="block font-semibold">{programmeName(p, t)}</span>
                 <span className="block text-sm text-muted">{getUniversity(p.universityId).name}</span>
               </span>
               <button
                 type="button"
                 onClick={() => setOpen(a.programmeId)}
-                aria-label={t("Add the result for {programme}", { programme: p.name })}
+                aria-label={t("Add the result for {programme}", { programme: programmeName(p, t) })}
                 className="rounded-full border border-primary px-4 py-2 text-sm font-semibold text-primary hover:bg-primary hover:text-white"
               >
                 {t("Add the result")}

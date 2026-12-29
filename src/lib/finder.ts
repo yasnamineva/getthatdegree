@@ -191,7 +191,7 @@ function matchesText(p: Programme, u: University, q: string, t: FinderContext["t
   if (words.length === 0) return true;
   const label = getField(p.fieldId).label;
   const names = subjectsOf(p).map((id) => getSubject(id)!.label);
-  const text = plain([p.name, p.record?.officialTitle ?? "", u.name, u.city, t(u.city), u.country, t(u.country), p.field, label, t(label), ...names, ...names.map(t)].join(" "));
+  const text = plain([p.name, t(p.name), p.record?.officialTitle ?? "", u.name, u.city, t(u.city), u.country, t(u.country), p.field, label, t(label), ...names, ...names.map(t)].join(" "));
   return words.every((w) => text.includes(w));
 }
 

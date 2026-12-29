@@ -1,8 +1,11 @@
+import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 import { ChecklistExercise, InterviewExercise, LetterExercise } from "@/components/guide-exercise";
 import Link from "@/components/link";
+import { RemindMe } from "@/components/remind-me";
+import { calendarEntry } from "@/lib/calendar";
 import { PhotoHero } from "@/components/photo-hero";
 import { Container } from "@/components/ui";
 import type { GuideExample } from "@/data/guides/types";
@@ -83,9 +86,9 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
             <Section title={t("{n} programmes that close on {date}", { n: closing.length, date: formatDate(guide.closing.date, locale) })} id="closing">
               <p className="mt-3 text-muted">{t("From the official pages of programmes in our catalogue. There may be others, so check the page of any programme you like.")}</p>
               <ul className="mt-5 divide-y divide-line border-y border-line">
-                {closing.map(({ programme, selection, source, next }) => (
+                {closing.map(({ programme, selection, source, next, deadline }) => (
                   <li key={programme.id} className="py-5">
-                    <Link href={`/programmes/${programme.id}`} className="text-lg font-semibold hover:text-primary">{programme.name}, {t(getUniversity(programme.universityId).name)}</Link>
+                    <Link href={`/programmes/${programme.id}`} className="text-lg font-semibold hover:text-primary">{programmeName(programme, t)}, {t(getUniversity(programme.universityId).name)}</Link>
                     <p className="mt-1 leading-[1.6]">{t(selection.summary)}</p>
                     {next.length > 0 && (
                       <dl className="mt-2 text-[15px] leading-[1.6]">
@@ -97,6 +100,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
                     <p className="mt-2 text-sm text-muted">
                       <a href={source.url} target="_blank" rel="noreferrer" className="text-primary underline underline-offset-2">{t("Official page")} ↗</a> · {t("checked {date}", { date: formatDate(source.checkedAt, locale) })}
                     </p>
+                    <div className="mt-2"><RemindMe small entry={calendarEntry(deadline, t, locale)} /></div>
                   </li>
                 ))}
               </ul>
@@ -125,6 +129,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
                           <p className="mt-1.5 text-sm text-muted">
                             {t(r.label)} · {t(r.applicants)} · <a href={r.source.url} target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-primary">{t("Official page")} ↗</a>, {t("checked {date}", { date: formatDate(r.source.checkedAt, locale) })}
                           </p>
+                          <div className="mt-2"><RemindMe small entry={calendarEntry(r.deadline, t, locale, r.programmes.map((p) => p.id))} /></div>
                         </div>
                       </li>
                     ))}
@@ -159,7 +164,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
             </div>
           </Section>}
 
-          <section id="exercise" className="scroll-mt-28 rounded-[24px] bg-sand p-6 md:p-8">
+          <section id="exercise" className="scroll-mt-28 rounded-[26px] bg-sand p-6 md:p-8">
             <p className="text-sm font-semibold text-plum">{t("Exercise")}</p>
             <h2 className="mt-1 font-serif text-2xl font-semibold md:text-[28px]">{g.exercise.heading}</h2>
             <p className="mt-3 leading-[1.7]">{g.exercise.text}</p>
@@ -189,7 +194,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
               <ul className="mt-5 divide-y divide-line border-y border-line">
                 {shown.map(({ programme, requirement }) => (
                   <li key={programme.id} className="py-4">
-                    <Link href={`/programmes/${programme.id}`} className="font-semibold hover:text-primary">{programme.name}, {t(getUniversity(programme.universityId).name)}</Link>
+                    <Link href={`/programmes/${programme.id}`} className="font-semibold hover:text-primary">{programmeName(programme, t)}, {t(getUniversity(programme.universityId).name)}</Link>
                     <p className="mt-1 leading-[1.6]">{t(requirement.summary)}</p>
                     <p className="mt-1 text-sm text-muted">
                       <a href={requirement.evidence[0].url} target="_blank" rel="noreferrer" className="text-primary underline underline-offset-2">{t("Official page")} ↗</a> · {t("checked {date}", { date: formatDate(requirement.evidence[0].checkedAt, locale) })}

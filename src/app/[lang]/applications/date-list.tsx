@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import { deadlineKindLabels, isStaleItem, openDateReasons, timeText, type DeadlineItem, type OpenDate } from "@/lib/deadlines";
 import { formatDate } from "@/lib/format";
@@ -68,7 +69,7 @@ export function OpenDates({ dates, showProgramme = false }: { dates: OpenDate[];
             <p className="font-semibold">{t(d.label)}</p>
             {showProgramme && (
               <Link href={`/programmes/${d.programme.id}`} className="text-sm text-muted hover:text-primary">
-                {d.programme.name} · {d.universityName}
+                {programmeName(d.programme, t)} · {d.universityName}
               </Link>
             )}
             <p className="mt-1 text-sm">{t(openDateReasons[d.reason])}</p>
@@ -80,7 +81,7 @@ export function OpenDates({ dates, showProgramme = false }: { dates: OpenDate[];
             href={d.url}
             target="_blank"
             rel="noreferrer"
-            aria-label={t("Check the official page: {programme}", { programme: d.programme.name })}
+            aria-label={t("Check the official page: {programme}", { programme: programmeName(d.programme, t) })}
             className="shrink-0 self-start rounded-full border border-primary px-4 py-2 text-sm font-semibold text-primary hover:bg-primary hover:text-white"
           >
             {t("Check the official page")} ↗

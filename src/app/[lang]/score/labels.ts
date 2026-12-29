@@ -31,9 +31,9 @@ export const levelText = (level: string, t: T) => (level === "profile" ? t("prof
 /** "Biology", or with the exam's official name when the subject alone isn't enough. */
 export function subjectText(slot: Slot, t: T): string {
   if (!slot.subject) return t("Diploma average");
-  if (slot.subject === "other") return slot.name ?? t(subjectLabels.other);
+  if (slot.subject === "other") return t(slot.name ?? subjectLabels.other);
   const label = t(subjectLabels[slot.subject]);
-  return slot.name && slot.name !== label ? `${label} (${maturaLevels.includes(slot.name) ? levelText(slot.name, t) : slot.name})` : label;
+  return slot.name && slot.name !== label ? `${label} (${maturaLevels.includes(slot.name) ? levelText(slot.name, t) : t(slot.name)})` : label;
 }
 
 /** The full name of a grade, e.g. "matura in Biology". */

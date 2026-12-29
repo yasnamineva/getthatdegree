@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { FramedPhoto } from "@/components/framed-photo";
+import { SidePhoto } from "@/components/side-photo";
 import { Rows } from "@/components/rows";
 import { PageHero } from "@/components/hero";
 import { Container, CtaBand, SectionHeading } from "@/components/ui";
@@ -54,23 +54,22 @@ export default async function AboutPage() {
         <Container className="py-16 md:py-20">
           <SectionHeading title={t("How we verify information")} lead={t("A wrong deadline can cost a student a year. This is our process.")} />
           <div className="mt-10 grid gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-16">
-            <FramedPhoto photo="library-desks" className="h-[280px] md:h-[540px]" />
+            <SidePhoto photo="library-desks" className="h-[280px] md:h-[540px]" />
             <Rows ordered items={workflow.map((s) => ({ title: t(s.title), text: t(s.text) }))} />
           </div>
         </Container>
       </section>
 
-      <Container className="py-16 md:py-20">
-        <SectionHeading title={t("Our principles")} />
-        <ul className="mt-8 space-y-4">
-          {principles.map((p) => (
-            <li key={p} className="flex gap-3 text-lg leading-relaxed text-foreground/85">
-              <span aria-hidden className="mt-3 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
-              {t(p)}
-            </li>
-          ))}
-        </ul>
-      </Container>
+      <section className="navy-band text-white">
+        <Container className="grid gap-8 py-16 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-16 md:py-20">
+          <h2 className="font-serif text-3xl font-bold leading-tight md:text-4xl">{t("Our principles")}</h2>
+          <ul className="border-t border-white/25">
+            {principles.map((p) => (
+              <li key={p} className="border-b border-white/25 py-5 text-lg leading-relaxed">{t(p)}</li>
+            ))}
+          </ul>
+        </Container>
+      </section>
 
       <CtaBand
         title={t("Want to know more?")}

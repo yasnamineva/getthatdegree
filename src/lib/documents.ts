@@ -34,8 +34,8 @@ export const formLabels: Record<DocumentForm, { label: string; detail: string }>
 
 export const documentTypes: Record<DocumentTypeId, { label: string; note: string }> = {
   passport: { label: "Passport or ID card", note: "Only when the university asks for it. Never upload it here: use the official portal." },
-  interim: { label: "Interim transcript (уверение / справка)", note: "Grades so far, from your school, for applications before you graduate." },
-  transcript: { label: "School transcript", note: "Your official list of grades. After you graduate, this is the diploma supplement (приложение)." },
+  interim: { label: "Interim transcript", note: "Grades so far, from your school, for applications before you graduate." },
+  transcript: { label: "School transcript", note: "Your official list of grades. After you graduate, this is the diploma supplement." },
   diploma: { label: "Secondary-school diploma", note: "Issued after the Matura exams, usually in June–July." },
   matura: { label: "State Matura results", note: "Some universities ask for the separate Matura certificate." },
   language: { label: "Language certificate", note: "IELTS, TOEFL, Cambridge or the local-language test." },
@@ -251,9 +251,9 @@ export function rulesFor(country: string) {
 
 /** The Bulgarian path from school papers to documents a foreign university accepts. */
 export const bulgarianSteps = [
-  { title: "Ask your school for an interim transcript", detail: "An уверение or справка with grades from grades 8–11 (or 9–12). Needed for applications before you graduate.", when: "Autumn of grade 12" },
+  { title: "Ask your school for an interim transcript", detail: "An official school certificate with your grades from grades 8–11 (or 9–12). Needed for applications before you graduate.", when: "Autumn of grade 12" },
   { title: "Get your diploma after the Matura", detail: "Diploma and supplement are issued once Matura results are in.", when: "June–July of grade 12" },
-  { title: "Certification by the regional education office (РУО)", detail: "Confirms the school document before it can be legalised. Rules depend on the document; ask the school.", when: "Right after you receive it" },
+  { title: "Certification by the regional education office", detail: "Confirms the school document before it can be legalised. Rules depend on the document; ask the school.", when: "Right after you receive it" },
   { title: "Apostille", detail: "Issued for education documents in Bulgaria. Only some destinations require it.", when: "If your destination asks" },
   { title: "Sworn translation", detail: "By an agency authorised by the Ministry of Foreign Affairs. Translate after the apostille so the apostille is translated too.", when: "1–2 weeks" },
   { title: "Certified copies", detail: "From a notary, for universities that want paper copies.", when: "As requested" },

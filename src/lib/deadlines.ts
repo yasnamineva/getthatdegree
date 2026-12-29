@@ -247,3 +247,29 @@ export function toIcs(items: DeadlineItem[], stamp: string, t: T = (key, vars) =
   });
   return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//GetThatDegree//Deadlines//EN", ...events, "END:VCALENDAR"].join("\r\n");
 }
+
+/** One all-day event with reminders at 9:00, 14 and 3 days before. */
+export function toIcsEvent(e: { title: string; date: string; details: string }, uid: string, stamp: string) {
+  const nextDay = new Date(Date.parse(`${e.date}T00:00:00Z`) + 86_400_000).toISOString().slice(0, 10);
+  // The event starts at midnight, so 9:00 fourteen days before is 13 days and 15 hours earlier.
+  const alarm = (trigger: string) => ["BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${escapeIcs(e.title)}`, `TRIGGER:${trigger}`, "END:VALARM"];
+  return [
+    "BEGIN:VCALENDAR",
+    "VERSION:2.0",
+    "PRODID:-//GetThatDegree//Deadlines//EN",
+    "METHOD:PUBLISH",
+    "BEGIN:VEVENT",
+    `UID:${uid}@getthatdegree.com`,
+    `DTSTAMP:${stamp.replaceAll("-", "")}T000000Z`,
+    `DTSTART;VALUE=DATE:${e.date.replaceAll("-", "")}`,
+    `DTEND;VALUE=DATE:${nextDay.replaceAll("-", "")}`,
+    `SUMMARY:${escapeIcs(e.title)}`,
+    `DESCRIPTION:${escapeIcs(e.details)}`,
+    "TRANSP:TRANSPARENT",
+    ...alarm("-P13DT15H"),
+    ...alarm("-P2DT15H"),
+    "END:VEVENT",
+    "END:VCALENDAR",
+    "",
+  ].map(fold).join("\r\n");
+}

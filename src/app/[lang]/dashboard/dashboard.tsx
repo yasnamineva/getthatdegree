@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import { InstallApp } from "@/components/install-app";
 import { MyScholarships } from "@/components/my-scholarships";
@@ -184,7 +185,7 @@ export function Dashboard() {
               return (
                 <li key={id} className="flex flex-col gap-3 py-4 sm:flex-row sm:items-center sm:justify-between">
                   <div>
-                    <Link href={`/programmes/${id}`} className="font-semibold hover:text-primary">{p.name}</Link>
+                    <Link href={`/programmes/${id}`} className="font-semibold hover:text-primary">{programmeName(p, t)}</Link>
                     <p className="text-sm text-muted">{getUniversity(p.universityId).name}</p>
                   </div>
                   <div className="flex items-center gap-4">
@@ -272,7 +273,7 @@ function ApplicationCard({ application }: { application: Application }) {
     <li className={cardClass}>
       <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <div className="min-w-0">
-          <Link href={`/applications/${p.id}`} className="font-serif text-lg font-bold hover:text-primary">{p.name}</Link>
+          <Link href={`/applications/${p.id}`} className="font-serif text-lg font-bold hover:text-primary">{programmeName(p, t)}</Link>
           <p className="text-sm text-muted">{getUniversity(p.universityId).name} · {p.applicationRoute}</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">

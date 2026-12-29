@@ -15,7 +15,7 @@ import interview from "@/data/guides/university-interview";
 import type { DateRecord, Evidence, RequirementRecord } from "@/lib/evidence";
 import { getUniversity } from "@/lib/catalog";
 import { countriesByRegion } from "@/lib/countries";
-import { isConfirmedDate } from "@/lib/deadlines";
+import { confirmedDates, isConfirmedDate, type DeadlineItem } from "@/lib/deadlines";
 import type { LetterKind, Programme } from "@/lib/types";
 
 export type GuideExercise =
@@ -43,7 +43,7 @@ const updated = "2026-12-26";
 
 export const guides: Guide[] = [
   { slug: "netherlands-numerus-fixus", photo: "country-netherlands", updated: "2026-12-28", content: numerusFixus, exercise: { kind: "checklist", items: "numerusFixus" }, closing: { country: "Netherlands", date: "2027-01-15" } },
-  { slug: "deadlines-after-january", photo: "library-desks", updated: "2026-12-28", content: stillOpen, exercise: { kind: "checklist", items: "stillOpen" }, openAfter: "2027-01-15" },
+  { slug: "deadlines-after-january", photo: "calendar-writing", updated: "2026-12-28", content: stillOpen, exercise: { kind: "checklist", items: "stillOpen" }, openAfter: "2027-01-15" },
   { slug: "motivation-letter", photo: "guide-letter", updated, content: motivation, exercise: { kind: "letter", letter: "motivation" }, asksFor: /motivation(al)? (letter|statement|essay)|letter of motivation|statement of purpose|personal letter/i },
   { slug: "portfolio", photo: "guide-portfolio", updated, content: portfolio, exercise: { kind: "checklist", items: "portfolio" }, asksFor: /portfolio/i },
   { slug: "cv", photo: "documents", updated, content: cv, exercise: { kind: "checklist", items: "cv", href: "/studio/cv" }, asksFor: /\bCV\b|résumé|\bresume\b/ },
@@ -76,7 +76,7 @@ export function programmesAsking(g: Guide, programmes: Programme[]): GuideNeed[]
   });
 }
 
-export type Closing = { programme: Programme; selection: RequirementRecord; source: Evidence; next: (DateRecord & { date: string })[] };
+export type Closing = { programme: Programme; selection: RequirementRecord; source: Evidence; deadline: DeadlineItem; next: (DateRecord & { date: string })[] };
 
 /** Programmes for a guide's `closing` table, with what follows the deadline. Only confirmed dates. */
 export function programmesClosing(g: Guide, programmes: Programme[]): Closing[] {
@@ -85,14 +85,14 @@ export function programmesClosing(g: Guide, programmes: Programme[]): Closing[] 
   return programmes.flatMap((programme) => {
     if (getUniversity(programme.universityId).country !== country) return [];
     const dates = programme.record?.dates.filter((d): d is DateRecord & { date: string } => d.status === "confirmed" && d.date !== null) ?? [];
-    const close = dates.find((d) => d.type === "application_close" && d.date === date);
+    const close = dates.find((d) => isConfirmedDate(d) && d.type === "application_close" && d.date === date);
     const selection = programme.record?.requirements.find((r) => r.type === "selection" && r.status === "sourced");
     if (!close || !selection) return [];
-    return [{ programme, selection, source: close.evidence[0], next: dates.filter((d) => d.date > date).sort((a, b) => a.date.localeCompare(b.date)) }];
+    return [{ programme, selection, source: close.evidence[0], deadline: confirmedDates(programme).find((d) => d.id === close.id)!, next: dates.filter((d) => d.date > date).sort((a, b) => a.date.localeCompare(b.date)) }];
   });
 }
 
-export type OpenRow = { date: string; label: string; applicants: string; university: ReturnType<typeof getUniversity>; programmes: Programme[]; source: Evidence };
+export type OpenRow = { date: string; label: string; applicants: string; university: ReturnType<typeof getUniversity>; programmes: Programme[]; source: Evidence; deadline: DeadlineItem };
 
 // Dates that don't apply to a Bulgarian citizen applying on their own.
 const notForUs = /need a visa$|non-EU|outside the EU|representatives/i;
@@ -113,7 +113,7 @@ export function openRows(g: Guide, programmes: Programme[]): OpenRow[] {
       const key = [d.date, university.id, d.label, d.applicantCategory].join("|");
       const row = rows.get(key);
       if (row) row.programmes.push(programme);
-      else rows.set(key, { date: d.date!, label: d.label, applicants: d.applicantCategory, university, programmes: [programme], source: d.evidence[0] });
+      else rows.set(key, { date: d.date!, label: d.label, applicants: d.applicantCategory, university, programmes: [programme], source: d.evidence[0], deadline: confirmedDates(programme).find((x) => x.id === d.id)! });
     }
   }
   return [...rows.values()].sort((a, b) => a.date.localeCompare(b.date) || a.university.name.localeCompare(b.university.name));

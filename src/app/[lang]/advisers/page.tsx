@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { ContactForm } from "@/components/contact-form";
 import { PageHero } from "@/components/hero";
+import { SidePhoto } from "@/components/side-photo";
 import { Container, Notice, SectionHeading } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
 import { pageMeta } from "@/lib/seo";
@@ -24,16 +25,18 @@ export default async function AdvisersPage() {
         title={t("Advisers")}
         lead={t("Search and planning tools for everyone. Expert assistance when you need it, with a clear scope and the price agreed before we start.")}
       />
-      <Container className="py-16 md:py-20">
-        <ul className="grid gap-10 md:grid-cols-3">
-          {services.map((s) => (
-            <li key={s.title} className="border-t-2 border-plum pt-5">
-              <h2 className="font-serif text-xl font-bold">{t(s.title)}</h2>
-              <p className="mt-2 text-muted">{t(s.text)}</p>
-            </li>
-          ))}
-        </ul>
-      </Container>
+      <section className="navy-band text-white">
+        <Container className="py-16 md:py-24">
+          <ul className="grid gap-10 md:grid-cols-3 md:gap-14">
+            {services.map((s) => (
+              <li key={s.title} className="border-t border-white/30 pt-6">
+                <h2 className="font-serif text-[23px] font-semibold leading-snug">{t(s.title)}</h2>
+                <p className="mt-3 leading-[1.6] text-white/85">{t(s.text)}</p>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
       <section className="bg-sand">
         <Container className="grid gap-12 py-16 md:grid-cols-[1fr_1.4fr] md:py-20">
           <div>
@@ -44,6 +47,7 @@ export default async function AdvisersPage() {
             <div className="mt-6 [&>p]:bg-background">
               <Notice>{t("Paid adviser services can't be booked yet.")}</Notice>
             </div>
+            <SidePhoto photo="students-talking" className="mt-8 h-[240px] md:h-[280px]" />
           </div>
           <ContactForm />
         </Container>

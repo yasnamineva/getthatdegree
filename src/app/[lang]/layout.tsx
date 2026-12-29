@@ -1,3 +1,4 @@
+import en from "@/i18n/en";
 import type { Metadata, Viewport } from "next";
 import { Onest, Playfair_Display } from "next/font/google";
 import { AssistantLoader } from "@/components/assistant-loader";
@@ -51,7 +52,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
   return (
     <html lang={locale} className={`${onest.variable} ${playfair.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
-        {locale === "bg" ? <BulgarianProvider>{page}</BulgarianProvider> : <I18nProvider locale={locale} messages={{}}>{page}</I18nProvider>}
+        {locale === "bg" ? <BulgarianProvider>{page}</BulgarianProvider> : <I18nProvider locale={locale} messages={en}>{page}</I18nProvider>}
       </body>
     </html>
   );

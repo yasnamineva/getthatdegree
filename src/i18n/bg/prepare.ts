@@ -243,9 +243,9 @@ const prepare: Messages = {
     "Официално удостоверение за съпоставимост или признаване, например оценка на дипломата или нострификация.",
   "Passport or ID card": "Паспорт или лична карта",
   "Check it's valid for your whole first year.": "Провери дали ще е валиден през цялата първа година.",
-  "Interim transcript (уверение / справка)": "Уверение или справка за оценките",
+  "Interim transcript": "Уверение или справка за оценките",
   "Grades so far, from your school, for applications before you graduate.": "Оценките досега, от училището, за кандидатури преди да завършиш.",
-  "Diploma supplement (приложение)": "Приложение към дипломата",
+  "Diploma supplement": "Приложение към дипломата",
   "The full list of grades issued with the diploma.": "Пълният списък с оценки, издаден заедно с дипломата.",
   "Secondary-school diploma": "Диплома за средно образование",
   "Issued after the Matura exams, usually in June–July.": "Издава се след матурите, обикновено през юни–юли.",
@@ -352,13 +352,13 @@ const prepare: Messages = {
 
   // Bulgarian steps
   "Ask your school for an interim transcript": "Поискай от училището уверение или справка за оценките",
-  "An уверение or справка with grades from grades 8–11 (or 9–12). Needed for applications before you graduate.":
+  "An official school certificate with your grades from grades 8–11 (or 9–12). Needed for applications before you graduate.":
     "Уверение или справка с оценките от 8. до 11. (или от 9. до 12.) клас. Трябва ти за кандидатури, преди да завършиш.",
   "Autumn of grade 12": "Есента на 12. клас",
   "Get your diploma after the Matura": "Вземи дипломата си след матурите",
   "Diploma and supplement are issued once Matura results are in.": "Дипломата и приложението ѝ се издават, след като излязат резултатите от матурите.",
   "June–July of grade 12": "Юни–юли на 12. клас",
-  "Certification by the regional education office (РУО)": "Заверка в Регионалното управление на образованието (РУО)",
+  "Certification by the regional education office": "Заверка в Регионалното управление на образованието (РУО)",
   "Confirms the school document before it can be legalised. Rules depend on the document; ask the school.":
     "Потвърждава училищния документ, преди да може да бъде легализиран. Правилата зависят от документа; попитай в училището.",
   "Right after you receive it": "Веднага щом го получиш",

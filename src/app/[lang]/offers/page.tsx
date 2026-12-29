@@ -14,7 +14,7 @@ export default async function OffersPage() {
   const t = await getT();
   return (
     <>
-      <AppHero photo="library-desks"
+      <AppHero photo="reading-letter"
         title={t("Offers and decision")}
         lead={t("Log each offer with its conditions, deadlines and deposit, then compare them side by side before you commit.")}
       />

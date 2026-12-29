@@ -1,10 +1,12 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useId, useState } from "react";
 import { SourceLine, StatusTag } from "@/components/evidence";
 import { inputClass, labelClass, selectClass } from "@/components/form";
 import Link from "@/components/link";
-import { useLocale, useT } from "@/i18n/client";
+import { useLocale } from "@/i18n/client";
+import { useScoreT } from "./english";
 import { getProgramme } from "@/lib/catalog";
 import { bestCase, differenceFrom, finishingSlots, gradeNeeded, slotKey, startYear, type FormulaResult, type Grades } from "@/lib/score";
 import type { ScoreCutoff, ScoreFormula } from "@/lib/score-types";
@@ -16,7 +18,7 @@ const NAMES = 4;
 const ROWS = 4;
 
 export function FormulaCard({ formula: f, result, grades }: { formula: ScoreFormula; result: FormulaResult; grades: Grades }) {
-  const t = useT();
+  const t = useScoreT();
   const locale = useLocale();
   const n = (x: number) => plainNumber(x, locale);
   const score = (x: number) => scoreNumber(x, locale);
@@ -30,11 +32,11 @@ export function FormulaCard({ formula: f, result, grades }: { formula: ScoreForm
     <li className="rounded-[18px] border border-line bg-background p-5">
       <div className="flex flex-wrap items-start justify-between gap-x-6 gap-y-3">
         <div className="min-w-0 flex-1 basis-[240px]">
-          <h4 lang="bg" className="break-words font-serif text-lg font-bold leading-snug">{f.specialties.slice(0, NAMES).join(", ")}</h4>
+          <h4 className="break-words font-serif text-lg font-bold leading-snug">{f.specialties.slice(0, NAMES).map((x) => t(x)).join(", ")}</h4>
           {f.specialties.length > NAMES && (
             <details className="mt-1 text-sm">
               <summary className="cursor-pointer font-semibold text-primary">{t("and {n} more", { n: f.specialties.length - NAMES })}</summary>
-              <p lang="bg" className="mt-1">{f.specialties.slice(NAMES).join(", ")}</p>
+              <p className="mt-1">{f.specialties.slice(NAMES).map((x) => t(x)).join(", ")}</p>
             </details>
           )}
           <p className="mt-2">
@@ -123,7 +125,7 @@ export function FormulaCard({ formula: f, result, grades }: { formula: ScoreForm
         <p className="mt-3 flex flex-wrap gap-x-4 gap-y-1 border-t border-line pt-3 text-sm">
           {programmes.map((p) => (
             <Link key={p.id} href={`/programmes/${p.id}`} className="font-semibold text-primary underline underline-offset-2 hover:text-primary-hover">
-              {t("See {programme}", { programme: p.name })}
+              {t("See {programme}", { programme: programmeName(p, t) })}
             </Link>
           ))}
         </p>
@@ -134,7 +136,7 @@ export function FormulaCard({ formula: f, result, grades }: { formula: ScoreForm
 
 /** "0.45 above the lowest admitted score in 2026": where a score stands, never what it will lead to. */
 function Difference({ score, cutoff }: { score: number; cutoff: ScoreCutoff }) {
-  const t = useT();
+  const t = useScoreT();
   const locale = useLocale();
   const d = differenceFrom(score, cutoff);
   const vars = { n: scoreNumber(Math.abs(d), locale), year: startYear(cutoff.academicYear) };
@@ -142,14 +144,14 @@ function Difference({ score, cutoff }: { score: number; cutoff: ScoreCutoff }) {
 }
 
 function Cutoffs({ formula: f, score }: { formula: ScoreFormula; score: number | null }) {
-  const t = useT();
+  const t = useScoreT();
   const locale = useLocale();
   const rows = [...f.cutoffs].sort((a, b) => b.academicYear.localeCompare(a.academicYear));
   const evidence = [...new Map(rows.flatMap((c) => c.evidence).map((e) => [e.url, e])).values()];
   const row = (c: ScoreCutoff, i: number) => (
     <li key={i} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-0.5 py-2">
       <span className="min-w-0 flex-1 basis-[200px]">
-        <span lang="bg" className="font-semibold">{c.specialty}</span>, {c.academicYear}
+        <span className="font-semibold">{t(c.specialty)}</span>, {c.academicYear}
         <span className="block text-muted">{cutoffText(c, t)}</span>
         {score !== null && <span className="block"><Difference score={score} cutoff={c} /></span>}
       </span>
@@ -181,7 +183,7 @@ function Cutoffs({ formula: f, score }: { formula: ScoreFormula; score: number |
 
 /** For a score with one grade missing: the lowest grade that reaches a target. */
 function GradeTool({ formula: f, grades }: { formula: ScoreFormula; grades: Grades }) {
-  const t = useT();
+  const t = useScoreT();
   const locale = useLocale();
   const id = useId();
   const slots = finishingSlots(f, grades);
@@ -222,7 +224,7 @@ function GradeTool({ formula: f, grades }: { formula: ScoreFormula; grades: Grad
       </div>
       {typed === null && suggested && (
         <p id={`${id}-hint`} className="mt-2 text-muted">
-          {t("We filled in a past lowest score: {what}. You can change it.", { what: [suggested.specialty, suggested.academicYear, cutoffText(suggested, t)].filter(Boolean).join(", ") })}
+          {t("We filled in a past lowest score: {what}. You can change it.", { what: [t(suggested.specialty), suggested.academicYear, cutoffText(suggested, t)].filter(Boolean).join(", ") })}
         </p>
       )}
       <p aria-live="polite" className="mt-3 rounded-full bg-primary/5 px-4 py-3 font-semibold">

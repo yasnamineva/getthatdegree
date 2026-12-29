@@ -62,7 +62,7 @@ export default async function IndependencePage() {
   const locale = await getLocale();
   return (
     <>
-      <PageHero photo="arcade" title={t("Who pays us")} lead={t("Students and parents, and only for optional help. Universities can't pay us for anything that affects what you see.")} />
+      <PageHero photo="parent-teen" title={t("Who pays us")} lead={t("Students and parents, and only for optional help. Universities can't pay us for anything that affects what you see.")} />
 
       <Container className="grid gap-12 py-16 md:grid-cols-2 md:py-20">
         <section>
@@ -129,8 +129,10 @@ export default async function IndependencePage() {
 
       <section className="bg-sand">
         <Container className="py-16 md:py-20">
-          <SectionHeading title={t("If this ever changes")} lead={t("We don't plan to change it. If we ever did, we would publish these things on this page before the change starts, and label every place it affects.")} />
-          <ul className="mt-6 list-disc space-y-3 pl-5 leading-[1.6] marker:text-primary">
+          <div className="grid gap-8 md:grid-cols-2 md:gap-16">
+            <SectionHeading title={t("If this ever changes")} lead={t("We don't plan to change it. If we ever did, we would publish these things on this page before the change starts, and label every place it affects.")} />
+            <div>
+          <ul className="list-disc space-y-3 pl-5 leading-[1.6] marker:text-primary">
             {disclosure.map((d) => (
               <li key={d}>{t(d)}</li>
             ))}
@@ -139,6 +141,8 @@ export default async function IndependencePage() {
             {t("The same goes for money from anyone else, such as language schools, translators or banks. We have no paid agreements with them today.")}
           </p>
           <p className="mt-6 text-sm text-muted">{t("Policy date: {date}", { date: formatDate(policyDate, locale) })}</p>
+            </div>
+          </div>
         </Container>
       </section>
 

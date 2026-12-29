@@ -15,8 +15,31 @@ const app = (programmeId: string, status: StudentState["applications"][number]["
 const details = (grade: number, averageGrade: number, extra: Partial<StudentState["details"]> = {}) =>
   ({ grade, averageGrade, grades: [], languages: [], tests: [], activities: [], ...extra }) as StudentState["details"];
 
+const inEnglish: Record<string, string> = {
+  "Мария Иванова": "Maria Ivanova",
+  "Георги Петров": "Georgi Petrov",
+  "Виктория Стоянова": "Viktoria Stoyanova",
+  "Николай Димитров": "Nikolay Dimitrov",
+  "Елена Колева": "Elena Koleva",
+  "Александър Тодоров": "Aleksandar Todorov",
+  "Йоана Михайлова": "Yoana Mihaylova",
+  "Калоян Василев": "Kaloyan Vasilev",
+  "12а": "12A",
+  "12б": "12B",
+  "11а": "11A",
+  "11б": "11B",
+  "Олимпиада по информатика": "Informatics olympiad",
+  "Областен кръг, 2026; второ място в област Пловдив.": "Regional round, 2026; second place in Plovdiv region.",
+};
+
 /** `now` can be fixed, so the example on /schools doesn't change with the build date. */
-export function demoStudents(now = Date.now()): DemoStudent[] {
+export function demoStudents(locale: string, now = Date.now()): DemoStudent[] {
+  const students = bulgarianStudents(now);
+  if (locale === "bg") return students;
+  return JSON.parse(JSON.stringify(students), (_, value) => (typeof value === "string" ? (inEnglish[value] ?? value) : value));
+}
+
+function bulgarianStudents(now: number): DemoStudent[] {
   const daysAgo = (n: number) => new Date(now - n * 86_400_000).toISOString();
   return [
     {

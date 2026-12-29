@@ -42,7 +42,7 @@ const ehic: DepartureItem = {
   id: "ehic",
   stage: "money",
   title: "Get your European Health Insurance Card (EHIC)",
-  detail: "It's free from your regional health insurance office (РЗОК) and covers necessary care in the EU while you stay insured in Bulgaria.",
+  detail: "It's free from your regional health insurance office and covers necessary care in the EU while you stay insured in Bulgaria.",
   href: "https://www.nhif.bg/",
 };
 

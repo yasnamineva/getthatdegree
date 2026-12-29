@@ -156,7 +156,6 @@ body {
   /* Starts partly open, so the main photo counts as loaded straight away. */
   .intro-photo { animation: intro-photo 1300ms var(--ease) backwards; }
   .intro-photo img { animation: motion-settle 1700ms var(--ease) backwards; }
-  .intro-banner img { animation: motion-settle 1900ms var(--ease) backwards; }
   .intro-inset { animation: motion-rise 900ms var(--ease) 450ms backwards; }
   .intro-bar { animation: intro-bar 1000ms var(--ease) backwards; }
 
@@ -178,7 +177,7 @@ body {
       animation: motion-unveil 1100ms var(--ease) var(--m-delay, 1ms) backwards paused, motion-settle 1500ms var(--ease) var(--m-delay, 1ms) backwards paused, parallax linear both;
       animation-timeline: auto, auto, --photo;
     }
-    :is(.intro-photo, .intro-banner).parallax img {
+    .intro-photo.parallax img {
       animation: motion-settle 1700ms var(--ease) backwards, parallax linear both;
       animation-timeline: auto, --photo;
     }
@@ -188,6 +187,39 @@ body {
 }
 @keyframes intro-photo { from { clip-path: inset(14% 10% 14% 10% round 26px); } to { clip-path: inset(0 round 26px); } }
 @keyframes intro-bar { from { transform: translateX(60%); } }
+
+/* Cards in up to three columns. The last row always fills the width, however many cards there are. */
+.card-grid { display: grid; }
+@media (min-width: 640px) {
+  .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .card-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (min-width: 1024px) {
+  .card-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .card-grid > *, .card-grid > :last-child:nth-child(odd) { grid-column: span 2; }
+  .card-grid > :nth-last-child(2):nth-child(3n + 1), .card-grid > :last-child:nth-child(3n + 2) { grid-column: span 3; }
+  .card-grid > :last-child:nth-child(3n + 1) { grid-column: 1 / -1; }
+}
+
+/* Search in the navigation bar: a round icon that opens to the left, over the links. */
+.header-search { position: relative; width: 36px; height: 36px; }
+.header-search-pill { position: absolute; top: 0; right: 0; z-index: 10; display: flex; width: 36px; height: 36px; overflow: hidden; border-radius: 999px; color: #fff; }
+.header-search-input { min-width: 0; flex: 1; background: transparent; font-size: 15px; opacity: 0; }
+.header-search-input::placeholder { color: var(--color-muted); }
+.header-search:hover .header-search-pill,
+.header-search:focus-within .header-search-pill,
+.header-search:has(input:not(:placeholder-shown)) .header-search-pill { width: 320px; background: #fff; color: var(--color-foreground); box-shadow: 0 0 0 4px var(--color-primary); }
+.header-search:hover .header-search-input,
+.header-search:focus-within .header-search-input,
+.header-search:has(input:not(:placeholder-shown)) .header-search-input { padding-left: 18px; opacity: 1; }
+.header-search:focus-within .header-search-pill { box-shadow: 0 0 0 4px var(--color-primary), 0 0 0 6px #fff; }
+.header-search-input:focus { outline: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .header-search-pill { transition: width 320ms var(--ease), background-color 160ms, color 160ms; }
+  .header-search-input { transition: opacity 200ms; }
+  /* A short wait, so passing over the icon doesn't cover the links. */
+  .header-search:hover .header-search-pill { transition-delay: 120ms; }
+}
 
 /* A strip that keeps moving; it stops under the pointer, on focus and with its button. */
 .marquee { overflow: hidden; }
@@ -240,7 +272,19 @@ body {
 
 /* Dark panel for the most important box on a page. */
 .navy-band {
+  position: relative;
+  isolation: isolate;
   background-color: var(--navy);
+}
+/* The same fine lines as on the home page's blue panels. */
+.navy-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: url("/contours.svg") center / cover;
+  opacity: 0.13;
 }
 
 /* Native selects with the site's arrow instead of the OS chevron. */

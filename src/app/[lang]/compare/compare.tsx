@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import { useSearchParams } from "next/navigation";
 import { useState, type ReactNode } from "react";
@@ -153,7 +154,7 @@ export function Compare() {
               {getUniversity(p.universityId).name}
               <button
                 type="button"
-                aria-label={t("Remove {name}", { name: p.name })}
+                aria-label={t("Remove {name}", { name: programmeName(p, t) })}
                 onClick={() => setPicked(ids.filter((x) => x !== id))}
                 className="flex h-6 w-6 items-center justify-center rounded-full hover:bg-black/10"
               >
@@ -174,7 +175,7 @@ export function Compare() {
               const p = getProgramme(id)!;
               return (
                 <option key={id} value={id}>
-                  {getUniversity(p.universityId).name} · {p.name}
+                  {getUniversity(p.universityId).name} · {programmeName(p, t)}
                 </option>
               );
             })}
@@ -205,7 +206,7 @@ export function Compare() {
                   <th key={f.p.id} scope="col" className="min-w-[200px] border-l border-line p-4 font-semibold sm:p-5">
                     <p className="text-xs font-semibold uppercase tracking-[0.1em] text-plum">{f.u.name}</p>
                     <Link href={`/programmes/${f.p.id}`} className="mt-1 block font-serif text-lg font-bold leading-snug hover:text-primary-hover">
-                      {f.p.name}
+                      {programmeName(f.p, t)}
                     </Link>
                   </th>
                 ))}

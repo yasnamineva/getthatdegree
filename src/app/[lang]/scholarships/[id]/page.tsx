@@ -5,6 +5,9 @@ import { SourceLine } from "@/components/evidence";
 import Link from "@/components/link";
 import { PhotoHero } from "@/components/photo-hero";
 import { SaveScholarship, ScholarshipDocuments } from "@/components/save-scholarship";
+import { RemindMe } from "@/components/remind-me";
+import { calendarEntry } from "@/lib/calendar";
+import { scholarshipDeadlines } from "@/lib/deadlines";
 import { DeadlineText } from "@/components/scholarship-deadline";
 import { Container, Notice } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
@@ -63,6 +66,7 @@ export default async function ScholarshipPage({ params }: PageProps<"/[lang]/sch
   const documents = documentsOf(s);
   const awards = s.awards.filter((a) => a.status === "sourced");
   const dates = s.dates.filter((d) => d.date || d.last);
+  const confirmed = new Map(scholarshipDeadlines([s.id]).map((d) => [d.id, d]));
   const guides = guidesFor(s);
   const university = s.universityId ? getUniversity(s.universityId) : undefined;
   const places = s.countries.map((name) => ({ name, country: getCountry(name), programmes: programmesInCountry(name).filter((p) => s.levels.includes(p.level)).length }));
@@ -141,6 +145,7 @@ export default async function ScholarshipPage({ params }: PageProps<"/[lang]/sch
                     {!d.date && <p className="mt-1 text-sm">{t("This was the last round. We check the official page at least once a month for the next date.")}</p>}
                     {d.note && <p className="mt-1 text-sm">{t(d.note)}</p>}
                     <div className="mt-3"><SourceLine evidence={d.evidence} kind="date" /></div>
+                    {confirmed.has(d.id) && <div className="mt-3"><RemindMe small entry={calendarEntry(confirmed.get(d.id)!, t, locale)} /></div>}
                   </li>
                 ))}
               </ul>

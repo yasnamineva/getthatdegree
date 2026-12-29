@@ -26,7 +26,7 @@ export default function PrivacyPage() {
         { heading: "What is not switched on yet", text: "Accounts, the AI assistant and coaches, error reports, email reminders and payments don't work yet, so they collect nothing. Before we switch on any of them, this page will say what data it uses, why, who receives it and how long we keep it. Where the law asks for your consent, we'll ask first." },
         { heading: "If you are under 18", text: "You can use the site as it is now. When accounts open, anyone under 14 will need a parent's consent, as Bulgarian law requires." },
         { heading: "Your rights", text: "Under the GDPR you can ask to see, correct, delete, limit or move your personal data, and you can object to its use. Write to the address at the bottom of this page. We make no automatic decisions about you. You can also complain to the data protection authority in your country. In Bulgaria that is:", links: [{ label: "Commission for Personal Data Protection, 2 Prof. Tsvetan Lazarov Blvd, Sofia 1592", href: "https://cpdp.bg/" }] },
-        { heading: "Links to other sites", text: "We link to universities and other official pages. When you open one, its own privacy policy applies." },
+        { heading: "Links to other sites", text: "We link to universities and other official pages. When you open one, its own privacy policy applies. If you choose Google Calendar under \"Remind me\", Google receives the name and date of that deadline." },
       ]}
     />
   );

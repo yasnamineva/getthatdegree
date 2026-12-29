@@ -2,7 +2,8 @@
 
 import { useState, type ReactNode } from "react";
 import { labelClass } from "@/components/form";
-import { useLocale, useT } from "@/i18n/client";
+import { useLocale } from "@/i18n/client";
+import { useScoreT } from "./english";
 import { getUniversity } from "@/lib/catalog";
 import { maturaLevels, parseGrade, scaleRange, slotKey, type Slot } from "@/lib/score";
 import { levelText, subjectText } from "./labels";
@@ -15,7 +16,7 @@ type Props = {
 };
 
 export function GradesForm({ slots, values, onType }: Props) {
-  const t = useT();
+  const t = useScoreT();
   const of = (kind: Slot["kind"]) => slots.filter((s) => s.kind === kind);
   // One row per subject: the levels of a matura are a choice, not separate exams.
   const maturas = new Map<string, Slot[]>();
@@ -30,7 +31,7 @@ export function GradesForm({ slots, values, onType }: Props) {
   return (
     <div className="grid items-start gap-5 lg:grid-cols-3">
       {of("matura").length > 0 && (
-        <Group title={t("Matura (ДЗИ)")} hint={t("Only the exams you took or plan to take.")}>
+        <Group title={t("Matura")} hint={t("Only the exams you took or plan to take.")}>
           {[...maturas.values()].map((levels) => {
             const exam: Slot = { ...levels[0], name: undefined };
             return levels.some((l) => l.name) && exam.subject !== "other" ? (
@@ -70,7 +71,7 @@ function Group({ title, hint, children }: { title: string; hint: string; childre
 }
 
 function ExamGroup({ name, filled, open, children }: { name: string; filled: number; open: boolean; children: ReactNode }) {
-  const t = useT();
+  const t = useScoreT();
   const [shown, setShown] = useState<boolean | null>(null);
   return (
     <details open={shown ?? (open || filled > 0)} onToggle={(e) => setShown(e.currentTarget.open)} className="border-t border-line pt-3">
@@ -84,7 +85,7 @@ function ExamGroup({ name, filled, open, children }: { name: string; filled: num
 }
 
 function LevelRow({ exam, names, values, onType }: { exam: Slot; names: string[]; values: Props["values"]; onType: Props["onType"] }) {
-  const t = useT();
+  const t = useScoreT();
   const at = (name: string): Slot => (name ? { ...exam, name } : exam);
   const [picked, setPicked] = useState("");
   // The level is part of the key a grade is stored under, so a filled-in grade already says it.
@@ -121,7 +122,7 @@ type RowProps = {
 };
 
 function GradeRow({ slot, storeAs, value, onType, children }: RowProps) {
-  const t = useT();
+  const t = useScoreT();
   const locale = useLocale();
   // Complain after the student leaves the field, not while they type "5" on the way to "5.50".
   const [left, setLeft] = useState(true);

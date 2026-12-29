@@ -6,6 +6,7 @@ import { Container, SectionHeading } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
 import { getUniversity } from "@/lib/catalog";
 import type { Evidence } from "@/lib/evidence";
+import { scoreNames } from "@/lib/score-names";
 import { scoreFormulas } from "@/lib/scores";
 import { pageMeta } from "@/lib/seo";
 import { Calculator } from "./calculator";
@@ -39,15 +40,16 @@ const covered = [...new Set(scoreFormulas.map((f) => f.universityId))]
 
 export default async function ScorePage() {
   const t = await getT();
+  const locale = await getLocale();
   const steps = [
     { title: t("It is a sum"), text: t("The university multiplies your exam grades by a number called a coefficient, then usually adds grades from your diploma. Each university and speciality has its own formula, so your score is different in each one.") },
-    { title: t("A matura can count as an exam"), text: t("Many universities accept a matura (ДЗИ) grade in place of their own entrance exam. If you have both, Sofia University, for example, uses the one that gives you the higher score.") },
+    { title: t("A matura can count as an exam"), text: t("Many universities accept a matura grade in place of their own entrance exam. If you have both, Sofia University, for example, uses the one that gives you the higher score.") },
     { title: t("The highest scores go first"), text: t("The university puts everyone in order from the highest score down and offers places in rounds. The score of the last person who gets a place is the lowest admitted score. Nobody knows it in advance.") },
   ];
   return (
     <>
-      <AppHero photo="lecture-seats"
-        title={t("Work out your admission score (бал)")}
+      <AppHero photo="grades-calculator"
+        title={t("Work out your admission score")}
         lead={t("Enter your grades once and see your score at Bulgarian universities. We use the formula each university has published and link to it.")}
       />
 
@@ -92,7 +94,7 @@ export default async function ScorePage() {
                 <h3 className="font-serif text-lg font-bold">
                   <Link href={`/universities/${university.id}`} className="hover:text-primary">{university.name}</Link>
                 </h3>
-                <p lang="bg" className="mt-2 break-words text-sm leading-[1.6]">{specialties.join(", ")}</p>
+                <p className="mt-2 break-words text-sm leading-[1.6]">{specialties.map((x) => (locale === "en" && scoreNames[x]) || t(x)).join(", ")}</p>
               </section>
             ))}
           </div>

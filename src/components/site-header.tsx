@@ -3,6 +3,7 @@
 import Link from "@/components/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { HeaderSearch, SearchIcon } from "@/components/header-search";
 import { Icon } from "@/components/icons";
 import { Logo } from "@/components/logo";
 import { mainNav, moreNav, moreNavGroups } from "@/lib/site";
@@ -12,13 +13,15 @@ import { useT } from "@/i18n/client";
 import { stripLocale } from "@/i18n/config";
 import { LanguageSwitch } from "@/components/language-switch";
 
-// Logo on white, sections on the blue bar. Search is in the footer and on /universities.
+// Logo on white, sections and programme search on the blue bar.
 export function SiteHeader() {
   const fullPathname = usePathname();
   const pathname = stripLocale(fullPathname);
   const t = useT();
   const [moreOpen, setMoreOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
+  /** The phone menu was opened with the search icon. */
+  const [mobileSearch, setMobileSearch] = useState(false);
   const [lastPathname, setLastPathname] = useState(pathname);
   const moreRef = useRef<HTMLLIElement>(null);
   const hasProfile = Boolean(useStudent().profile);
@@ -135,6 +138,18 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-1.5 text-white lg:ml-2">
+          <HeaderSearch expanding className="hidden lg:block" />
+          <button
+            type="button"
+            className="hidden h-9 w-9 items-center justify-center rounded-full hover:bg-white/15 min-[360px]:max-lg:inline-flex"
+            aria-label={t("Search programmes")}
+            onClick={() => {
+              setMobileSearch(true);
+              setMobileOpen(true);
+            }}
+          >
+            <SearchIcon />
+          </button>
           <LanguageSwitch />
           <Link href={accountHref} className="hidden h-9 items-center gap-2 whitespace-nowrap rounded-full bg-cyan px-4 text-[15px] font-semibold text-foreground hover:bg-white sm:inline-flex">
             <Icon name="user" className="h-4 w-4 text-primary" /> {accountLabel}
@@ -144,7 +159,10 @@ export function SiteHeader() {
             className="rounded-full p-2 hover:bg-white/15 lg:hidden"
             aria-label={mobileOpen ? t("Close menu") : t("Open menu")}
             aria-expanded={mobileOpen}
-            onClick={() => setMobileOpen((v) => !v)}
+            onClick={() => {
+              setMobileSearch(false);
+              setMobileOpen((v) => !v);
+            }}
           >
             <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden>
               <path d={mobileOpen ? "M6 6l12 12M18 6L6 18" : "M4 7h16M4 12h16M4 17h16"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
@@ -157,6 +175,7 @@ export function SiteHeader() {
 
       {mobileOpen && (
         <nav aria-label={t("Mobile")} className="menu-in max-h-[calc(100dvh-72px)] overflow-y-auto border-t border-line bg-white px-4 pb-8 pt-3 lg:hidden">
+          <HeaderSearch key={String(mobileSearch)} autoFocus={mobileSearch} onSearch={() => setMobileOpen(false)} className="my-2" />
           <ul>
             {mainNav.map((link) => (
               <li key={link.href}>

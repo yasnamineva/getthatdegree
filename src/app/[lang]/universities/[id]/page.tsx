@@ -1,3 +1,4 @@
+import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
@@ -93,7 +94,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
                     <VerificationBadge status={p.status} />
                   </div>
                   <h3 className="mt-2 font-serif text-lg font-bold leading-snug">
-                    <Link href={`/programmes/${p.id}`} className="hover:text-primary">{p.name}</Link>
+                    <Link href={`/programmes/${p.id}`} className="hover:text-primary">{programmeName(p, t)}</Link>
                   </h3>
                   <p className="mt-2 text-sm">
                     {teachingLanguage(p, t)} · {t("Tuition")}: {tuitionText(p, t, locale)}

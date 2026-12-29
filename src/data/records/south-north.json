@@ -773,7 +773,7 @@
       {
         "id": "mathematics-b",
         "type": "subject",
-        "summary": "You need Mathematics at Danish level B, which CBS matches to Mathematics studied as a profiled subject (профилирана подготовка), passed with at least 3.",
+        "summary": "You need Mathematics at Danish level B, which CBS matches to Mathematics studied as a profiled subject, passed with at least 3.",
         "mandatory": "required",
         "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
         "status": "sourced",

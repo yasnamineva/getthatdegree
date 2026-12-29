@@ -101,7 +101,7 @@ const decide: Messages = {
   "Accept one offer on OUAC by the date in the offer. Ontario universities can't make you reply before 1 June unless you applied for an early programme.":
     "Приеми една оферта в OUAC до датата в нея. Университетите в Онтарио не могат да искат отговор преди 1 юни, освен ако не си кандидатствал за програма с ранен срок.",
   "Bulgaria: confirm after the ranking": "България: потвърждаване след класирането",
-  "After each ranking (класиране), confirm your place by enrolling and paying the semester fee by the date announced. If you don't, the place goes to the next student in the following ranking.":
+  "After each ranking, confirm your place by enrolling and paying the semester fee by the date announced. If you don't, the place goes to the next student in the following ranking.":
     "След всяко класиране потвърди мястото си, като се запишеш и платиш семестриалната такса в обявения срок. Иначе мястото отива при следващия студент в следващото класиране.",
   "Reply by the date in your offer": "Отговори до датата в офертата",
   "Accept in the university's portal or by the method in the offer letter, pay any deposit, and decline the offers you won't take so others can get those places.":
@@ -244,7 +244,7 @@ const decide: Messages = {
   "Most cities have a Bulgarian student society. They're the quickest way to get local tips.":
     "В повечето градове има българско студентско общество. Така най-бързо ще научиш полезните местни неща.",
   "Get your European Health Insurance Card (EHIC)": "Вземи Европейска здравноосигурителна карта (ЕЗОК)",
-  "It's free from your regional health insurance office (РЗОК) and covers necessary care in the EU while you stay insured in Bulgaria.":
+  "It's free from your regional health insurance office and covers necessary care in the EU while you stay insured in Bulgaria.":
     "Безплатна е от районната здравноосигурителна каса (РЗОК) и покрива необходимата медицинска помощ в ЕС, докато си осигурен в България.",
   "Start looking for housing now": "Започни да търсиш квартира веднага",
   "Rooms are scarce in most Dutch student cities. Apply for university housing the day you accept, never pay before seeing a contract, and watch for scams.":

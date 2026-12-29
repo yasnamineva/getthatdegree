@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import type { CSSProperties, ReactNode } from "react";
 import { Icon } from "@/components/icons";
@@ -91,7 +92,7 @@ export function Requirements() {
         <p className="flex gap-2 text-sm text-muted">
           <Icon name="alert" className="h-5 w-5 shrink-0" />
           {t("We haven't confirmed the language requirement for {programmes}. Check each official page.", {
-            programmes: req.noLanguage.map((p) => p.name).join(", "),
+            programmes: req.noLanguage.map((p) => programmeName(p, t)).join(", "),
           })}
         </p>
       )}
@@ -136,7 +137,7 @@ function LanguageCard({ r, index }: { r: LanguageRequirement; index: number }) {
         <ul className="mt-1 space-y-0.5 text-sm text-foreground/80">
           {r.programmes.slice(0, 4).map((p) => (
             <li key={p.id} className="truncate">
-              {p.name} · {universityName(p)}
+              {programmeName(p, t)} · {universityName(p)}
             </li>
           ))}
           {r.programmes.length > 4 && <li className="text-muted">{t("and {n} more", { n: r.programmes.length - 4 })}</li>}
@@ -167,7 +168,7 @@ function AdmissionRow({ r, index }: { r: AdmissionRequirement; index: number }) 
       <div className="min-w-0">
         <p className="font-semibold">{t(r.text)}</p>
         <p className="truncate text-sm text-muted">
-          {r.programme.name} · {universityName(r.programme)}
+          {programmeName(r.programme, t)} · {universityName(r.programme)}
         </p>
         {r.options.length > 0 ? (
           <div className="mt-2 flex flex-wrap gap-1.5">

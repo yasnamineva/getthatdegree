@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useState } from "react";
 import Link from "@/components/link";
 import { Icon } from "@/components/icons";
@@ -215,7 +216,7 @@ function Waiting({ applications, onDecision }: { applications: Application[]; on
           return (
             <li key={a.programmeId} className="flex flex-wrap items-center justify-between gap-3 py-3">
               <span className="min-w-0">
-                <span className="block font-semibold">{p.name}</span>
+                <span className="block font-semibold">{programmeName(p, t)}</span>
                 <span className="block text-sm text-muted">{getUniversity(p.universityId).name}</span>
               </span>
               <span className="flex flex-wrap gap-2">
@@ -268,7 +269,7 @@ function OfferCard({ application, offer, onDecision }: { application: Applicatio
             </span>
           )}
           <h3 className="mt-3 font-serif text-xl font-bold leading-snug">
-            <Link href={`/programmes/${programme.id}`} className="hover:text-primary">{programme.name}</Link>
+            <Link href={`/programmes/${programme.id}`} className="hover:text-primary">{programmeName(programme, t)}</Link>
           </h3>
           <p className="text-sm text-muted">{university.name} · {t(university.city)}, {t(university.country)}</p>
         </div>
@@ -482,7 +483,7 @@ function DecisionHelper({ weights, scored }: { weights: DecisionWeights; scored:
         </div>
         <ol className="space-y-4">
           {scored.map((s, i) => (
-            <li key={s.application.programmeId} className={`rounded-[4px] border p-5 ${i === 0 ? "border-primary shadow-[0_0_0_1px_var(--primary)]" : "border-line"}`}>
+            <li key={s.application.programmeId} className={`rounded-[18px] border p-5 ${i === 0 ? "border-primary shadow-[0_0_0_1px_var(--primary)]" : "border-line"}`}>
               <div className="flex items-start justify-between gap-4">
                 <div className="min-w-0">
                   <p className="font-serif text-lg font-bold leading-snug">

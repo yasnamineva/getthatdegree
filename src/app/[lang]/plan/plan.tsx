@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useSyncExternalStore } from "react";
 import { InstallApp } from "@/components/install-app";
 import Link from "@/components/link";
@@ -94,7 +95,7 @@ export function Plan() {
                   return (
                     <li key={p.id} className="flex items-start justify-between gap-4 py-3">
                       <div className="min-w-0">
-                        <Link href={started ? `/applications/${p.id}` : `/programmes/${p.id}`} className="font-semibold hover:text-primary">{p.name}</Link>
+                        <Link href={started ? `/applications/${p.id}` : `/programmes/${p.id}`} className="font-semibold hover:text-primary">{programmeName(p, t)}</Link>
                         <p className="text-sm text-muted">{t(university.name)}, {t(university.country)}</p>
                       </div>
                       <span className="shrink-0 text-sm font-semibold text-plum">{started ? t("Applying") : t("Shortlisted")}</span>

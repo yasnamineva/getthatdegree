@@ -224,7 +224,7 @@ const organise: Messages = {
 
   // Application routes
   "Bulgarian university admission": "Прием в български университет",
-  "Each Bulgarian university runs its own admission campaign (кандидатстудентска кампания) with an online candidate portal. Places are allocated by a competitive score built from entrance exams and/or matriculation (Matura) results and school grades, in several ranking rounds.":
+  "Each Bulgarian university runs its own admission campaign with an online candidate portal. Places are allocated by a competitive score built from entrance exams and/or matriculation (Matura) results and school grades, in several ranking rounds.":
     "Всеки български университет провежда собствена кандидатстудентска кампания с онлайн портал за кандидати. Местата се разпределят по състезателен бал от приемни изпити и/или ДЗИ и оценки от дипломата, в няколко класирания.",
   "Apply to each university separately. Within one university you can usually rank several programmes in one application.":
     "Кандидатстваш във всеки университет поотделно. В един университет обикновено подреждаш няколко специалности в едно заявление.",

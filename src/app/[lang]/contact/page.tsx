@@ -58,7 +58,7 @@ export default async function ContactPage() {
           <h2 className="font-serif text-2xl font-semibold">{t("Maybe you don't need to wait")}</h2>
           <ul className="mt-6 grid gap-4 md:grid-cols-3">
             {quick.map((x) => (
-              <li key={x.q} className="rounded-[24px] bg-white p-6">
+              <li key={x.q} className="rounded-[26px] bg-white p-6">
                 <h3 className="font-serif text-lg font-bold">{t(x.q)}</h3>
                 <p className="mt-2 leading-[1.6] text-muted">{t(x.a)}</p>
                 <Link href={x.href} className="mt-4 inline-block font-semibold text-primary underline underline-offset-2">{t(x.link)}</Link>

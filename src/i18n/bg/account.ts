@@ -73,6 +73,14 @@ const account: Messages = {
   "Withdraw consent? Your child's data will stop syncing to their account.": "Да оттеглите ли съгласието? Данните на детето ви вече няма да се синхронизират с профила му.",
   "You're under 14, so Bulgarian law asks a parent or guardian to agree before we store your data. Until then everything stays in this browser.": "Под 14 години си, затова българският закон изисква родител или настойник да се съгласи, преди да запазим данните ти. Дотогава всичко остава в този браузър.",
   "Your account": "Твоят профил",
+  "Keep your plan on every device": "Планът ти на всяко устройство",
+  "Open my plan": "Отвори моя план",
+  "Without an account": "Без профил",
+  "Your shortlist, plan and letters stay in this browser only. Clearing its data deletes them.": "Списъкът, планът и писмата ти остават само в този браузър. Ако изчистиш данните му, се изтриват.",
+  "With an account": "С профил",
+  "The same things open on your phone and your computer. You can delete everything at any time.": "Същите неща се отварят и на телефона, и на компютъра. Можеш да изтриеш всичко по всяко време.",
+  "If you are under 14": "Ако си под 14 години",
+  "A parent has to agree before anything is saved in an account.": "Родител трябва да се съгласи, преди нещо да се запази в профил.",
   "Your child": "Вашето дете",
   "Your child is asking for your consent": "Детето ви иска вашето съгласие",
   "Your data": "Твоите данни",
@@ -80,6 +88,13 @@ const account: Messages = {
   "Your parent has agreed. Your data now syncs to your account.": "Родителят ти се съгласи. Данните ти вече се синхронизират с профила.",
   "or": "или",
   "Date of birth": "Дата на раждане",
+  "See your child's plan": "Вижте плана на детето си",
+  "Your child invites you": "Детето ви кани",
+  "They enter your email in their account. You get a request there.": "То въвежда имейла ви в профила си. Там получавате заявка.",
+  "You agree or refuse": "Съгласявате се или отказвате",
+  "You can change your mind at any time.": "Можете да промените решението си по всяко време.",
+  "You follow the plan": "Следите плана",
+  "Shortlist, applications and deadlines, on one page.": "Списък, кандидатури и крайни срокове на една страница.",
 };
 
 export default account;

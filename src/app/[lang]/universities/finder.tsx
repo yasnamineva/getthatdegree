@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { Photo } from "@/components/photo";
@@ -194,7 +195,7 @@ export function Finder({ countries, fields }: Props) {
                 type="button"
                 aria-pressed={filters.view === v}
                 onClick={() => apply({ view: v })}
-                className={`rounded-[4px] px-4 py-2 text-sm font-semibold transition-colors ${filters.view === v ? "bg-primary text-white" : "hover:text-primary"}`}
+                className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${filters.view === v ? "bg-primary text-white" : "hover:text-primary"}`}
               >
                 {v === "programmes" ? t("Programmes") : t("Universities")}
               </button>
@@ -223,7 +224,7 @@ export function Finder({ countries, fields }: Props) {
             {active ? t("Filters ({n})", { n: active }) : t("Filters")}
             <span aria-hidden>{open ? "−" : "+"}</span>
           </button>
-          <div id="finder-filters" className={`${open ? "" : "hidden"} mt-3 space-y-5 rounded-[4px] border border-line bg-background p-5 lg:mt-0 lg:block`}>
+          <div id="finder-filters" className={`${open ? "" : "hidden"} mt-3 space-y-5 rounded-[18px] border border-line bg-background p-5 lg:sticky lg:top-24 lg:mt-0 lg:block lg:max-h-[calc(100vh-120px)] lg:overflow-y-auto`}>
             <fieldset>
               <legend className="mb-1.5 text-sm font-semibold text-muted">{t("Country")}</legend>
               <div className="-mx-1 max-h-[230px] space-y-0.5 overflow-y-auto px-1">
@@ -439,7 +440,7 @@ function ProgrammeCard({ programme: p, fit, euCitizen, today, comparing, full, o
         {fit && <FitTag fit={fit.fit} />}
       </div>
       <h3 className="mt-2 font-serif text-xl font-bold leading-snug">
-        <Link href={`/programmes/${p.id}`} className="hover:text-primary">{p.name}</Link>
+        <Link href={`/programmes/${p.id}`} className="hover:text-primary">{programmeName(p, t)}</Link>
       </h3>
       <p className="mt-1 text-sm text-muted">
         <Link href={`/universities/${u.id}`} className="underline-offset-2 hover:text-primary hover:underline">{u.name}</Link> · {t(u.city)}
@@ -456,7 +457,7 @@ function ProgrammeCard({ programme: p, fit, euCitizen, today, comparing, full, o
         <Link href={`/programmes/${p.id}`} className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-white hover:bg-primary-hover">{t("See details")}</Link>
         <ShortlistButton programmeId={p.id} compact />
         <label className={`flex items-center gap-2 text-sm font-semibold ${full && !comparing ? "text-muted" : ""}`}>
-          <input type="checkbox" checked={comparing} disabled={full && !comparing} onChange={onCompare} aria-label={t("Compare {name}", { name: `${p.name}, ${u.name}` })} className="h-4 w-4 accent-primary" />
+          <input type="checkbox" checked={comparing} disabled={full && !comparing} onChange={onCompare} aria-label={t("Compare {name}", { name: `${programmeName(p, t)}, ${u.name}` })} className="h-4 w-4 accent-primary" />
           {t("Compare")}
         </label>
       </div>
@@ -486,7 +487,7 @@ function UniversityCard({ group: { university: u, programmes: list }, euCitizen,
           {list.map((p) => (
             <li key={p.id} className="flex gap-2 text-sm">
               <span aria-hidden className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
-              <Link href={`/programmes/${p.id}`} className="min-w-0 hover:text-primary hover:underline">{p.name}</Link>
+              <Link href={`/programmes/${p.id}`} className="min-w-0 hover:text-primary hover:underline">{programmeName(p, t)}</Link>
             </li>
           ))}
         </ul>

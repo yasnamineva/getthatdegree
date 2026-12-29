@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useCallback, useEffect, useState } from "react";
 import Link from "@/components/link";
 import { Icon } from "@/components/icons";
@@ -56,7 +57,7 @@ export function ParentSuggestions() {
             <li key={s.id} className="rise-in flex flex-wrap items-center justify-between gap-4 rounded-[18px] bg-sand/60 p-4">
               <div className="min-w-0">
                 <Link href={`/programmes/${p.id}`} className="font-semibold hover:text-primary-hover">
-                  {p.name}
+                  {programmeName(p, t)}
                 </Link>
                 <p className="text-sm text-muted">{getUniversity(p.universityId).name}</p>
                 {s.note && <p className="mt-1 text-sm italic">“{s.note}”</p>}

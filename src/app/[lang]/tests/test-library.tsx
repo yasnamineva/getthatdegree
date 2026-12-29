@@ -28,7 +28,7 @@ export function TestLibrary() {
           </Chip>
         ))}
       </div>
-      <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-8 card-grid gap-5">
         {shown.map((test, i) => (
           <li key={test.id} className="rise-in" style={{ "--i": Math.min(i, 9) } as CSSProperties}>
             <Link

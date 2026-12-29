@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import { useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
@@ -93,10 +94,10 @@ function LetterEditor({ letter }: { letter: Letter }) {
                 if (!p) return null;
                 return (
                   <span key={id} className="inline-flex items-center gap-1.5 rounded-full bg-primary/[0.08] py-1 pl-3 pr-1.5 text-sm text-primary">
-                    {getUniversity(p.universityId).name} · {p.name}
+                    {getUniversity(p.universityId).name} · {programmeName(p, t)}
                     <button
                       type="button"
-                      aria-label={t("Unlink {programme}", { programme: p.name })}
+                      aria-label={t("Unlink {programme}", { programme: programmeName(p, t) })}
                       onClick={() => save({ programmeIds: letter.programmeIds.filter((x) => x !== id) })}
                       className="flex h-5 w-5 items-center justify-center rounded-full hover:bg-primary/15"
                     >
@@ -117,7 +118,7 @@ function LetterEditor({ letter }: { letter: Letter }) {
                     const p = getProgramme(id)!;
                     return (
                       <option key={id} value={id}>
-                        {getUniversity(p.universityId).name} · {p.name}
+                        {getUniversity(p.universityId).name} · {programmeName(p, t)}
                       </option>
                     );
                   })}

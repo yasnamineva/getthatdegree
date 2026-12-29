@@ -70,7 +70,7 @@ export function CtaBand({ title, lead, actions, photo = "caps" }: { title: strin
   return (
     <section className="!bg-transparent bg-[linear-gradient(to_bottom,white_45%,var(--primary-deep)_45%)] pt-10 md:pt-16">
       <Container>
-        <div {...motion("fold")} className="relative isolate overflow-clip rounded-[28px] bg-primary px-6 pb-10 pt-56 text-white shadow-soft md:px-14 md:py-20">
+        <div {...motion("fold")} className="relative isolate overflow-clip rounded-[26px] bg-primary px-6 pb-10 pt-56 text-white shadow-soft md:px-14 md:py-20">
           <Photo id={photo} sizes="(min-width: 1220px) 1180px, 100vw" className="parallax !absolute inset-x-0 top-0 -z-10 h-64 md:h-full [&_img]:object-[50%_62%]" />
           {/* Dark enough under the words on every screen; clear over the graduates. */}
           <span aria-hidden className="absolute inset-x-0 top-0 -z-10 h-64 bg-[linear-gradient(to_bottom,rgb(29_78_137/0.1)_30%,var(--primary)_100%)] md:h-full md:bg-[linear-gradient(to_right,var(--primary)_0%,rgb(29_78_137/0.94)_38%,rgb(29_78_137/0.45)_64%,rgb(29_78_137/0.05)_100%)]" />

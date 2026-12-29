@@ -3,6 +3,7 @@
 // One student, opened from the caseload: plan summary, the risk reasons,
 // private staff notes and an AI meeting brief.
 
+import { programmeName } from "@/lib/programme-name";
 import { useEffect, useState } from "react";
 import { Icon } from "@/components/icons";
 import { useLocale, useT } from "@/i18n/client";
@@ -173,7 +174,7 @@ export function StudentPanel({
                   return (
                     <li key={a.programmeId} className="flex flex-wrap items-center justify-between gap-2 py-2.5">
                       <span>
-                        <span className="font-semibold">{getUniversity(p.universityId).name}</span> · {p.name}
+                        <span className="font-semibold">{getUniversity(p.universityId).name}</span> · {programmeName(p, t)}
                       </span>
                       <span className="rounded-full bg-primary/[0.08] px-2.5 py-0.5 text-xs font-semibold text-primary">{t(statusLabel(a))}</span>
                     </li>

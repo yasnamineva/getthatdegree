@@ -25,7 +25,7 @@ export default async function NextStepsPage() {
   const t = await getT();
   return (
     <>
-      <PageHero photo="students" title={t("Next Steps")} lead={t("From first idea to enrolment, here's how to move forward with your applications.")} />
+      <PageHero photo="graduate-path" title={t("Next Steps")} lead={t("From first idea to enrolment, here's how to move forward with your applications.")} />
       <Container className="py-16 md:py-20">
         <ol className="divide-y divide-line border-y border-line">
           {steps.map((s, i) => (

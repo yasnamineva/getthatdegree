@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
-import { FramedPhoto } from "@/components/framed-photo";
+import { SidePhoto } from "@/components/side-photo";
 import { Rows } from "@/components/rows";
 import { AppHero } from "@/components/hero";
 import { Container, CtaBand } from "@/components/ui";
@@ -36,7 +36,7 @@ export default async function DocumentsPage() {
           </p>
           <div className="mt-10 grid gap-10 md:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] md:gap-16">
             <Rows dark ordered items={bulgarianSteps.map((s) => ({ note: t(s.when), title: t(s.title), text: t(s.detail) }))} />
-            <div className="md:sticky md:top-28 md:self-start"><FramedPhoto photo="translations-apostilles" dark className="h-[280px] md:h-[460px]" /></div>
+            <div className="md:sticky md:top-28 md:self-start"><SidePhoto photo="translations-apostilles" className="h-[280px] md:h-[460px]" /></div>
           </div>
         </Container>
       </section>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
 import Link from "@/components/link";
-import { FramedPhoto } from "@/components/framed-photo";
+import { SidePhoto } from "@/components/side-photo";
 import { Rows } from "@/components/rows";
 import { PageHero } from "@/components/hero";
 import { Button, Container, CtaBand, Notice, SectionHeading } from "@/components/ui";
@@ -24,7 +24,7 @@ const exampleDate = "2026-12-01";
 export default async function SchoolsPage() {
   const t = await getT();
   const locale = await getLocale();
-  const example = demoStudents(Date.parse(`${exampleDate}T12:00:00Z`))
+  const example = demoStudents(await getLocale(), Date.parse(`${exampleDate}T12:00:00Z`))
     .slice(0, 5)
     .map((s) => ({ ...s, row: caseloadRow(s.state, s.updatedAt, exampleDate) }));
 
@@ -50,7 +50,7 @@ export default async function SchoolsPage() {
           <SectionHeading title={t("What the school gets for free")} />
           <div className="mt-8 grid gap-10 md:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] md:gap-16">
             <Rows items={gets.map((g) => ({ title: t(g.title), text: t(g.text) }))} />
-            <FramedPhoto photo="guide-reference" className="h-[280px] md:h-[430px]" />
+            <SidePhoto photo="guide-reference" className="h-[280px] md:h-[430px]" />
           </div>
         </div>
       </Container>

@@ -235,7 +235,7 @@ const workflow: Messages = {
   // Documents
   "Only when the university asks for it. Never upload it here: use the official portal.": "Само когато университетът го поиска. Никога не го качвай тук: използвай официалния портал.",
   "School transcript": "Академична справка от училище",
-  "Your official list of grades. After you graduate, this is the diploma supplement (приложение).": "Официалният списък с оценките ти. След като завършиш, това е приложението към дипломата.",
+  "Your official list of grades. After you graduate, this is the diploma supplement.": "Официалният списък с оценките ти. След като завършиш, това е приложението към дипломата.",
   "Not asked for yet": "Още не е поискан",
   Needed: "Нужен",
   "Requested from school": "Поискан от училището",
@@ -272,6 +272,12 @@ const workflow: Messages = {
   "Meets the published minimum score. Next confirmed deadline: {date}.": "Покрива публикувания минимален резултат. Следващ потвърден краен срок: {date}.",
 
   // Reminders
+  "Remind me": "Напомни ми",
+  "Show the exact words (in Bulgarian)": "Покажи точния текст (на български)",
+  "Google Calendar": "Google Календар",
+  "Apple or Outlook": "Apple или Outlook",
+  "Google: choose when to be notified before you save. Apple and Outlook: the file asks for a reminder 14 days and 3 days before. The date in your calendar won't change if the university moves it.":
+    "При Google избери кога да получиш известие, преди да запазиш. При Apple и Outlook файлът задава напомняне 14 дни и 3 дни по-рано. Ако университетът промени срока, датата в календара ти няма да се смени сама.",
   "Sign in to get email reminders.": "Влез в профила си, за да получаваш напомняния по имейл.",
   "Email reminders aren't switched on on this server yet.": "Напомнянията по имейл още не са включени на този сървър.",
   "This date isn't confirmed, so we can't remind you about it. Check the official page.": "Тази дата не е потвърдена, затова не можем да ти напомним. Провери официалната страница.",

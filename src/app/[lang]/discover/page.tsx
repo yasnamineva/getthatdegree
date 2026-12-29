@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "@/components/link";
-import { FramedPhoto } from "@/components/framed-photo";
+import { SidePhoto } from "@/components/side-photo";
 import { AppHero } from "@/components/hero";
 import { Rows } from "@/components/rows";
 import { ArrowIcon, Button, Container, CtaBand } from "@/components/ui";
@@ -42,7 +42,7 @@ export default async function DiscoverPage() {
 
       <section>
         <Container className="grid gap-10 py-16 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-16 md:py-20">
-          <FramedPhoto photo="garden-notes" className="h-[280px] md:h-[440px]" />
+          <SidePhoto photo="garden-notes" className="h-[280px] md:h-[440px]" />
           <div className="self-center">
             <h2 className="font-serif text-[28px] font-semibold leading-[1.2] md:text-[38px]">{t("How it works")}</h2>
             <div className="mt-6"><Rows ordered items={steps.map((s) => ({ title: t(s.title), text: t(s.text) }))} /></div>
@@ -81,7 +81,7 @@ export default async function DiscoverPage() {
         <Container className="py-16 md:py-20">
           <h2 className="font-serif text-[28px] font-semibold leading-[1.2] md:text-[40px]">{t("Explore fields of study")}</h2>
           <p className="mt-3 text-lg text-muted">{t("What you study, which subjects help, and where it can lead")}</p>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-8 card-grid gap-4">
             {fields.map((f) => (
               <li key={f.id} className="flex">
                 <Link

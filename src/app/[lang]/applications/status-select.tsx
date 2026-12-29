@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useEffect, useId, useRef, useState } from "react";
 import { inputClass, labelClass } from "@/components/form";
 import { Icon } from "@/components/icons";
@@ -156,7 +157,7 @@ function SubmissionDialog({ application, target, onRecorded, onClose }: { applic
         <p className="mt-2 text-sm leading-[1.6] text-foreground/80">
           {t("GetThatDegree doesn't send applications to universities. You submit it yourself in the official portal. Here you only record that you did.")}
         </p>
-        {programme && <p className="mt-3 text-sm font-semibold">{programme.name}</p>}
+        {programme && <p className="mt-3 text-sm font-semibold">{programmeName(programme, t)}</p>}
         {portal && (
           <a href={portal.url} target="_blank" rel="noreferrer" className="mt-1 inline-block text-sm font-semibold text-primary underline underline-offset-2">
             {portal.name ? t("Open {portal}", { portal: portal.name }) : t("Open the university's official page")} ↗

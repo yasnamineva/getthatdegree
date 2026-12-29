@@ -329,7 +329,7 @@
       "2027/28 yearly fees are not published yet.",
       "The exam and ranking fees were not found.",
       "Has the number of places for 2027/28 been announced? We didn't find it.",
-      "The programme is also offered part-time (задочно); this record covers the full-time form."
+      "The programme is also offered part-time; this record covers the full-time form."
     ],
     "status": "needs_review",
     "checkedAt": "2026-12-24"
@@ -3659,7 +3659,7 @@
       "2027/28 yearly fees are not published yet.",
       "The exam and ranking fees were not found.",
       "Has the number of places for 2027/28 been announced? We didn't find it.",
-      "The programme is also offered part-time (задочно); this record covers the full-time form."
+      "The programme is also offered part-time; this record covers the full-time form."
     ],
     "status": "needs_review",
     "checkedAt": "2026-12-24"
@@ -4123,7 +4123,7 @@
       {
         "id": "minimum-average",
         "type": "academic",
-        "summary": "Your overall diploma average must be at least “добър” (good) when you apply for the ranking.",
+        "summary": "Your overall diploma average must be at least “good” when you apply for the ranking.",
         "mandatory": "required",
         "applicantCategory": "Bulgarian and EU applicants to UNWE after secondary school (2026/2027 rules)",
         "status": "sourced",
@@ -4327,7 +4327,7 @@
       {
         "id": "minimum-average",
         "type": "academic",
-        "summary": "Your overall diploma average must be at least “добър” (good) when you apply for the ranking.",
+        "summary": "Your overall diploma average must be at least “good” when you apply for the ranking.",
         "mandatory": "required",
         "applicantCategory": "Bulgarian and EU applicants to UNWE after secondary school (2026/2027 rules)",
         "status": "sourced",
@@ -4532,7 +4532,7 @@
       {
         "id": "minimum-average",
         "type": "academic",
-        "summary": "Your overall diploma average must be at least “добър” (good) when you apply for the ranking.",
+        "summary": "Your overall diploma average must be at least “good” when you apply for the ranking.",
         "mandatory": "required",
         "applicantCategory": "Bulgarian and EU applicants to UNWE after secondary school (2026/2027 rules)",
         "status": "sourced",
@@ -4593,7 +4593,7 @@
       {
         "id": "foreign-language",
         "type": "language",
-        "summary": "You must show a foreign language: the UNWE exam in English, German, French, Spanish or Russian with a grade of at least “добър” (good), a language-profile school or class, or a B2 certificate. It doesn't add to the score.",
+        "summary": "You must show a foreign language: the UNWE exam in English, German, French, Spanish or Russian with a grade of at least “good”, a language-profile school or class, or a B2 certificate. It doesn't add to the score.",
         "mandatory": "required",
         "applicantCategory": "Bulgarian and EU applicants to UNWE after secondary school (2026/2027 rules)",
         "status": "sourced",
@@ -4753,7 +4753,7 @@
       {
         "id": "minimum-average",
         "type": "academic",
-        "summary": "Your overall diploma average must be at least “добър” (good) when you apply for the ranking.",
+        "summary": "Your overall diploma average must be at least “good” when you apply for the ranking.",
         "mandatory": "required",
         "applicantCategory": "Bulgarian and EU applicants to UNWE after secondary school (2026/2027 rules)",
         "status": "sourced",
@@ -4967,7 +4967,7 @@
       {
         "id": "top-test",
         "type": "admission_test",
-        "summary": "You sit NBU's online general knowledge test (ТОП): 100 questions in 10 sections, up to 100 points. Wrong answers don't lose points.",
+        "summary": "You sit NBU's online general knowledge test: 100 questions in 10 sections, up to 100 points. Wrong answers don't lose points.",
         "mandatory": "required",
         "applicantCategory": "Applicants to NBU after secondary school, 2027/28",
         "status": "sourced",
@@ -4995,7 +4995,7 @@
           }
         ],
         "value": {
-          "admissionTest": "NBU general knowledge test (ТОП)"
+          "admissionTest": "NBU general knowledge test"
         }
       },
       {
@@ -5097,7 +5097,7 @@
       {
         "id": "top-fee",
         "kind": "application_fee",
-        "label": "Fee for the general knowledge test (ТОП)",
+        "label": "Fee for the general knowledge test",
         "feeCategory": "Applicants",
         "appliesToBulgarian": true,
         "amount": 20.45,
@@ -5301,7 +5301,7 @@
       {
         "id": "top-test",
         "type": "admission_test",
-        "summary": "You sit NBU's online general knowledge test (ТОП): 100 questions in 10 sections, up to 100 points. Wrong answers don't lose points.",
+        "summary": "You sit NBU's online general knowledge test: 100 questions in 10 sections, up to 100 points. Wrong answers don't lose points.",
         "mandatory": "required",
         "applicantCategory": "Applicants to NBU after secondary school, 2027/28",
         "status": "sourced",
@@ -5329,7 +5329,7 @@
           }
         ],
         "value": {
-          "admissionTest": "NBU general knowledge test (ТОП)"
+          "admissionTest": "NBU general knowledge test"
         }
       },
       {
@@ -5431,7 +5431,7 @@
       {
         "id": "top-fee",
         "kind": "application_fee",
-        "label": "Fee for the general knowledge test (ТОП)",
+        "label": "Fee for the general knowledge test",
         "feeCategory": "Applicants",
         "appliesToBulgarian": true,
         "amount": 20.45,
@@ -5635,7 +5635,7 @@
       {
         "id": "top-test",
         "type": "admission_test",
-        "summary": "You sit NBU's online general knowledge test (ТОП): 100 questions in 10 sections, up to 100 points. Wrong answers don't lose points.",
+        "summary": "You sit NBU's online general knowledge test: 100 questions in 10 sections, up to 100 points. Wrong answers don't lose points.",
         "mandatory": "required",
         "applicantCategory": "Applicants to NBU after secondary school, 2027/28",
         "status": "sourced",
@@ -5663,7 +5663,7 @@
           }
         ],
         "value": {
-          "admissionTest": "NBU general knowledge test (ТОП)"
+          "admissionTest": "NBU general knowledge test"
         }
       },
       {
@@ -5765,7 +5765,7 @@
       {
         "id": "top-fee",
         "kind": "application_fee",
-        "label": "Fee for the general knowledge test (ТОП)",
+        "label": "Fee for the general knowledge test",
         "feeCategory": "Applicants",
         "appliesToBulgarian": true,
         "amount": 20.45,
@@ -5969,7 +5969,7 @@
       {
         "id": "top-test",
         "type": "admission_test",
-        "summary": "You sit NBU's online general knowledge test (ТОП): 100 questions in 10 sections, up to 100 points. Wrong answers don't lose points.",
+        "summary": "You sit NBU's online general knowledge test: 100 questions in 10 sections, up to 100 points. Wrong answers don't lose points.",
         "mandatory": "required",
         "applicantCategory": "Applicants to NBU after secondary school, 2027/28",
         "status": "sourced",
@@ -5997,7 +5997,7 @@
           }
         ],
         "value": {
-          "admissionTest": "NBU general knowledge test (ТОП)"
+          "admissionTest": "NBU general knowledge test"
         }
       },
       {
@@ -6092,7 +6092,7 @@
       {
         "id": "top-fee",
         "kind": "application_fee",
-        "label": "Fee for the general knowledge test (ТОП)",
+        "label": "Fee for the general knowledge test",
         "feeCategory": "Applicants",
         "appliesToBulgarian": true,
         "amount": 20.45,

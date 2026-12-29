@@ -3547,7 +3547,7 @@
       {
         "id": "diploma",
         "type": "academic",
-        "summary": "Luiss accepts the Bulgarian Диплома за средно образование; you must have it by July 2027.",
+        "summary": "Luiss accepts the Bulgarian secondary school diploma; you must have it by July 2027.",
         "mandatory": "required",
         "applicantCategory": "Holders of a Bulgarian school diploma",
         "status": "sourced",
@@ -3898,7 +3898,7 @@
       {
         "id": "diploma",
         "type": "academic",
-        "summary": "Luiss accepts the Bulgarian Диплома за средно образование; you must have it by July 2027.",
+        "summary": "Luiss accepts the Bulgarian secondary school diploma; you must have it by July 2027.",
         "mandatory": "required",
         "applicantCategory": "Holders of a Bulgarian school diploma",
         "status": "sourced",
@@ -4266,7 +4266,7 @@
       {
         "id": "diploma",
         "type": "academic",
-        "summary": "Luiss accepts the Bulgarian Диплома за средно образование; you must have it by July 2027.",
+        "summary": "Luiss accepts the Bulgarian secondary school diploma; you must have it by July 2027.",
         "mandatory": "required",
         "applicantCategory": "Holders of a Bulgarian school diploma",
         "status": "sourced",
@@ -4617,7 +4617,7 @@
       {
         "id": "diploma",
         "type": "academic",
-        "summary": "Luiss accepts the Bulgarian Диплома за средно образование; you must have it by July 2027.",
+        "summary": "Luiss accepts the Bulgarian secondary school diploma; you must have it by July 2027.",
         "mandatory": "required",
         "applicantCategory": "Holders of a Bulgarian school diploma",
         "status": "sourced",

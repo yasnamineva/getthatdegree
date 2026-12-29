@@ -34,7 +34,7 @@ export const routes: Record<RouteId, ApplicationRoute> = {
     name: "Bulgarian university admission",
     url: "https://www.mon.bg",
     description:
-      "Each Bulgarian university runs its own admission campaign (кандидатстудентска кампания) with an online candidate portal. Places are allocated by a competitive score built from entrance exams and/or matriculation (Matura) results and school grades, in several ranking rounds.",
+      "Each Bulgarian university runs its own admission campaign with an online candidate portal. Places are allocated by a competitive score built from entrance exams and/or matriculation (Matura) results and school grades, in several ranking rounds.",
     choices: "Apply to each university separately. Within one university you can usually rank several programmes in one application.",
     fees: "Each university charges its own candidate fee per application or exam.",
     steps: [

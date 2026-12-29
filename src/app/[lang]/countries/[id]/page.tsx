@@ -1,3 +1,4 @@
+import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import { PhotoHero } from "@/components/photo-hero";
 import Link from "@/components/link";
@@ -113,7 +114,7 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
                         {u.name} · {t(getField(p.fieldId).label)}
                       </p>
                       <Link href={`/programmes/${p.id}`} className="mt-1 block hover:text-primary">
-                        <h3 className="font-serif text-lg font-bold leading-snug">{p.name}</h3>
+                        <h3 className="font-serif text-lg font-bold leading-snug">{programmeName(p, t)}</h3>
                       </Link>
                       <p className="mt-2 text-sm">
                         {teachingLanguage(p, t)} · {t("Tuition")}: {tuitionText(p, t, locale)}

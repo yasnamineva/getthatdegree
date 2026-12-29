@@ -1,3 +1,4 @@
+import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
@@ -78,7 +79,7 @@ export default async function FieldPage({ params }: PageProps<"/[lang]/discover/
               return (
                 <li key={p.id}>
                   <Link href={`/programmes/${p.id}`} className="block h-full rounded-[18px] border border-line bg-background p-5 hover:border-primary">
-                    <span className="font-serif text-lg font-bold">{p.name}</span>
+                    <span className="font-serif text-lg font-bold">{programmeName(p, t)}</span>
                     <span className="mt-1 block text-sm text-muted">
                       {u.name} · {t(u.country)} · {teachingLanguage(p, t)} · {t("Tuition")}: {tuitionText(p, t, locale)}
                     </span>

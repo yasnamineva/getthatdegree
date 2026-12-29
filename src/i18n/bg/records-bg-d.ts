@@ -110,7 +110,7 @@ const recordsBgD: Messages = {
     "Трябва да имаш диплома за средно образование; общият успех от нея участва в бала.",
   "The programme page and the scoring table are for 2027/2028, but the application deadline and the application fee were not on the pages we could read.":
     "Страницата на специалността и таблицата за балообразуване са за 2027/2028, но крайният срок и таксата за кандидатстване не бяха на страниците, които успяхме да прочетем.",
-  "Since 1 December 2026 the university lets you reserve a place early for EUR 65 (campaign “Рано рани”). Check if this programme is on its list.":
+  "Since 1 December 2026 the university lets you reserve a place early for EUR 65. Check if this programme is on its list.":
     "От 1 декември 2026 г. университетът позволява да запазиш място по-рано срещу 65 евро (акция „Рано рани“). Провери дали специалността е в списъка.",
   "You need a grade in Bulgarian: the matura in Bulgarian Language and Literature or the university test in Bulgarian.":
     "Нужна ти е оценка по български: ДЗИ по български език и литература или тестът на университета по български език.",

@@ -80,7 +80,7 @@ export const replyRules: Partial<Record<RouteId, ReplyRule>> & { default: ReplyR
   },
   "bg-direct": {
     title: "Bulgaria: confirm after the ranking",
-    text: "After each ranking (класиране), confirm your place by enrolling and paying the semester fee by the date announced. If you don't, the place goes to the next student in the following ranking.",
+    text: "After each ranking, confirm your place by enrolling and paying the semester fee by the date announced. If you don't, the place goes to the next student in the following ranking.",
     source: "https://www.mon.bg/",
   },
   default: {

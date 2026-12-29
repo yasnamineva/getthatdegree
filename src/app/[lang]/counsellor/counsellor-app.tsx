@@ -30,7 +30,7 @@ function Demo() {
   const t = useT();
   const locale = useLocale();
   const [students, setStudents] = useState<CaseloadStudent[]>(() =>
-    demoStudents().map((s) => ({ ...s, row: caseloadRow(s.state, s.updatedAt, today()) })),
+    demoStudents(locale).map((s) => ({ ...s, row: caseloadRow(s.state, s.updatedAt, today()) })),
   );
   const [notes, setNotes] = useState<Record<string, Note[]>>({
     "demo-1": [{ id: "n1", body: t("Met in October: set on Bocconi and Edinburgh, parents worried about costs. Look at scholarships together."), created_at: "2026-10-14T10:00:00Z", mine: true }],

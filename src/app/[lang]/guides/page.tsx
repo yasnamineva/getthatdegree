@@ -20,7 +20,7 @@ export default async function GuidesPage() {
       <PageHero photo="library" title={t("Application guides")} lead={t("How to write and prepare what universities ask for. Each guide has an example, an exercise and programmes that need it.")} />
       <div className="bg-sand">
         <Container className="py-16 md:py-20">
-          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="card-grid gap-6">
             {guides.map((g) => (
               <li key={g.slug}>
                 <Link href={`/guides/${g.slug}`} className="group flex h-full flex-col overflow-hidden rounded-[18px] border border-line bg-white transition-shadow hover:shadow-soft">

@@ -3,7 +3,7 @@ import type { Messages } from "../translate";
 const score: Messages = {
   // Page
   "Admission score calculator for Bulgaria": "Калкулатор за кандидатстудентски бал",
-  "Work out your admission score (бал)": "Изчисли кандидатстудентския си бал",
+  "Work out your admission score": "Изчисли кандидатстудентския си бал",
   "Enter your grades once and see your score at Bulgarian universities. We use the formula each university has published and link to it.":
     "Въведи оценките си веднъж и виж бала си в българските университети. Използваме формулата, която всеки университет е публикувал, и даваме връзка към нея.",
   "How the admission score works": "Как се образува балът",
@@ -11,7 +11,7 @@ const score: Messages = {
   "The university multiplies your exam grades by a number called a coefficient, then usually adds grades from your diploma. Each university and speciality has its own formula, so your score is different in each one.":
     "Университетът умножава оценките ти от изпитите по число, наречено коефициент, и обикновено добавя оценки от дипломата. Всеки университет и всяка специалност имат своя формула, затова балът ти е различен навсякъде.",
   "A matura can count as an exam": "Матурата може да замени изпит",
-  "Many universities accept a matura (ДЗИ) grade in place of their own entrance exam. If you have both, Sofia University, for example, uses the one that gives you the higher score.":
+  "Many universities accept a matura grade in place of their own entrance exam. If you have both, Sofia University, for example, uses the one that gives you the higher score.":
     "Много университети признават оценка от матура (ДЗИ) вместо своя приемен изпит. Ако имаш и двете, Софийският университет например взема тази, която ти дава по-висок бал.",
   "The highest scores go first": "Първи са най-високите балове",
   "The university puts everyone in order from the highest score down and offers places in rounds. The score of the last person who gets a place is the lowest admitted score. Nobody knows it in advance.":
@@ -37,13 +37,13 @@ const score: Messages = {
   "You are looking at {programme}, {university}.": "Разглеждаш {programme}, {university}.",
   "Show all formulas": "Покажи всички формули",
   "Speciality": "Специалност",
-  "e.g. психология": "напр. психология",
+  "e.g. psychology": "напр. психология",
 
   // Grades
   "2. Enter your grades": "2. Въведи оценките си",
   "Fill in what you have, or what you expect to get. We only ask for grades that these formulas use.":
     "Попълни оценките, които имаш или очакваш. Питаме само за тези, които участват във формулите.",
-  "Matura (ДЗИ)": "Матури (ДЗИ)",
+  "Matura": "Матури (ДЗИ)",
   "Only the exams you took or plan to take.": "Само матурите, които вече имаш или ще държиш.",
   "Diploma": "Диплома",
   "Class grades as they are, or will be, in your diploma.": "Оценките, които са или ще бъдат в дипломата ти.",

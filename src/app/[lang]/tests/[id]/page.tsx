@@ -1,3 +1,4 @@
+import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
@@ -65,7 +66,7 @@ export default async function TestPage({ params }: PageProps<"/[lang]/tests/[id]
       <section className="!bg-sand">
         <Container className="grid gap-8 py-12 md:py-16 lg:grid-cols-[1fr_320px]">
           <div className="space-y-6">
-            <div className="rounded-[12px] border border-line bg-background p-6 shadow-soft sm:p-8">
+            <div className="rounded-[18px] border border-line bg-background p-6 shadow-soft sm:p-8">
               <h2 className="font-serif text-2xl font-bold">{t("At a glance")}</h2>
               <dl className="mt-6 grid gap-6 sm:grid-cols-2">
                 {facts.map((f) => (
@@ -76,7 +77,7 @@ export default async function TestPage({ params }: PageProps<"/[lang]/tests/[id]
                 ))}
               </dl>
             </div>
-            <div className="rounded-[12px] border border-line bg-background p-6 shadow-soft sm:p-8">
+            <div className="rounded-[18px] border border-line bg-background p-6 shadow-soft sm:p-8">
               <h2 className="font-serif text-2xl font-bold">{t("Format")}</h2>
               <p className="mt-3 leading-[1.6]">{t(test.format)}</p>
               <h2 className="mt-8 font-serif text-2xl font-bold">{t("Who asks for it")}</h2>
@@ -85,13 +86,13 @@ export default async function TestPage({ params }: PageProps<"/[lang]/tests/[id]
           </div>
 
           <aside className="space-y-5">
-            <div className="navy-band rounded-[12px] p-6 text-white shadow-soft">
+            <div className="navy-band rounded-[18px] p-6 text-white shadow-soft">
               <h2 className="text-xl font-semibold">
                 {t("In Bulgaria")}
               </h2>
               <p className="mt-3 text-sm leading-[1.6] text-white/85">{t(test.inBulgaria)}</p>
             </div>
-            <div className="rounded-[12px] border border-line bg-background p-6 text-sm">
+            <div className="rounded-[18px] border border-line bg-background p-6 text-sm">
               <VerificationBadge status={test.status} />
               <p className="mt-3 text-muted">
                 {t("Checked {date}. Fees, formats and accepted versions change: confirm on the official site before booking.", {
@@ -113,7 +114,7 @@ export default async function TestPage({ params }: PageProps<"/[lang]/tests/[id]
             {accepting.length ? t("{n} in our catalogue", { n: accepting.length }) : t("None in our catalogue so far")}
           </p>
           {accepting.length > 0 && (
-            <ul className="mt-8 divide-y divide-line overflow-hidden rounded-[12px] border border-line">
+            <ul className="mt-8 divide-y divide-line overflow-hidden rounded-[18px] border border-line">
               {accepting.map((p) => {
                 const u = getUniversity(p.universityId);
                 const req = test.languageTestId ? p.entry?.languageTests?.find((r) => r.test === test.languageTestId) : undefined;
@@ -124,7 +125,7 @@ export default async function TestPage({ params }: PageProps<"/[lang]/tests/[id]
                   <li key={p.id}>
                     <Link href={`/programmes/${p.id}`} className="group grid gap-2 px-6 py-4 transition-colors hover:bg-sand/60 sm:grid-cols-[1fr_auto] sm:items-center">
                       <span className="min-w-0">
-                        <span className="block font-semibold transition-colors group-hover:text-primary-hover">{p.name}</span>
+                        <span className="block font-semibold transition-colors group-hover:text-primary-hover">{programmeName(p, t)}</span>
                         <span className="block truncate text-sm text-muted">
                           {u.name} · {u.country}
                           {others?.length ? ` · ${t("also {tests}", { tests: others.join(", ") })}` : ""}

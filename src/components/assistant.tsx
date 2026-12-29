@@ -5,6 +5,7 @@
 // page, answers from GetThatDegree's data with sources, and offers buttons the
 // student confirms. Server side: src/app/api/assistant.
 
+import { programmeName } from "@/lib/programme-name";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "@/components/link";
@@ -208,7 +209,7 @@ function Panel({ page, onClose }: { page: string; onClose: () => void }) {
       id="assistant-panel"
       role="dialog"
       aria-label={t("GetThatDegree assistant")}
-      className="assistant-in print:hidden fixed inset-x-3 bottom-3 top-16 z-50 flex flex-col overflow-hidden rounded-[24px] border border-line bg-background shadow-[0_18px_60px_rgba(43,45,74,0.28)] sm:inset-x-auto sm:bottom-24 sm:right-5 sm:top-auto sm:h-[min(640px,calc(100vh-130px))] sm:w-[420px]"
+      className="assistant-in print:hidden fixed inset-x-3 bottom-3 top-16 z-50 flex flex-col overflow-hidden rounded-[26px] border border-line bg-background shadow-[0_18px_60px_rgba(43,45,74,0.28)] sm:inset-x-auto sm:bottom-24 sm:right-5 sm:top-auto sm:h-[min(640px,calc(100vh-130px))] sm:w-[420px]"
     >
       <header className="flex items-start justify-between gap-3 bg-navy px-5 py-4 text-white">
         <div>
@@ -541,7 +542,7 @@ function Linked({ text }: { text: string }) {
       kind === "programme"
         ? (() => {
             const p = getProgramme(id);
-            return p && { href: `/programmes/${id}`, name: p.name };
+            return p && { href: `/programmes/${id}`, name: programmeName(p, t) };
           })()
         : kind === "career"
           ? (() => {

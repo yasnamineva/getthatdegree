@@ -1,9 +1,12 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useDeferredValue, useMemo, useState, useSyncExternalStore } from "react";
 import { inputClass, labelClass, selectClass } from "@/components/form";
 import { SectionHeading } from "@/components/ui";
-import { useLocale, useT } from "@/i18n/client";
+import { useLocale } from "@/i18n/client";
+import type { T } from "@/i18n/translate";
+import { useScoreT } from "./english";
 import { getProgramme, getUniversity } from "@/lib/catalog";
 import { getField } from "@/lib/fields";
 import { evaluateFormula, parseGrade, parseKey, slotsFor, type FormulaResult, type Slot } from "@/lib/score";
@@ -35,7 +38,7 @@ function clearHash() {
 }
 
 export function Calculator() {
-  const t = useT();
+  const t = useScoreT();
   const locale = useLocale();
   const { details } = useStudent();
   const typed = useTypedGrades();
@@ -55,9 +58,9 @@ export function Calculator() {
           (!programme || f.programmeIds.includes(programme.id)) &&
           (!university || f.universityId === university) &&
           (!field || f.fieldIds.includes(field)) &&
-          matches(f, search),
+          matches(f, search, t),
       ),
-    [programme, university, field, search],
+    [programme, university, field, search, t],
   );
 
   const values = useMemo(() => {
@@ -86,14 +89,14 @@ export function Calculator() {
         <SectionHeading title={t("1. What do you want to study?")} lead={t("You can skip this and see every formula we have.")} />
         {programme && (
           <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-[18px] border border-primary/30 bg-primary/5 px-4 py-3">
-            <span>{t("You are looking at {programme}, {university}.", { programme: programme.name, university: getUniversity(programme.universityId).name })}</span>
+            <span>{t("You are looking at {programme}, {university}.", { programme: programmeName(programme, t), university: getUniversity(programme.universityId).name })}</span>
             <button type="button" onClick={clearHash} className="font-semibold text-primary underline underline-offset-2">{t("Show all formulas")}</button>
           </p>
         )}
         <div className="mt-6 grid gap-5 md:grid-cols-3">
           <label className="min-w-0">
             <span className={labelClass}>{t("Speciality")}</span>
-            <input type="search" value={query} maxLength={100} onChange={(e) => setQuery(e.target.value)} placeholder={t("e.g. психология")} className={inputClass} />
+            <input type="search" value={query} maxLength={100} onChange={(e) => setQuery(e.target.value)} placeholder={t("e.g. psychology")} className={inputClass} />
           </label>
           <label className="min-w-0">
             <span className={labelClass}>{t("University")}</span>
@@ -164,15 +167,16 @@ export function Calculator() {
   );
 }
 
-function matches(f: ScoreFormula, search: string) {
+function matches(f: ScoreFormula, search: string, t: T) {
   if (!search) return true;
   const programmes = f.programmeIds.map((id) => getProgramme(id)?.name ?? "");
-  const text = [...f.specialties, ...programmes].join(" ").toLowerCase();
+  const names = [...f.specialties, ...programmes];
+  const text = [...names, ...names.map((x) => t(x))].join(" ").toLowerCase();
   return search.split(/\s+/).every((w) => text.includes(w));
 }
 
 function UniversityGroup({ id, formulas, results, grades, open }: { id: string; formulas: ScoreFormula[]; results: Map<string, FormulaResult>; grades: Record<string, number>; open: boolean }) {
-  const t = useT();
+  const t = useScoreT();
   const [toggled, setToggled] = useState<boolean | null>(null);
   const shown = toggled ?? open;
   const complete = formulas.filter((f) => results.get(f.id)!.score !== null).length;

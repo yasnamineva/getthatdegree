@@ -140,7 +140,7 @@ const choose: Messages = {
   "Open the budget calculator": "Отвори бюджетния калкулатор",
 
   // Academics step
-  "Average grade (успех)": "Среден успех",
+  "Average grade": "Среден успех",
   Band: "Ниво",
   excellent: "отличен",
   "very good": "много добър",
@@ -333,7 +333,7 @@ const choose: Messages = {
   Nationality: "Националност",
   "Date of birth": "Дата на раждане",
   "EU / EEA citizen?": "Гражданин на ЕС / ЕИП?",
-  "Your average (успех) on the Bulgarian 2–6 scale and the subjects universities ask about.":
+  "Your average on the Bulgarian 2–6 scale and the subjects universities ask about.":
     "Средният ти успех по българската скала от 2 до 6 и предметите, за които питат университетите.",
   School: "Училище",
   "e.g. Sofia Mathematics High School": "напр. СМГ „Паисий Хилендарски“",
@@ -423,7 +423,8 @@ const choose: Messages = {
   "Figures are rounded, approximate ranges for orientation and have not yet been verified. Always confirm on the official source linked on each country page.":
     "Числата са закръглени ориентировъчни диапазони и още не са проверени. Винаги проверявай в официалния източник, посочен на страницата на всяка държава.",
   "Study at home, in Bulgarian or English.": "Учи у нас – на български или английски.",
-  "EU tuition rights in most countries, plus the UK and Switzerland.": "Права на студент от ЕС в повечето държави, плюс Обединеното кралство и Швейцария.",
+  "Study at home or abroad. EU tuition rights in most countries, plus the UK and Switzerland.":
+    "Следвай у нас или в чужбина. Права на студент от ЕС в повечето държави, плюс Обединеното кралство и Швейцария.",
   "Beyond Europe": "Извън Европа",
   "Higher costs, different systems and more scholarships to look for.": "По-високи разходи, различни системи и повече стипендии за търсене.",
   "English bachelor's": "Бакалавър на английски",

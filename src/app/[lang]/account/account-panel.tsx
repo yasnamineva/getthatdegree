@@ -5,6 +5,7 @@ import Link from "@/components/link";
 import { inputClass, labelClass, PrimaryButton } from "@/components/form";
 import { Icon, IconBadge, type IconName } from "@/components/icons";
 import { OutcomeSharing } from "@/components/outcome-sharing";
+import { Rows } from "@/components/rows";
 import { Button } from "@/components/ui";
 import { useLocale, useT } from "@/i18n/client";
 import { useAuth, type SyncStatus } from "@/lib/auth";
@@ -29,13 +30,20 @@ export function AccountPanel() {
   if (!auth.ready) return <div className="mx-auto h-[480px] max-w-3xl animate-pulse rounded-[18px] bg-white/60" />;
   if (!auth.configured || !auth.user) {
     return (
-      <div className="mx-auto max-w-md rounded-[18px] border border-line bg-background p-8 text-center">
-        <p>{t("Sign in to keep your work safe and in sync across devices.")}</p>
-        <div className="mt-6">
-          <Button href="/login" variant="solid">
-            {t("Sign in")}
-          </Button>
+      <div className="navy-band grid gap-10 rounded-[26px] p-7 text-white md:grid-cols-2 md:gap-16 md:p-12">
+        <div className="self-center">
+          <h2 className="font-serif text-[28px] font-semibold leading-[1.2] md:text-[36px]">{t("Keep your plan on every device")}</h2>
+          <p className="mt-4 max-w-md text-lg leading-[1.55] text-white/85">{t("Sign in to keep your work safe and in sync across devices.")}</p>
+          <div className="mt-7 flex flex-wrap gap-3">
+            <Button href="/login" variant="light" arrow>{t("Sign in")}</Button>
+            <Button href="/plan" variant="outlineLight">{t("Open my plan")}</Button>
+          </div>
         </div>
+        <Rows dark items={[
+          { title: t("Without an account"), text: t("Your shortlist, plan and letters stay in this browser only. Clearing its data deletes them.") },
+          { title: t("With an account"), text: t("The same things open on your phone and your computer. You can delete everything at any time.") },
+          { title: t("If you are under 14"), text: t("A parent has to agree before anything is saved in an account.") },
+        ]} />
       </div>
     );
   }

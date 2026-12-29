@@ -30,7 +30,7 @@ export function ContactForm({ topic: first = "applying" }: { topic?: ContactTopi
   };
 
   return (
-    <div className="space-y-5 rounded-[24px] border border-line bg-white p-6 md:p-8">
+    <div className="space-y-5 rounded-[26px] border border-line bg-white p-6 md:p-8">
       <div>
         <label htmlFor={`${id}-topic`} className={labelClass}>{t("What is it about?")}</label>
         <select id={`${id}-topic`} value={topic} onChange={(e) => setTopic(e.target.value as ContactTopic)} className={selectClass}>

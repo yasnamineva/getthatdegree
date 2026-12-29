@@ -342,7 +342,7 @@ function WhereStep({ answers, update, countries, euCitizen }: StepProps & { coun
                     type="button"
                     aria-pressed={selected}
                     onClick={() => update("countries", toggle(answers.countries, c.name))}
-                    className={`flex w-full items-center justify-between gap-3 rounded-[4px] border px-4 py-3 text-left transition-all duration-200 ${
+                    className={`flex w-full items-center justify-between gap-3 rounded-[18px] border px-4 py-3 text-left transition-all duration-200 ${
                       selected ? "border-primary bg-primary/[0.05] shadow-[0_0_0_1px_var(--primary)]" : "border-control hover:border-control"
                     }`}
                   >
@@ -522,7 +522,7 @@ function AcademicsStep({
     <>
       <div className="grid items-end gap-6 sm:grid-cols-[220px_1fr]">
         <label>
-          <span className={labelClass}>{t("Average grade (успех)")}</span>
+          <span className={labelClass}>{t("Average grade")}</span>
           <input
             type="number"
             inputMode="decimal"

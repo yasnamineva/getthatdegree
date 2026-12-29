@@ -7363,7 +7363,7 @@
       {
         "id": "english-school",
         "type": "language",
-        "summary": "English as your first foreign language with at least \"very good\" (много добър) on the Bulgarian diploma is enough.",
+        "summary": "English as your first foreign language with at least \"very good\" on the Bulgarian diploma is enough.",
         "mandatory": "required",
         "applicantCategory": "Applicants with a Bulgarian Diploma za Sredno Obrazovanie",
         "status": "sourced",

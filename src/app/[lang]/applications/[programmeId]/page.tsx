@@ -1,3 +1,4 @@
+import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/applicatio
   const { programmeId } = await params;
   const programme = getProgramme(programmeId);
   const t = await getT();
-  return pageMeta(t, await getLocale(), `/applications/${programmeId}`, programme ? t("Application: {programme}", { programme: programme.name }) : t("Application"));
+  return pageMeta(t, await getLocale(), `/applications/${programmeId}`, programme ? t("Application: {programme}", { programme: programmeName(programme, t) }) : t("Application"));
 }
 
 export default async function ApplicationPage({ params }: PageProps<"/[lang]/applications/[programmeId]">) {
@@ -39,7 +40,7 @@ export default async function ApplicationPage({ params }: PageProps<"/[lang]/app
           <p className="mt-6 text-lg text-muted">
             {t("Application workspace")} · {t(route.name)}
           </p>
-          <h1 className="mt-3 font-serif text-3xl font-semibold leading-tight md:text-5xl">{programme.name}</h1>
+          <h1 className="mt-3 font-serif text-3xl font-semibold leading-tight md:text-5xl">{programmeName(programme, t)}</h1>
           <p className="mt-4 text-lg text-muted">
             {university.name} ·{" "}
             <Link href={`/programmes/${programme.id}`} className="underline underline-offset-4 hover:text-primary">

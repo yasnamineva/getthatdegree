@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import type { ReactNode } from "react";
 import { getUniversity, programmes } from "@/lib/catalog";
@@ -211,7 +212,7 @@ function AddItem({ disabled, onAdd }: { disabled: boolean; onAdd: (item: Item) =
         <optgroup label={t("Programmes")}>
           {programmes.map((p) => (
             <option key={p.id} value={`p|${p.id}`}>
-              {p.name} · {getUniversity(p.universityId).name}
+              {programmeName(p, t)} · {getUniversity(p.universityId).name}
             </option>
           ))}
         </optgroup>

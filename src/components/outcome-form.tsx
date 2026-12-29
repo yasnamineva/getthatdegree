@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useEffect, useId, useRef, useState } from "react";
 import { inputClass, labelClass, selectClass } from "@/components/form";
 import { SharingChoice, startSharing, updateShared } from "@/components/outcome-sharing";
@@ -99,7 +100,7 @@ export function OutcomeDialog({ programmeId, onClose }: { programmeId: string; o
         <h2 id={`${id}-title`} className="font-serif text-2xl font-bold">
           {t("What did the university answer?")}
         </h2>
-        <p className="mt-2 text-sm font-semibold">{programme.name}</p>
+        <p className="mt-2 text-sm font-semibold">{programmeName(programme, t)}</p>
         <p className="mt-1 text-sm leading-[1.6] text-foreground/80">{t("Optional, for your own records. Fill in only what you want.")}</p>
 
         <div className="mt-6 space-y-5">

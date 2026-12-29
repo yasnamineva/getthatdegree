@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { FramedPhoto } from "@/components/framed-photo";
+import { SidePhoto } from "@/components/side-photo";
 import { Rows } from "@/components/rows";
 import { AppHero } from "@/components/hero";
 import { Container, CtaBand } from "@/components/ui";
@@ -46,7 +46,7 @@ export default async function CareersPage() {
       <section className="navy-band text-white">
         <Container className="py-16 md:py-20">
           <div className="grid gap-10 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-16">
-            <FramedPhoto photo="computer-lab" dark className="h-[280px] md:h-[560px]" />
+            <SidePhoto photo="computer-lab" className="h-[280px] md:h-[560px]" />
             <div>
               <h2 className="font-serif text-[28px] font-semibold leading-[1.2] md:text-[38px]">{t("How we talk about AI and jobs")}</h2>
               <p className="mt-4 leading-[1.6] text-white/80">

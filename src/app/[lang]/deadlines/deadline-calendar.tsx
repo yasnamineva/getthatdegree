@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useState } from "react";
 import Link from "@/components/link";
 import { MyScholarships } from "@/components/my-scholarships";
@@ -71,7 +72,7 @@ export function DeadlineCalendar() {
                 aria-pressed={activeView === v}
                 disabled={v === "mine" && mine.length + state.savedScholarships.length === 0}
                 onClick={() => setView(v)}
-                className={`rounded-[4px] px-4 py-2 text-base font-semibold disabled:cursor-not-allowed disabled:opacity-40 ${activeView === v ? "bg-primary text-white" : "hover:text-primary"}`}
+                className={`rounded-full px-4 py-2 text-base font-semibold disabled:cursor-not-allowed disabled:opacity-40 ${activeView === v ? "bg-primary text-white" : "hover:text-primary"}`}
               >
                 {v === "mine" ? t("My plan ({n})", { n: mine.length + state.savedScholarships.length }) : t("All programmes")}
               </button>
@@ -182,7 +183,7 @@ function SuggestedTasks({ tasks }: { tasks: DeadlineItem[] }) {
         <summary className="cursor-pointer text-foreground/80 hover:text-primary">
           <span className="font-semibold">{tasks.length === 1 ? t("1 task suggested for {date}", { date: day }) : t("{n} tasks suggested for {date}", { n: tasks.length, date: day })}</span>{" "}
           <span className="text-muted">
-            · {programme.name}, {universityName}
+            · {programmeName(programme, t)}, {universityName}
           </span>
         </summary>
         <ul className="mt-2 list-disc space-y-1 pl-5">

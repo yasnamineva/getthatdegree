@@ -12,7 +12,7 @@ const messages: Messages = {
     "Кандидати с диплома за средно образование извън Малта",
   "EU students":
     "Студенти от ЕС",
-  "Which Bulgarian matura exams (ДЗИ) are accepted in place of the Portuguese entrance exams this year?":
+  "Which Bulgarian matura exams are accepted in place of the Portuguese entrance exams this year?":
     "Кои български матури (ДЗИ) се приемат на мястото на португалските приемни изпити тази година?",
   "When does the national call open and close in 2027?":
     "Кога започва и кога приключва националното класиране през 2027?",
@@ -148,7 +148,7 @@ const messages: Messages = {
     "Резултати от кръг 1",
   "Deadline to send proof of English":
     "Краен срок за документ по английски",
-  "Does the school accept the Bulgarian maths matura (ДЗИ) as a high-level maths exam? Bulgaria is not in its list.":
+  "Does the school accept the Bulgarian maths matura as a high-level maths exam? Bulgaria is not in its list.":
     "Приема ли университетът българската матура по математика (ДЗИ) като изпит на високо ниво? България я няма в списъка му.",
   "What are the fees for 2027/28?":
     "Какви са таксите за 2027/28?",
@@ -174,7 +174,7 @@ const messages: Messages = {
     "Начало на етап 1",
   "Phase 1 deadline":
     "Краен срок за етап 1",
-  "Which Bulgarian matura exams (ДЗИ) does Lusófona accept in place of its entrance exams?":
+  "Which Bulgarian matura exams does Lusófona accept in place of its entrance exams?":
     "Кои български матури (ДЗИ) приема Lusófona на мястото на приемните изпити?",
   "Does phase 1 run on the same dates for every programme? The page lists one calendar.":
     "Важат ли датите на етап 1 за всички програми? На страницата има само един календар.",
@@ -238,7 +238,7 @@ const messages: Messages = {
     "Безплатно за граждани на ЕС.",
   "MCAST says February 2027, without a day.":
     "MCAST посочва февруари 2027, без конкретен ден.",
-  "Which Bulgarian matura exams (ДЗИ) count as A-level and Intermediate passes?":
+  "Which Bulgarian matura exams count as A-level and Intermediate passes?":
     "Кои български матури (ДЗИ) се признават за нивата A-level и Intermediate?",
   "What English level does MCAST ask for in 2027?":
     "Какво ниво по английски иска MCAST за 2027?",

@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import { useEffect, useRef, useState } from "react";
 import Link from "@/components/link";
 import { Chip } from "@/components/form";
@@ -184,7 +185,7 @@ function DateReminders({ item, today, reminders, onChange }: { item: DeadlineIte
     <li className="rounded-[12px] border border-line p-4 sm:p-5">
       <p className="font-semibold">{t(item.label)}</p>
       <p className="text-sm text-muted">
-        {item.programme.name} · {item.universityName}
+        {programmeName(item.programme, t)} · {item.universityName}
       </p>
       <p className="mt-1 text-sm">
         {t(deadlineKindLabels[item.kind])}: <strong>{formatDate(item.date, locale)}</strong> · {item.intake}

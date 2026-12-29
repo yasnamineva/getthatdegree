@@ -104,7 +104,7 @@ export default async function Home() {
         <span aria-hidden className="contours absolute inset-0 -z-10 opacity-[0.13]" />
         <Container className="grid gap-12 py-16 md:grid-cols-2 md:gap-x-14 md:py-28">
           <div className="flex flex-col">
-            <Photo id="landing-university" sizes="(min-width: 768px) 660px, 118vw" {...motion("expand")} className="parallax h-[320px] rounded-[4px] md:h-[500px]" />
+            <Photo id="landing-university" sizes="(min-width: 768px) 660px, 118vw" {...motion("expand")} className="parallax h-[320px] rounded-[26px] md:h-[500px]" />
             <dl className="mt-12 grid grid-cols-2 md:mt-auto md:pt-14">
               {[
                 { n: sourced, text: t("of programmes have requirements from an official page") },
@@ -125,7 +125,7 @@ export default async function Home() {
               <p className="mt-6 max-w-lg text-[17px] leading-[1.6] text-white/90">{t("Next to a requirement, fee or date you'll find the official page it comes from and the day we read it. If we couldn't confirm something, we leave it blank and tell you what to ask.")}</p>
               <Link href="/independence" className="group mt-5 inline-flex items-center gap-2 font-semibold underline underline-offset-4 hover:no-underline">{t("See who pays us")} <ArrowSwap /></Link>
             </div>
-            <Photo id="landing-institute" sizes="(min-width: 768px) 660px, 118vw" {...motion("expand", { delay: 150 })} className="parallax mt-12 h-[300px] rounded-[4px] md:-mr-10 md:mt-16 md:h-[440px]" />
+            <Photo id="landing-institute" sizes="(min-width: 768px) 660px, 118vw" {...motion("expand", { delay: 150 })} className="parallax mt-12 h-[300px] rounded-[26px] md:-mr-10 md:mt-16 md:h-[440px]" />
           </div>
         </Container>
       </section>
@@ -247,7 +247,7 @@ export default async function Home() {
           <ul className="mt-10 space-y-4 md:mt-14">
             {news.map((x, i) => (
               <li key={x.href} {...motion("glide", { delay: i * 90, x: "70px" })}>
-                <Link href={x.href} className="group flex min-h-[80px] items-center gap-x-6 rounded-[16px] border border-white/35 bg-[#3a5b87] px-5 py-4 transition-[background-color,color,border-color,padding] duration-500 ease-[var(--ease)] hover:border-white hover:bg-white hover:pl-8 hover:text-foreground focus-visible:bg-white focus-visible:text-foreground max-md:flex-wrap">
+                <Link href={x.href} className="group flex min-h-[80px] items-center gap-x-6 rounded-[18px] border border-white/35 bg-[#3a5b87] px-5 py-4 transition-[background-color,color,border-color,padding] duration-500 ease-[var(--ease)] hover:border-white hover:bg-white hover:pl-8 hover:text-foreground focus-visible:bg-white focus-visible:text-foreground max-md:flex-wrap">
                   <span className="shrink-0 text-[15px] opacity-90 max-md:w-full md:w-[165px]">{x.label}</span>
                   <span className="min-w-0 flex-1 text-[18px] font-semibold leading-snug">{t(x.title)}</span>
                   <span className="flex h-10 shrink-0 items-center justify-center rounded-full bg-white/25 px-3 transition-colors group-hover:bg-primary group-hover:text-white group-focus-visible:bg-primary group-focus-visible:text-white">
@@ -264,9 +264,9 @@ export default async function Home() {
       <section>
         <Container className="grid gap-12 py-16 md:grid-cols-[minmax(0,42%)_minmax(0,1fr)] md:gap-16 md:py-28">
           <div className="relative self-start md:pb-16 md:pr-16">
-            <Photo id="landing-reading-room" sizes="(min-width: 768px) 560px, 118vw" {...motion("expand")} className="parallax h-[300px] rounded-[4px] md:h-[560px]" />
+            <Photo id="landing-reading-room" sizes="(min-width: 768px) 560px, 118vw" {...motion("expand")} className="parallax h-[300px] rounded-[26px] md:h-[560px]" />
             <div className="float-up absolute bottom-0 right-0 max-md:hidden">
-              <Photo id="landing-books" sizes="260px" className="h-[190px] w-[250px] rounded-[4px] border-[6px] border-white" />
+              <Photo id="landing-books" sizes="260px" className="h-[190px] w-[250px] rounded-[18px] border-[6px] border-white" />
             </div>
           </div>
           <div>

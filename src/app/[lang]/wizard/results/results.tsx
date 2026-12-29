@@ -1,5 +1,6 @@
 "use client";
 
+import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import { useMemo, useState, type ReactNode } from "react";
 import { Icon, type IconName } from "@/components/icons";
@@ -258,7 +259,7 @@ function MatchCard({ match: m, index }: { match: ProgrammeMatch; index: number }
           </div>
           <h3 className="mt-3 font-serif text-[22px] font-bold leading-[1.25]">
             <Link href={`/programmes/${m.programme.id}`} className="transition-colors hover:text-primary-hover">
-              {m.programme.name}
+              {programmeName(m.programme, t)}
             </Link>
           </h3>
           <p className="mt-1 text-[15px] text-foreground/80">

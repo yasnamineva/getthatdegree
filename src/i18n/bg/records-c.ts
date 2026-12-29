@@ -150,7 +150,7 @@ const recordsC: Messages = {
     "Страницата на програмата не посочва езика на обучение. До нея е посочена отделна програма – икономика с преподаване на английски (Economics taught in English).",
   "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)":
     "Кандидати от България и ЕС за бакалавърските програми на УНСС (UNWE) (правила за 2026/2027 г.)",
-  "Your overall diploma average must be at least “добър” (good) when you apply for the ranking.":
+  "Your overall diploma average must be at least “good” when you apply for the ranking.":
     "Общият ти успех от дипломата трябва да е поне „добър“, когато кандидатстваш за класирането.",
   "You need one competition grade: a recognised matura (DZI), or a UNWE entrance exam such as the unified exam or the mathematics exam; the grade that gives you the higher score counts.":
     "Трябва ти една състезателна оценка: от призната ДЗИ (матура) или от приемен изпит на УНСС (UNWE), например единния изпит или изпита по математика. Зачита се оценката, която ти дава по-висок бал.",
@@ -176,7 +176,7 @@ const recordsC: Messages = {
     "Предварителни приемни изпити",
   "Only the 2026 exam sessions are published so far.":
     "Засега са публикувани само изпитните сесии за 2026 г.",
-  "“Economics of Tourism” is not in UNWE's 2026/2027 programme list or admission plan. The tourism programmes there are “Международен туризъм и икономика” (International Tourism and Economics) and “Здравен и делови туризъм и икономика” (Health and Business Tourism and Economics).":
+  "“Economics of Tourism” is not in UNWE's 2026/2027 programme list or admission plan. The tourism programmes there are “International Tourism and Economics” and “Health and Business Tourism and Economics”.":
     "„Икономика на туризма“ (Economics of Tourism) не е в списъка с програми, нито в плана за прием на УНСС (UNWE) за 2026/2027 г. Програмите по туризъм там са „Международен туризъм и икономика“ (International Tourism and Economics) и „Здравен и делови туризъм и икономика“ (Health and Business Tourism and Economics).",
   "The 2027/2028 rules, dates and admission plan are not published. The general UNWE rules recorded here are from 2026/2027.":
     "Правилата, датите и планът за прием за 2027/2028 г. не са публикувани. Общите правила на УНСС (UNWE), записани тук, са от 2026/2027 г.",
@@ -184,7 +184,7 @@ const recordsC: Messages = {
     "Таксата за обучение не е прочетена, защото www.unwe.bg отказва автоматизиран достъп.",
   "The ranking fee amount was not found.":
     "Сумата на таксата за класиране не беше намерена.",
-  "The faculty also offers this programme part-time (задочно); this record covers the full-time form.":
+  "The faculty also offers this programme part-time; this record covers the full-time form.":
     "Факултетът предлага тази програма и задочно; този запис е за редовната форма.",
   "Your diploma grade in Bulgarian Language and Literature counts in the score.":
     "Оценката от дипломата ти по български език и литература влиза в бала.",

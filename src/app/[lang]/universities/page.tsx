@@ -26,7 +26,7 @@ export default async function UniversitiesPage() {
   const byName = [...countries].sort((a, b) => t(a).localeCompare(t(b), locale));
   return (
     <>
-      <AppHero photo="cloisters" inset="landing-university"
+      <AppHero photo="landing-university" inset="campus-steps"
         title={t("Find a university or programme")}
         lead={t("{programmes} programmes at {universities} universities in {countries} countries. Free to search, shortlist and compare.", {
           programmes: programmes.length,
@@ -53,11 +53,11 @@ export default async function UniversitiesPage() {
             {t("Compare countries")} →
           </Link>
         </div>
-        <div className="mt-8 grid gap-x-10 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-8 gap-x-10 sm:columns-2 lg:columns-3">
           {byName.map((name) => {
             const facts = getCountry(name);
             return (
-              <section key={name} className="border-t-2 border-primary pt-4">
+              <section key={name} className="mb-9 break-inside-avoid border-t-2 border-primary pt-4">
                 <h3 className="font-serif text-lg font-bold">
                   {facts ? <Link href={`/countries/${facts.id}`} className="hover:text-primary">{t(name)}</Link> : t(name)}
                 </h3>

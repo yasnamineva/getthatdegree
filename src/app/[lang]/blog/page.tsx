@@ -15,7 +15,7 @@ export default async function BlogPage() {
   const t = await getT();
   return (
     <>
-      <PageHero photo="books" title={t("Blog")} lead={t("Practical guides on choosing universities, preparing documents and meeting every deadline.")} />
+      <PageHero photo="reading-online" title={t("Blog")} lead={t("Practical guides on choosing universities, preparing documents and meeting every deadline.")} />
       <div className="bg-sand">
         <Container className="py-16 md:py-20">
           <ul className="grid gap-6 md:grid-cols-3">

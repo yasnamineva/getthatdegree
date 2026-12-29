@@ -912,7 +912,7 @@
       {
         "id": "minimum-average",
         "type": "academic",
-        "summary": "Your overall diploma average must be at least “добър” (good) when you apply for the ranking.",
+        "summary": "Your overall diploma average must be at least “good” when you apply for the ranking.",
         "mandatory": "required",
         "applicantCategory": "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)",
         "status": "sourced",
@@ -1116,7 +1116,7 @@
       {
         "id": "minimum-average",
         "type": "academic",
-        "summary": "Your overall diploma average must be at least “добър” (good) when you apply for the ranking.",
+        "summary": "Your overall diploma average must be at least “good” when you apply for the ranking.",
         "mandatory": "required",
         "applicantCategory": "Bulgarian and EU applicants to UNWE bachelor's programmes (2026/2027 rules)",
         "status": "sourced",
@@ -1223,7 +1223,7 @@
     "scholarshipsUrl": null,
     "confidence": "medium",
     "unresolvedQuestions": [
-      "“Икономика на туризма” (Economics of Tourism) is not in UNWE's official 2026/2027 programme list. The closest programme there is “Международен туризъм и икономика” (International Tourism and Economics). “Здравен и делови туризъм и икономика” (Health and Business Tourism and Economics) is also listed.",
+      "“Economics of Tourism” is not in UNWE's official 2026/2027 programme list. The closest programme there is “International Tourism and Economics”. “Health and Business Tourism and Economics” is also listed.",
       "Was the programme renamed? We couldn't open the page of the Economics of Tourism department, so ask UNWE.",
       "The 2027/2028 rules, dates and admission plan are not published. The general UNWE rules recorded here are from 2026/2027.",
       "Tuition was not read because www.unwe.bg refuses automated access."
@@ -1576,7 +1576,7 @@
       "The teaching language is not stated on the programme page.",
       "2027/28 yearly fees are not published yet.",
       "The ranking fee amount was not found.",
-      "The faculty also offers this programme part-time (задочно); this record covers the full-time form."
+      "The faculty also offers this programme part-time; this record covers the full-time form."
     ],
     "status": "needs_review",
     "checkedAt": "2026-12-23"

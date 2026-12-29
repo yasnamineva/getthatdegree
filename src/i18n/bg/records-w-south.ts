@@ -248,7 +248,7 @@ const messages: Messages = {
     "Граждани на държави от ЕС и Шенген",
   "Holders of a Bulgarian school diploma":
     "Кандидати с българска диплома за средно образование",
-  "Luiss accepts the Bulgarian Диплома за средно образование; you must have it by July 2027.":
+  "Luiss accepts the Bulgarian secondary school diploma; you must have it by July 2027.":
     "Luiss приема българската диплома за средно образование; трябва да я имаш до юли 2027 г.",
   "You take the online Luiss Test in English, with logic, problem-solving and mathematics modelled on the SAT, only once and for one degree.":
     "Явяваш се на онлайн Luiss Test на английски, с логика, решаване на проблеми и математика по модела на SAT, само веднъж и за една програма.",

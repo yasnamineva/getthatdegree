@@ -21,6 +21,8 @@ export function SourceLine({ evidence, kind = "record" }: { evidence: Evidence[]
   const t = useT();
   const locale = useLocale();
   const today = useToday();
+  /** Bulgarian text on an English page. */
+  const foreign = (text: string) => locale !== "bg" && /\p{Script=Cyrillic}/u.test(text);
   if (evidence.length === 0) return <p className="text-xs text-muted">{t("No source yet")}</p>;
 
   return (
@@ -30,7 +32,7 @@ export function SourceLine({ evidence, kind = "record" }: { evidence: Evidence[]
         return (
           <li key={`${e.url}-${i}`}>
             <p className="flex flex-wrap items-center gap-x-2 gap-y-0.5">
-              <a href={e.url} target="_blank" rel="noreferrer" title={e.title} className="break-all font-semibold text-primary underline underline-offset-2 hover:text-primary-hover">
+              <a href={e.url} target="_blank" rel="noreferrer" title={foreign(e.title) ? undefined : e.title} className="break-all font-semibold text-primary underline underline-offset-2 hover:text-primary-hover">
                 {publisher(e.url)}
                 <span className="sr-only"> ({t("opens in a new tab")})</span>
               </a>
@@ -45,8 +47,8 @@ export function SourceLine({ evidence, kind = "record" }: { evidence: Evidence[]
             </p>
             {e.excerpt && (
               <details className="mt-0.5">
-                <summary className="cursor-pointer hover:text-primary">{t("Show the exact words")}</summary>
-                <blockquote className="mt-1 border-l-2 border-primary/40 pl-3 text-[13px] leading-[1.55] text-foreground/80">“{e.excerpt}”</blockquote>
+                <summary className="cursor-pointer hover:text-primary">{foreign(e.excerpt) ? t("Show the exact words (in Bulgarian)") : t("Show the exact words")}</summary>
+                <blockquote lang={foreign(e.excerpt) ? "bg" : undefined} className="mt-1 border-l-2 border-primary/40 pl-3 text-[13px] leading-[1.55] text-foreground/80">“{e.excerpt}”</blockquote>
               </details>
             )}
           </li>

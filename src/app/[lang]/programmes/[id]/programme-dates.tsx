@@ -2,6 +2,9 @@
 
 import { DateStatusTag, SourceLine } from "@/components/evidence";
 import { Icon } from "@/components/icons";
+import { RemindMe } from "@/components/remind-me";
+import { calendarEntry } from "@/lib/calendar";
+import { confirmedDates } from "@/lib/deadlines";
 import { getProgramme, localizeIntake } from "@/lib/catalog";
 import { effectiveDateStatus, type DateRecord } from "@/lib/evidence";
 import { formatDate } from "@/lib/format";
@@ -23,10 +26,11 @@ const dateTypeLabels: Record<DateRecord["type"], string> = {
 };
 
 /** All dates in the record. Statuses need today's date, so they appear once the page runs in the browser. */
-export function ProgrammeDates({ dates }: { dates: DateRecord[] }) {
+export function ProgrammeDates({ programmeId, dates }: { programmeId: string; dates: DateRecord[] }) {
   const t = useT();
   const locale = useLocale();
   const today = useToday();
+  const confirmed = new Map(confirmedDates(getProgramme(programmeId)!).map((d) => [d.id, d]));
   const isPast = (d: DateRecord) => today !== null && d.date !== null && d.date < today;
   const sorted = [...dates].sort((a, b) => Number(isPast(a)) - Number(isPast(b)) || (a.date ?? "9999").localeCompare(b.date ?? "9999"));
 
@@ -56,6 +60,7 @@ export function ProgrammeDates({ dates }: { dates: DateRecord[] }) {
             {d.conflict && <p className="mt-2 text-sm font-semibold">{t("Official pages disagree: {conflict}", { conflict: t(d.conflict) })}</p>}
             {d.note && <p className="mt-2 text-sm text-foreground/80">{t(d.note)}</p>}
             <div className="mt-3"><SourceLine evidence={d.evidence} kind="date" /></div>
+            {confirmed.has(d.id) && !past && <div className="mt-3"><RemindMe small entry={calendarEntry(confirmed.get(d.id)!, t, locale)} /></div>}
           </li>
         );
       })}
@@ -78,4 +83,13 @@ export function DeadlineAnswer({ programmeId }: { programmeId: string }) {
       {info.checkedAt && <span className="block text-xs text-muted">{t("Checked {date}", { date: formatDate(info.checkedAt, locale) })}</span>}
     </>
   );
+}
+
+/** The next application deadline, ready for the visitor's calendar. */
+export function RemindNextDeadline({ programmeId }: { programmeId: string }) {
+  const t = useT();
+  const locale = useLocale();
+  const today = useToday();
+  const next = today ? confirmedDates(getProgramme(programmeId)!).filter((d) => d.kind === "application_close" && d.date >= today).sort((a, b) => a.date.localeCompare(b.date))[0] : undefined;
+  return next ? <div className="mt-5"><RemindMe entry={calendarEntry(next, t, locale)} /></div> : null;
 }

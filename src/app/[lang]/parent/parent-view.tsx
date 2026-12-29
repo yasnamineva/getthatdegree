@@ -1,5 +1,7 @@
 "use client";
 
+import { Rows } from "@/components/rows";
+import { programmeName } from "@/lib/programme-name";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { inputClass, labelClass, selectClass } from "@/components/form";
 import { programmes } from "@/lib/catalog";
@@ -63,13 +65,19 @@ export function ParentView() {
   if (!auth.ready || loading) return <div className="mx-auto h-[420px] max-w-3xl animate-pulse rounded-[18px] bg-white/60" />;
   if (!auth.user) {
     return (
-      <div className="mx-auto max-w-md rounded-[18px] border border-line bg-background p-8 text-center">
-        <p>{t("Sign in with the email your child gave us to see their request.")}</p>
-        <div className="mt-6">
-          <Button href="/login" variant="solid">
-            {t("Sign in")}
-          </Button>
+      <div className="navy-band grid gap-10 rounded-[26px] p-7 text-white md:grid-cols-2 md:gap-16 md:p-12">
+        <div className="self-center">
+          <h2 className="font-serif text-3xl font-bold leading-tight">{t("See your child's plan")}</h2>
+          <p className="mt-4 leading-[1.6] text-white/80">{t("Sign in with the email your child gave us to see their request.")}</p>
+          <div className="mt-6">
+            <Button href="/login" variant="light" arrow>{t("Sign in")}</Button>
+          </div>
         </div>
+        <Rows dark items={[
+          { title: t("Your child invites you"), text: t("They enter your email in their account. You get a request there.") },
+          { title: t("You agree or refuse"), text: t("You can change your mind at any time.") },
+          { title: t("You follow the plan"), text: t("Shortlist, applications and deadlines, on one page.") },
+        ]} />
       </div>
     );
   }
@@ -163,7 +171,7 @@ function ChildSummary({ child, onWithdraw }: { child: Child; onWithdraw: () => v
             return (
               <li key={a.programmeId} className="flex flex-wrap items-center justify-between gap-2 py-3 text-sm">
                 <span>
-                  <span className="font-semibold">{getUniversity(p.universityId).name}</span> · {p.name}
+                  <span className="font-semibold">{getUniversity(p.universityId).name}</span> · {programmeName(p, t)}
                 </span>
                 <span className="rounded-full bg-primary/[0.08] px-2.5 py-0.5 text-xs font-semibold text-primary">{t(statusLabel(a))}</span>
               </li>
@@ -276,7 +284,7 @@ function Suggestions({ studentId }: { studentId: string }) {
               <option value="">{t("Choose…")}</option>
               {programmes.map((p) => (
                 <option key={p.id} value={p.id}>
-                  {getUniversity(p.universityId).name} · {p.name}
+                  {getUniversity(p.universityId).name} · {programmeName(p, t)}
                 </option>
               ))}
             </select>
@@ -303,7 +311,7 @@ function Suggestions({ studentId }: { studentId: string }) {
             const p = getProgramme(sug.programme_id);
             return (
               <li key={sug.id} className="flex flex-wrap items-center justify-between gap-2 text-sm">
-                <span>{p ? `${getUniversity(p.universityId).name} · ${p.name}` : sug.programme_id}</span>
+                <span>{p ? `${getUniversity(p.universityId).name} · ${programmeName(p, t)}` : sug.programme_id}</span>
                 <span className="flex items-center gap-2">
                   <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${statusStyle[sug.status]}`}>{t(statusText[sug.status])}</span>
                   {sug.status === "pending" && (

@@ -43,14 +43,14 @@ describe("example students", () => {
   const now = Date.parse("2026-12-01T12:00:00Z");
 
   it("only use programmes in the catalogue", () => {
-    const ids = demoStudents().flatMap((s) => [...(s.state.shortlist ?? []), ...(s.state.applications ?? []).map((a) => a.programmeId)]);
+    const ids = demoStudents("bg").flatMap((s) => [...(s.state.shortlist ?? []), ...(s.state.applications ?? []).map((a) => a.programmeId)]);
     expect(ids.filter((id) => !getProgramme(id))).toEqual([]);
   });
 
   it("stay the same for a fixed day", () => {
-    const rows = demoStudents(now).map((s) => caseloadRow(s.state, s.updatedAt, "2026-12-01"));
+    const rows = demoStudents("bg", now).map((s) => caseloadRow(s.state, s.updatedAt, "2026-12-01"));
     expect(rows[0].daysInactive).toBe(1);
     expect(rows[3].reasons.map((r) => r.key)).toContain("Inactive for {n} days");
-    expect(demoStudents(now)).toEqual(demoStudents(now));
+    expect(demoStudents("bg", now)).toEqual(demoStudents("bg", now));
   });
 });

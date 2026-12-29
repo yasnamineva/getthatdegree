@@ -6,6 +6,7 @@ import { OfflinePlan } from "@/components/install-app";
 import { MotionObserver } from "@/components/motion-observer";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
+import { VisitCounter } from "@/components/visit-counter";
 import { I18nProvider } from "@/i18n/client";
 import { AuthProvider } from "@/lib/auth";
 import { locales } from "@/i18n/config";
@@ -47,6 +48,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
       <MotionObserver />
       <OfflinePlan />
       {features.aiChat && <AssistantLoader />}
+      {process.env.COUNT_VISITS === "1" && <VisitCounter />}
     </AuthProvider>
   );
   return (

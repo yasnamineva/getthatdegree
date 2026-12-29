@@ -1,9 +1,10 @@
+import type { ReactNode } from "react";
 import { Container } from "@/components/ui";
 import { getLocale, getT } from "@/i18n/server";
 import { formatDate } from "@/lib/format";
 import { legalUpdated, operator } from "@/lib/operator";
 
-export type LegalSection = { heading: string; text?: string; points?: string[]; links?: { label: string; href: string }[] };
+export type LegalSection = { heading: string; text?: string; points?: string[]; links?: { label: string; href: string }[]; extra?: ReactNode };
 
 export async function LegalPage({ title, lead, sections }: { title: string; lead: string; sections: LegalSection[] }) {
   const t = await getT();
@@ -29,6 +30,7 @@ export async function LegalPage({ title, lead, sections }: { title: string; lead
                 {s.points.map((p) => <li key={p}>{t(p)}</li>)}
               </ul>
             )}
+            {s.extra}
             {s.links && (
               <ul className="mt-3 space-y-1.5">
                 {s.links.map((l) => (

@@ -31,7 +31,7 @@ vi.mock("@/lib/supabase/admin", () => ({ getAdminSupabase: () => database }));
 vi.mock("@/lib/supabase/server", () => ({
   getServerSupabase: async () => ({
     auth: { getClaims: async () => ({ data: { claims } }) },
-    from: () => ({ select: () => ({ eq: () => ({ maybeSingle: async () => ({ data: { birth_date: "2020-01-01" } }) }) }) }),
+    from: () => ({ select: () => ({ eq: () => ({ maybeSingle: async () => ({ data: { birth_date: "2009-01-01" } }) }) }) }),
   }),
 }));
 

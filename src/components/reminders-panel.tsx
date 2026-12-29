@@ -1,5 +1,7 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
+import { NumberInput } from "@/components/fields";
 import { programmeName } from "@/lib/programme-name";
 import { useEffect, useRef, useState } from "react";
 import Link from "@/components/link";
@@ -185,7 +187,7 @@ function DateReminders({ item, today, reminders, onChange }: { item: DeadlineIte
     <li className="rounded-[12px] border border-line p-4 sm:p-5">
       <p className="font-semibold">{t(item.label)}</p>
       <p className="text-sm text-muted">
-        {programmeName(item.programme, t)} · {item.universityName}
+        {programmeName(item.programme, t)} · {uniName(item.universityName, t)}
       </p>
       <p className="mt-1 text-sm">
         {t(deadlineKindLabels[item.kind])}: <strong>{formatDate(item.date, locale)}</strong> · {item.intake}
@@ -235,13 +237,10 @@ function DateReminders({ item, today, reminders, onChange }: { item: DeadlineIte
             <div className="mt-3 flex flex-wrap items-end gap-2">
               <label className="text-sm">
                 <span className="mb-1 block text-muted">{t("Other number of days")}</span>
-                <input
-                  type="number"
-                  inputMode="numeric"
-                  min={1}
-                  max={MAX_DAYS_BEFORE}
-                  value={custom}
-                  onChange={(e) => setCustom(e.target.value)}
+                <NumberInput
+                  limit={{ min: 1, max: MAX_DAYS_BEFORE, decimals: 0 }}
+                  value={custom === "" ? undefined : Number(custom)}
+                  onChange={(n) => setCustom(n?.toString() ?? "")}
                   className="h-10 w-28 rounded-[12px] border border-control bg-background px-3 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"
                 />
               </label>

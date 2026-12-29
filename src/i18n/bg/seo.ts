@@ -13,7 +13,6 @@ const seo: Messages = {
   "Scholarships, grants and loans that Bulgarian students can look into, by country and level, with links to each provider.": "Стипендии, грантове и заеми, които българските студенти могат да проучат, по държава и ниво, с връзка към всяка организация.",
   "A free interest quiz of 48 statements that suggests study fields, careers and real programmes.": "Безплатен тест за интереси с 48 твърдения, който предлага области, професии и реални програми.",
   "Explore careers, the tasks they involve, how AI may change them and what to study to get there.": "Разгледай професии: какви задачи включват, как изкуственият интелект може да ги промени и какво да учиш за тях.",
-  "English, language and admission tests for university: what they measure, how they are scored and how to prepare.": "Английски, други езикови и приемни изпити за университет: какво измерват, как се оценяват и как да се подготвиш.",
   "The six things every applicant needs to get right: choosing, requirements, documents, deadlines, tests and money.": "Шестте неща, които всеки кандидат трябва да уреди: избор, изисквания, документи, срокове, изпити и финанси.",
   "Work out what a degree costs: tuition, rent, food and one-off expenses, compared with your family budget.": "Сметни колко струва следването: такса, наем, храна и еднократни разходи спрямо семейния ти бюджет.",
   "Answer a few questions about place, budget and grades, and see which programmes fit and why.": "Отговори на няколко въпроса за място, бюджет и оценки и виж кои програми ти подхождат и защо.",

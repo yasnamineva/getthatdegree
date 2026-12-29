@@ -1,3 +1,4 @@
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import Link from "@/components/link";
@@ -84,7 +85,7 @@ export default async function FieldPage({ params }: PageProps<"/[lang]/discover/
                   <Link href={`/programmes/${p.id}`} className="block h-full rounded-[18px] border border-line bg-background p-5 hover:border-primary">
                     <span className="font-serif text-lg font-bold">{programmeName(p, t)}</span>
                     <span className="mt-1 block text-sm text-muted">
-                      {u.name} · {t(u.country)} · {teachingLanguage(p, t)} · {t("Tuition")}: {tuitionText(p, t, locale)}
+                      {uniName(u.name, t)} · {t(u.country)} · {teachingLanguage(p, t)} · {t("Tuition")}: {tuitionText(p, t, locale)}
                     </span>
                   </Link>
                 </li>

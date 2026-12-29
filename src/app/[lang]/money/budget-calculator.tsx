@@ -1,12 +1,15 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import type { ReactNode } from "react";
 import { getUniversity, programmes } from "@/lib/catalog";
 import { cityCosts, costsMeta } from "@/lib/costs";
 import { degree, estimate, firstYear, firstYearBesidesTuition, initialBudget, MAX_ITEMS, money, type Budget, type Item } from "@/lib/budget";
+import { numberLimits } from "@/lib/limits";
 import { studentActions, useHydrated, useStudent } from "@/lib/student-store";
+import { NumberInput } from "@/components/fields";
 import { VerificationBadge } from "@/components/ui";
 import { useLocale, useT } from "@/i18n/client";
 
@@ -51,14 +54,7 @@ export function BudgetCalculator() {
       <section className="grid gap-6 md:grid-cols-3">
         <label className="block">
           <span className="mb-1.5 block text-sm font-semibold text-muted">{t("Family budget per year (EUR)")}</span>
-          <input
-            type="number"
-            min={0}
-            step={500}
-            value={budget.familyBudget}
-            onChange={(e) => save({ familyBudget: Math.max(0, Number(e.target.value) || 0) })}
-            className={selectClass}
-          />
+          <NumberInput limit={numberLimits.money} value={budget.familyBudget} onChange={(n) => save({ familyBudget: n ?? 0 })} className={selectClass.replace("select ", "")} />
         </label>
         <label className="block">
           <span className="mb-1.5 block text-sm font-semibold text-muted">{t("Citizenship")}</span>
@@ -212,7 +208,7 @@ function AddItem({ disabled, onAdd }: { disabled: boolean; onAdd: (item: Item) =
         <optgroup label={t("Programmes")}>
           {programmes.map((p) => (
             <option key={p.id} value={`p|${p.id}`}>
-              {programmeName(p, t)} · {getUniversity(p.universityId).name}
+              {programmeName(p, t)} · {uniName(getUniversity(p.universityId).name, t)}
             </option>
           ))}
         </optgroup>

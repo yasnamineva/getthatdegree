@@ -1,3 +1,4 @@
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import { PhotoHero } from "@/components/photo-hero";
@@ -44,7 +45,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/programmes
   const locale = await getLocale();
   const programme = getProgramme(id);
   if (!programme) return { title: t("Programme") };
-  const names = { name: programmeName(programme, t), university: getUniversity(programme.universityId).name };
+  const names = { name: programmeName(programme, t), university: uniName(getUniversity(programme.universityId).name, t) };
   const plain = `${names.name}, ${names.university}`;
   const title = plain.length <= 55 ? t("{name}, {university}: requirements and fees", names) : plain;
   return pageMeta(t, locale, `/programmes/${id}`, title, {
@@ -87,7 +88,7 @@ export default async function ProgrammePage({ params }: PageProps<"/[lang]/progr
 
   return (
     <>
-      <PhotoHero photo={university.id} alt={t("Photo of {name}", { name: cityPhotos.has(university.id) ? t(university.city) : t(university.name) })}>
+      <PhotoHero photo={university.id} alt={t("Photo of {name}", { name: cityPhotos.has(university.id) ? t(university.city) : uniName(university.name, t) })}>
           <Link href="/universities" className="text-sm font-semibold text-muted hover:text-primary">
             ← {t("All programmes")}
           </Link>
@@ -104,7 +105,7 @@ export default async function ProgrammePage({ params }: PageProps<"/[lang]/progr
           </p>
           <h1 className="mt-3 font-serif text-3xl font-semibold leading-tight md:text-5xl">{programmeName(programme, t)}</h1>
           <p className="mt-4 text-lg text-muted">
-            <Link href={`/universities/${university.id}`} className="underline underline-offset-4 hover:text-primary">{university.name}</Link>
+            <Link href={`/universities/${university.id}`} className="underline underline-offset-4 hover:text-primary">{uniName(university.name, t)}</Link>
           </p>
       </PhotoHero>
 
@@ -113,7 +114,7 @@ export default async function ProgrammePage({ params }: PageProps<"/[lang]/progr
           {record ? (
             <Sourced record={record} programmeId={programme.id} tuition={tuitionText(programme, t, locale)} status={programme.status} t={t} locale={locale} />
           ) : (
-            <NotVerified url={programme.sourceUrl} university={university.name} t={t} />
+            <NotVerified url={programme.sourceUrl} university={uniName(university.name, t)} t={t} />
           )}
           {funding.length > 0 && (
             <Section title={t("Scholarships to look into")}>
@@ -143,7 +144,7 @@ export default async function ProgrammePage({ params }: PageProps<"/[lang]/progr
                       <h3 className="mt-1 font-serif text-lg font-bold leading-snug">
                         <Link href={`/programmes/${p.id}`} className="hover:text-primary">{programmeName(p, t)}</Link>
                       </h3>
-                      <p className="mt-1 text-sm text-muted">{u.name}</p>
+                      <p className="mt-1 text-sm text-muted">{uniName(u.name, t)}</p>
                       <p className="mt-3 text-sm">{t("Tuition")}: {tuitionText(p, t, locale)}</p>
                     </li>
                   );

@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import { useSearchParams } from "next/navigation";
@@ -7,6 +8,7 @@ import { useMemo, useState } from "react";
 import { Icon } from "@/components/icons";
 import { ArrowIcon } from "@/components/ui";
 import { getProgramme, getUniversity } from "@/lib/catalog";
+import { textLimits } from "@/lib/limits";
 import { studentActions, useHydrated, useStudent } from "@/lib/student-store";
 import type { Letter } from "@/lib/types";
 import { brainstorm, checkLetter, countWords, formats, letterText, type Check } from "@/lib/writing";
@@ -84,6 +86,7 @@ function LetterEditor({ letter }: { letter: Letter }) {
             <p className="text-sm font-semibold uppercase tracking-[0.12em] text-plum">{t(format.label)}</p>
             <input
               aria-label={t("Document title")}
+              maxLength={textLimits.title}
               value={letter.title}
               onChange={(e) => save({ title: e.target.value })}
               className="mt-1 w-full bg-transparent font-serif text-[28px] font-bold leading-tight focus:outline-none md:text-[32px]"
@@ -94,7 +97,7 @@ function LetterEditor({ letter }: { letter: Letter }) {
                 if (!p) return null;
                 return (
                   <span key={id} className="inline-flex items-center gap-1.5 rounded-full bg-primary/[0.08] py-1 pl-3 pr-1.5 text-sm text-primary">
-                    {getUniversity(p.universityId).name} · {programmeName(p, t)}
+                    {uniName(getUniversity(p.universityId).name, t)} · {programmeName(p, t)}
                     <button
                       type="button"
                       aria-label={t("Unlink {programme}", { programme: programmeName(p, t) })}
@@ -118,7 +121,7 @@ function LetterEditor({ letter }: { letter: Letter }) {
                     const p = getProgramme(id)!;
                     return (
                       <option key={id} value={id}>
-                        {getUniversity(p.universityId).name} · {programmeName(p, t)}
+                        {uniName(getUniversity(p.universityId).name, t)} · {programmeName(p, t)}
                       </option>
                     );
                   })}
@@ -153,6 +156,7 @@ function LetterEditor({ letter }: { letter: Letter }) {
                       </span>
                       <textarea
                         data-letter-text
+                        maxLength={textLimits.section}
                         value={value}
                         onChange={(e) => save({ notes: { ...letter.notes, [`section:${s.id}`]: e.target.value } })}
                         rows={7}
@@ -166,6 +170,7 @@ function LetterEditor({ letter }: { letter: Letter }) {
               <textarea
                 data-letter-text
                 aria-label={t("Your text")}
+                maxLength={textLimits.letter}
                 value={letter.body}
                 onChange={(e) => save({ body: e.target.value })}
                 placeholder={t("Start writing. Use the brainstorm on the right if you're stuck.")}
@@ -240,6 +245,7 @@ function LetterEditor({ letter }: { letter: Letter }) {
                   <span className="mt-1 block text-xs text-muted">{t(b.hint)}</span>
                   <textarea
                     rows={3}
+                    maxLength={textLimits.note}
                     value={letter.notes[b.id] ?? ""}
                     onChange={(e) => save({ notes: { ...letter.notes, [b.id]: e.target.value } })}
                     className="mt-3 w-full resize-y rounded-[12px] border border-control p-3 text-sm leading-[1.6] focus:border-primary focus:outline-none"

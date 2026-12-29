@@ -1,3 +1,4 @@
+import { uniName } from "@/lib/university-name";
 import type { Metadata } from "next";
 import { SourceLine } from "@/components/evidence";
 import Link from "@/components/link";
@@ -92,7 +93,7 @@ export default async function ScorePage() {
             {covered.map(({ university, specialties }) => (
               <section key={university.id} className="min-w-0 border-t-2 border-primary pt-4">
                 <h3 className="font-serif text-lg font-bold">
-                  <Link href={`/universities/${university.id}`} className="hover:text-primary">{university.name}</Link>
+                  <Link href={`/universities/${university.id}`} className="hover:text-primary">{uniName(university.name, t)}</Link>
                 </h3>
                 <p className="mt-2 break-words text-sm leading-[1.6]">{specialties.map((x) => (locale === "en" && scoreNames[x]) || t(x)).join(", ")}</p>
               </section>

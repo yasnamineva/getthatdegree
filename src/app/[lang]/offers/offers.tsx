@@ -1,14 +1,17 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import { useState } from "react";
 import Link from "@/components/link";
+import { DateInput, NumberInput, TextInput } from "@/components/fields";
 import { Icon } from "@/components/icons";
 import { Chip, inputClass } from "@/components/form";
 import { OutcomeDialog } from "@/components/outcome-form";
 import { ArrowIcon, Button, VerificationBadge } from "@/components/ui";
 import { getProgramme, getUniversity } from "@/lib/catalog";
 import { daysBetween, formatDate } from "@/lib/format";
+import { numberLimits, shiftYears, textLimits } from "@/lib/limits";
 import {
   defaultWeights,
   factorLabels,
@@ -217,7 +220,7 @@ function Waiting({ applications, onDecision }: { applications: Application[]; on
             <li key={a.programmeId} className="flex flex-wrap items-center justify-between gap-3 py-3">
               <span className="min-w-0">
                 <span className="block font-semibold">{programmeName(p, t)}</span>
-                <span className="block text-sm text-muted">{getUniversity(p.universityId).name}</span>
+                <span className="block text-sm text-muted">{uniName(getUniversity(p.universityId).name, t)}</span>
               </span>
               <span className="flex flex-wrap gap-2">
                 {replies.map((r) => (
@@ -271,7 +274,7 @@ function OfferCard({ application, offer, onDecision }: { application: Applicatio
           <h3 className="mt-3 font-serif text-xl font-bold leading-snug">
             <Link href={`/programmes/${programme.id}`} className="hover:text-primary">{programmeName(programme, t)}</Link>
           </h3>
-          <p className="text-sm text-muted">{university.name} · {t(university.city)}, {t(university.country)}</p>
+          <p className="text-sm text-muted">{uniName(university.name, t)} · {t(university.city)}, {t(university.country)}</p>
         </div>
         <StatusSelect application={application} onDecision={onDecision} />
       </header>
@@ -330,11 +333,10 @@ function OfferCard({ application, offer, onDecision }: { application: Applicatio
                   </button>
                   <span className="min-w-0 flex-1">
                     <span className={`block text-sm ${c.met ? "text-muted line-through" : ""}`}>{c.text}</span>
-                    <input
-                      type="date"
+                    <OfferDate
                       aria-label={t("Deadline for this condition")}
-                      value={c.due ?? ""}
-                      onChange={(e) => save({ conditions: offer.conditions.map((x) => (x.id === c.id ? { ...x, due: e.target.value || undefined } : x)) })}
+                      value={c.due}
+                      onChange={(due) => save({ conditions: offer.conditions.map((x) => (x.id === c.id ? { ...x, due } : x)) })}
                       className="mt-1 rounded border border-line px-2 py-0.5 text-xs text-muted"
                     />
                   </span>
@@ -360,13 +362,17 @@ function OfferCard({ application, offer, onDecision }: { application: Applicatio
               setDraft("");
             }}
           >
-            <input
-              value={draft}
-              onChange={(e) => setDraft(e.target.value)}
-              placeholder={t("e.g. Matura average 5.50 and IELTS 6.5 by 31 July")}
-              aria-label={t("New condition")}
-              className={`${smallInput} flex-1`}
-            />
+            <div className="min-w-0 flex-1">
+              <TextInput
+                kind="mixed"
+                maxLength={textLimits.line}
+                value={draft}
+                onChange={setDraft}
+                placeholder={t("e.g. Matura average 5.50 and IELTS 6.5 by 31 July")}
+                aria-label={t("New condition")}
+                className={smallInput}
+              />
+            </div>
             <button type="submit" className="h-10 shrink-0 rounded-full bg-primary px-4 text-sm font-semibold text-white hover:bg-primary-hover">
               {t("Add")}
             </button>
@@ -399,11 +405,17 @@ function OfferCard({ application, offer, onDecision }: { application: Applicatio
   );
 }
 
+/** Replies, deposits and conditions belong to one admissions cycle: from a year ago to three years ahead. */
+function OfferDate(props: Omit<React.ComponentProps<typeof DateInput>, "from" | "to" | "type">) {
+  const today = useToday() ?? "2026-01-01";
+  return <DateInput {...props} from={shiftYears(today, -1)} to={shiftYears(today, 3)} />;
+}
+
 function DateField({ label, value, onChange }: { label: string; value?: string; onChange: (v: string | undefined) => void }) {
   return (
     <label className="block text-sm">
       <span className="mb-1 block font-semibold text-muted">{label}</span>
-      <input type="date" value={value ?? ""} onChange={(e) => onChange(e.target.value || undefined)} className={smallInput} />
+      <OfferDate value={value} onChange={onChange} className={smallInput} />
     </label>
   );
 }
@@ -412,14 +424,7 @@ function NumberField({ label, value, onChange }: { label: string; value?: number
   return (
     <label className="block text-sm">
       <span className="mb-1 block font-semibold text-muted">{label}</span>
-      <input
-        type="number"
-        min={0}
-        step={100}
-        value={value ?? ""}
-        onChange={(e) => onChange(e.target.value === "" ? undefined : Math.max(0, Number(e.target.value)))}
-        className={smallInput}
-      />
+      <NumberInput limit={numberLimits.money} value={value} onChange={onChange} className={smallInput} />
     </label>
   );
 }
@@ -490,7 +495,7 @@ function DecisionHelper({ weights, scored }: { weights: DecisionWeights; scored:
                     <span className="mr-2 text-primary">{i + 1}.</span>
                     {s.title}
                   </p>
-                  <p className="text-sm text-muted">{s.university} · {t(s.country)}</p>
+                  <p className="text-sm text-muted">{uniName(s.university, t)} · {t(s.country)}</p>
                 </div>
                 <span className="shrink-0 font-serif text-3xl font-bold text-primary">{s.total}</span>
               </div>

@@ -3,6 +3,7 @@
 // Paper versions for the counsellor: a class overview for a staff meeting and a
 // sheet with the join code for the classroom wall. Shown as a preview first.
 
+import { uniName } from "@/lib/university-name";
 import { useEffect, useRef, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import { useLocale, useT } from "@/i18n/client";
@@ -114,7 +115,7 @@ export function ClassOverview({ school, students, classLabel, demo, onClose }: {
                   {s.row.nextDeadline ? (
                     <>
                       <span className="whitespace-nowrap">{formatDate(s.row.nextDeadline.date, locale)}</span>
-                      <span className="block text-xs text-muted">{s.row.nextDeadline.university}</span>
+                      <span className="block text-xs text-muted">{uniName(s.row.nextDeadline.university, t)}</span>
                     </>
                   ) : s.row.unconfirmed > 0 ? (
                     t("To confirm")
@@ -135,7 +136,7 @@ export function ClassOverview({ school, students, classLabel, demo, onClose }: {
         <ul className="mt-2 text-[13px]">
           {deadlines.map((d, i) => (
             <li key={i} className="border-b border-line py-1.5">
-              <strong>{formatDate(d.date, locale)}</strong> · {d.name} · {d.university}: {t(d.label)}
+              <strong>{formatDate(d.date, locale)}</strong> · {d.name} · {uniName(d.university, t)}: {t(d.label)}
             </li>
           ))}
         </ul>
@@ -151,7 +152,7 @@ export function JoinSheet({ school, code, classLabel, demo, onClose }: { school:
   const address = `${window.location.host}/${locale}/account`;
   const steps = [
     t("Open {address} and sign in with Google or with a link we send to your email.", { address }),
-    t("Add your date of birth. If you're under 14, a parent has to agree before you can join."),
+    t("Add your date of birth. You need to be 16 or over."),
     t("Find \"Your school\", type the code and press \"Join school\"."),
   ];
   return (

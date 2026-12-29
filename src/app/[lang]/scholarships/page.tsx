@@ -14,7 +14,7 @@ export default async function ScholarshipsPage() {
   const t = await getT();
   return (
     <>
-      <AppHero photo="graduates" inset="graduation"
+      <AppHero photo="graduates-smiling" inset="graduation"
         title={t("Scholarships & funding")}
         lead={t("Government, university and EU funding open to Bulgarian and other European students, matched to your profile.")}
       />

@@ -1,3 +1,4 @@
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import Link from "@/components/link";
@@ -42,7 +43,7 @@ export default async function ApplicationPage({ params }: PageProps<"/[lang]/app
           </p>
           <h1 className="mt-3 font-serif text-3xl font-semibold leading-tight md:text-5xl">{programmeName(programme, t)}</h1>
           <p className="mt-4 text-lg text-muted">
-            {university.name} ·{" "}
+            {uniName(university.name, t)} ·{" "}
             <Link href={`/programmes/${programme.id}`} className="underline underline-offset-4 hover:text-primary">
               {t("Programme details")}
             </Link>

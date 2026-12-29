@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import { deadlineKindLabels, isStaleItem, openDateReasons, timeText, type DeadlineItem, type OpenDate } from "@/lib/deadlines";
@@ -69,7 +70,7 @@ export function OpenDates({ dates, showProgramme = false }: { dates: OpenDate[];
             <p className="font-semibold">{t(d.label)}</p>
             {showProgramme && (
               <Link href={`/programmes/${d.programme.id}`} className="text-sm text-muted hover:text-primary">
-                {programmeName(d.programme, t)} · {d.universityName}
+                {programmeName(d.programme, t)} · {uniName(d.universityName, t)}
               </Link>
             )}
             <p className="mt-1 text-sm">{t(openDateReasons[d.reason])}</p>

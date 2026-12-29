@@ -1,5 +1,7 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
+import { acceptNumberText } from "@/lib/limits";
 import { useState, type ReactNode } from "react";
 import { labelClass } from "@/components/form";
 import { useLocale } from "@/i18n/client";
@@ -50,7 +52,7 @@ export function GradesForm({ slots, values, onType }: Props) {
       {exams.size > 0 && (
         <Group title={t("University entrance exams")} hint={t("Each university's exam counts only for that university here.")}>
           {[...exams].map(([id, list]) => (
-            <ExamGroup key={id} name={getUniversity(id).name} filled={list.filter((s) => values[slotKey(s)]).length} open={exams.size === 1}>
+            <ExamGroup key={id} name={uniName(getUniversity(id).name, t)} filled={list.filter((s) => values[slotKey(s)]).length} open={exams.size === 1}>
               {list.map(row)}
             </ExamGroup>
           ))}
@@ -147,7 +149,10 @@ function GradeRow({ slot, storeAs, value, onType, children }: RowProps) {
           autoComplete="off"
           maxLength={6}
           value={value}
-          onChange={(e) => onType(storeAs ?? slotKey(slot), e.target.value)}
+          onChange={(e) => {
+            const next = acceptNumberText(e.target.value, { ...range, decimals: 2 });
+            if (next !== null) onType(storeAs ?? slotKey(slot), next);
+          }}
           onFocus={() => setLeft(false)}
           onBlur={() => setLeft(true)}
           placeholder={points ? "0–100" : locale === "bg" ? "2,00–6,00" : "2.00–6.00"}

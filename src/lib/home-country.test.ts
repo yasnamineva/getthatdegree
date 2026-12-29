@@ -21,8 +21,4 @@ describe("home countries", () => {
     expect(nationality.toLowerCase().startsWith(nationalityPrefix)).toBe(true);
   });
 
-  it("uses the same consent age as the database", () => {
-    const sql = readFileSync("supabase/migrations/20261031120000_initial.sql", "utf8");
-    expect(sql).toContain(`interval '${homeCountry.digitalConsentAge} years'`);
-  });
 });

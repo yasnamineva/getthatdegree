@@ -143,13 +143,13 @@ export const sharedOutcomes = (state: StudentState) =>
 /** False again when the consent text has changed since the student agreed. */
 export const isSharing = (consent: OutcomeConsent | null) => Boolean(consent?.share && consent.version === OUTCOME_CONSENT_VERSION);
 
-export type SharingAccount = { configured: boolean; user: unknown; profile: { role: string; birth_date: string | null } | null; consent: string };
+export type SharingAccount = { configured: boolean; user: unknown; profile: { role: string; birth_date: string | null } | null; tooYoung: boolean };
 /** Can this visitor share at all? The database checks the same rules again. */
-export function sharingAccess({ configured, user, profile, consent }: SharingAccount): "browser_only" | "signed_out" | "blocked" | "ok" {
+export function sharingAccess({ configured, user, profile, tooYoung }: SharingAccount): "browser_only" | "signed_out" | "blocked" | "ok" {
   if (!configured) return "browser_only";
   if (!user) return "signed_out";
   if (profile?.role !== "student" || !profile.birth_date) return "blocked";
-  return consent === "not-needed" || consent === "granted" ? "ok" : "blocked";
+  return tooYoung ? "blocked" : "ok";
 }
 
 export type SharingErrorCode = "unauthenticated" | "consent_required" | "not_configured" | "rate_limited" | "failed";
@@ -157,7 +157,7 @@ export type SharingResult = { ok: true; data: SharedOutcome[] } | { ok: false; c
 
 export const sharingErrors: Record<SharingErrorCode, string> = {
   unauthenticated: "Sign in again, then try once more.",
-  consent_required: "Your account can't share yet. Add your date of birth in your account. If you're under 14, a parent has to approve it first.",
+  consent_required: "Your account can't share yet. Add your date of birth in your account. Accounts are for people aged 16 and over.",
   not_configured: "Sharing isn't switched on yet.",
   rate_limited: "Too many requests. Wait a few minutes and try again.",
   failed: "We couldn't reach the server. Try again.",

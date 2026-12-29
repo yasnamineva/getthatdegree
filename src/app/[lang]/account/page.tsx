@@ -14,7 +14,7 @@ export default async function AccountPage() {
   const t = await getT();
   return (
     <>
-      <AppHero photo="student-reading" title={t("Your account")} lead={t("Sync, privacy and parental consent.")} />
+      <AppHero photo="student-reading" title={t("Your account")} lead={t("Keep your plan, decide who sees it, delete it when you want.")} />
       <section className="!bg-sand">
         <Container className="py-12 md:py-16">
           <AccountPanel />

@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import { useDeferredValue, useMemo, useState, useSyncExternalStore } from "react";
 import { inputClass, labelClass, selectClass } from "@/components/form";
@@ -89,7 +90,7 @@ export function Calculator() {
         <SectionHeading title={t("1. What do you want to study?")} lead={t("You can skip this and see every formula we have.")} />
         {programme && (
           <p className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-1 rounded-[18px] border border-primary/30 bg-primary/5 px-4 py-3">
-            <span>{t("You are looking at {programme}, {university}.", { programme: programmeName(programme, t), university: getUniversity(programme.universityId).name })}</span>
+            <span>{t("You are looking at {programme}, {university}.", { programme: programmeName(programme, t), university: uniName(getUniversity(programme.universityId).name, t) })}</span>
             <button type="button" onClick={clearHash} className="font-semibold text-primary underline underline-offset-2">{t("Show all formulas")}</button>
           </p>
         )}
@@ -102,7 +103,7 @@ export function Calculator() {
             <span className={labelClass}>{t("University")}</span>
             <select value={university} onChange={(e) => setUniversity(e.target.value)} className={selectClass}>
               <option value="">{t("All universities")}</option>
-              {universityIds.map((id) => <option key={id} value={id}>{getUniversity(id).name}</option>)}
+              {universityIds.map((id) => <option key={id} value={id}>{uniName(getUniversity(id).name, t)}</option>)}
             </select>
           </label>
           <label className="min-w-0">
@@ -186,7 +187,7 @@ function UniversityGroup({ id, formulas, results, grades, open }: { id: string; 
       <h3>
         <button type="button" aria-expanded={shown} aria-controls={panel} onClick={() => setToggled(!shown)} className="flex w-full items-center justify-between gap-4 rounded-[18px] px-5 py-4 text-left hover:text-primary">
           <span className="min-w-0">
-            <span className="block font-serif text-xl font-bold">{getUniversity(id).name}</span>
+            <span className="block font-serif text-xl font-bold">{uniName(getUniversity(id).name, t)}</span>
             <span className="block text-sm font-normal text-muted">{t("Worked out {n} of {total} scores.", { n: complete, total: formulas.length })}</span>
           </span>
           <span aria-hidden className="text-2xl text-primary">{shown ? "−" : "+"}</span>

@@ -5,6 +5,7 @@ import { getProgramme } from "@/lib/catalog";
 import { valueLabels } from "@/lib/careers";
 import { matchCareers } from "@/lib/career-match";
 import { getField } from "@/lib/fields";
+import { languageResult } from "@/lib/limits";
 import type { StudentState } from "@/lib/student-store";
 
 export function profileSummary(state: StudentState, { withPlans = false } = {}) {
@@ -16,7 +17,7 @@ export function profileSummary(state: StudentState, { withPlans = false } = {}) 
   // Published rules differ for these two groups, so a comparison needs to know.
   if (withPlans && (d.schoolType === "ib" || d.schoolType === "foreign")) lines.push(`Diploma: ${d.schoolType === "ib" ? "International Baccalaureate" : "foreign school"}, not the Bulgarian one`);
   if (withPlans && d.euCitizen === false) lines.push("Not an EU citizen");
-  if (withPlans && d.languages.length) lines.push(`Languages: ${d.languages.map((l) => `${l.test} ${l.score}`).join(", ")}`);
+  if (withPlans && d.languages.length) lines.push(`Languages: ${d.languages.map((l) => `${l.test} ${languageResult(l) ?? "(no score yet)"}`).join(", ")}`);
   if (withPlans && d.tests.length) lines.push(`Tests: ${d.tests.map((x) => `${x.test} ${x.score ?? x.status}`).join(", ")}`);
   if (state.assessment)
     lines.push(

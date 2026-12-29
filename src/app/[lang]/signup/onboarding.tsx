@@ -3,6 +3,7 @@
 import { useState, type ReactNode } from "react";
 import Link from "@/components/link";
 import { ChoiceCard, Chip, inputClass, labelClass, PrimaryButton, selectClass, toggle } from "@/components/form";
+import { NumberInput, TextInput } from "@/components/fields";
 import { Icon } from "@/components/icons";
 import { LanguageSwitch } from "@/components/language-switch";
 import { Button } from "@/components/ui";
@@ -10,7 +11,9 @@ import { localeNames } from "@/i18n/config";
 import { useLocale, useT } from "@/i18n/client";
 import { countries } from "@/lib/catalog";
 import { fields } from "@/lib/fields";
+import { numberLimits } from "@/lib/limits";
 import { studentActions, useHydrated, useStudent, type StudentState } from "@/lib/student-store";
+import { useTopOnChange } from "@/lib/use-top-on-change";
 import type { StudyLevel } from "@/lib/types";
 
 const steps = ["Welcome", "Your studies", "Subjects and countries", "Grades and budget", "Review"] as const;
@@ -65,6 +68,8 @@ function Form({ saved }: { saved: StudentState }) {
   const [error, setError] = useState<string | null>(null);
   const [a, setA] = useState<Answers>(() => initial(saved));
   const update = (patch: Partial<Answers>) => setA((old) => ({ ...old, ...patch }));
+
+  useTopOnChange(done ? "done" : step);
 
   function go(next: number) {
     const problem = next > step ? numberProblem(a) : null;
@@ -143,7 +148,7 @@ function Form({ saved }: { saved: StudentState }) {
               />
             </div>
             <Field label={t("What should we call you? (optional)")} why={t("Only used to greet you and as the name on your CV.")}>
-              <input className={inputClass} value={a.name} maxLength={80} onChange={(e) => update({ name: e.target.value })} autoComplete="name" />
+              <TextInput kind="words" className={inputClass} value={a.name} onChange={(name) => update({ name })} autoComplete="name" />
             </Field>
             <div className="flex flex-wrap items-center gap-3 text-sm">
               <span>
@@ -237,7 +242,7 @@ function Form({ saved }: { saved: StudentState }) {
                 </select>
               </Field>
               <Field label={t("Average grade (2.00–6.00)")} why={t("Compared with minimums that universities publish. Leave it empty if you're not sure.")}>
-                <input type="number" inputMode="decimal" step={0.01} min={2} max={6} className={inputClass} value={a.average} onChange={(e) => update({ average: e.target.value })} />
+                <NumberInput limit={numberLimits.grade} className={inputClass} value={a.average === "" ? undefined : Number(a.average)} onChange={(n) => update({ average: n?.toString() ?? "" })} />
               </Field>
             </div>
             <fieldset>
@@ -250,7 +255,7 @@ function Form({ saved }: { saved: StudentState }) {
             </fieldset>
             {a.wantsCosts && (
               <Field label={t("Yearly budget in euros (optional)")} why={t("Tuition and living costs together. A rough number is fine.")}>
-                <input type="number" inputMode="numeric" min={0} step={500} className={inputClass} value={a.budget} onChange={(e) => update({ budget: e.target.value })} />
+                <NumberInput limit={numberLimits.money} className={inputClass} value={a.budget === "" ? undefined : Number(a.budget)} onChange={(n) => update({ budget: n?.toString() ?? "" })} />
               </Field>
             )}
           </>

@@ -96,8 +96,7 @@ const pilot: Messages = {
   "No. Each student decides, can say no without a reason and can leave at any time. They can also use the tools without joining.":
     "Не. Всеки ученик решава сам, може да откаже без обяснение и да напусне по всяко време. Може да използва инструментите и без да се присъединява.",
   "What about parents?": "А родителите?",
-  "A child under 14 can't save data in an account or join a school until a parent agrees in GetThatDegree. For older students we suggest a letter to every parent. Your data protection officer can tell you whether you need more.":
-    "Дете под 14 години не може да запазва данни в профил или да се присъедини към училище, докато родител не даде съгласие в GetThatDegree. За по-големите ученици предлагаме писмо до всички родители. Длъжностното ви лице по защита на данните ще прецени дали е нужно още нещо.",
+  "Accounts and joining a school are for students aged 16 and over. We still suggest a letter to every parent. Your data protection officer can tell you whether you need more.": "Профил и присъединяване към училище са възможни от 16 години. Все пак предлагаме писмо до всички родители. Длъжностното ви лице по защита на данните ще прецени дали е нужно още нещо.",
   "Which classes are best to start with?": "С кои класове е най-добре да започнем?",
   "Grade 11. They have time to choose before applications open in autumn, and the Matura isn't in the way yet.":
     "С 11. клас. Имат време да изберат, преди кандидатстването да започне наесен, а матурите още не са пред тях.",
@@ -138,7 +137,7 @@ const pilot: Messages = {
   "Plan your university applications with your counsellor": "Планирай кандидатстването си заедно с педагогическия съветник",
   "Example code. It doesn't open a real school.": "Примерен код. Не води към истинско училище.",
   "Open {address} and sign in with Google or with a link we send to your email.": "Отвори {address} и влез с Google или с връзка, която ще изпратим на имейла ти.",
-  "Add your date of birth. If you're under 14, a parent has to agree before you can join.": "Добави датата си на раждане. Ако си под 14 години, първо родител трябва да даде съгласие.",
+  "Add your date of birth. You need to be 16 or over.": "Добави датата си на раждане. Трябва да си на 16 или повече години.",
   "Find \"Your school\", type the code and press \"Join school\".": "Намери „Твоето училище“, въведи кода и натисни „Присъедини се“.",
   "Before you join": "Преди да се присъединиш",
   "It's your choice. Nobody at school should make you join, and it doesn't affect your grades.": "Изборът е твой. Никой в училище не бива да те задължава и това не влияе на оценките ти.",
@@ -160,7 +159,6 @@ const pilot: Messages = {
   "That didn't work. Please try again.": "Не се получи. Моля, опитайте отново.",
   "Only the person who set up the school can change codes and remove colleagues.": "Само човекът, който е създал училището, може да сменя кодовете и да премахва колеги.",
   "We haven't checked this school yet, so students can't join. Your counsellor can tell you when it's ready.": "Още не сме проверили това училище, затова учениците не могат да се присъединят. Консултантът ти ще ти каже кога е готово.",
-  "Add your date of birth above first. We need it to check whether a parent has to agree.": "Първо добави датата си на раждане по-горе. Трябва ни, за да проверим дали е нужно съгласие от родител.",
 };
 
 export default pilot;

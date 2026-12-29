@@ -1,0 +1,42 @@
+import type { Messages } from "../translate";
+
+// Official Bulgarian names of the Bulgarian universities, and cities that had none.
+const universities: Messages = {
+  "Sofia University St. Kliment Ohridski": "Софийски университет „Св. Климент Охридски“",
+  "Technical University of Sofia": "Технически университет – София",
+  "Medical University of Plovdiv": "Медицински университет – Пловдив",
+  "Medical University of Sofia": "Медицински университет – София",
+  "Medical University of Varna": "Медицински университет – Варна",
+  "Medical University of Pleven": "Медицински университет – Плевен",
+  "University of National and World Economy": "Университет за национално и световно стопанство (УНСС)",
+  "New Bulgarian University": "Нов български университет",
+  "University of Library Studies and Information Technologies": "Университет по библиотекознание и информационни технологии (УниБИТ)",
+  "Trakia University": "Тракийски университет",
+  "University of Forestry": "Лесотехнически университет",
+  "Plovdiv University “Paisii Hilendarski”": "Пловдивски университет „Паисий Хилендарски“",
+  "St. Cyril and St. Methodius University of Veliko Tarnovo": "Великотърновски университет „Св. св. Кирил и Методий“",
+  "South-West University “Neofit Rilski”": "Югозападен университет „Неофит Рилски“",
+  "University of Economics – Varna": "Икономически университет – Варна",
+  "Burgas State University “Prof. Dr. Assen Zlatarov”": "Бургаски държавен университет „Проф. д-р Асен Златаров“",
+  "D. A. Tsenov Academy of Economics": "Стопанска академия „Д. А. Ценов“",
+  "Nijmegen": "Неймеген",
+  "Enschede": "Енсхеде",
+  "Wageningen": "Вагенинген",
+  "Brussels": "Брюксел",
+  "Gothenburg": "Гьотеборг",
+  "Malmö": "Малмьо",
+  "Uppsala": "Упсала",
+  "Odense": "Оденсе",
+  "Aalborg": "Олборг",
+  "Lappeenranta": "Лапеенранта",
+  "Tampere": "Тампере",
+  "Deggendorf": "Дегендорф",
+  "Lugano": "Лугано",
+  "Brno": "Бърно",
+  "Stuttgart": "Щутгарт",
+  "Kleve": "Клеве",
+  "Innsbruck": "Инсбрук",
+  "Antwerp": "Антверпен",
+};
+
+export default universities;

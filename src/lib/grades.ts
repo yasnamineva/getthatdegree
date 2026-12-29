@@ -33,14 +33,6 @@ export function toGermanGrade(avg: number, { max, pass }: GradeScale = home) {
   return Math.floor(clamped * 10) / 10;
 }
 
-/** Rough US GPA following common credential-evaluator letter bands. */
-export function toUsGpa(avg: number, { pass, bands }: BandedGradeScale = home) {
-  if (avg >= bands.excellent) return 4.0;
-  if (avg >= bands.veryGood) return 3.0 + (avg - bands.veryGood) / (bands.excellent - bands.veryGood);
-  if (avg >= bands.good) return 2.0 + (avg - bands.good) / (bands.veryGood - bands.good);
-  return 1.0 + Math.max(0, avg - pass) / (bands.good - pass);
-}
-
 const ukDescriptions: Record<GradeBand, string> = {
   excellent: "Competitive for selective UK courses (roughly A*AA–AAA range)",
   "very good": "Competitive for many UK courses (roughly AAB–BBB range)",
@@ -53,7 +45,6 @@ export function gradeEquivalents(avg: number, scale: BandedGradeScale = home) {
   return {
     band,
     german: toGermanGrade(avg, scale),
-    usGpa: Math.round(toUsGpa(avg, scale) * 10) / 10,
     uk: ukDescriptions[band],
   };
 }

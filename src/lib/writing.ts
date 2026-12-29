@@ -36,6 +36,18 @@ export const formats: Record<LetterKind, LetterFormat> = {
       "Goals: where the degree leads, and a short close",
     ],
   },
+  scholarship: {
+    kind: "scholarship",
+    label: "Scholarship essay",
+    description: "Answers why you deserve the award and what you'll do with it. Read the funder's criteria first.",
+    minWords: 300,
+    maxWords: 600,
+    structure: [
+      "Mirror the funder's criteria (merit, need, leadership, field)",
+      "Concrete evidence for each criterion",
+      "How the award changes what you can do, and how you'll give back",
+    ],
+  },
   ucas: {
     kind: "ucas",
     label: "UCAS personal statement",
@@ -52,31 +64,6 @@ export const formats: Record<LetterKind, LetterFormat> = {
       "Reflect: say what each experience taught you about the subject",
     ],
     source: "https://www.ucas.com/applying/applying-to-university/writing-your-personal-statement",
-  },
-  "common-app": {
-    kind: "common-app",
-    label: "Common App essay",
-    description: "A personal essay for US colleges on one of the Common App prompts. It's about who you are, not your CV.",
-    minWords: 250,
-    maxWords: 650,
-    structure: [
-      "Pick one moment, place or idea and go deep rather than wide",
-      "Let the reader see you think: reflection matters more than achievement",
-      "End with what changed in you, not a summary",
-    ],
-    source: "https://www.commonapp.org/apply/essay-prompts",
-  },
-  scholarship: {
-    kind: "scholarship",
-    label: "Scholarship essay",
-    description: "Answers why you deserve the award and what you'll do with it. Read the funder's criteria first.",
-    minWords: 300,
-    maxWords: 600,
-    structure: [
-      "Mirror the funder's criteria (merit, need, leadership, field)",
-      "Concrete evidence for each criterion",
-      "How the award changes what you can do, and how you'll give back",
-    ],
   },
   supplemental: {
     kind: "supplemental",
@@ -101,6 +88,19 @@ export const formats: Record<LetterKind, LetterFormat> = {
       "Suggest examples they saw themselves; they decide what to write",
       "Say how the reference is submitted (UCAS, Common App, email or letter) and in which language",
     ],
+  },
+  "common-app": {
+    kind: "common-app",
+    label: "Common App essay",
+    description: "A personal essay for US colleges on one of the Common App prompts. It's about who you are, not your CV.",
+    minWords: 250,
+    maxWords: 650,
+    structure: [
+      "Pick one moment, place or idea and go deep rather than wide",
+      "Let the reader see you think: reflection matters more than achievement",
+      "End with what changed in you, not a summary",
+    ],
+    source: "https://www.commonapp.org/apply/essay-prompts",
   },
 };
 

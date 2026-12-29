@@ -1,11 +1,4 @@
 {
-  "graduates": {
-    "title": "Man and women wearing red and black academic gowns and black mortar boards",
-    "author": "",
-    "licence": "Pexels",
-    "licenceUrl": "https://www.pexels.com/license/",
-    "page": "https://www.pexels.com/photo/man-and-women-wearing-red-and-black-academic-gowns-and-black-mortar-boards-1699414/"
-  },
   "caps": {
     "title": "Newly graduated people wearing black academy gowns throwing hats up in the air",
     "author": "",
@@ -1658,13 +1651,6 @@
     "licenceUrl": "https://www.pexels.com/license/",
     "page": "https://www.pexels.com/photo/printed-designs-and-drawings-over-the-work-table-6614747/"
   },
-  "guide-reference": {
-    "title": "Teacher discussing her lesson with her student",
-    "author": "",
-    "licence": "Pexels",
-    "licenceUrl": "https://www.pexels.com/license/",
-    "page": "https://www.pexels.com/photo/teacher-discussing-her-lesson-with-her-student-6929180/"
-  },
   "guide-essay": {
     "title": "Student doing her homework",
     "author": "",
@@ -1784,20 +1770,6 @@
     "licenceUrl": "https://www.pexels.com/license/",
     "page": "https://www.pexels.com/photo/calculator-and-euro-banknote-on-documents-16600134/"
   },
-  "family-table": {
-    "title": "A family looking at the screen of the laptop",
-    "author": "",
-    "licence": "Pexels",
-    "licenceUrl": "https://www.pexels.com/license/",
-    "page": "https://www.pexels.com/photo/a-family-looking-at-the-screen-of-the-laptop-9240630/"
-  },
-  "student-headphones": {
-    "title": "A girl in hoodie sweater holding a notebook",
-    "author": "",
-    "licence": "Pexels",
-    "licenceUrl": "https://www.pexels.com/license/",
-    "page": "https://www.pexels.com/photo/a-girl-in-hoodie-sweater-holding-a-notebook-8005438/"
-  },
   "site-plans": {
     "title": "Engineers looking at blueprint",
     "author": "",
@@ -1825,13 +1797,6 @@
     "licence": "Pexels",
     "licenceUrl": "https://www.pexels.com/license/",
     "page": "https://www.pexels.com/photo/an-arcade-at-the-turin-university-inner-courtyard-in-turin-italy-23180833/"
-  },
-  "home-desk": {
-    "title": "Back of a teenager using a laptop at a desk",
-    "author": "",
-    "licence": "Pexels",
-    "licenceUrl": "https://www.pexels.com/license/",
-    "page": "https://www.pexels.com/photo/back-of-a-teenager-using-a-laptop-at-a-desk-6345305/"
   },
   "laptop-shelves": {
     "title": "A male student in green long sleeves using a laptop on a wooden desk",
@@ -1931,13 +1896,6 @@
     "licenceUrl": "https://www.pexels.com/license/",
     "page": "https://www.pexels.com/photo/person-writing-on-paper-calendar-6170652/"
   },
-  "parent-teen": {
-    "title": "A young woman using a laptop beside her mother",
-    "author": "",
-    "licence": "Pexels",
-    "licenceUrl": "https://www.pexels.com/license/",
-    "page": "https://www.pexels.com/photo/a-young-woman-using-a-laptop-beside-her-mother-6470988/"
-  },
   "blackboard": {
     "title": "Back view of a student answering a problem on the chalkboard",
     "author": "",
@@ -2007,5 +1965,47 @@
     "licence": "Pixabay",
     "licenceUrl": "https://pixabay.com/service/license-summary/",
     "page": "https://pixabay.com/photos/graduation-2564430/"
+  },
+  "student-books": {
+    "title": "Woman in yellow jacket holding books",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/woman-in-yellow-jacket-holding-books-3762800/"
+  },
+  "student-library-laptop": {
+    "title": "A man using a laptop",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/a-man-using-a-laptop-9572542/"
+  },
+  "graduate-mother": {
+    "title": "Proud mother kissing her daughter at graduation",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/proud-mother-kissing-her-daughter-at-graduation-7713543/"
+  },
+  "graduate-father": {
+    "title": "Portrait of father with graduate daughter",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/portrait-of-father-with-graduate-daughter-18547249/"
+  },
+  "exam-writing": {
+    "title": "A man with bandana writing on the white notebook",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/a-man-with-bandana-writing-on-the-white-notebook-9159045/"
+  },
+  "student-campus-walk": {
+    "title": "Ethnic female student strolling with folder in street",
+    "author": "",
+    "licence": "Pexels",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "page": "https://www.pexels.com/photo/ethnic-female-student-strolling-with-folder-in-street-6147378/"
   }
 }

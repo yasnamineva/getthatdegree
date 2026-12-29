@@ -14,7 +14,7 @@ export default async function ParentPage() {
   const t = await getT();
   return (
     <>
-      <AppHero photo="family-table" title={t("Follow your child's progress")} lead={t("Approve consent, see their shortlist, applications and deadlines. You can look, not change anything: the decisions stay theirs.")} />
+      <AppHero photo="graduate-mother" title={t("Follow your child's progress")} lead={t("See their shortlist, applications and deadlines. You can look, not change anything: the decisions stay theirs.")} />
       <section className="!bg-sand">
         <Container className="py-12 md:py-16">
           <ParentView />

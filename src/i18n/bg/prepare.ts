@@ -373,13 +373,7 @@ const prepare: Messages = {
 
   // ---------------------------------------------------------------- Test Prep UI
   "Test Prep": "Подготовка за изпити",
-  "Which tests do you need?": "Какви изпити ти трябват?",
-  "Language certificates and admission tests for every programme on your shortlist, with the dates to register and sit them.":
-    "Езикови сертификати и приемни изпити за всяка програма в списъка ти, с датите за записване и явяване.",
-  "Test library": "Библиотека с изпити",
   "Formats, fees, validity and where to sit each test in Bulgaria": "Формат, такси, валидност и къде да се явиш на всеки изпит в България",
-  "Fees are approximate and often set in BGN, GBP or USD; formats and policies change. Each test page links to the official source.":
-    "Таксите са приблизителни и често са в лева, паунди или долари; форматите и правилата се променят. Страницата на всеки изпит води към официалния източник.",
   "Not sure which tests your shortlist needs?": "Не си сигурен(на) какви изпити изискват програмите ти?",
   "Run the University Wizard": "Мини през Университетския помощник",
   "Shortlist programmes to see your tests": "Добави програми в списъка, за да видиш изпитите си",
@@ -485,7 +479,6 @@ const prepare: Messages = {
   "Paper or computer at a test centre; speaking face to face with an examiner.": "На хартия или компютър в изпитен център; говоренето е лице в лице с изпитващ.",
   "About 2 h 45 min": "Около 2 ч. 45 мин.",
   "Band 0–9 in 0.5 steps, overall and per skill": "Скала 0–9 през 0,5, общо и за всяко умение",
-  "Set in BGN by the test centre": "Определя се в лева от изпитния център",
   "Universities usually accept results up to 2 years old": "Университетите обикновено приемат резултати до 2 години назад",
   "3–5 days on computer, about 13 days on paper": "3–5 дни на компютър, около 13 дни на хартия",
   "British Council and IDP test centres in Sofia and other large cities; frequent dates.": "Изпитни центрове на British Council и IDP в София и други големи градове; чести дати.",

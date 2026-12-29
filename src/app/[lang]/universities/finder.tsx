@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import { usePathname, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState, type ReactNode } from "react";
@@ -371,7 +372,7 @@ export function Finder({ countries, fields }: Props) {
         <div className="sticky bottom-4 z-30 mr-16 mt-6 flex flex-wrap items-center justify-between gap-3 rounded-[12px] bg-navy px-4 py-3 text-white shadow-lg sm:mr-0 md:max-w-[640px]">
           <p className="min-w-0 text-sm">
             <span className="font-semibold">{t("{n} of {max} chosen to compare", { n: compare.length, max: MAX_COMPARE })}</span>
-            <span className="hidden truncate text-white/75 sm:block">{compare.map((id) => getUniversity(getProgramme(id)!.universityId).name).join(", ")}</span>
+            <span className="hidden truncate text-white/75 sm:block">{compare.map((id) => uniName(getUniversity(getProgramme(id)!.universityId).name, t)).join(", ")}</span>
           </p>
           <div className="flex items-center gap-3">
             <button type="button" onClick={() => setCompare([])} className="text-sm font-semibold underline underline-offset-2">{t("Clear")}</button>
@@ -443,7 +444,7 @@ function ProgrammeCard({ programme: p, fit, euCitizen, today, comparing, full, o
         <Link href={`/programmes/${p.id}`} className="hover:text-primary">{programmeName(p, t)}</Link>
       </h3>
       <p className="mt-1 text-sm text-muted">
-        <Link href={`/universities/${u.id}`} className="underline-offset-2 hover:text-primary hover:underline">{u.name}</Link> · {t(u.city)}
+        <Link href={`/universities/${u.id}`} className="underline-offset-2 hover:text-primary hover:underline">{uniName(u.name, t)}</Link> · {t(u.city)}
       </p>
       <dl className="mt-4 grid grid-cols-2 gap-x-5 gap-y-3 border-t border-line pt-4 lg:grid-cols-4">
         <Fact label={t("Tuition")}>{tuitionText(p, t, locale, euCitizen)}</Fact>
@@ -457,7 +458,7 @@ function ProgrammeCard({ programme: p, fit, euCitizen, today, comparing, full, o
         <Link href={`/programmes/${p.id}`} className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-white hover:bg-primary-hover">{t("See details")}</Link>
         <ShortlistButton programmeId={p.id} compact />
         <label className={`flex items-center gap-2 text-sm font-semibold ${full && !comparing ? "text-muted" : ""}`}>
-          <input type="checkbox" checked={comparing} disabled={full && !comparing} onChange={onCompare} aria-label={t("Compare {name}", { name: `${programmeName(p, t)}, ${u.name}` })} className="h-4 w-4 accent-primary" />
+          <input type="checkbox" checked={comparing} disabled={full && !comparing} onChange={onCompare} aria-label={t("Compare {name}", { name: `${programmeName(p, t)}, ${uniName(u.name, t)}` })} className="h-4 w-4 accent-primary" />
           {t("Compare")}
         </label>
       </div>
@@ -481,7 +482,7 @@ function UniversityCard({ group: { university: u, programmes: list }, euCitizen,
           <Icon name="city" className="h-4 w-4 shrink-0" /> {t(u.city)}, {t(u.country)}
         </p>
         <h3 className="mt-1.5 font-serif text-xl font-bold leading-snug">
-          <Link href={`/universities/${u.id}`} className="group-hover:text-primary after:absolute after:inset-0">{u.name}</Link>
+          <Link href={`/universities/${u.id}`} className="group-hover:text-primary after:absolute after:inset-0">{uniName(u.name, t)}</Link>
         </h3>
         <ul className="relative z-10 mt-3 space-y-1.5">
           {list.map((p) => (

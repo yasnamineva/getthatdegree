@@ -9,6 +9,7 @@ import { ArrowIcon } from "@/components/ui";
 import { useHref, useT } from "@/i18n/client";
 import { styleScales, valueLabels, type WorkValue } from "@/lib/careers";
 import { studentActions, useHydrated, useStudent } from "@/lib/student-store";
+import { useTopOnChange } from "@/lib/use-top-on-change";
 import type { CareerPrefs } from "@/lib/types";
 
 const valueIcons: Record<WorkValue, IconName> = {
@@ -37,6 +38,7 @@ function QuizForm() {
   const state = useStudent();
   const saved = state.careerPrefs;
   const [step, setStep] = useState(0);
+  useTopOnChange(step);
   const [values, setValues] = useState<WorkValue[]>(saved?.values ?? []);
   const [style, setStyle] = useState<CareerPrefs["style"]>(saved?.style ?? { people: 0.5, hands: 0.5, outdoors: 0.3, structure: 0.5 });
   const [route, setRoute] = useState<CareerPrefs["route"]>(saved?.route ?? "open");

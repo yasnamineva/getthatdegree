@@ -1,5 +1,7 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
+import { languageResult } from "@/lib/limits";
 import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import type { CSSProperties, ReactNode } from "react";
@@ -127,7 +129,7 @@ function LanguageCard({ r, index }: { r: LanguageRequirement; index: number }) {
         </div>
         {r.certificate && (
           <p className="mt-3 text-sm">
-            {t("Your {test}:", { test: languageTestName(r.certificate.test) })} <strong>{r.certificate.score}</strong>
+            {t("Your {test}:", { test: languageTestName(r.certificate.test) })} <strong>{languageResult(r.certificate) ?? t("no score yet")}</strong>
             {!r.met && ` (${t("{n} to go", { n: (r.target - r.certificate.score).toFixed(1).replace(/\.0$/, "") })})`}
           </p>
         )}
@@ -137,7 +139,7 @@ function LanguageCard({ r, index }: { r: LanguageRequirement; index: number }) {
         <ul className="mt-1 space-y-0.5 text-sm text-foreground/80">
           {r.programmes.slice(0, 4).map((p) => (
             <li key={p.id} className="truncate">
-              {programmeName(p, t)} · {universityName(p)}
+              {programmeName(p, t)} · {uniName(universityName(p), t)}
             </li>
           ))}
           {r.programmes.length > 4 && <li className="text-muted">{t("and {n} more", { n: r.programmes.length - 4 })}</li>}
@@ -168,7 +170,7 @@ function AdmissionRow({ r, index }: { r: AdmissionRequirement; index: number }) 
       <div className="min-w-0">
         <p className="font-semibold">{t(r.text)}</p>
         <p className="truncate text-sm text-muted">
-          {programmeName(r.programme, t)} · {universityName(r.programme)}
+          {programmeName(r.programme, t)} · {uniName(universityName(r.programme), t)}
         </p>
         {r.options.length > 0 ? (
           <div className="mt-2 flex flex-wrap gap-1.5">

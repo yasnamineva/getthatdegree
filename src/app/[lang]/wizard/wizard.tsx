@@ -4,12 +4,14 @@ import Link from "@/components/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState, type CSSProperties } from "react";
 import { ChoiceCard, Chip, inputClass, labelClass, PrimaryButton, toggle } from "@/components/form";
+import { NumberInput } from "@/components/fields";
 import { Icon, type IconName } from "@/components/icons";
 import { ArrowIcon } from "@/components/ui";
 import { money } from "@/lib/budget";
 import { countriesByRegion, countryFacts, type Country } from "@/lib/countries";
 import { fields, getField } from "@/lib/fields";
 import { gradeEquivalents } from "@/lib/grades";
+import { numberLimits } from "@/lib/limits";
 import { studentActions, useHydrated, useStudent, type StudentState } from "@/lib/student-store";
 import type { FieldId, Region, ScholarshipNeed, StudyLevel, WizardAnswers } from "@/lib/types";
 import { useHref, useLocale, useT } from "@/i18n/client";
@@ -523,23 +525,18 @@ function AcademicsStep({
       <div className="grid items-end gap-6 sm:grid-cols-[220px_1fr]">
         <label>
           <span className={labelClass}>{t("Average grade")}</span>
-          <input
-            type="number"
-            inputMode="decimal"
-            min={2}
-            max={6}
-            step={0.01}
+          <NumberInput
+            limit={numberLimits.grade}
             className={`${inputClass} !h-16 font-serif !text-[32px] font-bold`}
-            value={answers.averageGrade ?? ""}
+            value={answers.averageGrade}
             placeholder="5.50"
-            onChange={(e) => update("averageGrade", e.target.value === "" ? undefined : Number(e.target.value))}
+            onChange={(n) => update("averageGrade", n)}
           />
         </label>
         {eq ? (
-          <dl className="rise-in grid grid-cols-3 gap-2 text-center">
+          <dl className="rise-in grid grid-cols-2 gap-2 text-center">
             <Stat label={t("Band")} value={t(eq.band)} />
             <Stat label={t("Germany ≈")} value={eq.german.toFixed(1)} />
-            <Stat label={t("US GPA ≈")} value={eq.usGpa.toFixed(1)} />
           </dl>
         ) : (
           <p className="pb-3 text-sm text-muted">{t("On the Bulgarian 2.00–6.00 scale. We'll show rough foreign equivalents.")}</p>

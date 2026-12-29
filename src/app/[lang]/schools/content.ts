@@ -52,7 +52,7 @@ export const asks = [
 export const faqs: { q: string; a: string }[] = [
   { q: "What does it cost?", a: "Nothing for the school. Students can search, compare, plan any number of Bulgarian programmes and one country abroad at a time for free. Paid plans for families exist on our site, but payments aren't switched on yet. The school never has to recommend them." },
   { q: "Do all students have to take part?", a: "No. Each student decides, can say no without a reason and can leave at any time. They can also use the tools without joining." },
-  { q: "What about parents?", a: "A child under 14 can't save data in an account or join a school until a parent agrees in GetThatDegree. For older students we suggest a letter to every parent. Your data protection officer can tell you whether you need more." },
+  { q: "What about parents?", a: "Accounts and joining a school are for students aged 16 and over. We still suggest a letter to every parent. Your data protection officer can tell you whether you need more." },
   { q: "Which classes are best to start with?", a: "Grade 11. They have time to choose before applications open in autumn, and the Matura isn't in the way yet." },
   { q: "Do you apply for the students?", a: "No. Students apply themselves on the university's or the country's official site. We can't promise anyone a place." },
   { q: "Are the dates and fees always right?", a: "No. We read them from official pages and show the source and the day we checked. Some are missing and some can change, so check the official page before you act." },

@@ -133,7 +133,7 @@ export function LoginForm() {
           >
             <label className="block">
               <span className={labelClass}>{t("Email")}</span>
-              <input type="email" required autoComplete="email" className={inputClass} value={email} onChange={(e) => setEmail(e.target.value)} />
+              <input type="email" required maxLength={254} autoComplete="email" className={inputClass} value={email} onChange={(e) => setEmail(e.target.value)} />
             </label>
             {problem && (
               <p role="alert" className="text-sm font-semibold text-plum">
@@ -143,7 +143,10 @@ export function LoginForm() {
             <PrimaryButton>{state === "sending" ? t("Sending…") : t("Email me a sign-in link")}</PrimaryButton>
           </form>
           <p className="mt-6 text-xs leading-[1.6] text-muted">
-            {t("No password needed. Under 14? We'll ask a parent to agree before we save your data, as Bulgarian law requires.")}
+            {t("No password needed. Accounts are for people aged 16 and over. By signing in you accept the terms.")}{" "}
+            <Link href="/terms" className="font-semibold text-primary underline underline-offset-2">{t("Terms of Service")}</Link>
+            {" · "}
+            <Link href="/privacy" className="font-semibold text-primary underline underline-offset-2">{t("Privacy Policy")}</Link>
           </p>
         </>
       )}

@@ -2,6 +2,7 @@
 // One pure builder used by the preview on /parent and by the weekly email
 // (src/app/api/cron/digest). Read-only summary: no grades or letter text.
 
+import { uniName } from "@/lib/university-name";
 import { isSubmitted, statusLabel } from "@/lib/application-status";
 import { getProgramme, getUniversity } from "@/lib/catalog";
 import { getCareer } from "@/lib/careers";
@@ -47,13 +48,13 @@ export function buildDigest(saved: Partial<StudentState>, today: string, t: T, l
     if (!p) continue;
     // Once submitted, the application deadline no longer concerns the family.
     const submitted = isSubmitted(a.status);
-    if (!submitted && !p.deadlines.some((d) => d.kind === "application" && d.date >= today)) unconfirmed.push(getUniversity(p.universityId).name);
+    if (!submitted && !p.deadlines.some((d) => d.kind === "application" && d.date >= today)) unconfirmed.push(uniName(getUniversity(p.universityId).name, t));
     for (const d of p.deadlines) {
       if (submitted && d.kind === "application") continue;
       if (d.date >= today && d.date <= horizon) {
         deadlines.push({
           date: formatDate(d.date, locale),
-          university: getUniversity(p.universityId).name,
+          university: uniName(getUniversity(p.universityId).name, t),
           label: t(d.label),
           days: Math.round((Date.parse(d.date) - Date.parse(today)) / 86_400_000),
         });
@@ -73,7 +74,7 @@ export function buildDigest(saved: Partial<StudentState>, today: string, t: T, l
   const applications = state.applications
     .map((a) => {
       const p = getProgramme(a.programmeId);
-      return p ? { university: getUniversity(p.universityId).name, programme: p.name, status: t(statusLabel(a)) } : null;
+      return p ? { university: uniName(getUniversity(p.universityId).name, t), programme: p.name, status: t(statusLabel(a)) } : null;
     })
     .filter((x) => x !== null);
 

@@ -1,3 +1,4 @@
+import { uniName } from "@/lib/university-name";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
@@ -52,9 +53,9 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/scholarshi
 function heroPhoto(s: Scholarship) {
   if (s.universityId) return s.universityId;
   // At one university we have no photo of: a famous building from the same country would look like its campus.
-  if (elsewhereOnly.has(s.id)) return "graduates";
+  if (elsewhereOnly.has(s.id)) return "graduates-smiling";
   const country = s.countries.length === 1 ? getCountry(s.countries[0]) : undefined;
-  return country ? `country-${country.id}` : "graduates";
+  return country ? `country-${country.id}` : "graduates-smiling";
 }
 
 export default async function ScholarshipPage({ params }: PageProps<"/[lang]/scholarships/[id]">) {
@@ -180,7 +181,7 @@ export default async function ScholarshipPage({ params }: PageProps<"/[lang]/sch
           <div>
             <h2 className="font-serif text-lg font-bold">{t("Where you can study with it")}</h2>
             <ul className="mt-3 divide-y divide-line overflow-hidden rounded-[18px] border border-line text-sm">
-              {university && <li className="px-4 py-3"><Link href={`/universities/${university.id}`} className="font-semibold hover:text-primary">{t(university.name)}</Link></li>}
+              {university && <li className="px-4 py-3"><Link href={`/universities/${university.id}`} className="font-semibold hover:text-primary">{uniName(university.name, t)}</Link></li>}
               {elsewhereOnly.has(s.id) && <li className="px-4 py-3 font-semibold">{t(s.provider)}</li>}
               {!elsewhereOnly.has(s.id) && places.map(({ name, country, programmes }) => (
                 <li key={name} className="flex justify-between gap-4 px-4 py-3">

@@ -211,7 +211,7 @@ const workflow: Messages = {
   "{n} required checklist items are still open": "{n} задължителни точки от списъка още не са готови",
   "1 task suggested for {date}": "1 препоръчана задача за {date}",
   "{n} tasks suggested for {date}": "{n} препоръчани задачи за {date}",
-  "We can't store reminders for your account yet. Add your date of birth in your account. If you're under 14, a parent has to approve it first.": "Още не можем да пазим напомняния за профила ти. Добави датата си на раждане в профила. Ако си под 14 години, първо родител трябва да го одобри.",
+  "We can't store reminders for your account yet. Add your date of birth in your account. Accounts are for people aged 16 and over.": "Още не можем да пазим напомняния за профила ти. Добави датата си на раждане в профила. Профилите са за хора на 16 и повече години.",
   "Open my account": "Отвори профила ми",
   Prepared: "Подготвено",
   "Least prepared first": "Първо най-малко подготвените",
@@ -262,7 +262,6 @@ const workflow: Messages = {
 
   // Tests
   "Only programmes with a sourced requirement are listed. Check the minimum score, including each part of the test, on the official page.": "Показваме само програми с изискване от официален източник. Провери минималния резултат, включително за всяка част от изпита, на официалната страница.",
-  "Language certificates and admission tests that the official pages of your shortlisted programmes ask for.": "Езикови сертификати и приемни изпити, които искат официалните страници на програмите в списъка ти.",
   "We use the confirmed requirements of the programmes you shortlist to find the fewest tests that cover them. We suggest dates only when a deadline is confirmed.": "По потвърдените изисквания на програмите в списъка ти намираме най-малко изпити, които ги покриват. Предлагаме дати само когато има потвърден краен срок.",
   "All confirmed test requirements are covered.": "Всички потвърдени изисквания за изпити са покрити.",
   "We haven't confirmed the language requirement for {programmes}. Check each official page.": "Не сме потвърдили езиковото изискване за {programmes}. Провери всяка официална страница.",

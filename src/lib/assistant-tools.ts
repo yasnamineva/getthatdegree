@@ -5,6 +5,7 @@
 // couldn't source read "not verified", and every lookup returns the pages the
 // chat lists as sources with the date they were checked.
 
+import { validLanguageScore } from "@/lib/limits";
 import { makeT } from "@/i18n/translate";
 import { scoreFormulas } from "@/lib/scores";
 import { getSubject, subjectsOf } from "@/lib/subjects";
@@ -136,7 +137,7 @@ export const assistantTools = [
         },
         diploma: { type: "string", enum: ["bulgarian", "ib", "foreign"], description: "Leave out if unknown." },
         eu_citizen: { type: "boolean", description: "Leave out if unknown." },
-        tests_taken: { type: "array", maxItems: 10, items: { type: "string" }, description: "Admission tests already taken, e.g. SAT." },
+        tests_taken: { type: "array", maxItems: 10, items: { type: "string" }, description: "Admission tests already taken, e.g. a matura or a university entrance exam." },
       },
       required: ["id"],
       additionalProperties: false,
@@ -373,7 +374,7 @@ export function runAssistantTool(name: string, input: Record<string, unknown>, t
         languages: objects(input.language_tests).flatMap((l, i) => {
           const test = languageTests.find((x) => x === l.test);
           const score = num(l.score, 0, 1000);
-          return test && score !== undefined ? [{ id: String(i), test, score, date: "" }] : [];
+          return test && score !== undefined && validLanguageScore(test, score) ? [{ id: String(i), test, score, date: "" }] : [];
         }),
         tests: (Array.isArray(input.tests_taken) ? input.tests_taken : []).flatMap((x, i) => {
           const test = str(x, 60);

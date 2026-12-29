@@ -30,8 +30,6 @@ const pricing: Messages = {
   // Packages page
   "Searching and planning are free. Pay once only if you want to apply in several countries or have a person check the work.":
     "Търсенето и планирането са безплатни. Плаща се еднократно, само ако искаш да кандидатстваш в няколко държави или човек да провери работата.",
-  "Payments aren't switched on yet. Choosing a package here costs nothing and only changes what you can do in this browser. Adviser services can't be booked yet. Prices may change before we start.":
-    "Плащанията още не са включени. Изборът на пакет тук не струва нищо и само променя какво можеш да правиш в този браузър. Услугите на консултант още не могат да се запазват. Цените може да се променят, преди да започнем.",
   "Which one do you need?": "Кой пакет ти трябва?",
   "Only Bulgarian universities": "Само български университети",
   "There is no limit on the number of programmes.": "Няма ограничение за броя на програмите.",

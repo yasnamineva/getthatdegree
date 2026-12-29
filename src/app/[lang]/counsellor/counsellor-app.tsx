@@ -4,6 +4,7 @@
 // caseload from Supabase (row-level security limits it to the counsellor's
 // school), and the demo with fictional students (?demo=1).
 
+import { TextInput } from "@/components/fields";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import Link from "@/components/link";
@@ -202,7 +203,7 @@ const features: { icon: IconName; title: string; text: string }[] = [
   { icon: "chart", title: "Whole caseload at a glance", text: "Every student's shortlist, applications, deadlines and profile strength, with a clear flag for who needs attention." },
   { icon: "calendar", title: "Deadlines across the year group", text: "One calendar of every upcoming application, exam and document deadline your students have." },
   { icon: "sparkle", title: "AI brief before each meeting", text: "Where the student is, what's at risk and what to ask, prepared from their plan and your notes." },
-  { icon: "user", title: "Students stay in control", text: "Students join with your school code, see what you can see and can leave at any time. Under-14s need a parent's consent." },
+  { icon: "user", title: "Students stay in control", text: "Students join with your school code, see what you can see and can leave at any time. Accounts are for students aged 16 and over." },
 ];
 
 function Landing({ signIn = false, note }: { signIn?: boolean; note?: string }) {
@@ -282,7 +283,7 @@ function Setup({ onDone }: { onDone: () => void }) {
         </label>
         <label className="mt-4 block">
           <span className={labelClass}>{t("City")}</span>
-          <input maxLength={80} value={city} onChange={(e) => setCity(e.target.value)} className={inputClass} />
+          <TextInput kind="words" value={city} onChange={setCity} className={inputClass} />
         </label>
         <button type="submit" disabled={busy || name.trim().length < 2} className="mt-6 rounded-full bg-primary px-5 py-2.5 font-semibold text-white hover:bg-primary-hover disabled:opacity-40">
           {t("Create school")}
@@ -294,7 +295,7 @@ function Setup({ onDone }: { onDone: () => void }) {
         <input
           required
           value={code}
-          onChange={(e) => setCode(e.target.value.toUpperCase())}
+          onChange={(e) => setCode(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, ""))}
           maxLength={8}
           aria-label={t("Staff code")}
           placeholder="ABCD2345"

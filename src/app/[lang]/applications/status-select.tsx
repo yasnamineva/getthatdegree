@@ -19,6 +19,7 @@ import { decisionFor } from "@/lib/outcomes";
 import { studentActions, useStudent, type Application } from "@/lib/student-store";
 import { officialPortal } from "@/lib/tasks";
 import type { ApplicationStatus } from "@/lib/types";
+import { shiftYears } from "@/lib/limits";
 import { useToday } from "@/lib/use-today";
 
 type Target = { status: ApplicationStatus; outcome?: ApplicationOutcome };
@@ -170,7 +171,7 @@ function SubmissionDialog({ application, target, onRecorded, onClose }: { applic
         <div className="mt-5 grid gap-4 sm:grid-cols-2">
           <label>
             <span className={labelClass}>{t("Date you submitted it")}</span>
-            <input type="date" required max={today ?? undefined} value={date} onChange={(e) => setDate(e.target.value)} className={inputClass} />
+            <input type="date" required min={today ? shiftYears(today, -2) : undefined} max={today ?? undefined} value={date} onChange={(e) => setDate(e.target.value)} className={inputClass} />
           </label>
           <label>
             <span className={labelClass}>{t("Reference number (optional)")}</span>

@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import { useMemo, useState, type ReactNode } from "react";
@@ -207,7 +208,7 @@ export function Results() {
                       <li key={m.programme.id} className="flex gap-3">
                         <DateBadge iso={m.nextDeadline!.date} locale={locale} />
                         <span className="leading-[1.4]">
-                          {m.university.name}
+                          {uniName(m.university.name, t)}
                           <span className="block text-xs text-muted">{t(m.nextDeadline!.label)}</span>
                         </span>
                       </li>
@@ -263,7 +264,7 @@ function MatchCard({ match: m, index }: { match: ProgrammeMatch; index: number }
             </Link>
           </h3>
           <p className="mt-1 text-[15px] text-foreground/80">
-            {m.university.name} · {t("Taught in {language}", { language: teachingLanguage(m.programme, t, locale) })}
+            {uniName(m.university.name, t)} · {t("Taught in {language}", { language: teachingLanguage(m.programme, t, locale) })}
           </p>
           <Points title={t("Why it's here")} icon="check" tone="text-primary" items={m.reasons} max={3} />
           <Points title={t("To watch")} icon="alert" tone="text-magenta" items={m.concerns} max={3} />

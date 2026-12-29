@@ -1,3 +1,4 @@
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import Link from "@/components/link";
@@ -46,7 +47,7 @@ export default async function TestPage({ params }: PageProps<"/[lang]/tests/[id]
 
   return (
     <>
-      <AppHero photo={test.language ? "student-writing" : "landing-exam"} eyebrow={`${t("Test Prep")} · ${t(test.language ?? kindLabels[test.kind])}`} title={test.name} lead={t(test.measures)}>
+      <AppHero photo={test.language ? "student-writing" : "exam-writing"} eyebrow={`${t("Test Prep")} · ${t(test.language ?? kindLabels[test.kind])}`} title={test.name} lead={t(test.measures)}>
         <div className="mt-8 flex flex-wrap gap-3">
           <a
             href={test.officialUrl}
@@ -127,7 +128,7 @@ export default async function TestPage({ params }: PageProps<"/[lang]/tests/[id]
                       <span className="min-w-0">
                         <span className="block font-semibold transition-colors group-hover:text-primary-hover">{programmeName(p, t)}</span>
                         <span className="block truncate text-sm text-muted">
-                          {u.name} · {u.country}
+                          {uniName(u.name, t)} · {u.country}
                           {others?.length ? ` · ${t("also {tests}", { tests: others.join(", ") })}` : ""}
                         </span>
                       </span>

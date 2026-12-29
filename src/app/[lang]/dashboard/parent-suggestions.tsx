@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import { useCallback, useEffect, useState } from "react";
 import Link from "@/components/link";
@@ -59,7 +60,7 @@ export function ParentSuggestions() {
                 <Link href={`/programmes/${p.id}`} className="font-semibold hover:text-primary-hover">
                   {programmeName(p, t)}
                 </Link>
-                <p className="text-sm text-muted">{getUniversity(p.universityId).name}</p>
+                <p className="text-sm text-muted">{uniName(getUniversity(p.universityId).name, t)}</p>
                 {s.note && <p className="mt-1 text-sm italic">“{s.note}”</p>}
               </div>
               <div className="flex gap-2">

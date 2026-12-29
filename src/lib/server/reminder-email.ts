@@ -1,5 +1,6 @@
 // The reminder email and its delivery through Resend.
 
+import { uniName } from "@/lib/university-name";
 import { getProgramme, getUniversity } from "@/lib/catalog";
 import { daysBetween, formatDate } from "@/lib/format";
 import { getMessages } from "@/i18n/messages";
@@ -12,7 +13,7 @@ export function reminderEmail(site: string): JobDeps["render"] {
   return ({ record, date, source, locale, today }) => {
     const t = makeT(getMessages(locale));
     const programme = getProgramme(record.programmeId);
-    const university = programme ? getUniversity(programme.universityId).name : "";
+    const university = programme ? uniName(getUniversity(programme.universityId).name, t) : "";
     const when = formatDate(date.date, locale);
     const days = daysBetween(today, date.date);
     const label = t(date.label);

@@ -27,7 +27,7 @@ const defaults: Record<ErrorCode, string> = {
   unauthenticated: "Sign in first.",
   forbidden: "Your account can't do this.",
   mfa_required: "Confirm your sign-in with your authenticator app first.",
-  consent_required: "This account can't store data yet. Add a date of birth, or ask a parent to approve it if you're under 14.",
+  consent_required: "This account can't store data yet. Add a date of birth. Accounts are for people aged 16 and over.",
   not_found: "We couldn't find that.",
   conflict: "Someone changed this in the meantime. Reload and try again.",
   too_large: "The request is too large.",

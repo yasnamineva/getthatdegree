@@ -25,7 +25,7 @@ export const searchPages: Record<string, string> = {
   "/guides": "Guides to the motivation letter, CV, portfolio, UCAS statement, recommendation, interview and scholarship essay, with examples and exercises.",
   "/discover": "A free interest quiz of 48 statements that suggests study fields, careers and real programmes.",
   "/careers": "Explore careers, the tasks they involve, how AI may change them and what to study to get there.",
-  "/tests": "English, language and admission tests for university: what they measure, how they are scored and how to prepare.",
+  "/tests": "Matura dates in 2027, which maturas Bulgarian universities count, and the language certificates and entrance exams for studying abroad.",
   "/keytopics": "The six things every applicant needs to get right: choosing, requirements, documents, deadlines, tests and money.",
   "/money": "Work out what a degree costs: tuition, rent, food and one-off expenses, compared with your family budget.",
   "/wizard": "Answer a few questions about place, budget and grades, and see which programmes fit and why.",

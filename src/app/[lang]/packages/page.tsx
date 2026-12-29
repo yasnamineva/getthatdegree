@@ -52,7 +52,7 @@ export default async function PackagesPage() {
         <PackageCards />
         <div className="mt-6">
           <Notice>
-            {t("Payments aren't switched on yet. Choosing a package here costs nothing and only changes what you can do in this browser. Adviser services can't be booked yet. Prices may change before we start.")}
+            {t("Payments aren't switched on yet. Choosing a package here costs nothing and only changes what you can do in this browser. Adviser services can't be booked yet. Prices are final, with all taxes included, and may change before we start.")}
           </Notice>
         </div>
       </Container>

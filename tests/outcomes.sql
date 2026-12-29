@@ -38,6 +38,7 @@ alter default privileges in schema public grant execute on functions to anon, au
 \ir ../supabase/migrations/20261227120000_api_grants.sql
 \ir ../supabase/migrations/20261227130000_birth_date_lock.sql
 \ir ../supabase/migrations/20261227140000_abuse_limits.sql
+\ir ../supabase/migrations/20261229130000_accounts_from_16.sql
 
 create schema t;
 grant usage on schema t to public;
@@ -72,16 +73,14 @@ select t.ok(t.err($$select public.share_outcomes('v1', jsonb_build_array(t.row('
 select t.login(97);
 select t.ok(t.err($$select public.share_outcomes('v1', jsonb_build_array(t.row('p', 'offer')))$$) = 'forbidden', 'parents cannot share');
 select t.login(98);
-select t.ok(t.err($$select public.share_outcomes('v1', jsonb_build_array(t.row('p', 'offer')))$$) = 'consent_required', 'under 14 needs a parent');
+select t.ok(t.err($$select public.share_outcomes('v1', jsonb_build_array(t.row('p', 'offer')))$$) = 'consent_required', 'under 16 cannot share');
 
--- Parental consent allows it, and withdrawing it deletes the rows.
+-- Accounts are for 16 and over; a parent's approval doesn't change that.
 reset role;
 insert into public.parental_consents (student_id, parent_email, status) values (t.id(98), 'p@example.com', 'granted');
 set role authenticated;
-select t.ok(t.err($$select public.share_outcomes('v1', jsonb_build_array(t.row('p', 'offer')))$$) is null, 'under 14 with consent can share');
+select t.ok(t.err($$select public.share_outcomes('v1', jsonb_build_array(t.row('p', 'offer')))$$) = 'consent_required', 'a parent cannot open an account for someone younger');
 reset role;
-update public.parental_consents set status = 'revoked' where student_id = t.id(98);
-select t.ok((select count(*) from public.shared_outcomes where user_id = t.id(98)) = 0, 'withdrawn parental consent deletes the rows');
 
 -- Own rows only --------------------------------------------------------------------
 set role authenticated;

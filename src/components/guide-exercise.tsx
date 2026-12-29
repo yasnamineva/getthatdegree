@@ -36,6 +36,7 @@ export function LetterExercise({ kind }: { kind: LetterKind }) {
           {p.hint && <span className="mt-0.5 block text-sm text-muted">{t(p.hint)}</span>}
           <textarea
             rows={3}
+            maxLength={2000}
             value={notes[p.id] ?? ""}
             onChange={(e) => setNotes({ ...notes, [p.id]: e.target.value })}
             className="mt-2 w-full rounded-[12px] border border-control bg-background px-4 py-3 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20"

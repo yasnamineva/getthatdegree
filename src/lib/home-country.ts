@@ -25,8 +25,6 @@ export type HomeCountry = {
   /** Main school language, as named in programme records. */
   language: string;
   euMember: boolean;
-  /** Age from which a child can agree to online data processing alone (GDPR Article 8). */
-  digitalConsentAge: number;
   gradeScale: GradeScale;
   /** `month` is the usual month of the written exams, 1 to 12. */
   finalExam: { name: string; month: number };
@@ -44,7 +42,6 @@ const bulgaria = {
   nationalityPrefix: "bulgar",
   language: "Bulgarian",
   euMember: true,
-  digitalConsentAge: 14,
   gradeScale: { min: 2, pass: 3, max: 6, bands: { excellent: 5.5, veryGood: 4.5, good: 3.5 } },
   finalExam: { name: "State Matura", month: 5 },
   childHelpline: { number: "116 111", url: "https://sacp.government.bg" },
@@ -61,9 +58,6 @@ const romania = {
   language: "Romanian",
   euMember: true,
   // The GDPR default. Law 190/2018, which applies the GDPR in Romania, sets no other age.
-  // https://eur-lex.europa.eu/eli/reg/2016/679/oj (Article 8)
-  // https://www.dataprotection.ro/servlet/ViewDocument?id=1520 (Law 190/2018, full text)
-  digitalConsentAge: 16,
   // Grades 1 to 10, and at least 5 to pass a subject. No official "excellent / good" bands found, so none here.
   // https://eurydice.eacea.ec.europa.eu/ro/eurypedia/romania/evaluarea-invatamantul-secundar-superior
   gradeScale: { min: 1, pass: 5, max: 10 },

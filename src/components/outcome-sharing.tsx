@@ -153,7 +153,7 @@ export function OutcomeSharing() {
           <SharingExplained />
         </div>
         {access === "blocked" && !sharing && (
-          <p className="mt-4 rounded-full bg-sand px-4 py-3 text-sm">{t("You can share once your account has your date of birth. If you're under 14, a parent has to approve your account first.")}</p>
+          <p className="mt-4 rounded-full bg-sand px-4 py-3 text-sm">{t("You can share once your account has your date of birth. Accounts are for people aged 16 and over.")}</p>
         )}
         <div className="mt-4 flex flex-wrap gap-3">
           {!sharing && access === "ok" && (

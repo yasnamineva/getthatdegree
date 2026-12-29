@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import { useState } from "react";
 import { OutcomeDialog } from "@/components/outcome-form";
@@ -41,7 +42,7 @@ export function OutcomePrompt() {
             <li key={a.programmeId} className="flex flex-wrap items-center justify-between gap-3 py-3">
               <span className="min-w-0">
                 <span className="block font-semibold">{programmeName(p, t)}</span>
-                <span className="block text-sm text-muted">{getUniversity(p.universityId).name}</span>
+                <span className="block text-sm text-muted">{uniName(getUniversity(p.universityId).name, t)}</span>
               </span>
               <button
                 type="button"

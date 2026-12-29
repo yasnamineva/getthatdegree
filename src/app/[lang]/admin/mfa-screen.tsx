@@ -114,7 +114,7 @@ export function MfaScreen() {
               pattern="[0-9]{6}"
               maxLength={6}
               value={code}
-              onChange={(e) => setCode(e.target.value)}
+              onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))}
               className={`${inputClass} text-xl tracking-[0.3em]`}
             />
           </label>

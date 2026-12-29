@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import { useSearchParams } from "next/navigation";
@@ -151,7 +152,7 @@ export function Compare() {
           const p = getProgramme(id)!;
           return (
             <span key={id} className="inline-flex items-center gap-1.5 rounded-full border border-line bg-background py-1 pl-3 pr-1.5 text-sm">
-              {getUniversity(p.universityId).name}
+              {uniName(getUniversity(p.universityId).name, t)}
               <button
                 type="button"
                 aria-label={t("Remove {name}", { name: programmeName(p, t) })}
@@ -175,7 +176,7 @@ export function Compare() {
               const p = getProgramme(id)!;
               return (
                 <option key={id} value={id}>
-                  {getUniversity(p.universityId).name} · {programmeName(p, t)}
+                  {uniName(getUniversity(p.universityId).name, t)} · {programmeName(p, t)}
                 </option>
               );
             })}
@@ -204,7 +205,7 @@ export function Compare() {
                 </th>
                 {facts.map((f) => (
                   <th key={f.p.id} scope="col" className="min-w-[200px] border-l border-line p-4 font-semibold sm:p-5">
-                    <p className="text-xs font-semibold uppercase tracking-[0.1em] text-plum">{f.u.name}</p>
+                    <p className="text-xs font-semibold uppercase tracking-[0.1em] text-plum">{uniName(f.u.name, t)}</p>
                     <Link href={`/programmes/${f.p.id}`} className="mt-1 block font-serif text-lg font-bold leading-snug hover:text-primary-hover">
                       {programmeName(f.p, t)}
                     </Link>

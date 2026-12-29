@@ -1,5 +1,6 @@
 "use client";
 
+import { acceptNumberText } from "@/lib/limits";
 import { programmeName } from "@/lib/programme-name";
 import { useId, useState } from "react";
 import { SourceLine, StatusTag } from "@/components/evidence";
@@ -217,7 +218,10 @@ function GradeTool({ formula: f, grades }: { formula: ScoreFormula; grades: Grad
             maxLength={8}
             className={inputClass}
             value={text}
-            onChange={(e) => setTyped(e.target.value)}
+            onChange={(e) => {
+              const next = acceptNumberText(e.target.value, { min: 0, max: 1000, decimals: 3 });
+              if (next !== null) setTyped(next);
+            }}
             aria-describedby={typed === null && suggested ? `${id}-hint` : undefined}
           />
         </label>

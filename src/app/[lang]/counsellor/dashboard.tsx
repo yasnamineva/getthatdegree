@@ -3,6 +3,7 @@
 // Counsellor dashboard UI. Data comes from counsellor-app.tsx (Supabase) or
 // the demo fixtures; this file only renders and calls back.
 
+import { uniName } from "@/lib/university-name";
 import { useMemo, useState, type ReactNode } from "react";
 import { Icon } from "@/components/icons";
 import { useLocale, useT } from "@/i18n/client";
@@ -188,6 +189,7 @@ export function Dashboard({
           <div className="flex flex-wrap items-center gap-3 border-b border-line p-4 sm:px-6">
             <input
               type="search"
+              maxLength={100}
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder={t("Search by name")}
@@ -301,7 +303,7 @@ export function Dashboard({
                         {s.row.nextDeadline ? (
                           <>
                             <span className={s.row.nextDeadline.days <= 14 ? "font-semibold text-magenta" : ""}>{formatDate(s.row.nextDeadline.date, locale)}</span>
-                            <p className="max-w-[220px] truncate text-xs text-muted">{s.row.nextDeadline.university}</p>
+                            <p className="max-w-[220px] truncate text-xs text-muted">{uniName(s.row.nextDeadline.university, t)}</p>
                           </>
                         ) : (
                           <span className="text-muted">{s.row.unconfirmed > 0 ? t("To confirm") : "—"}</span>
@@ -345,7 +347,7 @@ export function Dashboard({
           <div className="rounded-[12px] bg-primary/[0.06] p-6 text-sm leading-[1.6] md:col-span-2">
             <p className="font-semibold">{t("What you can see")}</p>
             <p className="mt-1 text-foreground/80">
-              {t("Each student's plan as they keep it in GetThatDegree: profile and grades, shortlist, applications, tasks, deadlines and drafts. Your notes are visible to staff at your school only. Students under 14 can join only after a parent has consented.")}
+              {t("Each student's plan as they keep it in GetThatDegree: profile and grades, shortlist, applications, tasks, deadlines and drafts. Your notes are visible to staff at your school only. Students need to be 16 or over to join.")}
             </p>
           </div>
         </section>
@@ -465,7 +467,7 @@ function DeadlineList({ students, onOpen }: { students: CaseloadStudent[]; onOpe
                 <span className={`w-24 shrink-0 tabular-nums ${d.days <= 14 ? "font-semibold text-magenta" : ""}`}>{formatDate(d.date, locale)}</span>
                 <span className="w-44 shrink-0 font-semibold">{d.student.name}</span>
                 <span className="min-w-0 flex-1 text-foreground/80">
-                  {d.university} · {t(d.label)}
+                  {uniName(d.university, t)} · {t(d.label)}
                 </span>
                 <span className="text-xs text-muted">{t("in {n} days", { n: d.days })}</span>
               </button>

@@ -1,3 +1,4 @@
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -35,8 +36,8 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/universiti
   const t = await getT();
   const university = find(id);
   if (!university) return { title: t("University") };
-  return pageMeta(t, await getLocale(), `/universities/${id}`, t("{university}: programmes, fees and how to apply", { university: university.name }), {
-    description: t("Programmes we list at {university} in {city}, with fees and deadlines from official pages, living costs and how to apply.", { university: university.name, city: t(university.city) }),
+  return pageMeta(t, await getLocale(), `/universities/${id}`, t("{university}: programmes, fees and how to apply", { university: uniName(university.name, t) }), {
+    description: t("Programmes we list at {university} in {city}, with fees and deadlines from official pages, living costs and how to apply.", { university: uniName(university.name, t), city: t(university.city) }),
     index: universityIsForSearch(id),
   });
 }
@@ -71,10 +72,10 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
 
   return (
     <>
-      <PhotoHero photo={university.id} alt={t("Photo of {name}", { name: cityPhotos.has(university.id) ? t(university.city) : t(university.name) })} tall>
+      <PhotoHero photo={university.id} alt={t("Photo of {name}", { name: cityPhotos.has(university.id) ? t(university.city) : uniName(university.name, t) })} tall>
         <Link href="/universities" className="text-sm font-semibold text-muted hover:text-primary">← {t("All universities")}</Link>
         <p className="mt-10 text-lg text-muted">{t(university.city)}, {t(university.country)}</p>
-        <h1 className="mt-2 max-w-3xl font-serif text-[34px] font-semibold leading-[1.15] md:text-[52px]">{university.name}</h1>
+        <h1 className="mt-2 max-w-3xl font-serif text-[34px] font-semibold leading-[1.15] md:text-[52px]">{uniName(university.name, t)}</h1>
         <div className="mt-7">
           <a href={university.website} target="_blank" rel="noreferrer" className="inline-flex min-h-[46px] items-center rounded-[18px] bg-primary px-6 py-2 font-semibold text-white hover:bg-primary-hover">
             {t("Official site")} ↗
@@ -184,7 +185,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
               <ul className="mt-2">
                 {nearby.map((u) => (
                   <li key={u.id}>
-                    <Link href={`/universities/${u.id}`} className="block py-1.5 text-sm hover:text-primary hover:underline">{u.name}</Link>
+                    <Link href={`/universities/${u.id}`} className="block py-1.5 text-sm hover:text-primary hover:underline">{uniName(u.name, t)}</Link>
                   </li>
                 ))}
               </ul>

@@ -35,6 +35,7 @@ alter default privileges in schema public grant execute on functions to anon, au
 \ir ../supabase/migrations/20261227120000_api_grants.sql
 \ir ../supabase/migrations/20261227130000_birth_date_lock.sql
 \ir ../supabase/migrations/20261227140000_abuse_limits.sql
+\ir ../supabase/migrations/20261229130000_accounts_from_16.sql
 
 create schema t;
 grant usage on schema t to public;
@@ -49,10 +50,9 @@ begin execute q; return null; exception when others then return case when sqlsta
 grant execute on all functions in schema t to public;
 
 insert into auth.users (id, email) select t.id(n), 'u' || n || '@example.com' from generate_series(1, 6) n;
--- 1 head counsellor, 2 colleague, 3 student (17), 4 child (12, consent), 5 stranger, 6 student without a birth date
+-- 1 head counsellor, 2 colleague, 3 student (17), 4 another student (16 today), 5 stranger, 6 student without a birth date
 update public.profiles set birth_date = '2009-01-01' where id in (t.id(1), t.id(2), t.id(3), t.id(5));
-update public.profiles set birth_date = current_date - interval '12 years' where id = t.id(4);
-insert into public.parental_consents (student_id, parent_email, status) values (t.id(4), 'p@example.com', 'granted');
+update public.profiles set birth_date = current_date - interval '16 years' where id = t.id(4);
 create table t.v (k text primary key, v text);
 grant all on t.v to public;
 
@@ -100,10 +100,11 @@ select t.login(3);
 select t.ok(t.err($$select staff_code from public.schools$$) = '42501', 'a student cannot read the staff code');
 select t.ok((select count(*) from public.counsellor_notes) = 0, 'a student sees no notes');
 
--- A parent withdraws consent: access, membership and notes all end.
-reset role; update public.parental_consents set status = 'revoked';
-select t.ok((select count(*) from public.school_members where student_id = t.id(4)) = 0, 'withdrawn consent ends membership');
+-- Deleting an account ends access, membership and notes at once.
+reset role; delete from auth.users where id = t.id(4);
+select t.ok((select count(*) from public.school_members where student_id = t.id(4)) = 0, 'a deleted account ends membership');
 select t.ok((select count(*) from public.counsellor_notes where student_id = t.id(4)) = 0, 'and deletes the notes');
+select t.ok((select count(*) from public.student_state where user_id = t.id(4)) = 0, 'and deletes the plan');
 select t.ok((select count(*) from public.school_members where student_id = t.id(3)) = 1, 'other students stay');
 
 -- The manager removes the colleague; the old staff code stops working.

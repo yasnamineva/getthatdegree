@@ -50,7 +50,7 @@ export default async function SchoolsPage() {
           <SectionHeading title={t("What the school gets for free")} />
           <div className="mt-8 grid gap-10 md:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] md:gap-16">
             <Rows items={gets.map((g) => ({ title: t(g.title), text: t(g.text) }))} />
-            <SidePhoto photo="guide-reference" className="h-[280px] md:h-[430px]" />
+            <SidePhoto photo="meeting" className="h-[280px] md:h-[430px]" />
           </div>
         </div>
       </Container>

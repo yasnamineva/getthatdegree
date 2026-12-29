@@ -3,11 +3,13 @@
 import Link from "@/components/link";
 import { useState, type ReactNode } from "react";
 import { ChoiceCard, inputClass, labelClass, PrimaryButton } from "@/components/form";
+import { TextInput } from "@/components/fields";
 import { Icon } from "@/components/icons";
 import { ArrowIcon } from "@/components/ui";
 import { useLocale, useT } from "@/i18n/client";
 import { useAuth } from "@/lib/auth";
 import { languageTestName } from "@/lib/catalog";
+import { languageResult, textLimits } from "@/lib/limits";
 import { studentActions, useHydrated, useStudent, type StudentState } from "@/lib/student-store";
 import type { Activity, ActivityKind } from "@/lib/types";
 
@@ -137,17 +139,18 @@ export function CvBuilder() {
           <div className="grid grid-cols-2 gap-3">
             <label>
               <span className={labelClass}>{t("Phone")}</span>
-              <input className={inputClass} value={d.phone ?? ""} onChange={(e) => update({ phone: e.target.value || undefined })} />
+              <TextInput kind="phone" maxLength={textLimits.phone} autoComplete="tel" className={inputClass} value={d.phone ?? ""} onChange={(v) => update({ phone: v || undefined })} />
             </label>
             <label>
               <span className={labelClass}>{t("City")}</span>
-              <input className={inputClass} value={d.city ?? ""} placeholder={t("Sofia")} onChange={(e) => update({ city: e.target.value || undefined })} />
+              <TextInput kind="words" className={inputClass} value={d.city ?? ""} placeholder={t("Sofia")} onChange={(v) => update({ city: v || undefined })} />
             </label>
           </div>
           <label className="block">
             <span className={labelClass}>{t("Short profile (2–3 sentences)")}</span>
             <textarea
               rows={4}
+              maxLength={textLimits.note}
               className={`${inputClass} !h-auto py-3 text-sm leading-[1.6]`}
               value={d.cvSummary ?? ""}
               placeholder={t("Who you are, what you want to study and one thing that proves it.")}
@@ -158,6 +161,7 @@ export function CvBuilder() {
             <span className={labelClass}>{t("Skills (comma separated)")}</span>
             <input
               className={inputClass}
+              maxLength={textLimits.line}
               value={(d.skills ?? []).join(", ")}
               placeholder={t("Python, public speaking, Photoshop")}
               onChange={(e) => update({ skills: e.target.value.split(",").map((s) => s.trimStart()).filter((s, i, a) => s || i === a.length - 1) })}
@@ -165,7 +169,7 @@ export function CvBuilder() {
           </label>
           <label className="block">
             <span className={labelClass}>{t("Interests")}</span>
-            <input className={inputClass} value={d.hobbies ?? ""} placeholder={t("Chess, hiking, jazz piano")} onChange={(e) => update({ hobbies: e.target.value || undefined })} />
+            <input maxLength={textLimits.line} className={inputClass} value={d.hobbies ?? ""} placeholder={t("Chess, hiking, jazz piano")} onChange={(e) => update({ hobbies: e.target.value || undefined })} />
           </label>
         </div>
         {missing.length > 0 && (
@@ -207,7 +211,7 @@ function cvData(state: StudentState, L: Sheet) {
         subjects: [...d.grades].sort((a, b) => b.grade - a.grade).slice(0, 6),
       }
     : null;
-  const languages = d.languages.map((l) => `${languageTestName(l.test)}: ${l.score}${l.date ? ` (${new Date(l.date).getFullYear()})` : ""}`);
+  const languages = d.languages.map((l) => `${[languageTestName(l.test), languageResult(l)].filter(Boolean).join(": ")}${l.date ? ` (${new Date(l.date).getFullYear()})` : ""}`);
   const tests = d.tests.filter((t) => t.status === "taken" && t.score).map((t) => `${t.test}: ${t.score}`);
   const sections = groups
     .map((g) => ({ title: L[g.key], items: d.activities.filter((a) => g.kinds.includes(a.kind) && a.title) }))

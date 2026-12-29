@@ -33,8 +33,7 @@ const schools: Messages = {
   "Where the student is, what's at risk and what to ask, prepared from their plan and your notes.":
     "Докъде е стигнал ученикът, какво е застрашено и какво да попитате, подготвено от плана му и вашите бележки.",
   "Students stay in control": "Учениците запазват контрола",
-  "Students join with your school code, see what you can see and can leave at any time. Under-14s need a parent's consent.":
-    "Учениците се присъединяват с кода на училището, виждат какво виждате и могат да напуснат по всяко време. За под 14 години е нужно съгласие на родител.",
+  "Students join with your school code, see what you can see and can leave at any time. Accounts are for students aged 16 and over.": "Учениците се присъединяват с кода на училището, виждат какво виждате и могат да напуснат по всяко време. Профилите са за ученици на 16 и повече години.",
   Class: "Клас",
   Strength: "Сила",
   Offers: "Оферти",
@@ -75,8 +74,7 @@ const schools: Messages = {
     "Други педагогически съветници и класни ръководители се присъединяват като персонал с този код. Пазете го: персоналът вижда плана на всеки ученик.",
   "{n} staff members": "{n} души персонал",
   "What you can see": "Какво виждате",
-  "Each student's plan as they keep it in GetThatDegree: profile and grades, shortlist, applications, tasks, deadlines and drafts. Your notes are visible to staff at your school only. Students under 14 can join only after a parent has consented.":
-    "Плана на всеки ученик така, както го води в GetThatDegree: профил и оценки, списък, кандидатури, задачи, срокове и чернови. Бележките ви се виждат само от персонала на училището. Ученици под 14 години могат да се присъединят само след съгласие на родител.",
+  "Each student's plan as they keep it in GetThatDegree: profile and grades, shortlist, applications, tasks, deadlines and drafts. Your notes are visible to staff at your school only. Students need to be 16 or over to join.": "Плана на всеки ученик така, както го води в GetThatDegree: профил и оценки, списък, кандидатури, задачи, срокове и чернови. Бележките ви се виждат само от персонала на училището. Присъединяват се ученици на 16 и повече години.",
   "No deadlines in the next 90 days.": "Няма срокове през следващите 90 дни.",
   "For schools": "За училища",
   "A free dashboard for school counsellors: every student's applications, deadlines and risks in one place.":
@@ -111,7 +109,6 @@ const schools: Messages = {
   "Inactive for {n} days": "Неактивен от {n} дни",
   "Final year and no applications yet": "Последна година и още няма кандидатури",
   "Hasn't started exploring": "Още не е започнал да проучва",
-  "A parent needs to consent to your account before you can join a school.": "Родител трябва да даде съгласие за профила ти, преди да се присъединиш към училище.",
   "That code didn't work. Check it with your counsellor.": "Кодът не става. Провери го с педагогическия съветник.",
   "That's a staff code. You've been added as staff; open the dashboard for schools.":
     "Това е код за персонал. Добавен си като персонал; отвори таблото за училища.",

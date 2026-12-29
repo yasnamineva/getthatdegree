@@ -1,6 +1,7 @@
 // The student document: shape, defaults and the upgrade of documents saved by
 // earlier versions. No browser APIs, so route handlers can use it too.
 
+import { cleanBudget, cleanDetails } from "@/lib/limits";
 import { upgradeStatus, type ApplicationOutcome, type StatusChange, type Submission } from "@/lib/application-status";
 import { upgradePackageId } from "@/lib/packages";
 import type { OutcomeConsent, OutcomeReport } from "@/lib/outcomes";
@@ -153,7 +154,8 @@ export function completeState(saved: Partial<StudentState> | null | undefined): 
     ...emptyState,
     ...present,
     packageId: upgradePackageId(s.packageId),
-    details: { ...emptyDetails, ...s.details },
+    details: cleanDetails({ ...emptyDetails, ...s.details }),
+    budget: cleanBudget(s.budget ?? null),
     applications: (s.applications ?? []).filter(Boolean).map((a) => {
       const { status, outcome } = upgradeStatus(a.status, a.outcome);
       const next: Application = { ...a, documents: a.documents ?? {}, status };

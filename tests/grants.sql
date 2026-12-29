@@ -34,6 +34,8 @@ alter default privileges in schema public grant execute on functions to anon, au
 \ir ../supabase/migrations/20261227120000_api_grants.sql
 \ir ../supabase/migrations/20261227130000_birth_date_lock.sql
 \ir ../supabase/migrations/20261227140000_abuse_limits.sql
+\ir ../supabase/migrations/20261229120000_awake.sql
+\ir ../supabase/migrations/20261229130000_accounts_from_16.sql
 
 
 do $$
@@ -104,6 +106,12 @@ do $$ begin
     or has_function_privilege('authenticated', 'public.settle_ai_spend(date, bigint, bigint)', 'execute') then
     raise exception 'FAILED: visitors reach the AI budget';
   end if;
+end $$;
+
+-- Agreeing to keep the plan is recorded by the database, never by the browser.
+do $$ begin
+  if has_column_privilege('authenticated', 'public.profiles', 'plan_consent_at', 'update') then raise exception 'FAILED: people can write their own consent time'; end if;
+  if not has_function_privilege('anon', 'public.awake()', 'execute') then raise exception 'FAILED: the daily check cannot run'; end if;
 end $$;
 
 -- Support corrects a mistake in the SQL editor.

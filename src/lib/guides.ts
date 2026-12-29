@@ -52,7 +52,7 @@ export const guides: Guide[] = [
   { slug: "portfolio", photo: "guide-portfolio", updated, content: portfolio, exercise: { kind: "checklist", items: "portfolio" }, asksFor: /portfolio/i },
   { slug: "cv", photo: "documents", updated, content: cv, exercise: { kind: "checklist", items: "cv", href: "/studio/cv" }, asksFor: /\bCV\b|résumé|\bresume\b/ },
   { slug: "ucas-personal-statement", photo: "country-united-kingdom", updated, content: ucas, exercise: { kind: "letter", letter: "ucas" }, asksFor: /personal statement[^.]*UCAS|UCAS[^.]*personal statement/i },
-  { slug: "recommendation-letter", photo: "guide-reference", updated, content: recommendation, exercise: { kind: "letter", letter: "referee" }, asksFor: /recommendation letter|letters? of recommendation|(academic|teacher|your|a|two|one) references?\b|recommendations?\b(?! procedure)/i },
+  { slug: "recommendation-letter", photo: "meeting", updated, content: recommendation, exercise: { kind: "letter", letter: "referee" }, asksFor: /recommendation letter|letters? of recommendation|(academic|teacher|your|a|two|one) references?\b|recommendations?\b(?! procedure)/i },
   { slug: "university-interview", photo: "meeting", updated, content: interview, exercise: { kind: "interview" }, asksFor: /\binterviews?\b/i },
   { slug: "scholarship-essay", photo: "guide-essay", updated, content: scholarshipEssay, exercise: { kind: "letter", letter: "scholarship" }, asksFor: /\bessay\b/i },
 ];

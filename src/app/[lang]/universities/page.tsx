@@ -1,3 +1,4 @@
+import { uniName } from "@/lib/university-name";
 import type { Metadata } from "next";
 import { getLocale, getT } from "@/i18n/server";
 import { pageMeta } from "@/lib/seo";
@@ -64,7 +65,7 @@ export default async function UniversitiesPage() {
                 <ul className="mt-2">
                   {universities.filter((u) => u.country === name).map((u) => (
                     <li key={u.id}>
-                      <Link href={`/universities/${u.id}`} className="block py-1.5 text-sm hover:text-primary hover:underline">{u.name}</Link>
+                      <Link href={`/universities/${u.id}`} className="block py-1.5 text-sm hover:text-primary hover:underline">{uniName(u.name, t)}</Link>
                     </li>
                   ))}
                 </ul>

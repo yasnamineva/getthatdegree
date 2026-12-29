@@ -62,12 +62,11 @@ describe("consent", () => {
   });
 
   it("is only offered to students whose account may store data", () => {
-    const base = { configured: true, user: {}, profile: { role: "student", birth_date: "2008-01-01" }, consent: "not-needed" };
+    const base = { configured: true, user: {}, profile: { role: "student", birth_date: "2008-01-01" }, tooYoung: false };
     expect(sharingAccess(base)).toBe("ok");
-    expect(sharingAccess({ ...base, consent: "granted" })).toBe("ok");
     expect(sharingAccess({ ...base, configured: false })).toBe("browser_only");
     expect(sharingAccess({ ...base, user: null })).toBe("signed_out");
-    for (const over of [{ consent: "needed" }, { consent: "pending" }, { profile: null }, { profile: { role: "student", birth_date: null } }, { profile: { role: "parent", birth_date: "1980-01-01" } }])
+    for (const over of [{ tooYoung: true }, { profile: null }, { profile: { role: "student", birth_date: null } }, { profile: { role: "parent", birth_date: "1980-01-01" } }])
       expect(sharingAccess({ ...base, ...over })).toBe("blocked");
   });
 });

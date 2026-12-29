@@ -55,7 +55,6 @@ const money: Messages = {
 
   // Fees
   "IELTS Academic (Bulgaria)": "IELTS Academic (България)",
-  "Approximate; set by British Council / IDP in BGN": "Приблизително; определя се в лева от British Council / IDP",
   "TOEFL iBT": "TOEFL iBT",
   "Set in USD": "В долари",
   "UCAS application (up to 5 choices)": "Кандидатстване в UCAS (до 5 избора)",

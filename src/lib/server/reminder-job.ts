@@ -19,7 +19,7 @@ export type SuppressReason = UnusableReason | "no_recipient" | "delivery_unknown
 
 export type ReminderStore = {
   due(today: string): Promise<ReminderRow[]>;
-  /** Null when the account has no address or may no longer store data (parental consent withdrawn). */
+  /** Null when the account has no address or may no longer store data (under the account age). */
   recipient(userId: string): Promise<Recipient | null>;
   /** Atomically locks a reminder that is still scheduled and unlocked. False when another run has it. */
   claim(row: ReminderRow, now: Date): Promise<boolean>;

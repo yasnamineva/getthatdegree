@@ -62,7 +62,7 @@ export default async function IndependencePage() {
   const locale = await getLocale();
   return (
     <>
-      <PageHero photo="parent-teen" title={t("Who pays us")} lead={t("Students and parents, and only for optional help. Universities can't pay us for anything that affects what you see.")} />
+      <PageHero photo="graduate-father" title={t("Who pays us")} lead={t("Students and parents, and only for optional help. Universities can't pay us for anything that affects what you see.")} />
 
       <Container className="grid gap-12 py-16 md:grid-cols-2 md:py-20">
         <section>

@@ -1,5 +1,6 @@
 "use client";
 
+import { NumberInput } from "@/components/fields";
 import { programmeName } from "@/lib/programme-name";
 import { useEffect, useId, useRef, useState } from "react";
 import { inputClass, labelClass, selectClass } from "@/components/form";
@@ -9,6 +10,7 @@ import { useAuth } from "@/lib/auth";
 import { getProgramme } from "@/lib/catalog";
 import { formatMonth } from "@/lib/format";
 import { asksForScore, decisionFor, decisionLabels, outcomeDecisions, sharingAccess, sharingErrors, statusFor, type OutcomeDecision, type SharingResult } from "@/lib/outcomes";
+import { numberLimits } from "@/lib/limits";
 import { studentActions, useStudent } from "@/lib/student-store";
 import { useToday } from "@/lib/use-today";
 
@@ -34,7 +36,7 @@ export function OutcomeDialog({ programmeId, onClose }: { programmeId: string; o
   // The status is what the student changed last, so it wins over an older report.
   const [decision, setDecision] = useState<OutcomeDecision | "">(() => (application && decisionFor(application)) ?? report?.decision ?? "");
   const [month, setMonth] = useState(report?.decidedMonth ?? "");
-  const [score, setScore] = useState(report?.score?.toString() ?? "");
+  const [score, setScore] = useState(report?.score);
   const [enrolled, setEnrolled] = useState(() => (application?.status === "enrolled" || report?.enrolled ? "yes" : report?.enrolled === false ? "no" : ""));
   const [share, setShare] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -63,12 +65,11 @@ export function OutcomeDialog({ programmeId, onClose }: { programmeId: string; o
 
   function save() {
     if (!decision) return;
-    const points = Number(score.replace(",", "."));
     const next = {
       decision,
       ...(month && decision !== "no_reply" && { decidedMonth: month }),
       ...(offered && enrolled && { enrolled: enrolled === "yes" }),
-      ...(withScore && score && points > 0 && points <= 1000 && { score: points }),
+      ...(withScore && score !== undefined && { score }),
       intake: report?.intake ?? application?.intake ?? programme!.intake,
       reportedAt: new Date().toISOString(),
     };
@@ -131,7 +132,7 @@ export function OutcomeDialog({ programmeId, onClose }: { programmeId: string; o
           {withScore && (
             <label className="block">
               <span className={labelClass}>{t("Your final admission score (optional)")}</span>
-              <input type="number" inputMode="decimal" min={1} max={1000} step="any" value={score} onChange={(e) => setScore(e.target.value)} className={inputClass} autoComplete="off" />
+              <NumberInput limit={numberLimits.admissionScore} value={score} onChange={setScore} className={inputClass} />
             </label>
           )}
           {offered && (

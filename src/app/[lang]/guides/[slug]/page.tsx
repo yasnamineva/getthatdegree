@@ -1,3 +1,4 @@
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -92,7 +93,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
               <ul className="mt-5 divide-y divide-line border-y border-line">
                 {closing.map(({ programme, selection, source, next, deadline }) => (
                   <li key={programme.id} className="py-5">
-                    <Link href={`/programmes/${programme.id}`} className="text-lg font-semibold hover:text-primary">{programmeName(programme, t)}, {t(getUniversity(programme.universityId).name)}</Link>
+                    <Link href={`/programmes/${programme.id}`} className="text-lg font-semibold hover:text-primary">{programmeName(programme, t)}, {uniName(getUniversity(programme.universityId).name, t)}</Link>
                     <p className="mt-1 leading-[1.6]">{t(selection.summary)}</p>
                     {next.length > 0 && (
                       <dl className="mt-2 text-[15px] leading-[1.6]">
@@ -126,7 +127,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
                       <li key={`${r.date}-${r.university.id}-${r.label}-${r.applicants}`} className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[130px_minmax(0,1fr)]">
                         <p className="font-semibold">{formatDate(r.date, locale)}</p>
                         <div className="min-w-0">
-                          <p><Link href={`/universities/${r.university.id}`} className="font-semibold hover:text-primary">{t(r.university.name)}</Link>, {t(r.university.country)}</p>
+                          <p><Link href={`/universities/${r.university.id}`} className="font-semibold hover:text-primary">{uniName(r.university.name, t)}</Link>, {t(r.university.country)}</p>
                           <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-1 leading-[1.5]">
                             {r.programmes.map((p) => <li key={p.id}><Link href={`/programmes/${p.id}`} className="text-primary underline underline-offset-2">{t(p.name)}</Link></li>)}
                           </ul>
@@ -150,7 +151,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
               <ul className="mt-6 divide-y divide-line border-y border-line">
                 {compared.map(({ programme: p, country, how, dates, source }) => (
                   <li key={p.id} className="py-6">
-                    <h3 className="text-xl font-semibold leading-snug"><Link href={`/programmes/${p.id}`} className="hover:text-primary">{programmeName(p, t)}, {t(getUniversity(p.universityId).name)}</Link></h3>
+                    <h3 className="text-xl font-semibold leading-snug"><Link href={`/programmes/${p.id}`} className="hover:text-primary">{programmeName(p, t)}, {uniName(getUniversity(p.universityId).name, t)}</Link></h3>
                     <p className="mt-1 text-[15px] text-muted">{t(country)} · {t("{n} years", { n: p.durationYears })}</p>
                     <p className="mt-2 font-semibold text-primary">{tuitionText(p, t, locale)}</p>
                     {how.map((r) => <p key={r.id} className="mt-2 leading-[1.6]">{t(r.summary)}</p>)}
@@ -229,7 +230,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
               <ul className="mt-5 divide-y divide-line border-y border-line">
                 {shown.map(({ programme, requirement }) => (
                   <li key={programme.id} className="py-4">
-                    <Link href={`/programmes/${programme.id}`} className="font-semibold hover:text-primary">{programmeName(programme, t)}, {t(getUniversity(programme.universityId).name)}</Link>
+                    <Link href={`/programmes/${programme.id}`} className="font-semibold hover:text-primary">{programmeName(programme, t)}, {uniName(getUniversity(programme.universityId).name, t)}</Link>
                     <p className="mt-1 leading-[1.6]">{t(requirement.summary)}</p>
                     <p className="mt-1 text-sm text-muted">
                       <a href={requirement.evidence[0].url} target="_blank" rel="noreferrer" className="text-primary underline underline-offset-2">{t("Official page")} ↗</a> · {t("checked {date}", { date: formatDate(requirement.evidence[0].checkedAt, locale) })}

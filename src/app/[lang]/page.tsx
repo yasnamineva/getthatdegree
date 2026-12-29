@@ -1,3 +1,4 @@
+import { uniName } from "@/lib/university-name";
 import type { Metadata } from "next";
 import type { CSSProperties } from "react";
 import { Badge } from "@/components/badge";
@@ -213,7 +214,7 @@ export default async function Home() {
           {shown.map((u) => (
             <li key={u.id} className="mr-5 w-[230px] shrink-0 md:w-[300px]">
               <Link href={`/universities/${u.id}`} className="group block">
-                <TabPhoto still photo={u.id} title={t(u.name)} note={`${t(u.city)}, ${t(u.country)}`} sizes="300px" className="h-[220px] md:h-[280px]" />
+                <TabPhoto still photo={u.id} title={uniName(u.name, t)} note={`${t(u.city)}, ${t(u.country)}`} sizes="300px" className="h-[220px] md:h-[280px]" />
               </Link>
             </li>
           ))}

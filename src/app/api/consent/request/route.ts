@@ -1,10 +1,10 @@
-import { isUnderConsentAge } from "@/lib/consent-age";
+import { isTooYoung } from "@/lib/account-age";
 import { tooMany } from "@/lib/server/shared-limiter";
 import { getAdminSupabase } from "@/lib/supabase/admin";
 import { getServerSupabase } from "@/lib/supabase/server";
 
 /**
- * A student under 14 asks a parent for consent. The parent gets a Supabase
+ * A student invites a parent to see their plan, by choice. The parent gets a Supabase
  * invite email (or signs in with their existing account) and decides on /parent.
  */
 export async function POST(request: Request) {
@@ -25,7 +25,7 @@ export async function POST(request: Request) {
   }
 
   const { data: profile } = await supabase.from("profiles").select("birth_date").eq("id", uid).maybeSingle();
-  if (!isUnderConsentAge(profile?.birth_date ?? null)) return Response.json({ error: "not_required" }, { status: 400 });
+  if (!profile?.birth_date || isTooYoung(profile.birth_date)) return Response.json({ error: "no_account_yet" }, { status: 403 });
 
   // Each request emails an address the student typed, so nobody can use it to flood a mailbox.
   const day = 86_400;

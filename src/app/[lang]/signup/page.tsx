@@ -22,7 +22,7 @@ export default async function SignupPage() {
           </p>
           <div className="mt-10"><Onboarding /></div>
         </div>
-        <Photo id="student-headphones" eager sizes="(min-width: 1024px) 38vw, 100vw" className="intro-photo !sticky top-24 hidden h-[640px] self-start rounded-[26px] lg:block" />
+        <Photo id="student-books" eager sizes="(min-width: 1024px) 38vw, 100vw" className="intro-photo !sticky top-24 hidden h-[640px] self-start rounded-[26px] lg:block" />
       </Container>
     </>
   );

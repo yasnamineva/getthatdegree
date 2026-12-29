@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { Rows } from "@/components/rows";
 import { programmeName } from "@/lib/programme-name";
 import { useCallback, useEffect, useMemo, useState } from "react";
@@ -89,9 +90,9 @@ export function ParentView() {
       {children.length > 0 && <DigestSettings child={children[0]} />}
       {pending.length > 0 && (
         <section className="navy-band rounded-[18px] p-6 text-white shadow-soft sm:p-8">
-          <h2 className="font-serif text-2xl font-bold">{t("Your child is asking for your consent")}</h2>
+          <h2 className="font-serif text-2xl font-bold">{t("Your child invites you to see their plan")}</h2>
           <p className="mt-3 max-w-2xl text-sm leading-[1.6] text-white/80">
-            {t("GetThatDegree helps students choose careers and universities and organise their applications. Because your child is under 14, we only store their data in their account once you agree. You'll be able to see their progress (read-only), and you can withdraw consent at any time.")}
+            {t("GetThatDegree helps students choose careers and universities and organise their applications. If you accept, you can see your child's plan but not change it. Either of you can end this at any time.")}
           </p>
           <ul className="mt-6 space-y-3">
             {pending.map((r) => (
@@ -99,7 +100,7 @@ export function ParentView() {
                 <span className="text-sm">{t("Request from {date}", { date: new Date(r.requested_at).toLocaleDateString() })}</span>
                 <span className="flex gap-2">
                   <button type="button" onClick={() => decide(r.id, "granted")} className="rounded-full bg-white px-4 py-2 font-semibold text-primary">
-                    {t("I agree")}
+                    {t("Accept")}
                   </button>
                   <button type="button" onClick={() => decide(r.id, "revoked")} className="rounded-full border border-white/60 px-4 py-2 font-semibold">
                     {t("Decline")}
@@ -113,12 +114,12 @@ export function ParentView() {
 
       {children.length === 0 && pending.length === 0 ? (
         <p className="rounded-[18px] border border-dashed border-control bg-background p-8 text-center text-muted">
-          {t("No linked students yet. When your child asks for your consent, the request appears here.")}
+          {t("No linked students yet. When your child invites you, the invitation appears here.")}
         </p>
       ) : (
         children.map((c) => <ChildSummary key={c.id} child={c} onWithdraw={() => {
           const r = requests.find((x) => x.student_id === c.id && x.status === "granted");
-          if (r && confirm(t("Withdraw consent? Your child's data will stop syncing to their account."))) decide(r.id, "revoked");
+          if (r && confirm(t("Stop following? You'll no longer see your child's plan."))) decide(r.id, "revoked");
         }} />)
       )}
     </div>
@@ -171,7 +172,7 @@ function ChildSummary({ child, onWithdraw }: { child: Child; onWithdraw: () => v
             return (
               <li key={a.programmeId} className="flex flex-wrap items-center justify-between gap-2 py-3 text-sm">
                 <span>
-                  <span className="font-semibold">{getUniversity(p.universityId).name}</span> · {programmeName(p, t)}
+                  <span className="font-semibold">{uniName(getUniversity(p.universityId).name, t)}</span> · {programmeName(p, t)}
                 </span>
                 <span className="rounded-full bg-primary/[0.08] px-2.5 py-0.5 text-xs font-semibold text-primary">{t(statusLabel(a))}</span>
               </li>
@@ -187,7 +188,7 @@ function ChildSummary({ child, onWithdraw }: { child: Child; onWithdraw: () => v
           <ul className="mt-2 space-y-1 text-sm text-foreground/80">
             {deadlines.map(({ p, d }) => (
               <li key={p.id}>
-                {formatDate(d.date, locale)} · {getUniversity(p.universityId).name}: {t(d.label)}
+                {formatDate(d.date, locale)} · {uniName(getUniversity(p.universityId).name, t)}: {t(d.label)}
               </li>
             ))}
           </ul>
@@ -201,7 +202,7 @@ function ChildSummary({ child, onWithdraw }: { child: Child; onWithdraw: () => v
       <FamilyBudget state={s} />
       <Suggestions studentId={child.id} />
       <button type="button" onClick={onWithdraw} className="mt-6 text-sm font-semibold text-muted hover:text-magenta">
-        {t("Withdraw consent")}
+        {t("Stop following")}
       </button>
     </section>
   );
@@ -284,7 +285,7 @@ function Suggestions({ studentId }: { studentId: string }) {
               <option value="">{t("Choose…")}</option>
               {programmes.map((p) => (
                 <option key={p.id} value={p.id}>
-                  {getUniversity(p.universityId).name} · {programmeName(p, t)}
+                  {uniName(getUniversity(p.universityId).name, t)} · {programmeName(p, t)}
                 </option>
               ))}
             </select>
@@ -311,7 +312,7 @@ function Suggestions({ studentId }: { studentId: string }) {
             const p = getProgramme(sug.programme_id);
             return (
               <li key={sug.id} className="flex flex-wrap items-center justify-between gap-2 text-sm">
-                <span>{p ? `${getUniversity(p.universityId).name} · ${programmeName(p, t)}` : sug.programme_id}</span>
+                <span>{p ? `${uniName(getUniversity(p.universityId).name, t)} · ${programmeName(p, t)}` : sug.programme_id}</span>
                 <span className="flex items-center gap-2">
                   <span className={`rounded-full px-2.5 py-0.5 text-xs font-semibold ${statusStyle[sug.status]}`}>{t(statusText[sug.status])}</span>
                   {sug.status === "pending" && (

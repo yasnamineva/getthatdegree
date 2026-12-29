@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import { useState } from "react";
 import Link from "@/components/link";
@@ -183,7 +184,7 @@ function SuggestedTasks({ tasks }: { tasks: DeadlineItem[] }) {
         <summary className="cursor-pointer text-foreground/80 hover:text-primary">
           <span className="font-semibold">{tasks.length === 1 ? t("1 task suggested for {date}", { date: day }) : t("{n} tasks suggested for {date}", { n: tasks.length, date: day })}</span>{" "}
           <span className="text-muted">
-            · {programmeName(programme, t)}, {universityName}
+            · {programmeName(programme, t)}, {uniName(universityName, t)}
           </span>
         </summary>
         <ul className="mt-2 list-disc space-y-1 pl-5">
@@ -233,7 +234,7 @@ function Months({ items, today, locale }: { items: DeadlineItem[]; today: string
                     </div>
                     <p className="mt-1.5 font-semibold">{t(d.label)}</p>
                     <Link href={deadlineHref(d)} className="text-sm text-muted hover:text-primary">
-                      {t(d.programme.name)} · {t(d.universityName)}
+                      {t(d.programme.name)} · {uniName(d.universityName, t)}
                     </Link>
                     <DateFacts item={d} today={today} />
                   </div>

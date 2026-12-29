@@ -37,7 +37,7 @@ export const reminderErrors: Record<ReminderErrorCode, string> = {
   email_not_configured: "Email reminders aren't switched on on this server yet.",
   date_not_confirmed: "This date isn't confirmed, so we can't remind you about it. Check the official page.",
   stale_date: "We checked this date too long ago to rely on it. Check the official page.",
-  consent_required: "We can't store reminders for your account yet. Add your date of birth in your account. If you're under 14, a parent has to approve it first.",
+  consent_required: "We can't store reminders for your account yet. Add your date of birth in your account. Accounts are for people aged 16 and over.",
   invalid: "These days don't work for this date. Choose others.",
   rate_limited: "Too many requests. Wait a minute and try again.",
   network: "We couldn't reach the server. Nothing was scheduled. Try again.",

@@ -42,7 +42,7 @@ export function AccountPanel() {
         <Rows dark items={[
           { title: t("Without an account"), text: t("Your shortlist, plan and letters stay in this browser only. Clearing its data deletes them.") },
           { title: t("With an account"), text: t("The same things open on your phone and your computer. You can delete everything at any time.") },
-          { title: t("If you are under 14"), text: t("A parent has to agree before anything is saved in an account.") },
+          { title: t("From 16 years"), text: t("Accounts are for people applying to university. If you are younger, use the site without one.") },
         ]} />
       </div>
     );
@@ -50,6 +50,7 @@ export function AccountPanel() {
 
   const sync = syncLabels[auth.sync];
   const isStudent = auth.profile?.role === "student";
+  const canSave = isStudent && !!auth.profile?.birth_date && !auth.tooYoung;
 
   return (
     <div className="mx-auto max-w-3xl space-y-6">
@@ -75,9 +76,9 @@ export function AccountPanel() {
       </Section>
 
       {isStudent && <BirthDate />}
-      {isStudent && auth.consent !== "not-needed" && <Consent />}
-      {isStudent && <SchoolMembership />}
-      {isStudent && (
+      {canSave && <InviteParent />}
+      {canSave && <SchoolMembership />}
+      {canSave && (
         <Section icon="award" title={t("Your results")}>
           <OutcomeSharing />
         </Section>
@@ -122,8 +123,6 @@ function SchoolMembership() {
 
   async function join(e: React.FormEvent) {
     e.preventDefault();
-    // The database can't tell a missing birth date from a missing consent.
-    if (auth.profile && !auth.profile.birth_date) return setError(t("Add your date of birth above first. We need it to check whether a parent has to agree."));
     setBusy(true);
     setError(null);
     const { data, error: failed } = (await getSupabase()?.rpc("join_school", { p_code: code })) ?? { data: null, error: { message: "" } };
@@ -133,7 +132,7 @@ function SchoolMembership() {
         failed.message.includes("not verified")
           ? t("We haven't checked this school yet, so students can't join. Your counsellor can tell you when it's ready.")
           : failed.message.includes("consent")
-          ? t("A parent needs to consent to your account before you can join a school.")
+          ? t("Accounts are for people aged 16 and over.")
           : t("That code didn't work. Check it with your counsellor."),
       );
       return;
@@ -175,7 +174,7 @@ function SchoolMembership() {
           <div className="mt-4 flex flex-wrap gap-3">
             <input
               value={code}
-              onChange={(e) => setCode(e.target.value.toUpperCase())}
+              onChange={(e) => setCode(e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, ""))}
               maxLength={8}
               aria-label={t("School code")}
               placeholder="ABCD2345"
@@ -196,106 +195,139 @@ function BirthDate() {
   const t = useT();
   const locale = useLocale();
   const auth = useAuth();
-  const [value, setValue] = useState(auth.profile?.birth_date ?? "");
+  const [value, setValue] = useState("");
   const [saving, setSaving] = useState(false);
-  const missing = !auth.profile?.birth_date;
+  const [failed, setFailed] = useState(false);
+  const saved = auth.profile?.birth_date;
 
   async function save() {
     const supabase = getSupabase();
     if (!supabase || !auth.user || !value) return;
     setSaving(true);
-    await supabase.from("profiles").update({ birth_date: value }).eq("id", auth.user.id);
+    const { error } = await supabase.from("profiles").update({ birth_date: value }).eq("id", auth.user.id);
+    setFailed(!!error);
     await auth.refresh();
     setSaving(false);
   }
 
+  if (saved) {
+    return (
+      <Section icon="calendar" title={t("Date of birth")}>
+        {auth.tooYoung && (
+          <p className="mb-4 rounded-[18px] bg-amber/15 px-4 py-3 leading-[1.6]">
+            {t("Accounts are for people aged 16 and over, so we don't save your plan here. You can use the whole site without an account: your plan stays in this browser. You can delete this account below.")}
+          </p>
+        )}
+        <p className="font-semibold">{formatDate(saved, locale)}</p>
+        <p className="mt-2 text-sm text-muted">{t("Used only to check your age.")} {t("If it's wrong, write to {email} from the address of this account.", { email: operator.email })}</p>
+      </Section>
+    );
+  }
   return (
-    <Section icon="calendar" title={t("Date of birth")}>
-      <p className="text-sm text-muted">
-        {missing
-          ? t("We need your date of birth before we can save your data to your account. Under 14, a parent has to agree first.")
-          : t("Used only to apply the parental-consent rule.")}{" "}
-        {missing
-          ? t("Check it before you save: you can't change it later.")
-          : t("If it's wrong, write to {email} from the address of this account.", { email: operator.email })}
-      </p>
-      {missing ? (
-        <form
-          onSubmit={(e) => {
-            e.preventDefault();
-            save();
-          }}
-          className="mt-5 flex flex-wrap items-end gap-3"
-        >
-          <label className="block">
-            <span className={labelClass}>{t("Date of birth")}</span>
-            <input type="date" required max={new Date().toISOString().slice(0, 10)} className={`${inputClass} w-56`} value={value} onChange={(e) => setValue(e.target.value)} />
-          </label>
-          <PrimaryButton>{saving ? t("Saving…") : t("Save")}</PrimaryButton>
-        </form>
-      ) : (
-        <p className="mt-4 font-semibold">{formatDate(auth.profile!.birth_date!, locale)}</p>
-      )}
+    <Section icon="calendar" title={t("Save your plan in your account")}>
+      <p className="text-sm leading-[1.6] text-muted">{t("Accounts are for people aged 16 and over.")} {t("Check the date before you save: you can't change it later.")}</p>
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          save();
+        }}
+        className="mt-5 space-y-5"
+      >
+        <label className="block">
+          <span className={labelClass}>{t("Date of birth")}</span>
+          <input type="date" required min="1930-01-01" max={new Date().toISOString().slice(0, 10)} className={`${inputClass} max-w-56`} value={value} onChange={(e) => setValue(e.target.value)} />
+        </label>
+        <label className="flex max-w-xl items-start gap-3 leading-[1.5]">
+          <input type="checkbox" required className="mt-1 h-5 w-5 shrink-0 accent-primary" />
+          <span>{t("I agree that GetThatDegree keeps my plan so I can open it on other devices. I can delete it at any time.")}</span>
+        </label>
+        <PrimaryButton>{saving ? t("Saving…") : t("Save")}</PrimaryButton>
+        {failed && <p role="alert" className="text-sm font-semibold text-plum">{t("That didn't work. Please try again.")}</p>}
+      </form>
     </Section>
   );
 }
 
-function Consent() {
+/** Sharing with a parent is the student's choice. They can end it here, the parent on /parent. */
+function InviteParent() {
   const t = useT();
   const locale = useLocale();
   const auth = useAuth();
+  const uid = auth.user?.id;
   const [email, setEmail] = useState("");
+  const [parents, setParents] = useState<{ linked: number; pending: boolean } | null>(null);
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error" | "limit">("idle");
 
-  async function request() {
+  const load = useCallback(async () => {
+    const supabase = getSupabase();
+    if (!supabase || !uid) return;
+    const [links, invited] = await Promise.all([
+      supabase.from("parent_links").select("parent_id").eq("student_id", uid),
+      supabase.from("parental_consents").select("status").eq("student_id", uid).eq("status", "pending"),
+    ]);
+    setParents({ linked: links.data?.length ?? 0, pending: !!invited.data?.length });
+  }, [uid]);
+
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    load();
+  }, [load]);
+
+  async function invite() {
     setState("sending");
     const response = await fetch("/api/consent/request", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ parentEmail: email, locale }),
     });
-    if (!response.ok) return setState(response.status === 429 ? "limit" : "error");
-    setState("sent");
-    await auth.refresh();
+    setState(response.ok ? "sent" : response.status === 429 ? "limit" : "error");
+    load();
   }
 
+  async function stop() {
+    if (!uid || !confirm(t("Stop sharing? Your parent will no longer see your plan."))) return;
+    const { error } = (await getSupabase()?.from("parent_links").delete().eq("student_id", uid)) ?? { error: true };
+    setState(error ? "error" : "idle");
+    load();
+  }
+
+  if (!parents) return null;
   return (
-    <Section icon="user" title={t("Parent's consent")}>
-      {auth.consent === "granted" ? (
-        <p className="flex items-center gap-2 font-semibold text-[#1b6cb0]">
-          <Icon name="check" className="h-5 w-5" /> {t("Your parent has agreed. Your data now syncs to your account.")}
-        </p>
+    <Section icon="user" title={t("Share with a parent")}>
+      {parents.linked > 0 ? (
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <p className="flex items-center gap-2 font-semibold text-primary"><Icon name="check" className="h-5 w-5" /> {t("Your parent can see your plan.")}</p>
+          <button type="button" onClick={stop} className="rounded-full border border-control px-4 py-2 font-semibold hover:border-magenta hover:text-magenta">{t("Stop sharing")}</button>
+        </div>
       ) : (
         <>
-          <p className="text-sm leading-[1.6] text-muted">
-            {t("You're under 14, so Bulgarian law asks a parent or guardian to agree before we store your data. Until then everything stays in this browser.")}
-          </p>
-          {auth.consent === "pending" && state !== "sent" && (
-            <p className="mt-4 rounded-full bg-primary/[0.06] px-4 py-3 text-sm">{t("We've asked your parent. They can approve it after signing in to GetThatDegree.")}</p>
-          )}
+          <p className="text-sm leading-[1.6] text-muted">{t("If you want, a parent can see your plan. They can't change it, and you can stop at any time.")}</p>
           {state === "sent" ? (
-            <p className="mt-4 rounded-full bg-primary/[0.06] px-4 py-3 text-sm">{t("Done! We've emailed {email}. Ask them to open the link and approve.", { email })}</p>
+            <p className="mt-4 rounded-[18px] bg-primary/[0.06] px-4 py-3 text-sm">{t("Done! We've emailed {email}. Ask them to open the link and accept.", { email })}</p>
           ) : (
-            <form
-              onSubmit={(e) => {
-                e.preventDefault();
-                request();
-              }}
-              className="mt-5 flex flex-wrap items-end gap-3"
-            >
-              <label className="block flex-1">
-                <span className={labelClass}>{t("Parent's email")}</span>
-                <input type="email" required className={inputClass} value={email} onChange={(e) => setEmail(e.target.value)} />
-              </label>
-              <PrimaryButton>{state === "sending" ? t("Sending…") : auth.consent === "pending" ? t("Send again") : t("Ask for consent")}</PrimaryButton>
-            </form>
-          )}
-          {(state === "error" || state === "limit") && (
-            <p role="alert" className="mt-3 text-sm font-semibold text-plum">
-              {state === "limit" ? t("You've asked a few times today already. Please try again tomorrow.") : t("That didn't work. Check the email and try again.")}
-            </p>
+            <>
+              {parents.pending && <p className="mt-4 rounded-[18px] bg-primary/[0.06] px-4 py-3 text-sm">{t("Your invitation is waiting. Your parent can accept it after signing in to GetThatDegree.")}</p>}
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  invite();
+                }}
+                className="mt-5 flex flex-wrap items-end gap-3"
+              >
+                <label className="block flex-1">
+                  <span className={labelClass}>{t("Parent's email")}</span>
+                  <input type="email" required maxLength={254} className={inputClass} value={email} onChange={(e) => setEmail(e.target.value)} />
+                </label>
+                <PrimaryButton>{state === "sending" ? t("Sending…") : parents.pending ? t("Send again") : t("Invite")}</PrimaryButton>
+              </form>
+            </>
           )}
         </>
+      )}
+      {(state === "error" || state === "limit") && (
+        <p role="alert" className="mt-3 text-sm font-semibold text-plum">
+          {state === "limit" ? t("You've asked a few times today already. Please try again tomorrow.") : t("That didn't work. Please try again.")}
+        </p>
       )}
     </Section>
   );
@@ -335,7 +367,18 @@ function YourData() {
     if (failed) return setMessage({ error: true, text: t("Something went wrong and not everything was deleted. Try again.") });
     // Otherwise the next sync would upload this browser's copy again.
     studentSync.replace({});
-    setMessage({ error: false, text: t("Deleted. To close your account completely, contact us.") });
+    setMessage({ error: false, text: t("Your plan is deleted. Your account is still open.") });
+  }
+
+  async function deleteAccount() {
+    if (!confirm(t("Delete your account and everything in it, also from this browser? This can't be undone. Download your data first if you want to keep it."))) return;
+    setBusy(true);
+    const gone = await fetch("/api/account/delete", { method: "POST" }).then((r) => r.ok, () => false);
+    setBusy(false);
+    if (!gone) return setMessage({ error: true, text: t("Something went wrong and your account wasn't deleted. Try again or write to {email}.", { email: operator.email }) });
+    // Sign out first, so the empty plan isn't sent to an account that no longer exists.
+    await auth.signOut();
+    studentSync.replace({});
   }
 
   return (
@@ -346,7 +389,10 @@ function YourData() {
           {t("Download my data")}
         </button>
         <button type="button" disabled={busy} onClick={deleteCloud} className="disabled:opacity-40 rounded-full border border-magenta/60 px-4 py-2 font-semibold text-magenta hover:bg-magenta/5">
-          {t("Delete my account data")}
+          {t("Delete my plan")}
+        </button>
+        <button type="button" disabled={busy} onClick={deleteAccount} className="disabled:opacity-40 rounded-full bg-magenta px-4 py-2 font-semibold text-white hover:opacity-90">
+          {t("Delete my account")}
         </button>
       </div>
       <p role={message?.error ? "alert" : "status"} className={`text-sm ${message ? "mt-3" : ""} ${message?.error ? "font-semibold text-magenta" : "text-muted"}`}>

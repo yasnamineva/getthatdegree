@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
 import { InstallApp } from "@/components/install-app";
@@ -48,7 +49,7 @@ export function Dashboard() {
           <p className="mt-4 text-lg leading-[1.55] text-muted">{t("Create a free profile to get your application workspace, shortlist and calendar.")}</p>
           <div className="mt-8"><Button href="/signup">{t("Create free profile")}</Button></div>
         </div>
-        <Photo id="home-desk" eager sizes="(min-width: 768px) 590px, 100vw" className="order-1 h-60 md:order-2 md:h-[440px]" />
+        <Photo id="student-library-laptop" eager sizes="(min-width: 768px) 590px, 100vw" className="order-1 h-60 md:order-2 md:h-[440px]" />
       </div>
     );
   }
@@ -76,7 +77,7 @@ export function Dashboard() {
           </p>
           <div className="mt-7"><Button href="/wizard" variant="light">{t("Find programmes")}</Button></div>
         </div>
-        <Photo id="home-desk" eager sizes="(min-width: 768px) 500px, 100vw" className="hidden md:block md:min-h-[260px]" />
+        <Photo id="student-library-laptop" eager sizes="(min-width: 768px) 500px, 100vw" className="hidden md:block md:min-h-[260px]" />
       </div>
 
       <Journey state={state} />
@@ -186,7 +187,7 @@ export function Dashboard() {
                 <li key={id} className="flex flex-col gap-3 py-4 sm:flex-row sm:items-center sm:justify-between">
                   <div>
                     <Link href={`/programmes/${id}`} className="font-semibold hover:text-primary">{programmeName(p, t)}</Link>
-                    <p className="text-sm text-muted">{getUniversity(p.universityId).name}</p>
+                    <p className="text-sm text-muted">{uniName(getUniversity(p.universityId).name, t)}</p>
                   </div>
                   <div className="flex items-center gap-4">
                     {!check.ok && <span className="text-xs text-muted">{t(check.reason)}</span>}
@@ -274,7 +275,7 @@ function ApplicationCard({ application }: { application: Application }) {
       <div className="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
         <div className="min-w-0">
           <Link href={`/applications/${p.id}`} className="font-serif text-lg font-bold hover:text-primary">{programmeName(p, t)}</Link>
-          <p className="text-sm text-muted">{getUniversity(p.universityId).name} · {p.applicationRoute}</p>
+          <p className="text-sm text-muted">{uniName(getUniversity(p.universityId).name, t)} · {p.applicationRoute}</p>
         </div>
         <div className="flex flex-wrap items-center gap-3">
           <StatusSelect application={application} hideLabel />

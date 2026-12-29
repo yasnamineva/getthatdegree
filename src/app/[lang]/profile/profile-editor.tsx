@@ -2,13 +2,17 @@
 
 import Link from "@/components/link";
 import { useState, type ReactNode } from "react";
+import { DateInput, NumberInput, TextInput } from "@/components/fields";
 import { inputClass, labelClass, selectClass } from "@/components/form";
 import { Icon, IconBadge, type IconName } from "@/components/icons";
 import { Button } from "@/components/ui";
 import { languageTestName } from "@/lib/catalog";
 import { getField } from "@/lib/fields";
+import { examNames, foreignExamNames } from "@/lib/exam-names";
 import { gradeEquivalents } from "@/lib/grades";
+import { languageLevelsOf, languageResult, languageScoreLimit, numberLimits, shiftYears, testScoreLimit, textLimits, toNumber, validLanguageScore } from "@/lib/limits";
 import { studentActions, useHydrated, useStudent } from "@/lib/student-store";
+import { useToday } from "@/lib/use-today";
 import type { Activity, ActivityKind, LanguageTestId, ProfileDetails, TestRecord } from "@/lib/types";
 import { useT } from "@/i18n/client";
 
@@ -41,7 +45,7 @@ export function completeness(d: ProfileDetails, hasBasics: boolean) {
     d.grade !== undefined,
     d.averageGrade !== undefined,
     d.grades.length >= 3,
-    d.languages.length > 0,
+    d.languages.some(languageResult),
     d.activities.length >= 2,
   ];
   return Math.round((checks.filter(Boolean).length / checks.length) * 100);
@@ -51,6 +55,7 @@ export function ProfileEditor() {
   const hydrated = useHydrated();
   const state = useStudent();
   const t = useT();
+  const today = useToday() ?? "2026-01-01";
   if (!hydrated) return <div className="h-[600px] animate-pulse rounded-[18px] bg-sand" />;
 
   const d = state.details;
@@ -59,8 +64,8 @@ export function ProfileEditor() {
   const sections: { id: string; label: string; done: boolean }[] = [
     { id: "about", label: "About you", done: d.nationality !== undefined },
     { id: "school", label: "School and grades", done: d.averageGrade !== undefined && d.grades.length >= 3 },
-    { id: "languages", label: "Language certificates", done: d.languages.length > 0 },
-    { id: "tests", label: "Admission tests", done: d.tests.length > 0 },
+    { id: "languages", label: "Language certificates", done: d.languages.some(languageResult) },
+    { id: "tests", label: "Maturas and entrance exams", done: d.tests.some((x) => x.test.trim()) },
     { id: "activities", label: "Activities", done: d.activities.length >= 2 },
   ];
 
@@ -126,11 +131,11 @@ export function ProfileEditor() {
           <div className="grid gap-4 sm:grid-cols-3">
             <label>
               <span className={labelClass}>{t("Nationality")}</span>
-              <input className={inputClass} value={d.nationality ?? ""} placeholder={t("Bulgarian")} onChange={(e) => update({ nationality: e.target.value || undefined })} />
+              <TextInput kind="words" className={inputClass} value={d.nationality ?? ""} placeholder={t("Bulgarian")} onChange={(v) => update({ nationality: v || undefined })} />
             </label>
             <label>
               <span className={labelClass}>{t("Date of birth")}</span>
-              <input type="date" className={inputClass} value={d.birthDate ?? ""} onChange={(e) => update({ birthDate: e.target.value || undefined })} />
+              <DateInput from="1930-01-01" to={shiftYears(today, -10)} className={inputClass} value={d.birthDate} onChange={(birthDate) => update({ birthDate })} />
             </label>
             <label>
               <span className={labelClass}>{t("EU / EEA citizen?")}</span>
@@ -152,7 +157,7 @@ export function ProfileEditor() {
           <div className="grid gap-4 sm:grid-cols-2">
             <label>
               <span className={labelClass}>{t("School")}</span>
-              <input className={inputClass} value={d.school ?? ""} placeholder={t("e.g. Sofia Mathematics High School")} onChange={(e) => update({ school: e.target.value || undefined })} />
+              <TextInput kind="mixed" maxLength={textLimits.title} className={inputClass} value={d.school ?? ""} placeholder={t("e.g. Sofia Mathematics High School")} onChange={(v) => update({ school: v || undefined })} />
             </label>
             <label>
               <span className={labelClass}>{t("School type")}</span>
@@ -179,24 +184,13 @@ export function ProfileEditor() {
             </label>
             <label>
               <span className={labelClass}>{t("Average grade (2.00–6.00)")}</span>
-              <input
-                type="number"
-                min={2}
-                max={6}
-                step={0.01}
-                className={inputClass}
-                value={d.averageGrade ?? ""}
-                onChange={(e) => update({ averageGrade: e.target.value === "" ? undefined : Number(e.target.value) })}
-              />
+              <NumberInput limit={numberLimits.grade} className={inputClass} value={d.averageGrade} onChange={(averageGrade) => update({ averageGrade })} />
             </label>
           </div>
           {d.averageGrade !== undefined && d.averageGrade >= 2 && d.averageGrade <= 6 && (
             <p className="mt-4 flex items-center gap-2 rounded-[12px] bg-primary/[0.06] px-4 py-3 text-sm">
               <Icon name="chart" className="h-4 w-4 shrink-0 text-primary" />
-              {t("Roughly {german} in Germany and a {gpa} US GPA (indicative).", {
-                german: gradeEquivalents(d.averageGrade).german.toFixed(1),
-                gpa: gradeEquivalents(d.averageGrade).usGpa.toFixed(1),
-              })}
+              {t("Roughly {german} on the German scale (indicative).", { german: gradeEquivalents(d.averageGrade).german.toFixed(1) })}
             </p>
           )}
           <SubjectGrades details={d} />
@@ -211,7 +205,7 @@ export function ProfileEditor() {
           <LanguageList details={d} />
         </Section>
 
-        <Section id="tests" icon="pencil" title={t("Admission tests")} lead={t("SAT, UCAT, LNAT, TOLC, entrance exams: planned, booked or taken.")}>
+        <Section id="tests" icon="pencil" title={t("Maturas and entrance exams")} lead={t("The maturas and university entrance exams you plan, have booked or have taken. Add exams abroad too, if a programme asks for one.")}>
           <TestList details={d} />
         </Section>
 
@@ -300,8 +294,9 @@ function AddButton({ children, onClick }: { children: ReactNode; onClick: () => 
 
 function SubjectGrades({ details: d }: { details: ProfileDetails }) {
   const [subject, setSubject] = useState("");
-  const [grade, setGrade] = useState("");
-  const gradeOk = grade !== "" && Number(grade) >= 2 && Number(grade) <= 6;
+  const [grade, setGrade] = useState<number>();
+  // A new key empties the grade field, also when it holds something unfinished.
+  const [added, setAdded] = useState(0);
   const t = useT();
   const set = (grades: ProfileDetails["grades"]) => studentActions.updateDetails({ grades });
   return (
@@ -311,29 +306,26 @@ function SubjectGrades({ details: d }: { details: ProfileDetails }) {
         {d.grades.map((g, i) => (
           <li key={g.subject} className="flex items-center gap-3">
             <span className="flex-1 text-sm">{t(g.subject)}</span>
-            <input
-              type="number"
-              min={2}
-              max={6}
-              step={0.01}
-              aria-label={t("{subject} grade", { subject: t(g.subject) })}
-              className={`${smallInput} w-24`}
-              value={g.grade}
-              onChange={(e) => set(d.grades.map((x, j) => (j === i ? { ...x, grade: Number(e.target.value) } : x)))}
-            />
+            <span className="w-24 shrink-0">
+              <NumberInput
+                limit={numberLimits.grade}
+                aria-label={t("{subject} grade", { subject: t(g.subject) })}
+                className={smallInput}
+                value={g.grade}
+                onChange={(n) => n !== undefined && set(d.grades.map((x, j) => (j === i ? { ...x, grade: n } : x)))}
+              />
+            </span>
             <RemoveButton label={t("Remove {name}", { name: t(g.subject) })} onClick={() => set(d.grades.filter((_, j) => j !== i))} />
           </li>
         ))}
       </ul>
-      <div className="mt-3 flex gap-2">
-        <input
-          list="subjects"
-          className={smallInput}
-          placeholder={t("Add a subject")}
-          value={subject}
-          onChange={(e) => setSubject(e.target.value)}
-        />
-        <input type="number" min={2} max={6} step={0.01} aria-label={t("Grade for the new subject")} placeholder={t("Grade")} className={`${smallInput} !w-24 shrink-0`} value={grade} onChange={(e) => setGrade(e.target.value)} />
+      <div className="mt-3 flex items-start gap-2">
+        <div className="min-w-0 flex-1">
+          <TextInput kind="mixed" list="subjects" aria-label={t("Add a subject")} className={smallInput} placeholder={t("Add a subject")} value={subject} onChange={setSubject} />
+        </div>
+        <div className="w-24 shrink-0">
+          <NumberInput key={added} limit={numberLimits.grade} aria-label={t("Grade for the new subject")} placeholder={t("Grade")} className={smallInput} value={grade} onChange={setGrade} />
+        </div>
         <datalist id="subjects">
           {commonSubjects.map((s) => (
             <option key={s} value={t(s)} />
@@ -341,13 +333,15 @@ function SubjectGrades({ details: d }: { details: ProfileDetails }) {
         </datalist>
         <button
           type="button"
-          disabled={!gradeOk || !subject.trim() || d.grades.some((g) => g.subject === subject.trim())}
+          disabled={grade === undefined || !/\p{L}/u.test(subject) || d.grades.some((g) => g.subject === subject.trim())}
           onClick={() => {
-            set([...d.grades, { subject: subject.trim(), grade: Number(grade) }]);
+            if (grade === undefined) return;
+            set([...d.grades, { subject: subject.trim(), grade }]);
             setSubject("");
-            setGrade("");
+            setGrade(undefined);
+            setAdded((n) => n + 1);
           }}
-          className="shrink-0 rounded-[18px] bg-primary px-4 text-sm font-semibold text-white hover:bg-primary-hover disabled:opacity-40"
+          className="h-10 shrink-0 rounded-[18px] bg-primary px-4 text-sm font-semibold text-white hover:bg-primary-hover disabled:opacity-40"
         >
           {t("Add")}
         </button>
@@ -359,17 +353,22 @@ function SubjectGrades({ details: d }: { details: ProfileDetails }) {
 function LanguageList({ details: d }: { details: ProfileDetails }) {
   const set = (languages: ProfileDetails["languages"]) => studentActions.updateDetails({ languages });
   const t = useT();
+  const today = useToday() ?? "2026-01-01";
   return (
     <>
       {d.languages.length === 0 && <Empty icon="language">{t("No certificates yet. IELTS, TOEFL and Cambridge are the most widely accepted.")}</Empty>}
       <ul className="space-y-3">
-        {d.languages.map((c, i) => (
-          <li key={c.id} className="grid grid-cols-[1fr_80px_auto] items-center gap-2 sm:grid-cols-[1fr_90px_150px_auto]">
+        {d.languages.map((c, i) => {
+          const patch = (p: Partial<typeof c>) => set(d.languages.map((x, j) => (j === i ? { ...x, ...p } : x)));
+          const levels = languageLevelsOf(c.test);
+          return (
+          <li key={c.id} className="grid grid-cols-[1fr_110px_auto] items-start gap-2 sm:grid-cols-[1fr_120px_160px_auto]">
             <select
               aria-label={t("Test")}
               className={smallSelect}
               value={c.test}
-              onChange={(e) => set(d.languages.map((x, j) => (j === i ? { ...x, test: e.target.value as LanguageTestId } : x)))}
+              // Each test has its own scale, so a score never moves to another test.
+              onChange={(e) => patch({ test: e.target.value as LanguageTestId, score: 0 })}
             >
               {languageTests.map((id) => (
                 <option key={id} value={id}>
@@ -377,26 +376,36 @@ function LanguageList({ details: d }: { details: ProfileDetails }) {
                 </option>
               ))}
             </select>
-            <input
-              type="number"
-              step={0.5}
-              aria-label={t("Score")}
-              className={smallInput}
-              value={c.score || ""}
-              onChange={(e) => set(d.languages.map((x, j) => (j === i ? { ...x, score: Number(e.target.value) } : x)))}
-            />
-            <input
-              type="date"
-              aria-label={t("Test date")}
-              className={`${smallInput} order-last col-span-3 sm:order-none sm:col-span-1`}
-              value={c.date}
-              onChange={(e) => set(d.languages.map((x, j) => (j === i ? { ...x, date: e.target.value } : x)))}
-            />
+            {levels ? (
+              <select aria-label={t("Level")} className={smallSelect} value={c.score || ""} onChange={(e) => patch({ score: Number(e.target.value) })}>
+                <option value="">{t("Level")}</option>
+                {levels.map((l) => (
+                  <option key={l.value} value={l.value}>
+                    {l.label}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <NumberInput
+                key={c.test}
+                limit={languageScoreLimit(c.test)!}
+                check={(n) => validLanguageScore(c.test, n)}
+                aria-label={t("Score")}
+                placeholder={t("Score")}
+                className={smallInput}
+                value={c.score || undefined}
+                onChange={(n) => patch({ score: n ?? 0 })}
+              />
+            )}
+            <div className="order-last col-span-3 sm:order-none sm:col-span-1">
+              <DateInput from={shiftYears(today, -25)} to={today} aria-label={t("Test date")} className={smallInput} value={c.date} onChange={(date) => patch({ date: date ?? "" })} />
+            </div>
             <RemoveButton label={t("Remove certificate")} onClick={() => set(d.languages.filter((_, j) => j !== i))} />
           </li>
-        ))}
+          );
+        })}
       </ul>
-      {d.languages.length > 0 && <p className="mt-2 text-xs text-muted">{t("Score: IELTS band (e.g. 7), TOEFL iBT total (e.g. 100), Cambridge scale (e.g. 185).")}</p>}
+      {d.languages.length > 0 && <p className="mt-2 text-xs text-muted">{t("Each test accepts only results from its own scale. For TOEFL enter 0–120, or 1–6 if you took it after January 2026.")}</p>}
       <AddButton onClick={() => set([...d.languages, { id: newId(), test: "ielts", score: 0, date: "" }])}>{t("Add certificate")}</AddButton>
     </>
   );
@@ -405,28 +414,50 @@ function LanguageList({ details: d }: { details: ProfileDetails }) {
 function TestList({ details: d }: { details: ProfileDetails }) {
   const set = (tests: TestRecord[]) => studentActions.updateDetails({ tests });
   const t = useT();
+  const today = useToday() ?? "2026-01-01";
   return (
     <>
-      {d.tests.length === 0 && <Empty icon="pencil">{t("Nothing planned yet. Your matches show which tests your shortlist needs.")}</Empty>}
+      {d.tests.length === 0 && <Empty icon="pencil">{t("Nothing here yet. Start with your maturas.")}</Empty>}
       <ul className="space-y-3">
         {d.tests.map((test, i) => {
           const patch = (p: Partial<TestRecord>) => set(d.tests.map((x, j) => (j === i ? { ...x, ...p } : x)));
           return (
-            <li key={test.id} className="grid grid-cols-2 items-center gap-2 sm:grid-cols-[1fr_130px_150px_90px_auto]">
-              <input aria-label={t("Test name")} className={smallInput} placeholder={t("e.g. SAT")} value={test.test} onChange={(e) => patch({ test: e.target.value })} />
+            <li key={test.id} className="grid grid-cols-2 items-start gap-2 sm:grid-cols-[1fr_130px_160px_100px_auto]">
+              <TextInput kind="mixed" list="exams" aria-label={t("Exam")} className={smallInput} placeholder={t("e.g. Matura in Mathematics")} value={test.test} onChange={(name) => patch({ test: name })} />
               <select aria-label={t("Status")} className={smallSelect} value={test.status} onChange={(e) => patch({ status: e.target.value as TestRecord["status"] })}>
                 <option value="planned">{t("Planned")}</option>
                 <option value="booked">{t("Booked")}</option>
                 <option value="taken">{t("Taken")}</option>
               </select>
-              <input type="date" aria-label={t("Date")} className={smallInput} value={test.date ?? ""} onChange={(e) => patch({ date: e.target.value || undefined })} />
-              <input aria-label={t("Score")} className={smallInput} placeholder={t("Score")} value={test.score ?? ""} onChange={(e) => patch({ score: e.target.value || undefined })} />
-              <RemoveButton label={t("Remove {name}", { name: test.test || t("test") })} onClick={() => set(d.tests.filter((_, j) => j !== i))} />
+              <DateInput
+                key={test.status === "taken" ? "past" : "coming"}
+                from={test.status === "taken" ? shiftYears(today, -25) : today}
+                to={test.status === "taken" ? today : shiftYears(today, 3)}
+                aria-label={t("Date")}
+                className={smallInput}
+                value={test.date}
+                onChange={(date) => patch({ date })}
+              />
+              <NumberInput
+                limit={testScoreLimit(test.test)}
+                disabled={test.status !== "taken"}
+                aria-label={t("Result")}
+                placeholder={t("Result")}
+                className={`${smallInput} disabled:bg-sand disabled:opacity-60`}
+                value={test.score === undefined ? undefined : toNumber(test.score)}
+                onChange={(n) => patch({ score: n?.toString() })}
+              />
+              <RemoveButton label={t("Remove {name}", { name: test.test || t("exam") })} onClick={() => set(d.tests.filter((_, j) => j !== i))} />
             </li>
           );
         })}
       </ul>
-      <AddButton onClick={() => set([...d.tests, { id: newId(), test: "", status: "planned" }])}>{t("Add test")}</AddButton>
+      <AddButton onClick={() => set([...d.tests, { id: newId(), test: "", status: "planned" }])}>{t("Add exam")}</AddButton>
+      <datalist id="exams">
+        {[...examNames.map((n) => t(n)), ...foreignExamNames].map((n) => (
+          <option key={n} value={n} />
+        ))}
+      </datalist>
     </>
   );
 }
@@ -434,6 +465,7 @@ function TestList({ details: d }: { details: ProfileDetails }) {
 function ActivityList({ details: d }: { details: ProfileDetails }) {
   const set = (activities: Activity[]) => studentActions.updateDetails({ activities });
   const t = useT();
+  const today = useToday() ?? "2026-01-01";
   return (
     <>
       {d.activities.length === 0 && <Empty icon="medal">{t("Add two or three things you're proud of. Small projects count too.")}</Empty>}
@@ -450,20 +482,18 @@ function ActivityList({ details: d }: { details: ProfileDetails }) {
                     </option>
                   ))}
                 </select>
-                <input
-                  aria-label={t("Title")}
-                  className={smallInput}
-                  placeholder={t("Title, e.g. National Physics Olympiad, 2nd place")} value={a.title} onChange={(e) => patch({ title: e.target.value })} />
+                <TextInput kind="mixed" maxLength={textLimits.title} aria-label={t("Title")} className={smallInput} placeholder={t("Title, e.g. National Physics Olympiad, 2nd place")} value={a.title} onChange={(title) => patch({ title })} />
                 <RemoveButton label={t("Remove {name}", { name: a.title || t("activity") })} onClick={() => set(d.activities.filter((_, j) => j !== i))} />
               </div>
               <div className="mt-2 grid gap-2 sm:grid-cols-3">
-                <input aria-label={t("Organisation")} className={smallInput} placeholder={t("Organisation")} value={a.organisation ?? ""} onChange={(e) => patch({ organisation: e.target.value || undefined })} />
-                <input type="month" aria-label={t("Start")} className={smallInput} value={a.start ?? ""} onChange={(e) => patch({ start: e.target.value || undefined })} />
-                <input type="month" aria-label={t("End")} className={smallInput} value={a.end ?? ""} onChange={(e) => patch({ end: e.target.value || undefined })} />
+                <TextInput kind="mixed" maxLength={textLimits.title} aria-label={t("Organisation")} className={smallInput} placeholder={t("Organisation")} value={a.organisation ?? ""} onChange={(v) => patch({ organisation: v || undefined })} />
+                <DateInput type="month" from={shiftYears(today, -25)} to={shiftYears(today, 1)} aria-label={t("Start")} className={smallInput} value={a.start} onChange={(start) => patch({ start })} />
+                <DateInput type="month" from={a.start ?? shiftYears(today, -25)} to={shiftYears(today, 5)} aria-label={t("End")} className={smallInput} value={a.end} onChange={(end) => patch({ end })} />
               </div>
               <textarea
                 aria-label={t("Description")}
                 rows={2}
+                maxLength={textLimits.note}
                 className={`${smallInput} mt-2 !h-auto py-2`}
                 placeholder={t("What did you do, and what did you learn or achieve?")}
                 value={a.description}

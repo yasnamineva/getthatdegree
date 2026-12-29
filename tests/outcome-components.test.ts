@@ -35,7 +35,7 @@ describe("figures on a programme page", () => {
 describe("the opt-in", () => {
   const html = () => renderToStaticMarkup(createElement(SharingChoice, { checked: false, onChange: () => {} }));
   beforeEach(() => {
-    mocks.auth = { ready: true, configured: true, user: { id: "u" }, profile: { role: "student", birth_date: "2008-01-01" }, consent: "not-needed" };
+    mocks.auth = { ready: true, configured: true, user: { id: "u" }, profile: { role: "student", birth_date: "2008-01-01" }, tooYoung: false };
   });
 
   it("is an empty checkbox with the full explanation next to it", () => {
@@ -44,8 +44,8 @@ describe("the opt-in", () => {
   });
 
   it("isn't offered without an account or without the parent's approval, and says nothing is sent", () => {
-    for (const over of [{ configured: false }, { user: null }, { consent: "needed" }]) {
-      Object.assign(mocks.auth, { configured: true, user: { id: "u" }, consent: "not-needed" }, over);
+    for (const over of [{ configured: false }, { user: null }, { tooYoung: true }]) {
+      Object.assign(mocks.auth, { configured: true, user: { id: "u" }, tooYoung: false }, over);
       expect(html()).not.toContain("checkbox");
       expect(html()).toContain("Nothing is sent to us.");
     }

@@ -210,12 +210,12 @@ export function oneOffCosts(country: string): OneOffCost[] {
 export type Fee = { id: string; label: string; amount: number; note: string; url: string };
 
 export const applicationFees: Fee[] = [
-  { id: "ielts", label: "IELTS Academic (Bulgaria)", amount: 260, note: "Approximate; set by British Council / IDP in BGN", url: "https://www.britishcouncil.bg/en/exam/ielts" },
-  { id: "toefl", label: "TOEFL iBT", amount: 230, note: "Set in USD", url: "https://www.ets.org/toefl" },
-  { id: "ucas", label: "UCAS application (up to 5 choices)", amount: 33, note: "Set in GBP; one fee per cycle", url: "https://www.ucas.com" },
-  { id: "common-app", label: "Common App (per US college)", amount: 75, note: "Most colleges charge USD 50–90; fee waivers exist", url: "https://www.commonapp.org" },
+  { id: "translation", label: "Sworn translation + apostille (diploma + transcript)", amount: 120, note: "Varies by agency and number of pages", url: "https://www.mfa.bg" },
+  { id: "ielts", label: "IELTS Academic (Bulgaria)", amount: 260, note: "Approximate; set by British Council / IDP", url: "https://www.britishcouncil.bg/en/exam/ielts" },
   { id: "uni-assist", label: "uni-assist (first choice / each additional)", amount: 75, note: "EUR 75 first, EUR 30 each additional (check source)", url: "https://www.uni-assist.de/en/" },
   { id: "studielink", label: "Studielink", amount: 0, note: "Free; some Dutch universities charge their own fee", url: "https://www.studielink.nl" },
+  { id: "ucas", label: "UCAS application (up to 5 choices)", amount: 33, note: "Set in GBP; one fee per cycle", url: "https://www.ucas.com" },
+  { id: "toefl", label: "TOEFL iBT", amount: 230, note: "Set in USD", url: "https://www.ets.org/toefl" },
+  { id: "common-app", label: "Common App (per US college)", amount: 75, note: "Most colleges charge USD 50–90; fee waivers exist", url: "https://www.commonapp.org" },
   { id: "sat", label: "SAT", amount: 100, note: "Includes international fee; set in USD", url: "https://satsuite.collegeboard.org/sat" },
-  { id: "translation", label: "Sworn translation + apostille (diploma + transcript)", amount: 120, note: "Varies by agency and number of pages", url: "https://www.mfa.bg" },
 ];

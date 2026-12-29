@@ -27,6 +27,8 @@ import legal from "./legal";
 import scholarships from "./scholarships";
 import seo from "./seo";
 import subjects from "./subjects";
+import exams from "./exams";
+import universities from "./universities";
 import workflow from "./workflow";
 import honesty from "./honesty";
 import recordsA from "./records-a";
@@ -65,6 +67,6 @@ import recordsAuto from "./records-auto.json";
 // One file per area keeps parallel translation work conflict-free. Keys are
 // the English source strings; see src/i18n/translate.ts.
 // decide comes first so existing translations of shared words win.
-const bg: Messages = { ...admin, ...decide, ...common, ...marketing, ...content, ...choose, ...fields, ...countries, ...organise, ...prepare, ...money, ...careers, ...account, ...readiness, ...parents, ...assistant, ...coach, ...review, ...schools, ...agents, ...workflow, ...finder, ...home, ...seo, ...subjects, ...recordsA, ...recordsB, ...recordsC, ...recordsD, ...recordsE, ...recordsF, ...score, ...pricing, ...pilot, ...outcomes, ...origin, ...photos, ...recordsBgA, ...recordsBgB, ...recordsBgC, ...recordsBgD, ...wNl, ...wUk, ...wNordic, ...wDach, ...wSouth, ...wBg, ...wPl, ...wHu, ...wGr, ...wPt, ...wNo, ...wEu, ...wOv, ...wNl2, ...wVia, ...scholarships, ...guides, ...recordsAuto, ...honesty, ...evidence, ...legal };
+const bg: Messages = { ...admin, ...decide, ...common, ...marketing, ...content, ...choose, ...fields, ...countries, ...organise, ...prepare, ...money, ...careers, ...account, ...readiness, ...parents, ...assistant, ...coach, ...review, ...schools, ...agents, ...workflow, ...finder, ...home, ...seo, ...subjects, ...recordsA, ...recordsB, ...recordsC, ...recordsD, ...recordsE, ...recordsF, ...score, ...pricing, ...pilot, ...outcomes, ...origin, ...photos, ...recordsBgA, ...recordsBgB, ...recordsBgC, ...recordsBgD, ...wNl, ...wUk, ...wNordic, ...wDach, ...wSouth, ...wBg, ...wPl, ...wHu, ...wGr, ...wPt, ...wNo, ...wEu, ...wOv, ...wNl2, ...wVia, ...scholarships, ...guides, ...recordsAuto, ...honesty, ...evidence, ...legal, ...universities, ...exams };
 
 export default bg;

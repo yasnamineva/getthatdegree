@@ -65,8 +65,7 @@ const outcomes: Messages = {
   "Sharing is off.": "Споделянето е изключено.",
   "We hold a copy of 1 result.": "Пазим копие на 1 резултат.",
   "We hold copies of {n} results.": "Пазим копия на {n} резултата.",
-  "You can share once your account has your date of birth. If you're under 14, a parent has to approve your account first.":
-    "Можеш да споделяш, след като добавиш датата си на раждане в профила. Ако си под 14 години, първо родител трябва да одобри профила ти.",
+  "You can share once your account has your date of birth. Accounts are for people aged 16 and over.": "Можеш да споделяш, след като добавиш датата си на раждане в профила. Профилите са за хора на 16 и повече години.",
   "Add my results to the anonymous figures": "Добави резултатите ми към анонимната статистика",
   "Sharing is on. Thank you.": "Споделянето е включено. Благодарим ти.",
   "Update the copy with my latest results": "Обнови копието с последните ми резултати",
@@ -74,8 +73,7 @@ const outcomes: Messages = {
   "Stop sharing and delete the copy": "Спри споделянето и изтрий копието",
   "Sharing is off and the copy is deleted.": "Споделянето е изключено и копието е изтрито.",
   "Sign in again, then try once more.": "Влез отново и опитай пак.",
-  "Your account can't share yet. Add your date of birth in your account. If you're under 14, a parent has to approve it first.":
-    "Профилът ти още не може да споделя. Добави датата си на раждане в профила. Ако си под 14 години, първо родител трябва да го одобри.",
+  "Your account can't share yet. Add your date of birth in your account. Accounts are for people aged 16 and over.": "Профилът ти още не може да споделя. Добави датата си на раждане в профила. Профилите са за хора на 16 и повече години.",
   "Sharing isn't switched on yet.": "Споделянето още не е включено.",
   "Too many requests. Wait a few minutes and try again.": "Твърде много заявки. Изчакай няколко минути и опитай отново.",
   "We couldn't reach the server. Try again.": "Не успяхме да се свържем със сървъра. Опитай отново.",

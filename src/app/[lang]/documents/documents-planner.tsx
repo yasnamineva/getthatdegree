@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import Link from "@/components/link";
 import { useState } from "react";
 import { Icon } from "@/components/icons";
@@ -86,7 +87,7 @@ export function DocumentsPlanner() {
                           {n.sourced.map(({ programme, requirement }) => (
                             <li key={`${programme.id}-${requirement.id}`} className="leading-[1.55]">
                               <p className="font-semibold">
-                                {getUniversity(programme.universityId).name} · {t(necessityLabels[requirement.mandatory])}
+                                {uniName(getUniversity(programme.universityId).name, t)} · {t(necessityLabels[requirement.mandatory])}
                               </p>
                               <p>{t(requirement.summary)}</p>
                               {requirement.condition && (
@@ -109,7 +110,7 @@ export function DocumentsPlanner() {
                     )}
                     {n.unconfirmed.length > 0 && (
                       <p className="mt-2 text-xs text-muted">
-                        {t("We haven't confirmed the document list for: {names}", { names: [...new Set(n.unconfirmed.map((p) => getUniversity(p.universityId).name))].join(", ") })}
+                        {t("We haven't confirmed the document list for: {names}", { names: [...new Set(n.unconfirmed.map((p) => uniName(getUniversity(p.universityId).name, t)))].join(", ") })}
                       </p>
                     )}
                   </div>

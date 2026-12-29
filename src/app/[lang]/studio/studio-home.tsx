@@ -1,5 +1,6 @@
 "use client";
 
+import { uniName } from "@/lib/university-name";
 import Link from "@/components/link";
 import { useRouter } from "next/navigation";
 import { Photo } from "@/components/photo";
@@ -91,7 +92,7 @@ export function StudioHome() {
           <ul className="mt-6 divide-y divide-line overflow-hidden rounded-[12px] border border-line bg-background">
             {letters.map((l) => {
               const text = letterText(l);
-              const unis = [...new Set(l.programmeIds.map((id) => getProgramme(id)).filter((p) => p !== undefined).map((p) => getUniversity(p.universityId).name))];
+              const unis = [...new Set(l.programmeIds.map((id) => getProgramme(id)).filter((p) => p !== undefined).map((p) => uniName(getUniversity(p.universityId).name, t)))];
               return (
                 <li key={l.id} className="flex items-center gap-4 px-6 py-4 transition-colors hover:bg-sand/50">
                   <Icon name={kindIcons[l.kind]} className="h-6 w-6 shrink-0 text-primary" />

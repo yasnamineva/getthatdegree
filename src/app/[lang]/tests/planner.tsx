@@ -3,6 +3,7 @@
 import { useState, type CSSProperties } from "react";
 import { formatDate } from "@/lib/format";
 import { prepTests, studyPlan } from "@/lib/test-prep";
+import { shiftYears } from "@/lib/limits";
 import { useToday } from "@/lib/use-today";
 import { useLocale, useT } from "@/i18n/client";
 
@@ -101,7 +102,7 @@ export function Planner() {
           </div>
           <label className="block">
             <span className={label}>{t("Exam date")}</span>
-            <input type="date" className={`${field} [color-scheme:dark]`} value={examDate} min={today ?? undefined} onChange={(e) => setDate(e.target.value)} />
+            <input type="date" className={`${field} [color-scheme:dark]`} value={examDate} min={today ?? undefined} max={today ? shiftYears(today, 3) : undefined} onChange={(e) => setDate(e.target.value)} />
           </label>
         </div>
       </div>

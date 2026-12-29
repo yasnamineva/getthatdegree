@@ -135,6 +135,9 @@ const documentOwner: Partial<Record<string, ResponsibleParty>> = { diploma: "sch
 
 const afterOffer = /\b(admitted|enrol|after you pass|if you pass|after (an|the|your) offer)\b/i;
 
+/** A language certificate some universities want only from those they admit. */
+const languageAtEnrolment = /\b(to be admitted|by personal admission|(when|before) you enrol|to enrol|at enrolment)\b/i;
+
 function requirementTasks(r: RequirementRecord, suggestedDue: string | undefined): Draft[] {
   const source = r.evidence[0] && { url: r.evidence[0].url, checkedAt: r.evidence[0].checkedAt };
   const type = r.type === "document" ? documentTypesOf(r.summary)[0] : undefined;
@@ -143,7 +146,7 @@ function requirementTasks(r: RequirementRecord, suggestedDue: string | undefined
   // Papers for after an offer can't be due before the application deadline.
   if (r.mandatory === "conditional" && afterOffer.test(`${r.condition ?? ""} ${r.summary}`)) suggestedDue = undefined;
   // These happen when the university says so, usually after the application.
-  const afterApplying = r.type === "selection" || r.type === "interview" || undefined;
+  const afterApplying = r.type === "selection" || r.type === "interview" || (r.type === "language" && languageAtEnrolment.test(r.summary)) || undefined;
   if (afterApplying) suggestedDue = undefined;
   const owner = r.value?.responsible;
   const base: Draft = {

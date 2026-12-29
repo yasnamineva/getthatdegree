@@ -2753,6 +2753,74 @@
           "responsible": "student",
           "format": "Legalisation and recognition rules depend on the country"
         }
+      },
+      {
+        "id": "recognition-papers",
+        "type": "document",
+        "summary": "Send a certified copy of your diploma and a list of your subjects with the hours for each year, officially translated into Czech or English.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/assessment-of-completed-secondary-education-certificates",
+            "title": "Charles University, First Faculty of Medicine: assessment of secondary education certificates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Authenticated copy of the foreign certificate (secondary school diploma, school leaving certificate with results if they are part of the diploma)"
+          },
+          {
+            "url": "https://en.lf1.cuni.cz/assessment-of-completed-secondary-education-certificates",
+            "title": "Charles University, First Faculty of Medicine: assessment of secondary education certificates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "an overview of subjects including the number of hours of instruction for individual years of study"
+          },
+          {
+            "url": "https://en.lf1.cuni.cz/assessment-of-completed-secondary-education-certificates",
+            "title": "Charles University, First Faculty of Medicine: assessment of secondary education certificates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Documents which are not originally issued in the Czech, English, or Slovak languages must be officially translated into the Czech or English languages."
+          }
+        ]
+      },
+      {
+        "id": "school-letter",
+        "type": "document",
+        "summary": "Ask your school for a letter that your diploma lets you apply to study medicine in Bulgaria. It must be in Czech or English.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/assessment-of-completed-secondary-education-certificates",
+            "title": "Charles University, First Faculty of Medicine: assessment of secondary education certificates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "is entitled to apply for admission to study in a bachelor’s or a long-cycle master’s medicine program of study in the given foreign state"
+          }
+        ]
+      },
+      {
+        "id": "school-accreditation",
+        "type": "document",
+        "summary": "You need a document from the education ministry that your school is accredited.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted and your diploma doesn't show it.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://en.lf1.cuni.cz/assessment-of-completed-secondary-education-certificates",
+            "title": "Charles University, First Faculty of Medicine: assessment of secondary education certificates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "It is necessary to provide a certificate of accreditation of a secondary school"
+          }
+        ]
       }
     ],
     "fees": [
@@ -2944,7 +3012,6 @@
     "unresolvedQuestions": [
       "These details are for the First Faculty of Medicine only; the Third Faculty, for example, charges CZK 440,000 a year.",
       "The programme is a six-year Master’s degree entered straight after school. We list it with bachelor's programmes because you can apply straight from school.",
-      "What exactly does a Bulgarian diploma need for recognition and legalisation in the Czech Republic?",
       "The official conditions in the university system (is.cuni.cz) could not be opened, so we haven't read them."
     ],
     "status": "needs_review",

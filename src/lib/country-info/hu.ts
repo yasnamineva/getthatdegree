@@ -34,7 +34,7 @@ export const info: CountryInfo[] = [
       atApplication: ["scan", "translation"],
       afterOffer: ["certified-copy"],
       translationInto: "English",
-      notes: ["Semmelweis asks for a certified English translation of the school-leaving certificate."],
+      notes: ["Semmelweis asks for a certified English translation of the school-leaving certificate.", "ELTE asks for a passport, so check that yours is valid."],
       source: "https://semmelweis.hu/admission/programs/medicine/",
       lastVerified: "2026-12-25",
       status: "needs-review",

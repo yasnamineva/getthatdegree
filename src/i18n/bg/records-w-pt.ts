@@ -320,6 +320,20 @@ const messages: Messages = {
     "Регистрирай престоя си в Identità",
   "If you stay longer than three months, you register with your letter of acceptance and proof of money.":
     "Ако оставаш повече от три месеца, се регистрираш с писмото за прием и доказателство за средства.",
+  "For the foundation year a lower level of English is enough, for example IELTS 5.5 with at least 5.0 in reading and writing.": "За подготвителната година стига по-ниско ниво на английски, например IELTS 5.5 с поне 5.0 на четене и писане.",
+  "Only if you start with the foundation year.": "Само ако започнеш с подготвителната година.",
+  "Applicants to the foundation year": "Кандидати за подготвителната година",
+  "Upload certified copies of your diploma and your grades, with a certified translation into English.": "Качи заверени копия на дипломата и оценките си със заверен превод на английски.",
+  "Upload a detailed CV with your qualifications and any work experience since school.": "Качи подробно CV с квалификациите си и опита ти в работа след училище.",
+  "When you arrive, show your identity card or passport and the originals of your diploma and your grades.": "Когато пристигнеш, покажи личната си карта или паспорта и оригиналите на дипломата и оценките си.",
+  "Tuition for the bachelor's": "Такса за бакалавърската програма",
+  "Free for EU citizens. On the course page, switch the fees to EU nationals to see it.": "Безплатно за граждани на ЕС. За да го видиш на страницата на програмата, превключи таксите на „EU nationals“.",
+  "Foundation year before the bachelor's": "Подготвителна година преди бакалавърската програма",
+  "EU citizens pay it too. Ask the university which foundation subject area leads to this degree.": "Плащат я и гражданите на ЕС. Попитай университета коя подготвителна област води към тази специалност.",
+  "You need a statement from MQRIC, the Maltese recognition centre, that compares your diploma with the Maltese levels.": "Трябва ти становище от малтийския център за признаване MQRIC, което сравнява дипломата ти с малтийските нива.",
+  "MCAST says February 2027 for international applicants, without a day. In 2026 EU citizens could apply only from 13 July.": "MCAST посочва февруари 2027 г. за чуждестранни кандидати, без ден. През 2026 г. гражданите на ЕС можеха да кандидатстват чак от 13 юли.",
+  "EU citizens": "Граждани на ЕС",
+  "The 2027 dates aren't published yet. In 2026 EU citizens could apply from 13 July to 14 August.": "Датите за 2027 г. още не са обявени. През 2026 г. гражданите на ЕС можеха да кандидатстват от 13 юли до 14 август.",
 };
 
 export default messages;

@@ -95,7 +95,7 @@ const organise: Messages = {
   Dashboard: "Табло",
   "Application workspace": "Работно пространство за кандидатурата",
   "Programme details": "Детайли за програмата",
-  "How {route} works": "Как работи {route}",
+  "How to apply: {route}": "Как се кандидатства: {route}",
   Fees: "Такси",
   "Official site": "Официален сайт",
   "Route checked {date}": "Процедурата е проверена на {date}",

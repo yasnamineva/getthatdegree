@@ -65,11 +65,14 @@ const needsScripts = /icts\.kuleuven\.be\/apps\//;
 /** Scans and pages filled in by scripts give no text to compare. That isn't a change on the page. */
 const readable = (page) => (page.text.length + (page.raw?.length ?? 0) < 400 ? { error: "no readable text" } : page);
 
+/** The University of Malta shows the fees for non-EU students unless this says otherwise. */
+const cookieFor = (url) => (/^https:\/\/www\.um\.edu\.mt\/courses\//.test(url) ? { Cookie: "t4-geolocation-in-european-union=1" } : {});
+
 async function open(url) {
   if (needsScripts.test(url)) return { error: "filled in by scripts" };
   try {
     const response = await fetch(url, {
-      headers: { "User-Agent": "Mozilla/5.0 (compatible; programme-facts/1.0)", Accept: "text/html,application/pdf,*/*", "Accept-Language": "en,bg;q=0.8" },
+      headers: { "User-Agent": "Mozilla/5.0 (compatible; programme-facts/1.0)", Accept: "text/html,application/pdf,*/*", "Accept-Language": "en,bg;q=0.8", ...cookieFor(url) },
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });
     if (!response.ok) return { error: String(response.status) };

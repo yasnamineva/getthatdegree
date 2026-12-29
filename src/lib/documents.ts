@@ -196,12 +196,12 @@ export const countryRules: CountryDocRules[] = [
   },
   {
     country: "Czech Republic",
-    summary: "Your diploma has to be recognised before you enrol. Bulgaria and the Czech Republic have an agreement, so this may be only a short procedure. Ask the university what it wants.",
+    summary: "Your diploma has to be recognised before you enrol. The university does it itself, and Bulgarian documents don't need an apostille.",
     atApplication: ["scan"],
     afterOffer: ["certified-copy", "sworn-translation", "recognition"],
     translationInto: "Czech (or English)",
-    notes: ["Some faculties recognise the diploma themselves; others send you to the regional authority.", "Ask before you pay for an apostille or a court translator."],
-    source: "https://www.universities.cz/apply-and-benefit/professional-recognition",
+    notes: ["CTU in Prague accepts only translations by Czech sworn translators.", "VŠE and Charles University also want a letter from your school that your diploma gives access to university in Bulgaria."],
+    source: "https://www.vse.cz/english/study-at-vse/assessing-foreign-education-in-the-admissions-process/",
     ...recent,
   },
   {
@@ -280,8 +280,12 @@ const documentPatterns: [DocumentTypeId, RegExp][] = [
 
 const schoolPapers = new Set<DocumentTypeId>(["diploma", "transcript", "interim", "matura"]);
 
+/** Papers about the diploma, not the diploma itself. */
+const aboutDiploma = /letter that your diploma|compares your diploma/i;
+
 /** Common documents a requirement sentence names; one rule can cover several school papers. Empty when we can't tell. */
 export function documentTypesOf(summary: string): DocumentTypeId[] {
+  if (aboutDiploma.test(summary)) return [];
   const found = documentPatterns.filter(([, pattern]) => pattern.test(summary)).map(([id]) => id);
   if (found.length === 0) return [];
   return schoolPapers.has(found[0]) ? [...new Set(found.filter((id) => schoolPapers.has(id)))] : [found[0]];
@@ -299,7 +303,7 @@ function formsIn(r: RequirementRecord): DocumentForm[] {
   const text = `${r.summary} ${r.value?.format ?? ""}`;
   const forms: DocumentForm[] = [];
   if (/certified cop|notari[sz]ed cop|attested cop/i.test(text)) forms.push("certified-copy");
-  if (/(sworn|certified|official|legali[sz]ed) translation/i.test(text)) forms.push("sworn-translation");
+  if (/(sworn|certified|official|legali[sz]ed|notari[sz]ed) translation/i.test(text)) forms.push("sworn-translation");
   else if (mentionsTranslation(text)) forms.push("translation");
   if (/apostille/i.test(text)) forms.push("apostille");
   if (/nostrification|statement of comparability|declaration of value|recognition of/i.test(text)) forms.push("recognition");

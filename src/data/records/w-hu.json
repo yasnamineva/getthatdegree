@@ -97,6 +97,107 @@
             "excerpt": "While obtaining a language certificate is not required, we expect students to speak and understand the English language at an upper intermediate level."
           }
         ]
+      },
+      {
+        "id": "cv-letter",
+        "type": "document",
+        "summary": "Upload a CV and a motivation letter in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "CV (Curriculum Vitae / Resume) in English."
+          },
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Personal statement / Motivation letter in English."
+          }
+        ]
+      },
+      {
+        "id": "certified-translation",
+        "type": "document",
+        "summary": "A certified English translation of every document that isn't in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "All required documents must be uploaded to the online application system in English or in the original language accompanied by a certified English translation."
+          }
+        ]
+      },
+      {
+        "id": "id-photo",
+        "type": "document",
+        "summary": "Upload your passport or identity card and a portrait photo.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "or for citizens of Schengen Area countries national ID card"
+          },
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Portrait photograph (preferably passport size)."
+          }
+        ]
+      },
+      {
+        "id": "medical-report",
+        "type": "document",
+        "summary": "If you are admitted, you send a medical report on the university's form.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "this document is not required at the time of application, it must be submitted later, when accepting an offered admission"
+          }
+        ]
+      },
+      {
+        "id": "minor-consent",
+        "type": "document",
+        "summary": "You need a signed statement from a parent or guardian, not older than 30 days.",
+        "mandatory": "conditional",
+        "condition": "Only if you are under 18.",
+        "applicantCategory": "Applicants under 18",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "must be issued within 30 days prior to the date of upload"
+          }
+        ]
       }
     ],
     "fees": [
@@ -299,6 +400,89 @@
             "excerpt": "While obtaining a language certificate is not required, we expect students to speak and understand the English language at an upper intermediate level."
           }
         ]
+      },
+      {
+        "id": "cv-letter",
+        "type": "document",
+        "summary": "Upload a CV and a motivation letter in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "CV (Curriculum Vitae / Resume) in English."
+          },
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Personal statement / Motivation letter in English."
+          }
+        ]
+      },
+      {
+        "id": "certified-translation",
+        "type": "document",
+        "summary": "A certified English translation of every document that isn't in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "All required documents must be uploaded to the online application system in English or in the original language accompanied by a certified English translation."
+          }
+        ]
+      },
+      {
+        "id": "id-photo",
+        "type": "document",
+        "summary": "Upload your passport or identity card and a portrait photo.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "or for citizens of Schengen Area countries national ID card"
+          },
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Portrait photograph (preferably passport size)."
+          }
+        ]
+      },
+      {
+        "id": "minor-consent",
+        "type": "document",
+        "summary": "You need a signed statement from a parent or guardian, not older than 30 days.",
+        "mandatory": "conditional",
+        "condition": "Only if you are under 18.",
+        "applicantCategory": "Applicants under 18",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/medicine/",
+            "title": "Semmelweis University: required documents for all programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "must be issued within 30 days prior to the date of upload"
+          }
+        ]
       }
     ],
     "fees": [
@@ -496,6 +680,95 @@
             }
           ]
         }
+      },
+      {
+        "id": "certificate",
+        "type": "document",
+        "summary": "Upload your diploma with an official English translation. If you are still at school, you can send it until registration day.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/physiotherapy/",
+            "title": "Semmelweis University: physiotherapy",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "We accept the original or as attested copies, in English or the original language with an authorized English translation."
+          },
+          {
+            "url": "https://semmelweis.hu/admission/programs/physiotherapy/",
+            "title": "Semmelweis University: physiotherapy",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the leaving certificate can be submitted until the registration day"
+          }
+        ]
+      },
+      {
+        "id": "medical-report",
+        "type": "document",
+        "summary": "Upload a medical report signed by your GP and your vaccination record translated into English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/physiotherapy/",
+            "title": "Semmelweis University: physiotherapy",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Medical report for application – signed by a GP"
+          },
+          {
+            "url": "https://semmelweis.hu/admission/programs/physiotherapy/",
+            "title": "Semmelweis University: physiotherapy",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "vaccination book translated to english"
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a CV in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/physiotherapy/",
+            "title": "Semmelweis University: physiotherapy",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "CV in English"
+          }
+        ]
+      },
+      {
+        "id": "id-photo",
+        "type": "document",
+        "summary": "Upload your passport or identity card and a passport-size photo.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://semmelweis.hu/admission/programs/physiotherapy/",
+            "title": "Semmelweis University: physiotherapy",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Copy of Passport/ID card"
+          },
+          {
+            "url": "https://semmelweis.hu/admission/programs/physiotherapy/",
+            "title": "Semmelweis University: physiotherapy",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "One passport size photo"
+          }
+        ]
       }
     ],
     "fees": [
@@ -740,6 +1013,54 @@
             }
           ]
         }
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload your transcripts from at least the last two years, original and translated. Your final papers follow by 1 August.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+            "title": "Corvinus University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "original and translated transcripts and final certificate"
+          },
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+            "title": "Corvinus University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "minimum of two years of transcripts"
+          },
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+            "title": "Corvinus University: application information",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Submit final diplomas and certificates by 1 August"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload a valid passport or identity card.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+            "title": "Corvinus University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Valid passport or national ID (EU applicants)"
+          }
+        ]
       }
     ],
     "fees": [
@@ -998,6 +1319,54 @@
             }
           ]
         }
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload your transcripts from at least the last two years, original and translated. Your final papers follow by 1 August.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+            "title": "Corvinus University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "original and translated transcripts and final certificate"
+          },
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+            "title": "Corvinus University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "minimum of two years of transcripts"
+          },
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+            "title": "Corvinus University: application information",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Submit final diplomas and certificates by 1 August"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload a valid passport or identity card.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+            "title": "Corvinus University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Valid passport or national ID (EU applicants)"
+          }
+        ]
       }
     ],
     "fees": [
@@ -1254,6 +1623,54 @@
             }
           ]
         }
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload your transcripts from at least the last two years, original and translated. Your final papers follow by 1 August.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+            "title": "Corvinus University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "original and translated transcripts and final certificate"
+          },
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+            "title": "Corvinus University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "minimum of two years of transcripts"
+          },
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/application-information/?lang=en",
+            "title": "Corvinus University: application information",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Submit final diplomas and certificates by 1 August"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload a valid passport or identity card.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uni-corvinus.hu/post/landing-page/application/admissions-requirements/?lang=en",
+            "title": "Corvinus University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Valid passport or national ID (EU applicants)"
+          }
+        ]
       }
     ],
     "fees": [
@@ -1469,6 +1886,71 @@
             "excerpt": "Language certificate | if available"
           }
         ]
+      },
+      {
+        "id": "letter",
+        "type": "document",
+        "summary": "Upload a CV and a motivation letter.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/computer-science-bsc",
+            "title": "ELTE: Computer Science BSc",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "CV"
+          },
+          {
+            "url": "https://www.elte.hu/en/computer-science-bsc",
+            "title": "ELTE: Computer Science BSc",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Motivation letter"
+          }
+        ]
+      },
+      {
+        "id": "passport",
+        "type": "document",
+        "summary": "Upload a copy of the main pages of your passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/computer-science-bsc",
+            "title": "ELTE: Computer Science BSc",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Copy of the main pages of the passport"
+          }
+        ]
+      },
+      {
+        "id": "medical-photo",
+        "type": "document",
+        "summary": "Upload a medical certificate and a passport photo.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/computer-science-bsc",
+            "title": "ELTE: Computer Science BSc",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Medical certificate"
+          },
+          {
+            "url": "https://www.elte.hu/en/computer-science-bsc",
+            "title": "ELTE: Computer Science BSc",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Passport photo"
+          }
+        ]
       }
     ],
     "fees": [
@@ -1642,6 +2124,65 @@
             }
           ]
         }
+      },
+      {
+        "id": "letter",
+        "type": "document",
+        "summary": "Upload a CV and a motivation letter of 1,500 to 2,500 characters.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/psychology-ba",
+            "title": "ELTE: Psychology BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The applicant is required to submit a motivation letter (1500 - 2500 characters)"
+          }
+        ]
+      },
+      {
+        "id": "passport",
+        "type": "document",
+        "summary": "Upload a copy of the main pages of your passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/psychology-ba",
+            "title": "ELTE: Psychology BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Copy of the main pages of the passport"
+          }
+        ]
+      },
+      {
+        "id": "student-status",
+        "type": "document",
+        "summary": "If your diploma isn't ready, upload a certificate from your school that you will graduate. You show the diploma when you enrol.",
+        "mandatory": "conditional",
+        "condition": "Only if you are still at school.",
+        "applicantCategory": "Applicants still at school",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/psychology-ba",
+            "title": "ELTE: Psychology BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "a proof of student status"
+          },
+          {
+            "url": "https://www.elte.hu/en/psychology-ba",
+            "title": "ELTE: Psychology BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the applicant must present their certificate of matriculation upon enrolment at the latest"
+          }
+        ]
       }
     ],
     "fees": [
@@ -1831,6 +2372,40 @@
             }
           ]
         }
+      },
+      {
+        "id": "letter",
+        "type": "document",
+        "summary": "Upload a motivation letter in English, 1,500 to 4,000 characters.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/international-relations-ba",
+            "title": "ELTE: International Relations BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The length of the motivation letter is between 1500 and 4000 characters"
+          }
+        ]
+      },
+      {
+        "id": "passport",
+        "type": "document",
+        "summary": "Upload a copy of the main pages of your passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/international-relations-ba",
+            "title": "ELTE: International Relations BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Copy of the main pages of the passport"
+          }
+        ]
       }
     ],
     "fees": [
@@ -2027,6 +2602,72 @@
             }
           ]
         }
+      },
+      {
+        "id": "letter",
+        "type": "document",
+        "summary": "Upload a CV and a motivation letter.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/english-and-american-studies-ba",
+            "title": "ELTE: English and American Studies BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "CV"
+          },
+          {
+            "url": "https://www.elte.hu/en/english-and-american-studies-ba",
+            "title": "ELTE: English and American Studies BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Motivation letter"
+          }
+        ]
+      },
+      {
+        "id": "passport",
+        "type": "document",
+        "summary": "Upload a copy of the main pages of your passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/english-and-american-studies-ba",
+            "title": "ELTE: English and American Studies BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Copy of the main pages of the passport"
+          }
+        ]
+      },
+      {
+        "id": "student-status",
+        "type": "document",
+        "summary": "If your diploma isn't ready, upload a certificate from your school that you will graduate. You show the diploma when you enrol.",
+        "mandatory": "conditional",
+        "condition": "Only if you are still at school.",
+        "applicantCategory": "Applicants still at school",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.elte.hu/en/english-and-american-studies-ba",
+            "title": "ELTE: English and American Studies BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "a proof of student status"
+          },
+          {
+            "url": "https://www.elte.hu/en/english-and-american-studies-ba",
+            "title": "ELTE: English and American Studies BA",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the applicant must present their certificate of matriculation upon enrolment at the latest"
+          }
+        ]
       }
     ],
     "fees": [
@@ -2234,6 +2875,30 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "have B2 level/upper intermediate English knowledge (no language examination certificate is needed);"
+          }
+        ]
+      },
+      {
+        "id": "diploma",
+        "type": "document",
+        "summary": "Upload your diploma or your school transcripts. If you are still at school, send a certificate that you will graduate.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admissions.medschool.pte.hu/entry-requirements",
+            "title": "University of Pécs Medical School: entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "high school diploma/official transcript of grades from secondary school"
+          },
+          {
+            "url": "https://admissions.medschool.pte.hu/entry-requirements",
+            "title": "University of Pécs Medical School: entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "a provisional certificate proving that you are going to graduate in the application period"
           }
         ]
       }
@@ -2457,6 +3122,81 @@
             "excerpt": "Applicants are exempt from the language examination requirement if they meet the following criteria:"
           }
         ]
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload certified copies of your grades and diploma, translated into English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://international.pte.hu/study-programs/ba-psychology",
+            "title": "University of Pécs: BA Psychology",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified and translated (if originals are not in English) copies of school transcripts and certificates"
+          }
+        ]
+      },
+      {
+        "id": "letter",
+        "type": "document",
+        "summary": "Upload a CV in English and a motivation letter of 3,000 to 3,500 characters.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://international.pte.hu/study-programs/ba-psychology",
+            "title": "University of Pécs: BA Psychology",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "CV in English"
+          },
+          {
+            "url": "https://international.pte.hu/study-programs/ba-psychology",
+            "title": "University of Pécs: BA Psychology",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "in 3000 to 3500 characters"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload a valid passport or identity card.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://international.pte.hu/study-programs/ba-psychology",
+            "title": "University of Pécs: BA Psychology",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Copy of valid passport or national ID"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload the university's medical form with your blood test results.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://international.pte.hu/study-programs/ba-psychology",
+            "title": "University of Pécs: BA Psychology",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "please fill in the document and attach the serologic test results"
+          }
+        ]
       }
     ],
     "fees": [
@@ -2650,6 +3390,81 @@
             "excerpt": "a certificate of proficiency in English if no older than two years, and at least a CEFR level B2, obtained at an internationally recognised (accredited) language examination institution."
           }
         ]
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload your diploma and your grades with a certified translation into English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://international.pte.hu/study-programs/bsc-business-administration-and-management",
+            "title": "University of Pécs: BSc Business Administration and Management",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "a certified translation into English"
+          },
+          {
+            "url": "https://international.pte.hu/study-programs/bsc-business-administration-and-management",
+            "title": "University of Pécs: BSc Business Administration and Management",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "an official transcript of the results document and a certified English translation thereof"
+          }
+        ]
+      },
+      {
+        "id": "letter",
+        "type": "document",
+        "summary": "Upload a CV and a motivation letter.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://international.pte.hu/study-programs/bsc-business-administration-and-management",
+            "title": "University of Pécs: BSc Business Administration and Management",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "CV, letter of motivation;"
+          }
+        ]
+      },
+      {
+        "id": "passport",
+        "type": "document",
+        "summary": "Upload a valid passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://international.pte.hu/study-programs/bsc-business-administration-and-management",
+            "title": "University of Pécs: BSc Business Administration and Management",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "a valid passport;"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate in English that you have your vaccinations and no infectious diseases.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://international.pte.hu/study-programs/bsc-business-administration-and-management",
+            "title": "University of Pécs: BSc Business Administration and Management",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the official medical certificate in English stating that the applicant has received the required vaccines"
+          }
+        ]
       }
     ],
     "fees": [
@@ -2824,6 +3639,88 @@
             }
           ]
         }
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "In your final year, upload your grades from the last 2 to 3 years and your predicted grades, translated into English. Your final papers follow as soon as you have them.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants still at school",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "transcripts (end of year reports) of the last 2-3 academic years"
+          },
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "all in English / translated"
+          },
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "along with their diploma/certificate as soon as they receive it"
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a short CV.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Short Resume/ CV"
+          }
+        ]
+      },
+      {
+        "id": "passport",
+        "type": "document",
+        "summary": "Upload proof of your citizenship, for example your passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certificate or proof of citizenship and/or permanent residence (e.g. passport)"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate on the university's template.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Medical Certificate - please see a template here"
+          }
+        ]
       }
     ],
     "fees": [
@@ -3025,6 +3922,88 @@
             }
           ]
         }
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "In your final year, upload your grades from the last 2 to 3 years and your predicted grades, translated into English. Your final papers follow as soon as you have them.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants still at school",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "transcripts (end of year reports) of the last 2-3 academic years"
+          },
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "all in English / translated"
+          },
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "along with their diploma/certificate as soon as they receive it"
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a short CV.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Short Resume/ CV"
+          }
+        ]
+      },
+      {
+        "id": "passport",
+        "type": "document",
+        "summary": "Upload proof of your citizenship, for example your passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certificate or proof of citizenship and/or permanent residence (e.g. passport)"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate on the university's template.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Medical Certificate - please see a template here"
+          }
+        ]
       }
     ],
     "fees": [
@@ -3227,6 +4206,88 @@
             }
           ]
         }
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "In your final year, upload your grades from the last 2 to 3 years and your predicted grades, translated into English. Your final papers follow as soon as you have them.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants still at school",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "transcripts (end of year reports) of the last 2-3 academic years"
+          },
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "all in English / translated"
+          },
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "along with their diploma/certificate as soon as they receive it"
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a short CV.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Short Resume/ CV"
+          }
+        ]
+      },
+      {
+        "id": "passport",
+        "type": "document",
+        "summary": "Upload proof of your citizenship, for example your passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certificate or proof of citizenship and/or permanent residence (e.g. passport)"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate on the university's template.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://edu.unideb.hu/p/application-and-admission",
+            "title": "University of Debrecen: application and admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Medical Certificate - please see a template here"
+          }
+        ]
       }
     ],
     "fees": [

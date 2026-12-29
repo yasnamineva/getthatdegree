@@ -224,7 +224,7 @@ export const info: CountryInfo[] = [
     "flight": 100,
     "documents": {
       "country": "Romania",
-      "summary": "Certified copies with legalised translations into English, French or Romanian, plus recognition of your diploma.",
+      "summary": "Certified copies with notarised translations, plus recognition of your diploma.",
       "atApplication": [
         "certified-copy",
         "sworn-translation"
@@ -232,9 +232,10 @@ export const info: CountryInfo[] = [
       "afterOffer": [
         "recognition"
       ],
-      "translationInto": "English, French or Romanian",
+      "translationInto": "Romanian; often English or French too",
       "notes": [
-        "Bulgarian school documents do not need an apostille for the medical university in Iași.",
+        "Romania doesn't ask for an apostille on Bulgarian school documents.",
+        "Carol Davila University in Bucharest accepts only translations into Romanian.",
         "The medical university in Cluj-Napoca wants a passport, not an identity card."
       ],
       "source": "https://studyinromania.gov.ro/recognition",

@@ -382,6 +382,25 @@ const messages: Messages = {
     "Университетите предлагат общежития, а и частни квартири се намират лесно.",
   "EU citizens staying longer than 3 months must register with the local authorities.":
     "Гражданите на ЕС, които остават повече от 3 месеца, трябва да се регистрират пред местните власти.",
+  "Upload certified copies of your transcripts for the two school years before the final one, with a certified translation into Romanian, English or French.": "Качи заверени копия на оценките си за двете учебни години преди последната, със заверен превод на румънски, английски или френски.",
+  "Upload a certified copy of your birth certificate and an official certificate of your home address.": "Качи заверено копие на акта си за раждане и официално удостоверение за адрес.",
+  "Upload your passport or identity card, valid for at least 9 months after the academic year starts.": "Качи паспорта или личната си карта. Трябва да са валидни поне 9 месеца след началото на учебната година.",
+  "Upload a medical certificate issued no more than 60 days before you apply.": "Качи медицинско свидетелство, издадено не повече от 60 дни преди да кандидатстваш.",
+  "You need consent from a parent or guardian for living in Romania.": "Трябва ти съгласие от родител или настойник за престоя ти в Румъния.",
+  "Upload your diploma": "Качи дипломата си",
+  "The upload opens on 20 June. The rest of the tuition fee is due by the same day.": "Качването започва на 20 юни. До същия краен ден се плаща и остатъкът от таксата за обучение.",
+  "Send copies of your diploma, your grades for the last two years and your birth certificate, with a notarised translation into Romanian, English or French.": "Изпрати копия на дипломата, оценките от последните две години и акта си за раждане, с нотариално заверен превод на румънски, английски или френски.",
+  "Add a Europass CV and a motivation letter of 1 to 2 pages.": "Добави CV във формат Europass и мотивационно писмо от 1–2 страници.",
+  "A notarised translation into Romanian of everything except your passport and language certificate. Other languages aren't accepted.": "Нотариално заверен превод на румънски на всичко освен паспорта и езиковия сертификат. Други езици не се приемат.",
+  "When you enrol, bring your original diploma and grades.": "При записването носиш оригиналната диплома с оценките.",
+  "The 2027 dates aren't published yet. In 2026 you could apply from 1 April to 13 July.": "Датите за 2027 г. още не са обявени. През 2026 г. се кандидатстваше от 1 април до 13 юли.",
+  "Upload your diploma with the grades. The original is due before the academic year starts.": "Качи дипломата с оценките. Оригиналът се представя преди началото на учебната година.",
+  "Upload your birth certificate.": "Качи акта си за раждане.",
+  "Upload your identity card or passport.": "Качи личната си карта или паспорта.",
+  "Upload a medical certificate that you are fit to study.": "Качи медицинско свидетелство, че можеш да учиш.",
+  "The 2027 dates aren't published yet. In 2026 there were two sessions: until 16 July and until 8 September.": "Датите за 2027 г. още не са обявени. През 2026 г. имаше две сесии: до 16 юли и до 8 септември.",
+  "The 2027 dates aren't published yet. In 2026 there were two sessions: until 18 July and until 8 September.": "Датите за 2027 г. още не са обявени. През 2026 г. имаше две сесии: до 18 юли и до 8 септември.",
+  "The 2027 dates aren't published yet. In 2026 there were two sessions: until 20 July and until 10 September.": "Датите за 2027 г. още не са обявени. През 2026 г. имаше две сесии: до 20 юли и до 10 септември.",
 };
 
 export default messages;

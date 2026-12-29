@@ -1,3 +1,5 @@
+import { routeFor } from "@/lib/routes";
+import bg from "@/i18n/bg";
 import { checkApplication } from "./readiness";
 import { describe, expect, it } from "vitest";
 import { programmes } from "@/lib/catalog";
@@ -155,6 +157,7 @@ describe("documents", () => {
     expect(documentTypesOf("Copy of your secondary school diploma")).toEqual(["diploma"]);
     expect(documentTypesOf("Transcript of records")).toEqual(["transcript"]);
     expect(documentTypesOf("Proof of payment")).toEqual([]);
+    expect(documentTypesOf("Ask your school for a letter that your diploma lets you apply.")).toEqual([]);
   });
 
   it("names an apostille only when a source does", () => {
@@ -254,4 +257,43 @@ describe("ready to submit", () => {
     );
     expect(checkApplication(completeState({ applications: [application], taskStates }), application, today).required).toBe(0);
   });
+});
+
+it("dates the language certificate for applying, not the one needed only at enrolment", () => {
+  const psychology = programmes.find((p) => p.id === "univie-psychology")!;
+  const language = draftChecklist(psychology, "2026-12-29").filter((t) => t.detail && /German at (C1|A2)|A2 level/.test(t.detail) && t.kind === "requirement");
+  expect(language.find((t) => t.detail!.includes("C1"))?.due).toBeUndefined();
+  expect(language.find((t) => t.detail!.includes("A2"))?.due).toBeDefined();
+});
+
+it("doesn't hold back the application for papers needed only after admission", () => {
+  for (const id of ["jagiellonian-medicine", "warsaw-tech-mechatronics", "semmelweis-medicine", "umfcd-medicine"]) {
+    const tasks = draftChecklist(programmes.find((p) => p.id === id)!, "2026-12-29");
+    const after = tasks.filter((t) => t.condition === "Only if you are admitted.").map((t) => t.id);
+    expect(after.length, id).toBeGreaterThan(0);
+    expect(tasks.find((t) => t.kind === "submit")!.dependsOn.filter((d) => after.includes(d)), id).toEqual([]);
+  }
+});
+
+it("lists the school transcripts Iași asks for, and their translation, as separate jobs", () => {
+  const titles = draftChecklist(programmes.find((p) => p.id === "umf-iasi-medicine")!, "2026-12-29").filter((t) => t.detail?.includes("transcripts for the two")).map((t) => t.title);
+  expect(titles).toEqual(["Prepare: {document}", "Get the translation: {document}"]);
+});
+
+it("gives Czech and Maltese applications their own translated steps", () => {
+  const routeOf = (id: string) => routeFor(programmes.find((p) => p.id === id)!, id.startsWith("um-") || id.startsWith("mcast-") ? "Malta" : "Czech Republic");
+  expect(["charles-general-medicine", "ctu-informatics", "um-malta-psychology", "mcast-game-art"].map((id) => routeOf(id).id)).toEqual(["cz", "cz", "mt", "mcast"]);
+  for (const id of ["ctu-informatics", "um-malta-psychology", "mcast-game-art"]) {
+    const r = routeOf(id);
+    for (const text of [r.name, r.description, r.choices, r.fees, ...r.steps.flatMap((s) => [s.title, s.detail])]) expect(text in bg, text).toBe(true);
+  }
+});
+
+it("keeps the Czech recognition papers for after admission", () => {
+  for (const id of ["ctu-informatics", "vse-economics", "charles-general-medicine", "muni-economics-public-policy"]) {
+    const tasks = draftChecklist(programmes.find((p) => p.id === id)!, "2026-12-29");
+    const after = tasks.filter((t) => t.condition?.startsWith("Only if you are admitted")).map((t) => t.id);
+    expect(after.length, id).toBeGreaterThan(0);
+    expect(tasks.find((t) => t.kind === "submit")!.dependsOn.filter((d) => after.includes(d)), id).toEqual([]);
+  }
 });

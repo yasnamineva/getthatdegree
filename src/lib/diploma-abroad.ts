@@ -1,7 +1,7 @@
 // What each country wants done to a Bulgarian school diploma: the data behind
 // /diploma-translation. Only countries whose official pages we have read.
 
-export type Need = "no" | "unlisted" | "some" | "ask";
+export type Need = "no" | "unlisted" | "some" | "usual" | "ask";
 
 export type DiplomaRule = {
   country: string;
@@ -16,7 +16,7 @@ export type DiplomaRule = {
   source: { label: string; url: string };
 };
 
-export const apostilleLabels: Record<Need, string> = { no: "Not needed", unlisted: "Usually not asked for", some: "Only at some universities", ask: "Ask the university" };
+export const apostilleLabels: Record<Need, string> = { no: "Not needed", unlisted: "Usually not asked for", some: "Only at some universities", usual: "Usually asked for", ask: "Ask the university" };
 
 export const diplomaRulesChecked = "2026-12-29";
 
@@ -124,19 +124,19 @@ export const diplomaRules: DiplomaRule[] = [
     country: "Poland",
     countryId: "poland",
     language: "Polish or English",
-    translation: "A certified translation. Wroclaw Medical University wants it in Polish.",
-    apostille: "some",
-    apostilleNote: "Asked for by AGH in Krakow, Wrocław Tech and Wroclaw Medical University.",
-    source: { label: "AGH", url: "https://www.international.agh.edu.pl/en/studies/recruitment/required-documents-bachelor" },
+    translation: "A sworn translation. Wroclaw Medical University wants it in Polish and only from a sworn translator registered in Poland.",
+    apostille: "usual",
+    apostilleNote: "Asked for by five of the six universities we checked. It goes on the original diploma, before the translation.",
+    source: { label: "Jagiellonian University", url: "https://welcome.uj.edu.pl/en/admission/documents/undergraduate" },
   },
   {
     country: "Czech Republic",
     countryId: "czech-republic",
     language: "Czech or English",
-    translation: "Often by a Czech court translator, together with a notarised copy.",
-    apostille: "ask",
-    apostilleNote: "There is an agreement with Bulgaria, but faculties apply it differently.",
-    source: { label: "universities.cz", url: "https://www.universities.cz/apply-and-benefit/professional-recognition" },
+    translation: "An official translation, together with a notarised copy. CTU in Prague accepts only Czech sworn translators.",
+    apostille: "no",
+    apostilleNote: "An agreement with Bulgaria removes it. A notarised copy is enough, but your diploma has to be recognised there.",
+    source: { label: "Charles University", url: "https://cuni.cz/UKEN-593-version1-tabulka_overeni_abecedni_seznam_statu_en_2_2025.pdf" },
   },
   {
     country: "Slovakia",
@@ -178,10 +178,28 @@ export const diplomaRules: DiplomaRule[] = [
     country: "Hungary",
     countryId: "hungary",
     language: "English",
-    translation: "An official translation.",
+    translation: "An official translation. ELTE also accepts one made by your school.",
     apostille: "unlisted",
-    apostilleNote: "ELTE doesn't list one.",
+    apostilleNote: "None of the five universities we checked lists one for Bulgarian documents.",
     source: { label: "ELTE", url: "https://www.elte.hu/en/psychology-ba" },
+  },
+  {
+    country: "Romania",
+    countryId: "romania",
+    language: "Romanian; often English or French too",
+    translation: "A notarised translation. Carol Davila in Bucharest accepts only Romanian.",
+    apostille: "no",
+    apostilleNote: "Romania doesn't ask for one on Bulgarian documents. Your diploma does have to be recognised there.",
+    source: { label: "CNRED", url: "https://cnred.edu.ro/lista-statelor-pentru-care-se-solicita-apostilarea-sau-supralegalizarea/" },
+  },
+  {
+    country: "Malta",
+    countryId: "malta",
+    language: "English",
+    translation: "A certified translation, together with certified copies.",
+    apostille: "some",
+    apostilleNote: "The University of Malta doesn't list one. MCAST may want an apostille on the translation, so ask first.",
+    source: { label: "University of Malta", url: "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/" },
   },
   {
     country: "Estonia",

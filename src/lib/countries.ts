@@ -316,7 +316,7 @@ export const countryFacts: Country[] = [
     tuitionNonEu: [0, 18000],
     livingCostMonthly: [600, 1000],
     mainRoutes: ["eu-direct"],
-    applicationWindow: "Usually February–April",
+    applicationWindow: "Usually February–May",
     keyFacts: [
       "Studying in Czech at a public university is free for all nationalities",
       "English-taught programmes, especially medicine, charge tuition",

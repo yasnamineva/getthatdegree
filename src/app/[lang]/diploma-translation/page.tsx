@@ -34,7 +34,7 @@ const questions = [
   "Will you spell my name exactly as on my ID card?",
 ];
 
-const needStyle: Record<Need, string> = { no: "bg-primary/10 text-primary", unlisted: "bg-primary/10 text-primary", some: "bg-amber/20 text-[#7a5616]", ask: "bg-sand text-foreground" };
+const needStyle: Record<Need, string> = { no: "bg-primary/10 text-primary", unlisted: "bg-primary/10 text-primary", some: "bg-amber/20 text-[#7a5616]", usual: "bg-amber/20 text-[#7a5616]", ask: "bg-sand text-foreground" };
 
 export default async function DiplomaTranslationPage() {
   const t = await getT();

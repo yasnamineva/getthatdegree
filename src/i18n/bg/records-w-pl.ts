@@ -79,8 +79,6 @@ const messages: Messages = {
     "Оценките ти могат да носят до 300 точки: 150 за биология и 150 за втория предмет.",
   "You need an English certificate at B2 or higher, for example IELTS 5.5, TOEFL iBT 72 (old scale), PTE Academic 59 or Cambridge B2 First.":
     "Трябва ти сертификат по английски на ниво B2 или по-високо, например IELTS 5.5, TOEFL iBT 72 (стара скала), PTE Academic 59 или Cambridge B2 First.",
-  "The university wants your original diploma and grades with an apostille, and a certified translation into Polish.":
-    "Университетът иска оригиналната ти диплома с оценките с апостил и заклет превод на полски.",
   "This is the 2026/27 fee for one payment a year; later fees may rise with inflation.":
     "Това е таксата за 2026/27 г. при еднократно годишно плащане; следващите такси може да се увеличат с инфлацията.",
   "Candidates who do not need an entrance exam":
@@ -377,6 +375,19 @@ const messages: Messages = {
     "Декларирай адреса си",
   "You must declare where you live in Lithuania; you can do it at the Migration Department appointment.":
     "Трябва да декларираш къде живееш в Литва; можеш да го направиш при посещението си в Миграционния департамент.",
+  "At enrolment the university wants your original diploma with an apostille and a sworn translation into Polish or English, depending on the programme.": "При записването университетът иска оригиналната ти диплома с апостил и заклет превод на полски или английски според програмата.",
+  "At enrolment you show a valid passport or identity card.": "При записването показваш валиден паспорт или лична карта.",
+  "The university wants your original diploma and grades with an apostille, then a sworn translation of them and of the apostille into Polish.": "Университетът иска оригиналната ти диплома с оценките с апостил, а после заклет превод на полски на всичко, включително на апостила.",
+  "The translator must be on the list of the Polish Ministry of Justice, so ask before you order the translation in Bulgaria.": "Преводачът трябва да е в списъка на полското Министерство на правосъдието, затова попитай, преди да поръчаш превод в България.",
+  "Apply with your passport or identity card.": "Кандидатстваш с паспорт или лична карта.",
+  "You need a notarised consent form from a parent or guardian.": "Трябва ти нотариално заверено съгласие от родител или настойник.",
+  "Applicants under 18": "Кандидати под 18 години",
+  "Only if you are under 18.": "Само ако нямаш 18 години.",
+  "If you qualify, upload your diploma with an apostille.": "Ако те класират, качи дипломата си с апостил.",
+  "Upload your passport or identity card and a passport photo.": "Качи паспорта или личната си карта и паспортна снимка.",
+  "Upload a scan of your diploma with the grades in the e-Rekrutacja system.": "Качи сканирана диплома с оценките в системата e-Rekrutacja.",
+  "The 2027 dates aren't published yet. In 2026 you could apply only from 1 to 20 June.": "Датите за 2027 г. още не са обявени. През 2026 г. се кандидатстваше само от 1 до 20 юни.",
+  "Only if you are admitted.": "Само ако те приемат.",
 };
 
 export default messages;

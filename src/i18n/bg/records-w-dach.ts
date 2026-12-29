@@ -410,6 +410,25 @@ const recordsWDach: Messages = {
     "Трябва да преминеш процедурата за прием, която има 250 места и се провежда само веднъж в учебната година.",
   "You take a two-hour written test in Vienna on 12 July 2027, in German and English.":
     "Явяваш се на двучасов писмен тест във Виена на 12 юли 2027 г., на немски и английски.",
+  "Send a CV and a letter of motivation in English.": "Изпрати CV и мотивационно писмо на английски.",
+  "Send your diploma and your grades in English. If you don't have the diploma yet, write to the admissions team.": "Изпрати дипломата и оценките си на английски. Ако още нямаш диплома, пиши на отдела за прием.",
+  "Send a copy of your passport and a passport photo.": "Изпрати копие от паспорта си и паспортна снимка.",
+  "Ask your school for a letter that your diploma lets you apply for a bachelor's degree in Bulgaria. It must be in Czech or English.": "Поискай от училището писмо, че с дипломата си имаш право да кандидатстваш за бакалавър в България. Трябва да е на чешки или английски.",
+  "Upload a CV on the faculty's template, saved as a PDF.": "Качи CV по образеца на факултета, запазено като PDF.",
+  "Upload a plain copy of your passport.": "Качи обикновено копие на паспорта си.",
+  "Post a certified copy of your diploma with an official translation into Czech or English.": "Изпрати по пощата заверено копие на дипломата с официален превод на чешки или английски.",
+  "Post a certified copy of your diploma, in Czech or English. Don't send the original, because you won't get it back.": "Изпрати по пощата заверено копие на дипломата, на чешки или английски. Не изпращай оригинала, защото няма да ти го върнат.",
+  "Upload a copy of your diploma, stamped by your school or a notary, with an official translation into English or Czech. If you're still at school, upload a letter from your school that you will graduate.": "Качи копие на дипломата, подпечатано от училището или от нотариус, с официален превод на английски или чешки. Ако още учиш, качи служебна бележка от училището, че ще завършиш.",
+  "Email scans of a notarised copy of your diploma, its official translation and a confirmation that your school is accredited. Post them only when the faculty tells you to.": "Изпрати по имейл сканирано нотариално заверено копие на дипломата, официалния превод и потвърждение, че училището ти е акредитирано. По пощата ги изпращаш чак когато факултетът ти каже.",
+  "Send CTU notarised copies of your diploma and your grades, translated into Czech or English by a Czech sworn translator.": "Изпрати на CTU нотариално заверени копия на дипломата и оценките си, преведени на чешки или английски от чешки заклет преводач.",
+  "You need a confirmation that your school is accredited and that you can apply for a bachelor's degree.": "Трябва ти потвърждение, че училището ти е акредитирано и че имаш право да кандидатстваш за бакалавър.",
+  "Only if you are admitted and your school is private.": "Само ако те приемат и училището ти е частно.",
+  "Sign the study contract and upload it.": "Подпиши договора за обучение и го качи.",
+  "Apply to have your diploma recognised at CTU": "Подай заявление за признаване на дипломата в CTU",
+  "Send a certified copy of your diploma and a list of your subjects with the hours for each year, officially translated into Czech or English.": "Изпрати заверено копие на дипломата и списък на предметите си с часовете за всяка година, официално преведени на чешки или английски.",
+  "Ask your school for a letter that your diploma lets you apply to study medicine in Bulgaria. It must be in Czech or English.": "Поискай от училището писмо, че с дипломата си имаш право да кандидатстваш медицина в България. Трябва да е на чешки или английски.",
+  "You need a document from the education ministry that your school is accredited.": "Трябва ти документ от Министерството на образованието, че училището ти е акредитирано.",
+  "Only if you are admitted and your diploma doesn't show it.": "Само ако те приемат и това не е посочено в дипломата.",
 };
 
 export default recordsWDach;

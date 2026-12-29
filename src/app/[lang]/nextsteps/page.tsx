@@ -159,7 +159,7 @@ export default async function NextStepsPage() {
             })}
           </div>
           <p className="mt-5 text-sm text-muted">
-            {t("Rules read on the official pages on {date}. In Austria, Belgium, the Czech Republic, Hungary, Poland and Romania each university takes applications itself, so follow its own page.", { date: formatDate(processCountries[0].route.lastVerified, locale) })}
+            {t("Rules read on the official pages on {date}. In Belgium each university takes applications itself, so follow its own page.", { date: formatDate(processCountries[0].route.lastVerified, locale) })}
           </p>
         </Container>
       </section>

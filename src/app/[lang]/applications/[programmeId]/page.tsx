@@ -58,7 +58,7 @@ export default async function ApplicationPage({ params }: PageProps<"/[lang]/app
           <aside className="space-y-6 md:sticky md:top-28 md:self-start">
             <section className="rounded-[18px] border border-line bg-background p-6">
               <div className="flex items-start justify-between gap-3">
-                <h2 className="font-serif text-xl font-bold">{t("How {route} works", { route: t(route.name).split(" (")[0] })}</h2>
+                <h2 className="font-serif text-xl font-bold">{t("How to apply: {route}", { route: t(route.name).split(" (")[0] })}</h2>
               </div>
               <p className="mt-3 text-sm leading-relaxed text-foreground/85">{t(route.description)}</p>
               <dl className="mt-4 space-y-3 text-sm">

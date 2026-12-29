@@ -4218,9 +4218,123 @@
             "Biology"
           ]
         }
+      },
+      {
+        "id": "foundation-english",
+        "type": "language",
+        "summary": "For the foundation year a lower level of English is enough, for example IELTS 5.5 with at least 5.0 in reading and writing.",
+        "mandatory": "conditional",
+        "condition": "Only if you start with the foundation year.",
+        "applicantCategory": "Applicants to the foundation year",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/foundationstudies/info/",
+            "title": "University of Malta: foundation studies, what you need to know",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A minimum IELTS overall test score of 5.5, with a reading and writing score of at least 5.0."
+          }
+        ]
+      },
+      {
+        "id": "qualifications",
+        "type": "document",
+        "summary": "Upload certified copies of your diploma and your grades, with a certified translation into English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified copies of your qualifications, including certificates and transcripts in the original language, as well as certified English translations, if necessary."
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a detailed CV with your qualifications and any work experience since school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A detailed Curriculum Vitae, showing qualifications and work experience gained after leaving secondary school."
+          }
+        ]
+      },
+      {
+        "id": "originals",
+        "type": "document",
+        "summary": "When you arrive, show your identity card or passport and the originals of your diploma and your grades.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/international/verification/",
+            "title": "University of Malta: verification of original documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Applicants who received an unconditional letter of acceptance and are presenting overseas qualifications are required to present their original documents upon arrival at the University of Malta."
+          }
+        ]
       }
     ],
     "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition for the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ubpsyhift-2027-8-o/",
+            "title": "University of Malta: course page, fees for EU nationals",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: No fees apply"
+          }
+        ],
+        "note": "Free for EU citizens. On the course page, switch the fees to EU nationals to see it."
+      },
+      {
+        "id": "foundation",
+        "kind": "other",
+        "label": "Foundation year before the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 6600,
+        "currency": "EUR",
+        "period": "total",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ucfshumft-2027-8-o/",
+            "title": "University of Malta: Certificate in Foundation Studies",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: Total Tuition Fees: Eur 6,600"
+          }
+        ],
+        "note": "EU citizens pay it too. Ask the university which foundation subject area leads to this degree."
+      },
       {
         "id": "application",
         "kind": "application_fee",
@@ -4272,7 +4386,6 @@
     "checkedAt": "2026-12-25",
     "unresolvedQuestions": [
       "Can you enter the bachelor’s directly with a Bulgarian diploma, or only after the pathway year?",
-      "What is the tuition fee for EU students? The course page we read shows only the fee for students from outside the EU.",
       "How do Bulgarian matura exams compare with the Intermediate and Advanced levels the course asks for?"
     ]
   },
@@ -4388,9 +4501,123 @@
             "English"
           ]
         }
+      },
+      {
+        "id": "foundation-english",
+        "type": "language",
+        "summary": "For the foundation year a lower level of English is enough, for example IELTS 5.5 with at least 5.0 in reading and writing.",
+        "mandatory": "conditional",
+        "condition": "Only if you start with the foundation year.",
+        "applicantCategory": "Applicants to the foundation year",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/foundationstudies/info/",
+            "title": "University of Malta: foundation studies, what you need to know",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A minimum IELTS overall test score of 5.5, with a reading and writing score of at least 5.0."
+          }
+        ]
+      },
+      {
+        "id": "qualifications",
+        "type": "document",
+        "summary": "Upload certified copies of your diploma and your grades, with a certified translation into English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified copies of your qualifications, including certificates and transcripts in the original language, as well as certified English translations, if necessary."
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a detailed CV with your qualifications and any work experience since school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A detailed Curriculum Vitae, showing qualifications and work experience gained after leaving secondary school."
+          }
+        ]
+      },
+      {
+        "id": "originals",
+        "type": "document",
+        "summary": "When you arrive, show your identity card or passport and the originals of your diploma and your grades.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/international/verification/",
+            "title": "University of Malta: verification of original documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Applicants who received an unconditional letter of acceptance and are presenting overseas qualifications are required to present their original documents upon arrival at the University of Malta."
+          }
+        ]
       }
     ],
     "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition for the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ubcommhcstft25-2027-8-o/",
+            "title": "University of Malta: course page, fees for EU nationals",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: No fees apply"
+          }
+        ],
+        "note": "Free for EU citizens. On the course page, switch the fees to EU nationals to see it."
+      },
+      {
+        "id": "foundation",
+        "kind": "other",
+        "label": "Foundation year before the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 6600,
+        "currency": "EUR",
+        "period": "total",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ucfshumft-2027-8-o/",
+            "title": "University of Malta: Certificate in Foundation Studies",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: Total Tuition Fees: Eur 6,600"
+          }
+        ],
+        "note": "EU citizens pay it too. Ask the university which foundation subject area leads to this degree."
+      },
       {
         "id": "application",
         "kind": "application_fee",
@@ -4442,7 +4669,6 @@
     "checkedAt": "2026-12-25",
     "unresolvedQuestions": [
       "Can you enter the bachelor’s directly with a Bulgarian diploma, or only after the pathway year?",
-      "What is the tuition fee for EU students? The course page we read shows only the fee for students from outside the EU.",
       "How do Bulgarian matura exams compare with the Intermediate and Advanced levels the course asks for?"
     ]
   },
@@ -4536,9 +4762,123 @@
             }
           ]
         }
+      },
+      {
+        "id": "foundation-english",
+        "type": "language",
+        "summary": "For the foundation year a lower level of English is enough, for example IELTS 5.5 with at least 5.0 in reading and writing.",
+        "mandatory": "conditional",
+        "condition": "Only if you start with the foundation year.",
+        "applicantCategory": "Applicants to the foundation year",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/foundationstudies/info/",
+            "title": "University of Malta: foundation studies, what you need to know",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A minimum IELTS overall test score of 5.5, with a reading and writing score of at least 5.0."
+          }
+        ]
+      },
+      {
+        "id": "qualifications",
+        "type": "document",
+        "summary": "Upload certified copies of your diploma and your grades, with a certified translation into English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified copies of your qualifications, including certificates and transcripts in the original language, as well as certified English translations, if necessary."
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a detailed CV with your qualifications and any work experience since school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A detailed Curriculum Vitae, showing qualifications and work experience gained after leaving secondary school."
+          }
+        ]
+      },
+      {
+        "id": "originals",
+        "type": "document",
+        "summary": "When you arrive, show your identity card or passport and the originals of your diploma and your grades.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/international/verification/",
+            "title": "University of Malta: verification of original documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Applicants who received an unconditional letter of acceptance and are presenting overseas qualifications are required to present their original documents upon arrival at the University of Malta."
+          }
+        ]
       }
     ],
     "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition for the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ubahtrmft-2027-8-o/",
+            "title": "University of Malta: course page, fees for EU nationals",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: No fees apply"
+          }
+        ],
+        "note": "Free for EU citizens. On the course page, switch the fees to EU nationals to see it."
+      },
+      {
+        "id": "foundation",
+        "kind": "other",
+        "label": "Foundation year before the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 6600,
+        "currency": "EUR",
+        "period": "total",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ucfsbtoft-2027-8-o/",
+            "title": "University of Malta: Certificate in Foundation Studies",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: Total Tuition Fees: Eur 6,600"
+          }
+        ],
+        "note": "EU citizens pay it too. Ask the university which foundation subject area leads to this degree."
+      },
       {
         "id": "application",
         "kind": "application_fee",
@@ -4589,8 +4929,7 @@
     "status": "needs_review",
     "checkedAt": "2026-12-25",
     "unresolvedQuestions": [
-      "Can you enter the bachelor’s directly with a Bulgarian diploma, or only after the pathway year?",
-      "What is the tuition fee for EU students? The course page we read shows only the fee for students from outside the EU."
+      "Can you enter the bachelor’s directly with a Bulgarian diploma, or only after the pathway year?"
     ]
   },
   {
@@ -4706,9 +5045,123 @@
             "Computing"
           ]
         }
+      },
+      {
+        "id": "foundation-english",
+        "type": "language",
+        "summary": "For the foundation year a lower level of English is enough, for example IELTS 5.5 with at least 5.0 in reading and writing.",
+        "mandatory": "conditional",
+        "condition": "Only if you start with the foundation year.",
+        "applicantCategory": "Applicants to the foundation year",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/foundationstudies/info/",
+            "title": "University of Malta: foundation studies, what you need to know",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A minimum IELTS overall test score of 5.5, with a reading and writing score of at least 5.0."
+          }
+        ]
+      },
+      {
+        "id": "qualifications",
+        "type": "document",
+        "summary": "Upload certified copies of your diploma and your grades, with a certified translation into English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified copies of your qualifications, including certificates and transcripts in the original language, as well as certified English translations, if necessary."
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a detailed CV with your qualifications and any work experience since school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A detailed Curriculum Vitae, showing qualifications and work experience gained after leaving secondary school."
+          }
+        ]
+      },
+      {
+        "id": "originals",
+        "type": "document",
+        "summary": "When you arrive, show your identity card or passport and the originals of your diploma and your grades.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/international/verification/",
+            "title": "University of Malta: verification of original documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Applicants who received an unconditional letter of acceptance and are presenting overseas qualifications are required to present their original documents upon arrival at the University of Malta."
+          }
+        ]
       }
     ],
     "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition for the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ubscitharift-2027-8-o/",
+            "title": "University of Malta: course page, fees for EU nationals",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: No fees apply"
+          }
+        ],
+        "note": "Free for EU citizens. On the course page, switch the fees to EU nationals to see it."
+      },
+      {
+        "id": "foundation",
+        "kind": "other",
+        "label": "Foundation year before the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 6600,
+        "currency": "EUR",
+        "period": "total",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ucfsenift-2027-8-o/",
+            "title": "University of Malta: Certificate in Foundation Studies",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: Total Tuition Fees: Eur 6,600"
+          }
+        ],
+        "note": "EU citizens pay it too. Ask the university which foundation subject area leads to this degree."
+      },
       {
         "id": "application",
         "kind": "application_fee",
@@ -4760,7 +5213,6 @@
     "checkedAt": "2026-12-25",
     "unresolvedQuestions": [
       "Can you enter the bachelor’s directly with a Bulgarian diploma, or only after the pathway year?",
-      "What is the tuition fee for EU students? The course page we read shows only the fee for students from outside the EU.",
       "How do Bulgarian matura exams compare with the Intermediate and Advanced levels the course asks for?"
     ]
   },
@@ -4884,9 +5336,123 @@
             "Computing"
           ]
         }
+      },
+      {
+        "id": "foundation-english",
+        "type": "language",
+        "summary": "For the foundation year a lower level of English is enough, for example IELTS 5.5 with at least 5.0 in reading and writing.",
+        "mandatory": "conditional",
+        "condition": "Only if you start with the foundation year.",
+        "applicantCategory": "Applicants to the foundation year",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/foundationstudies/info/",
+            "title": "University of Malta: foundation studies, what you need to know",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A minimum IELTS overall test score of 5.5, with a reading and writing score of at least 5.0."
+          }
+        ]
+      },
+      {
+        "id": "qualifications",
+        "type": "document",
+        "summary": "Upload certified copies of your diploma and your grades, with a certified translation into English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified copies of your qualifications, including certificates and transcripts in the original language, as well as certified English translations, if necessary."
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a detailed CV with your qualifications and any work experience since school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A detailed Curriculum Vitae, showing qualifications and work experience gained after leaving secondary school."
+          }
+        ]
+      },
+      {
+        "id": "originals",
+        "type": "document",
+        "summary": "When you arrive, show your identity card or passport and the originals of your diploma and your grades.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/international/verification/",
+            "title": "University of Malta: verification of original documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Applicants who received an unconditional letter of acceptance and are presenting overseas qualifications are required to present their original documents upon arrival at the University of Malta."
+          }
+        ]
       }
     ],
     "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition for the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ubscithistft-2027-8-o/",
+            "title": "University of Malta: course page, fees for EU nationals",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: No fees apply"
+          }
+        ],
+        "note": "Free for EU citizens. On the course page, switch the fees to EU nationals to see it."
+      },
+      {
+        "id": "foundation",
+        "kind": "other",
+        "label": "Foundation year before the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 6600,
+        "currency": "EUR",
+        "period": "total",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ucfsenift-2027-8-o/",
+            "title": "University of Malta: Certificate in Foundation Studies",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: Total Tuition Fees: Eur 6,600"
+          }
+        ],
+        "note": "EU citizens pay it too. Ask the university which foundation subject area leads to this degree."
+      },
       {
         "id": "application",
         "kind": "application_fee",
@@ -4938,7 +5504,6 @@
     "checkedAt": "2026-12-25",
     "unresolvedQuestions": [
       "Can you enter the bachelor’s directly with a Bulgarian diploma, or only after the pathway year?",
-      "What is the tuition fee for EU students? The course page we read shows only the fee for students from outside the EU.",
       "How do Bulgarian matura exams compare with the Intermediate and Advanced levels the course asks for?"
     ]
   },
@@ -5049,9 +5614,123 @@
             "excerpt": "All applicants shall be required to present a portfolio of their recent works and may further be required to attend for an interview"
           }
         ]
+      },
+      {
+        "id": "foundation-english",
+        "type": "language",
+        "summary": "For the foundation year a lower level of English is enough, for example IELTS 5.5 with at least 5.0 in reading and writing.",
+        "mandatory": "conditional",
+        "condition": "Only if you start with the foundation year.",
+        "applicantCategory": "Applicants to the foundation year",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/foundationstudies/info/",
+            "title": "University of Malta: foundation studies, what you need to know",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A minimum IELTS overall test score of 5.5, with a reading and writing score of at least 5.0."
+          }
+        ]
+      },
+      {
+        "id": "qualifications",
+        "type": "document",
+        "summary": "Upload certified copies of your diploma and your grades, with a certified translation into English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified copies of your qualifications, including certificates and transcripts in the original language, as well as certified English translations, if necessary."
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a detailed CV with your qualifications and any work experience since school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A detailed Curriculum Vitae, showing qualifications and work experience gained after leaving secondary school."
+          }
+        ]
+      },
+      {
+        "id": "originals",
+        "type": "document",
+        "summary": "When you arrive, show your identity card or passport and the originals of your diploma and your grades.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/international/verification/",
+            "title": "University of Malta: verification of original documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Applicants who received an unconditional letter of acceptance and are presenting overseas qualifications are required to present their original documents upon arrival at the University of Malta."
+          }
+        ]
       }
     ],
     "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition for the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ubfahdgaft-2027-8-o/",
+            "title": "University of Malta: course page, fees for EU nationals",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: No fees apply"
+          }
+        ],
+        "note": "Free for EU citizens. On the course page, switch the fees to EU nationals to see it."
+      },
+      {
+        "id": "foundation",
+        "kind": "other",
+        "label": "Foundation year before the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 6600,
+        "currency": "EUR",
+        "period": "total",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ucfshumft-2027-8-o/",
+            "title": "University of Malta: Certificate in Foundation Studies",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: Total Tuition Fees: Eur 6,600"
+          }
+        ],
+        "note": "EU citizens pay it too. Ask the university which foundation subject area leads to this degree."
+      },
       {
         "id": "application",
         "kind": "application_fee",
@@ -5102,8 +5781,7 @@
     "status": "needs_review",
     "checkedAt": "2026-12-25",
     "unresolvedQuestions": [
-      "Can you enter the bachelor’s directly with a Bulgarian diploma, or only after the pathway year?",
-      "What is the tuition fee for EU students? The course page we read shows only the fee for students from outside the EU."
+      "Can you enter the bachelor’s directly with a Bulgarian diploma, or only after the pathway year?"
     ]
   },
   {
@@ -5218,9 +5896,123 @@
             "Pure Mathematics"
           ]
         }
+      },
+      {
+        "id": "foundation-english",
+        "type": "language",
+        "summary": "For the foundation year a lower level of English is enough, for example IELTS 5.5 with at least 5.0 in reading and writing.",
+        "mandatory": "conditional",
+        "condition": "Only if you start with the foundation year.",
+        "applicantCategory": "Applicants to the foundation year",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/foundationstudies/info/",
+            "title": "University of Malta: foundation studies, what you need to know",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A minimum IELTS overall test score of 5.5, with a reading and writing score of at least 5.0."
+          }
+        ]
+      },
+      {
+        "id": "qualifications",
+        "type": "document",
+        "summary": "Upload certified copies of your diploma and your grades, with a certified translation into English.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified copies of your qualifications, including certificates and transcripts in the original language, as well as certified English translations, if necessary."
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a detailed CV with your qualifications and any work experience since school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/admissionsfaqs/",
+            "title": "University of Malta: admissions FAQs",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A detailed Curriculum Vitae, showing qualifications and work experience gained after leaving secondary school."
+          }
+        ]
+      },
+      {
+        "id": "originals",
+        "type": "document",
+        "summary": "When you arrive, show your identity card or passport and the originals of your diploma and your grades.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/study/admissionsadvice/international/verification/",
+            "title": "University of Malta: verification of original documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Applicants who received an unconditional letter of acceptance and are presenting overseas qualifications are required to present their original documents upon arrival at the University of Malta."
+          }
+        ]
       }
     ],
     "fees": [
+      {
+        "id": "tuition",
+        "kind": "tuition",
+        "label": "Tuition for the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 0,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ubschfmaft-2027-8-o/",
+            "title": "University of Malta: course page, fees for EU nationals",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: No fees apply"
+          }
+        ],
+        "note": "Free for EU citizens. On the course page, switch the fees to EU nationals to see it."
+      },
+      {
+        "id": "foundation",
+        "kind": "other",
+        "label": "Foundation year before the bachelor's",
+        "feeCategory": "Maltese and EU students",
+        "appliesToBulgarian": true,
+        "amount": 6600,
+        "currency": "EUR",
+        "period": "total",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.um.edu.mt/courses/overview/ucfsspyft-2027-8-o/",
+            "title": "University of Malta: Certificate in Foundation Studies",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Local/EU/EEA Applicants: Total Tuition Fees: Eur 6,600"
+          }
+        ],
+        "note": "EU citizens pay it too. Ask the university which foundation subject area leads to this degree."
+      },
       {
         "id": "application",
         "kind": "application_fee",
@@ -5272,7 +6064,6 @@
     "checkedAt": "2026-12-25",
     "unresolvedQuestions": [
       "Can you enter the bachelor’s directly with a Bulgarian diploma, or only after the pathway year?",
-      "What is the tuition fee for EU students? The course page we read shows only the fee for students from outside the EU.",
       "How do Bulgarian matura exams compare with the Intermediate and Advanced levels the course asks for?"
     ]
   },
@@ -5366,6 +6157,23 @@
             "excerpt": "International candidates will be requested to meet English language certification requirements for access to the course."
           }
         ]
+      },
+      {
+        "id": "mqric",
+        "type": "document",
+        "summary": "You need a statement from MQRIC, the Maltese recognition centre, that compares your diploma with the Maltese levels.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "any MQRIC statement needed to cover non-Maltese qualifications"
+          }
+        ]
       }
     ],
     "fees": [
@@ -5411,9 +6219,38 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Applications for the October 2027 intake will open in February 2027."
+          },
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "should use the next time-window…. 13 July till 14 August 2026"
           }
         ],
-        "note": "MCAST says February 2027, without a day."
+        "note": "MCAST says February 2027 for international applicants, without a day. In 2026 EU citizens could apply only from 13 July."
+      },
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "EU citizens",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "EU nationals as well as TCNs already residing in Malta (as at 12 July 2026) should use the next time-window…. 13 July till 14 August 2026"
+          }
+        ],
+        "note": "The 2027 dates aren't published yet. In 2026 EU citizens could apply from 13 July to 14 August."
       }
     ],
     "confidence": "medium",
@@ -5516,6 +6353,23 @@
             "excerpt": "International candidates will be requested to meet English language certification requirements for access to the course."
           }
         ]
+      },
+      {
+        "id": "mqric",
+        "type": "document",
+        "summary": "You need a statement from MQRIC, the Maltese recognition centre, that compares your diploma with the Maltese levels.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "any MQRIC statement needed to cover non-Maltese qualifications"
+          }
+        ]
       }
     ],
     "fees": [
@@ -5561,9 +6415,38 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Applications for the October 2027 intake will open in February 2027."
+          },
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "should use the next time-window…. 13 July till 14 August 2026"
           }
         ],
-        "note": "MCAST says February 2027, without a day."
+        "note": "MCAST says February 2027 for international applicants, without a day. In 2026 EU citizens could apply only from 13 July."
+      },
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "EU citizens",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "EU nationals as well as TCNs already residing in Malta (as at 12 July 2026) should use the next time-window…. 13 July till 14 August 2026"
+          }
+        ],
+        "note": "The 2027 dates aren't published yet. In 2026 EU citizens could apply from 13 July to 14 August."
       }
     ],
     "confidence": "medium",
@@ -5675,6 +6558,23 @@
             "excerpt": "International candidates will be requested to meet English language certification requirements for access to the course."
           }
         ]
+      },
+      {
+        "id": "mqric",
+        "type": "document",
+        "summary": "You need a statement from MQRIC, the Maltese recognition centre, that compares your diploma with the Maltese levels.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "any MQRIC statement needed to cover non-Maltese qualifications"
+          }
+        ]
       }
     ],
     "fees": [
@@ -5720,9 +6620,38 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Applications for the October 2027 intake will open in February 2027."
+          },
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "should use the next time-window…. 13 July till 14 August 2026"
           }
         ],
-        "note": "MCAST says February 2027, without a day."
+        "note": "MCAST says February 2027 for international applicants, without a day. In 2026 EU citizens could apply only from 13 July."
+      },
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "EU citizens",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "EU nationals as well as TCNs already residing in Malta (as at 12 July 2026) should use the next time-window…. 13 July till 14 August 2026"
+          }
+        ],
+        "note": "The 2027 dates aren't published yet. In 2026 EU citizens could apply from 13 July to 14 August."
       }
     ],
     "confidence": "medium",
@@ -5818,6 +6747,23 @@
             "excerpt": "International candidates will be requested to meet English language certification requirements for access to the course."
           }
         ]
+      },
+      {
+        "id": "mqric",
+        "type": "document",
+        "summary": "You need a statement from MQRIC, the Maltese recognition centre, that compares your diploma with the Maltese levels.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with qualifications from outside Malta",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "any MQRIC statement needed to cover non-Maltese qualifications"
+          }
+        ]
       }
     ],
     "fees": [
@@ -5863,9 +6809,38 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Applications for the October 2027 intake will open in February 2027."
+          },
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "should use the next time-window…. 13 July till 14 August 2026"
           }
         ],
-        "note": "MCAST says February 2027, without a day."
+        "note": "MCAST says February 2027 for international applicants, without a day. In 2026 EU citizens could apply only from 13 July."
+      },
+      {
+        "id": "application-close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "Autumn 2027",
+        "applicantCategory": "EU citizens",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/",
+            "title": "MCAST: applications for full-time courses",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "EU nationals as well as TCNs already residing in Malta (as at 12 July 2026) should use the next time-window…. 13 July till 14 August 2026"
+          }
+        ],
+        "note": "The 2027 dates aren't published yet. In 2026 EU citizens could apply from 13 July to 14 August."
       }
     ],
     "confidence": "medium",

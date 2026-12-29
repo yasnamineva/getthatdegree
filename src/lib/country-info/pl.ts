@@ -39,6 +39,7 @@ export const info: CountryInfo[] = [
       afterOffer: ["apostille", "sworn-translation"],
       translationInto: "Polish or English; medical universities may want Polish",
       notes: [
+        "Before you order, ask whether a Bulgarian translator is enough. Wroclaw Medical University accepts only sworn translators registered in Poland.",
         "The apostille replaces legalisation, because Poland and Bulgaria are both in the Hague Convention.",
         "You apply to each university separately; there is no single national system.",
       ],

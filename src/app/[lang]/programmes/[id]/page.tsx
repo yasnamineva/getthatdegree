@@ -235,6 +235,8 @@ function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedPro
   const comparing = comparingGuide(getProgramme(programmeId)!);
   const requirements = [...record.requirements].sort((a, b) => requirementOrder.indexOf(a.type) - requirementOrder.indexOf(b.type));
   const documents = requirements.filter((r) => r.type === "document");
+  // A free bachelor's can start with a paid year.
+  const foundation = record.fees.find((f) => f.id === "foundation" && f.amount && f.appliesToBulgarian);
   const required = requirements.filter((r) => r.mandatory === "required" && r.type !== "document");
   const unclear = [
     ...(record.activeForIntake === null ? [t("We couldn't confirm that the programme takes new students ({intake}).", { intake: localizeIntake(record.intake, t) })] : []),
@@ -254,7 +256,10 @@ function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedPro
             <p className="mb-4 font-semibold">{t("The university isn't taking new students on this programme for {intake}.", { intake: localizeIntake(record.intake, t) })}</p>
           )}
           <dl className="grid gap-x-8 gap-y-5 sm:grid-cols-2">
-            <Fact label={t("Tuition")}>{tuition}</Fact>
+            <Fact label={t("Tuition")}>
+              {tuition}
+              {foundation && <span className="mt-1 block text-sm">{t(foundation.label)}: {feeText(foundation, t, locale)}</span>}
+            </Fact>
             <Fact label={t("Deadline")}><DeadlineAnswer programmeId={programmeId} /></Fact>
             <Fact label={t("What they ask for")}>
               {required.length ? [...new Set(required.map((r) => t(requirementTypeLabels[r.type])))].join(", ") : t("No required items found yet")}

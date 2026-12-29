@@ -3222,6 +3222,113 @@
             "excerpt": "Online interview (eliminatory pass/fail)"
           }
         ]
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload certified copies of your transcripts for the two school years before the final one, with a certified translation into Romanian, English or French.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "transcripts for the last two years of pre-university studies, except for the final year"
+          },
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "copies of the original documents accompanied by certified translations into Romanian, English, or French language are required"
+          }
+        ]
+      },
+      {
+        "id": "birth-certificate",
+        "type": "document",
+        "summary": "Upload a certified copy of your birth certificate and an official certificate of your home address.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified copy of the birth certificate;"
+          },
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Document attesting the permanent residence abroad (certificate issued by the local authority)"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload your passport or identity card, valid for at least 9 months after the academic year starts.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "submit a copy of the Identity Card instead of a passport copy"
+          },
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "identity card must be valid for at least 9 months after the start of the academic year"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate issued no more than 60 days before you apply.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "issued no more than 60 days prior to the date of application"
+          }
+        ]
+      },
+      {
+        "id": "minor-consent",
+        "type": "document",
+        "summary": "You need consent from a parent or guardian for living in Romania.",
+        "mandatory": "conditional",
+        "condition": "Only if you are under 18.",
+        "applicantCategory": "Applicants under 18",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Consent of the parents or guardian regarding the stay in Romania for study purposes"
+          }
+        ]
       }
     ],
     "fees": [
@@ -3381,6 +3488,28 @@
             "excerpt": "01 June 2027 – 14 June 2027 – Payment of two-thirds (2/3) of the tuition fee"
           }
         ]
+      },
+      {
+        "id": "diploma-upload",
+        "label": "Upload your diploma",
+        "type": "document_upload",
+        "date": "2027-07-20",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "Applicants still at school",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Calendar%20EN.pdf",
+            "title": "UMF Iași: admission calendar 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "20 June – 20 July 2027 – Uploading of the Baccalaureate Diploma in the admission platform by candidates graduating in 2027"
+          }
+        ],
+        "note": "The upload opens on 20 June. The rest of the tuition fee is due by the same day."
       }
     ],
     "scholarshipsUrl": null,
@@ -3476,6 +3605,113 @@
             "excerpt": "Online interview (eliminatory pass/fail)"
           }
         ]
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload certified copies of your transcripts for the two school years before the final one, with a certified translation into Romanian, English or French.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "transcripts for the last two years of pre-university studies, except for the final year"
+          },
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "copies of the original documents accompanied by certified translations into Romanian, English, or French language are required"
+          }
+        ]
+      },
+      {
+        "id": "birth-certificate",
+        "type": "document",
+        "summary": "Upload a certified copy of your birth certificate and an official certificate of your home address.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified copy of the birth certificate;"
+          },
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Document attesting the permanent residence abroad (certificate issued by the local authority)"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload your passport or identity card, valid for at least 9 months after the academic year starts.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "submit a copy of the Identity Card instead of a passport copy"
+          },
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "identity card must be valid for at least 9 months after the start of the academic year"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate issued no more than 60 days before you apply.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "issued no more than 60 days prior to the date of application"
+          }
+        ]
+      },
+      {
+        "id": "minor-consent",
+        "type": "document",
+        "summary": "You need consent from a parent or guardian for living in Romania.",
+        "mandatory": "conditional",
+        "condition": "Only if you are under 18.",
+        "applicantCategory": "Applicants under 18",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Consent of the parents or guardian regarding the stay in Romania for study purposes"
+          }
+        ]
       }
     ],
     "fees": [
@@ -3635,6 +3871,28 @@
             "excerpt": "01 June 2027 – 14 June 2027 – Payment of two-thirds (2/3) of the tuition fee"
           }
         ]
+      },
+      {
+        "id": "diploma-upload",
+        "label": "Upload your diploma",
+        "type": "document_upload",
+        "date": "2027-07-20",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "Applicants still at school",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Calendar%20EN.pdf",
+            "title": "UMF Iași: admission calendar 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "20 June – 20 July 2027 – Uploading of the Baccalaureate Diploma in the admission platform by candidates graduating in 2027"
+          }
+        ],
+        "note": "The upload opens on 20 June. The rest of the tuition fee is due by the same day."
       }
     ],
     "scholarshipsUrl": null,
@@ -3728,6 +3986,113 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Online interview (eliminatory pass/fail)"
+          }
+        ]
+      },
+      {
+        "id": "transcripts",
+        "type": "document",
+        "summary": "Upload certified copies of your transcripts for the two school years before the final one, with a certified translation into Romanian, English or French.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "transcripts for the last two years of pre-university studies, except for the final year"
+          },
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "copies of the original documents accompanied by certified translations into Romanian, English, or French language are required"
+          }
+        ]
+      },
+      {
+        "id": "birth-certificate",
+        "type": "document",
+        "summary": "Upload a certified copy of your birth certificate and an official certificate of your home address.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Certified copy of the birth certificate;"
+          },
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Document attesting the permanent residence abroad (certificate issued by the local authority)"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload your passport or identity card, valid for at least 9 months after the academic year starts.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "submit a copy of the Identity Card instead of a passport copy"
+          },
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "identity card must be valid for at least 9 months after the start of the academic year"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate issued no more than 60 days before you apply.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "issued no more than 60 days prior to the date of application"
+          }
+        ]
+      },
+      {
+        "id": "minor-consent",
+        "type": "document",
+        "summary": "You need consent from a parent or guardian for living in Romania.",
+        "mandatory": "conditional",
+        "condition": "Only if you are under 18.",
+        "applicantCategory": "Applicants under 18",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Metodologie%20EN.pdf",
+            "title": "UMF Iași: admission methodology 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Consent of the parents or guardian regarding the stay in Romania for study purposes"
           }
         ]
       }
@@ -3889,6 +4254,28 @@
             "excerpt": "01 June 2027 – 14 June 2027 – Payment of two-thirds (2/3) of the tuition fee"
           }
         ]
+      },
+      {
+        "id": "diploma-upload",
+        "label": "Upload your diploma",
+        "type": "document_upload",
+        "date": "2027-07-20",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "Applicants still at school",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.umfiasi.ro/en/admission/Documents/2027-2028/Calendar%20EN.pdf",
+            "title": "UMF Iași: admission calendar 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "20 June – 20 July 2027 – Uploading of the Baccalaureate Diploma in the admission platform by candidates graduating in 2027"
+          }
+        ],
+        "note": "The upload opens on 20 June. The rest of the tuition fee is due by the same day."
       }
     ],
     "scholarshipsUrl": null,
@@ -4016,6 +4403,47 @@
         "value": {
           "responsible": "student"
         }
+      },
+      {
+        "id": "diploma-translation",
+        "type": "document",
+        "summary": "Send copies of your diploma, your grades for the last two years and your birth certificate, with a notarised translation into Romanian, English or French.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://cdn.umfcluj.ro/uploads/2026/12/Methodology-of-admission-for-international-candidates-Iuliu-Hatieganu-UMPh-Cluj-Napoca_.pdf",
+            "title": "UMF Cluj-Napoca: admission methodology for international candidates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the translation into Romanian, English or French of the original document, notarised by the competent authorities of the issuing country, is required."
+          }
+        ]
+      },
+      {
+        "id": "cv-letter",
+        "type": "document",
+        "summary": "Add a Europass CV and a motivation letter of 1 to 2 pages.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://cdn.umfcluj.ro/uploads/2026/12/Methodology-of-admission-for-international-candidates-Iuliu-Hatieganu-UMPh-Cluj-Napoca_.pdf",
+            "title": "UMF Cluj-Napoca: admission methodology for international candidates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "CV Europass or an equivalent CV written in the intended language of instruction"
+          },
+          {
+            "url": "https://cdn.umfcluj.ro/uploads/2026/12/Methodology-of-admission-for-international-candidates-Iuliu-Hatieganu-UMPh-Cluj-Napoca_.pdf",
+            "title": "UMF Cluj-Napoca: admission methodology for international candidates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "approximately 1-2 pages"
+          }
+        ]
       }
     ],
     "fees": [
@@ -4198,6 +4626,47 @@
         "value": {
           "responsible": "student"
         }
+      },
+      {
+        "id": "diploma-translation",
+        "type": "document",
+        "summary": "Send copies of your diploma, your grades for the last two years and your birth certificate, with a notarised translation into Romanian, English or French.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://cdn.umfcluj.ro/uploads/2026/12/Methodology-of-admission-for-international-candidates-Iuliu-Hatieganu-UMPh-Cluj-Napoca_.pdf",
+            "title": "UMF Cluj-Napoca: admission methodology for international candidates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the translation into Romanian, English or French of the original document, notarised by the competent authorities of the issuing country, is required."
+          }
+        ]
+      },
+      {
+        "id": "cv-letter",
+        "type": "document",
+        "summary": "Add a Europass CV and a motivation letter of 1 to 2 pages.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://cdn.umfcluj.ro/uploads/2026/12/Methodology-of-admission-for-international-candidates-Iuliu-Hatieganu-UMPh-Cluj-Napoca_.pdf",
+            "title": "UMF Cluj-Napoca: admission methodology for international candidates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "CV Europass or an equivalent CV written in the intended language of instruction"
+          },
+          {
+            "url": "https://cdn.umfcluj.ro/uploads/2026/12/Methodology-of-admission-for-international-candidates-Iuliu-Hatieganu-UMPh-Cluj-Napoca_.pdf",
+            "title": "UMF Cluj-Napoca: admission methodology for international candidates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "approximately 1-2 pages"
+          }
+        ]
       }
     ],
     "fees": [
@@ -4380,6 +4849,47 @@
         "value": {
           "responsible": "student"
         }
+      },
+      {
+        "id": "diploma-translation",
+        "type": "document",
+        "summary": "Send copies of your diploma, your grades for the last two years and your birth certificate, with a notarised translation into Romanian, English or French.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://cdn.umfcluj.ro/uploads/2026/12/Methodology-of-admission-for-international-candidates-Iuliu-Hatieganu-UMPh-Cluj-Napoca_.pdf",
+            "title": "UMF Cluj-Napoca: admission methodology for international candidates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the translation into Romanian, English or French of the original document, notarised by the competent authorities of the issuing country, is required."
+          }
+        ]
+      },
+      {
+        "id": "cv-letter",
+        "type": "document",
+        "summary": "Add a Europass CV and a motivation letter of 1 to 2 pages.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://cdn.umfcluj.ro/uploads/2026/12/Methodology-of-admission-for-international-candidates-Iuliu-Hatieganu-UMPh-Cluj-Napoca_.pdf",
+            "title": "UMF Cluj-Napoca: admission methodology for international candidates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "CV Europass or an equivalent CV written in the intended language of instruction"
+          },
+          {
+            "url": "https://cdn.umfcluj.ro/uploads/2026/12/Methodology-of-admission-for-international-candidates-Iuliu-Hatieganu-UMPh-Cluj-Napoca_.pdf",
+            "title": "UMF Cluj-Napoca: admission methodology for international candidates",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "approximately 1-2 pages"
+          }
+        ]
       }
     ],
     "fees": [
@@ -4542,6 +5052,41 @@
             "excerpt": "conducted interviews and, respectively, on the school performance of the candidates"
           }
         ]
+      },
+      {
+        "id": "romanian-translation",
+        "type": "document",
+        "summary": "A notarised translation into Romanian of everything except your passport and language certificate. Other languages aren't accepted.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/METHODOLOGY/Methodology_EN_2026-2027%20ENGLISH.pdf",
+            "title": "Carol Davila University: admission methodology 2026-2027",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "must be accompanied by authorized and legalized (notarized) translations into Romanian; translations into other languages are not accepted"
+          }
+        ]
+      },
+      {
+        "id": "originals",
+        "type": "document",
+        "summary": "When you enrol, bring your original diploma and grades.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/METHODOLOGY/Methodology_EN_2026-2027%20ENGLISH.pdf",
+            "title": "Carol Davila University: admission methodology 2026-2027",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "submit the original study documents"
+          }
+        ]
       }
     ],
     "fees": [
@@ -4575,7 +5120,30 @@
         ]
       }
     ],
-    "dates": [],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "note": "The 2027 dates aren't published yet. In 2026 you could apply from 1 April to 13 July.",
+        "evidence": [
+          {
+            "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/ANNEXES/UMFCD_Admission_Schedule_2026_RO-EN_extension.pdf",
+            "title": "Carol Davila University: application schedule 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "01.04.2026, 10:00 (Local time Romania) – 13.07.2026. 10:00 (Local time Romania)"
+          }
+        ]
+      }
+    ],
     "scholarshipsUrl": null,
     "confidence": "low",
     "unresolvedQuestions": [
@@ -4681,6 +5249,41 @@
             "excerpt": "conducted interviews and, respectively, on the school performance of the candidates"
           }
         ]
+      },
+      {
+        "id": "romanian-translation",
+        "type": "document",
+        "summary": "A notarised translation into Romanian of everything except your passport and language certificate. Other languages aren't accepted.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/METHODOLOGY/Methodology_EN_2026-2027%20ENGLISH.pdf",
+            "title": "Carol Davila University: admission methodology 2026-2027",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "must be accompanied by authorized and legalized (notarized) translations into Romanian; translations into other languages are not accepted"
+          }
+        ]
+      },
+      {
+        "id": "originals",
+        "type": "document",
+        "summary": "When you enrol, bring your original diploma and grades.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/METHODOLOGY/Methodology_EN_2026-2027%20ENGLISH.pdf",
+            "title": "Carol Davila University: admission methodology 2026-2027",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "submit the original study documents"
+          }
+        ]
       }
     ],
     "fees": [
@@ -4714,7 +5317,30 @@
         ]
       }
     ],
-    "dates": [],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "note": "The 2027 dates aren't published yet. In 2026 you could apply from 1 April to 13 July.",
+        "evidence": [
+          {
+            "url": "https://umfcd.ro/en/wp-content/uploads/2026/INTERNATIONAL_STUDENTS/ADMISSION_2026/DOCUMENTS/ANNEXES/UMFCD_Admission_Schedule_2026_RO-EN_extension.pdf",
+            "title": "Carol Davila University: application schedule 2026/2027",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "01.04.2026, 10:00 (Local time Romania) – 13.07.2026. 10:00 (Local time Romania)"
+          }
+        ]
+      }
+    ],
     "scholarshipsUrl": null,
     "confidence": "low",
     "unresolvedQuestions": [
@@ -4824,6 +5450,81 @@
             "excerpt": "the admission exam is conducted in the language of the degree programme."
           }
         ]
+      },
+      {
+        "id": "diploma",
+        "type": "document",
+        "summary": "Upload your diploma with the grades. The original is due before the academic year starts.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "baccalaureate diploma and the school transcript (for diplomas issued with a school transcript) or equivalent diploma"
+          },
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The original documents will be submitted in paper format before the start of the academic year"
+          }
+        ]
+      },
+      {
+        "id": "birth-certificate",
+        "type": "document",
+        "summary": "Upload your birth certificate.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "birth certificate;"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload your identity card or passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Identity card/passport, as applicable;"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate that you are fit to study.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "a standard medical certificate stating that the applicant is able to pursue a higher education programme"
+          }
+        ]
       }
     ],
     "fees": [
@@ -4869,14 +5570,21 @@
         "intake": "October 2027",
         "applicantCategory": "All applicants",
         "status": "unverified",
-        "note": "Only the July 2026 dates are published; the 2027 dates are not out yet.",
+        "note": "The 2027 dates aren't published yet. In 2026 there were two sessions: until 16 July and until 8 September.",
         "evidence": [
           {
             "url": "https://infoadmitere.ubbcluj.ro/en/licenta/matematica_informatica",
             "title": "Babeș-Bolyai University: Mathematics and Computer Science admission",
             "tier": 1,
-            "checkedAt": "2026-12-25",
-            "excerpt": "July Session 2026"
+            "checkedAt": "2026-12-29",
+            "excerpt": "the platform closes on 16 July at 14:00 hrs"
+          },
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/licenta/matematica_informatica",
+            "title": "Babeș-Bolyai University: Mathematics and Computer Science admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the platform closes on 8 September at 12:00 hrs"
           }
         ]
       }
@@ -4990,6 +5698,81 @@
             "excerpt": "the admission exam is conducted in the language of the degree programme."
           }
         ]
+      },
+      {
+        "id": "diploma",
+        "type": "document",
+        "summary": "Upload your diploma with the grades. The original is due before the academic year starts.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "baccalaureate diploma and the school transcript (for diplomas issued with a school transcript) or equivalent diploma"
+          },
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The original documents will be submitted in paper format before the start of the academic year"
+          }
+        ]
+      },
+      {
+        "id": "birth-certificate",
+        "type": "document",
+        "summary": "Upload your birth certificate.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "birth certificate;"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload your identity card or passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Identity card/passport, as applicable;"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate that you are fit to study.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "a standard medical certificate stating that the applicant is able to pursue a higher education programme"
+          }
+        ]
       }
     ],
     "fees": [
@@ -5035,14 +5818,21 @@
         "intake": "October 2027",
         "applicantCategory": "All applicants",
         "status": "unverified",
-        "note": "Only the July 2026 dates are published; the 2027 dates are not out yet.",
+        "note": "The 2027 dates aren't published yet. In 2026 there were two sessions: until 16 July and until 8 September.",
         "evidence": [
           {
             "url": "https://infoadmitere.ubbcluj.ro/en/licenta/matematica_informatica",
             "title": "Babeș-Bolyai University: Mathematics and Computer Science admission",
             "tier": 1,
-            "checkedAt": "2026-12-25",
-            "excerpt": "July Session 2026"
+            "checkedAt": "2026-12-29",
+            "excerpt": "the platform closes on 16 July at 14:00 hrs"
+          },
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/licenta/matematica_informatica",
+            "title": "Babeș-Bolyai University: Mathematics and Computer Science admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the platform closes on 8 September at 12:00 hrs"
           }
         ]
       }
@@ -5153,6 +5943,81 @@
             "excerpt": "the minimum admission score is 5 (five) at undergraduate level"
           }
         ]
+      },
+      {
+        "id": "diploma",
+        "type": "document",
+        "summary": "Upload your diploma with the grades. The original is due before the academic year starts.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "baccalaureate diploma and the school transcript (for diplomas issued with a school transcript) or equivalent diploma"
+          },
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The original documents will be submitted in paper format before the start of the academic year"
+          }
+        ]
+      },
+      {
+        "id": "birth-certificate",
+        "type": "document",
+        "summary": "Upload your birth certificate.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "birth certificate;"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload your identity card or passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Identity card/passport, as applicable;"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate that you are fit to study.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "a standard medical certificate stating that the applicant is able to pursue a higher education programme"
+          }
+        ]
       }
     ],
     "fees": [
@@ -5198,14 +6063,21 @@
         "intake": "October 2027",
         "applicantCategory": "All applicants",
         "status": "unverified",
-        "note": "Only the July 2026 dates are published; the 2027 dates are not out yet.",
+        "note": "The 2027 dates aren't published yet. In 2026 there were two sessions: until 18 July and until 8 September.",
         "evidence": [
           {
             "url": "https://infoadmitere.ubbcluj.ro/en/licenta/psihologie",
             "title": "Babeș-Bolyai University: Psychology and Educational Sciences admission",
             "tier": 1,
-            "checkedAt": "2026-12-25",
-            "excerpt": "July Session 2026"
+            "checkedAt": "2026-12-29",
+            "excerpt": "the platform closes on 18 July at 12:00 hrs"
+          },
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/licenta/psihologie",
+            "title": "Babeș-Bolyai University: Psychology and Educational Sciences admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the platform closes on 8 September at 12:00 hrs"
           }
         ]
       }
@@ -5313,6 +6185,81 @@
             "excerpt": "the minimum admission score is 5 (five) at undergraduate level"
           }
         ]
+      },
+      {
+        "id": "diploma",
+        "type": "document",
+        "summary": "Upload your diploma with the grades. The original is due before the academic year starts.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "baccalaureate diploma and the school transcript (for diplomas issued with a school transcript) or equivalent diploma"
+          },
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The original documents will be submitted in paper format before the start of the academic year"
+          }
+        ]
+      },
+      {
+        "id": "birth-certificate",
+        "type": "document",
+        "summary": "Upload your birth certificate.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "birth certificate;"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload your identity card or passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Identity card/passport, as applicable;"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate that you are fit to study.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "a standard medical certificate stating that the applicant is able to pursue a higher education programme"
+          }
+        ]
       }
     ],
     "fees": [
@@ -5358,14 +6305,21 @@
         "intake": "October 2027",
         "applicantCategory": "All applicants",
         "status": "unverified",
-        "note": "Only the July 2026 dates are published; the 2027 dates are not out yet.",
+        "note": "The 2027 dates aren't published yet. In 2026 there were two sessions: until 20 July and until 10 September.",
         "evidence": [
           {
             "url": "https://infoadmitere.ubbcluj.ro/en/licenta/business",
             "title": "Babeș-Bolyai University: Faculty of Business admission",
             "tier": 1,
-            "checkedAt": "2026-12-25",
-            "excerpt": "July Session 2026"
+            "checkedAt": "2026-12-29",
+            "excerpt": "the platform closes on 20 July at 23:59 hrs"
+          },
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/licenta/business",
+            "title": "Babeș-Bolyai University: Faculty of Business admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the platform closes on 10 September at 23:59 hrs"
           }
         ]
       }
@@ -5473,6 +6427,81 @@
             "excerpt": "the minimum admission score is 5 (five) at undergraduate level"
           }
         ]
+      },
+      {
+        "id": "diploma",
+        "type": "document",
+        "summary": "Upload your diploma with the grades. The original is due before the academic year starts.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "baccalaureate diploma and the school transcript (for diplomas issued with a school transcript) or equivalent diploma"
+          },
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The original documents will be submitted in paper format before the start of the academic year"
+          }
+        ]
+      },
+      {
+        "id": "birth-certificate",
+        "type": "document",
+        "summary": "Upload your birth certificate.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "birth certificate;"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Upload your identity card or passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Identity card/passport, as applicable;"
+          }
+        ]
+      },
+      {
+        "id": "medical",
+        "type": "document",
+        "summary": "Upload a medical certificate that you are fit to study.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/reglementari/files/EN_Regulament_admitere_2026_SENAT.pdf",
+            "title": "Babeș-Bolyai University: admission regulation",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "a standard medical certificate stating that the applicant is able to pursue a higher education programme"
+          }
+        ]
       }
     ],
     "fees": [
@@ -5518,14 +6547,21 @@
         "intake": "October 2027",
         "applicantCategory": "All applicants",
         "status": "unverified",
-        "note": "Only the July 2026 dates are published; the 2027 dates are not out yet.",
+        "note": "The 2027 dates aren't published yet. In 2026 there were two sessions: until 20 July and until 10 September.",
         "evidence": [
           {
             "url": "https://infoadmitere.ubbcluj.ro/en/licenta/business",
             "title": "Babeș-Bolyai University: Faculty of Business admission",
             "tier": 1,
-            "checkedAt": "2026-12-25",
-            "excerpt": "July Session 2026"
+            "checkedAt": "2026-12-29",
+            "excerpt": "the platform closes on 20 July at 23:59 hrs"
+          },
+          {
+            "url": "https://infoadmitere.ubbcluj.ro/en/licenta/business",
+            "title": "Babeș-Bolyai University: Faculty of Business admission",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the platform closes on 10 September at 23:59 hrs"
           }
         ]
       }

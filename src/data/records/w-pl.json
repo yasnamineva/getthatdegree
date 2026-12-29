@@ -148,6 +148,49 @@
             "excerpt": "Qualified candidates must hold the document entitling them to undertake the studies during the enrolment."
           }
         ]
+      },
+      {
+        "id": "apostille",
+        "type": "document",
+        "summary": "At enrolment the university wants your original diploma with an apostille and a sworn translation into Polish or English, depending on the programme.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "have an apostille or be legalised;"
+          },
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "translated by a sworn translator into Polish or English (depending on the language of the programme)"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "At enrolment you show a valid passport or identity card.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Citizens of the European Union Member States may also present a national identity card."
+          }
+        ]
       }
     ],
     "fees": [
@@ -397,6 +440,49 @@
             "excerpt": "Qualified candidates must hold the document entitling them to undertake the studies during the enrolment."
           }
         ]
+      },
+      {
+        "id": "apostille",
+        "type": "document",
+        "summary": "At enrolment the university wants your original diploma with an apostille and a sworn translation into Polish or English, depending on the programme.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "have an apostille or be legalised;"
+          },
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "translated by a sworn translator into Polish or English (depending on the language of the programme)"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "At enrolment you show a valid passport or identity card.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Citizens of the European Union Member States may also present a national identity card."
+          }
+        ]
       }
     ],
     "fees": [
@@ -613,6 +699,49 @@
             "excerpt": "Qualified candidates must hold the document entitling them to undertake the studies during the enrolment."
           }
         ]
+      },
+      {
+        "id": "apostille",
+        "type": "document",
+        "summary": "At enrolment the university wants your original diploma with an apostille and a sworn translation into Polish or English, depending on the programme.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "have an apostille or be legalised;"
+          },
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "translated by a sworn translator into Polish or English (depending on the language of the programme)"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "At enrolment you show a valid passport or identity card.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Citizens of the European Union Member States may also present a national identity card."
+          }
+        ]
       }
     ],
     "fees": [
@@ -822,6 +951,49 @@
             "excerpt": "Qualified candidates must hold the document entitling them to undertake the studies during the enrolment."
           }
         ]
+      },
+      {
+        "id": "apostille",
+        "type": "document",
+        "summary": "At enrolment the university wants your original diploma with an apostille and a sworn translation into Polish or English, depending on the programme.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "have an apostille or be legalised;"
+          },
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "translated by a sworn translator into Polish or English (depending on the language of the programme)"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "At enrolment you show a valid passport or identity card.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Citizens of the European Union Member States may also present a national identity card."
+          }
+        ]
       }
     ],
     "fees": [
@@ -1029,6 +1201,49 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Qualified candidates must hold the document entitling them to undertake the studies during the enrolment."
+          }
+        ]
+      },
+      {
+        "id": "apostille",
+        "type": "document",
+        "summary": "At enrolment the university wants your original diploma with an apostille and a sworn translation into Polish or English, depending on the programme.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "have an apostille or be legalised;"
+          },
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "translated by a sworn translator into Polish or English (depending on the language of the programme)"
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "At enrolment you show a valid passport or identity card.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://welcome.uj.edu.pl/en/admission/documents/undergraduate",
+            "title": "Jagiellonian University: documents for undergraduate programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Citizens of the European Union Member States may also present a national identity card."
           }
         ]
       }
@@ -1261,7 +1476,7 @@
       {
         "id": "diploma",
         "type": "document",
-        "summary": "The university wants your original diploma and grades with an apostille, and a certified translation into Polish.",
+        "summary": "The university wants your original diploma and grades with an apostille, then a sworn translation of them and of the apostille into Polish.",
         "mandatory": "required",
         "applicantCategory": "Applicants with a foreign diploma",
         "status": "sourced",
@@ -1279,6 +1494,72 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Documents must be translated into Polish by a certified translator if they have been issued in a foreign"
+          },
+          {
+            "url": "https://admission.umw.edu.pl/documents/",
+            "title": "Wroclaw Medical University: documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The documents should be translated after the Apostille is issued."
+          },
+          {
+            "url": "https://admission.umw.edu.pl/documents/",
+            "title": "Wroclaw Medical University: documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "An Apostille should be translated to Polish as well."
+          }
+        ]
+      },
+      {
+        "id": "polish-translator",
+        "type": "document",
+        "summary": "The translator must be on the list of the Polish Ministry of Justice, so ask before you order the translation in Bulgaria.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.umw.edu.pl/warunki-rekrutacji/",
+            "title": "Wroclaw Medical University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The translation must be prepared on the basis of the original documents (not scans) by a sworn translator registered with the Polish Ministry of Justice."
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Apply with your passport or identity card.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.umw.edu.pl/documents/",
+            "title": "Wroclaw Medical University: documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "personal IDs can be used only by candidates from EU countries"
+          }
+        ]
+      },
+      {
+        "id": "minor-consent",
+        "type": "document",
+        "summary": "You need a notarised consent form from a parent or guardian.",
+        "mandatory": "conditional",
+        "condition": "Only if you are under 18.",
+        "applicantCategory": "Applicants under 18",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.umw.edu.pl/warunki-rekrutacji/",
+            "title": "Wroclaw Medical University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "notarized parental/legal guardian consent form (required only for students under 18 years of age)"
           }
         ]
       }
@@ -1470,7 +1751,7 @@
       {
         "id": "diploma",
         "type": "document",
-        "summary": "The university wants your original diploma and grades with an apostille, and a certified translation into Polish.",
+        "summary": "The university wants your original diploma and grades with an apostille, then a sworn translation of them and of the apostille into Polish.",
         "mandatory": "required",
         "applicantCategory": "Applicants with a foreign diploma",
         "status": "sourced",
@@ -1488,6 +1769,72 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Documents must be translated into Polish by a certified translator if they have been issued in a foreign"
+          },
+          {
+            "url": "https://admission.umw.edu.pl/documents/",
+            "title": "Wroclaw Medical University: documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The documents should be translated after the Apostille is issued."
+          },
+          {
+            "url": "https://admission.umw.edu.pl/documents/",
+            "title": "Wroclaw Medical University: documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "An Apostille should be translated to Polish as well."
+          }
+        ]
+      },
+      {
+        "id": "polish-translator",
+        "type": "document",
+        "summary": "The translator must be on the list of the Polish Ministry of Justice, so ask before you order the translation in Bulgaria.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.umw.edu.pl/warunki-rekrutacji/",
+            "title": "Wroclaw Medical University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The translation must be prepared on the basis of the original documents (not scans) by a sworn translator registered with the Polish Ministry of Justice."
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Apply with your passport or identity card.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.umw.edu.pl/documents/",
+            "title": "Wroclaw Medical University: documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "personal IDs can be used only by candidates from EU countries"
+          }
+        ]
+      },
+      {
+        "id": "minor-consent",
+        "type": "document",
+        "summary": "You need a notarised consent form from a parent or guardian.",
+        "mandatory": "conditional",
+        "condition": "Only if you are under 18.",
+        "applicantCategory": "Applicants under 18",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.umw.edu.pl/warunki-rekrutacji/",
+            "title": "Wroclaw Medical University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "notarized parental/legal guardian consent form (required only for students under 18 years of age)"
           }
         ]
       }
@@ -1650,7 +1997,7 @@
       {
         "id": "diploma",
         "type": "document",
-        "summary": "The university wants your original diploma and grades with an apostille, and a certified translation into Polish.",
+        "summary": "The university wants your original diploma and grades with an apostille, then a sworn translation of them and of the apostille into Polish.",
         "mandatory": "required",
         "applicantCategory": "Applicants with a foreign diploma",
         "status": "sourced",
@@ -1668,6 +2015,72 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Documents must be translated into Polish by a certified translator if they have been issued in a foreign"
+          },
+          {
+            "url": "https://admission.umw.edu.pl/documents/",
+            "title": "Wroclaw Medical University: documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The documents should be translated after the Apostille is issued."
+          },
+          {
+            "url": "https://admission.umw.edu.pl/documents/",
+            "title": "Wroclaw Medical University: documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "An Apostille should be translated to Polish as well."
+          }
+        ]
+      },
+      {
+        "id": "polish-translator",
+        "type": "document",
+        "summary": "The translator must be on the list of the Polish Ministry of Justice, so ask before you order the translation in Bulgaria.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.umw.edu.pl/warunki-rekrutacji/",
+            "title": "Wroclaw Medical University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The translation must be prepared on the basis of the original documents (not scans) by a sworn translator registered with the Polish Ministry of Justice."
+          }
+        ]
+      },
+      {
+        "id": "id",
+        "type": "document",
+        "summary": "Apply with your passport or identity card.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.umw.edu.pl/documents/",
+            "title": "Wroclaw Medical University: documents",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "personal IDs can be used only by candidates from EU countries"
+          }
+        ]
+      },
+      {
+        "id": "minor-consent",
+        "type": "document",
+        "summary": "You need a notarised consent form from a parent or guardian.",
+        "mandatory": "conditional",
+        "condition": "Only if you are under 18.",
+        "applicantCategory": "Applicants under 18",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.umw.edu.pl/warunki-rekrutacji/",
+            "title": "Wroclaw Medical University: admission requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "notarized parental/legal guardian consent form (required only for students under 18 years of age)"
           }
         ]
       }
@@ -1860,6 +2273,23 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Your document needs to have an apostille, if it was issued in a country that is party to the Hague Convention."
+          }
+        ]
+      },
+      {
+        "id": "diploma-scan",
+        "type": "document",
+        "summary": "Upload a scan of your diploma with the grades in the e-Rekrutacja system.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.international.agh.edu.pl/en/studies/recruitment/required-documents-bachelor",
+            "title": "AGH University: required documents for Bachelor studies",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Upload in e-Rekrutacja system a scan of your secondary school-leaving certificate."
           }
         ]
       }
@@ -2061,6 +2491,23 @@
             "excerpt": "Your document needs to have an apostille, if it was issued in a country that is party to the Hague Convention."
           }
         ]
+      },
+      {
+        "id": "diploma-scan",
+        "type": "document",
+        "summary": "Upload a scan of your diploma with the grades in the e-Rekrutacja system.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.international.agh.edu.pl/en/studies/recruitment/required-documents-bachelor",
+            "title": "AGH University: required documents for Bachelor studies",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Upload in e-Rekrutacja system a scan of your secondary school-leaving certificate."
+          }
+        ]
       }
     ],
     "fees": [
@@ -2258,6 +2705,23 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Your document needs to have an apostille, if it was issued in a country that is party to the Hague Convention."
+          }
+        ]
+      },
+      {
+        "id": "diploma-scan",
+        "type": "document",
+        "summary": "Upload a scan of your diploma with the grades in the e-Rekrutacja system.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.international.agh.edu.pl/en/studies/recruitment/required-documents-bachelor",
+            "title": "AGH University: required documents for Bachelor studies",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Upload in e-Rekrutacja system a scan of your secondary school-leaving certificate."
           }
         ]
       }
@@ -2553,7 +3017,37 @@
         "note": "The page names no academic year."
       }
     ],
-    "dates": [],
+    "dates": [
+      {
+        "id": "deadline",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+            "title": "Wrocław Tech: Bachelor studies admission for foreign students",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "1 st June 2026"
+          },
+          {
+            "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+            "title": "Wrocław Tech: Bachelor studies admission for foreign students",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "20 th June 2026"
+          }
+        ],
+        "note": "The 2027 dates aren't published yet. In 2026 you could apply only from 1 to 20 June."
+      }
+    ],
     "scholarshipsUrl": null,
     "confidence": "medium",
     "unresolvedQuestions": [
@@ -2790,7 +3284,37 @@
         "note": "The page names no academic year."
       }
     ],
-    "dates": [],
+    "dates": [
+      {
+        "id": "deadline",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+            "title": "Wrocław Tech: Bachelor studies admission for foreign students",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "1 st June 2026"
+          },
+          {
+            "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+            "title": "Wrocław Tech: Bachelor studies admission for foreign students",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "20 th June 2026"
+          }
+        ],
+        "note": "The 2027 dates aren't published yet. In 2026 you could apply only from 1 to 20 June."
+      }
+    ],
     "scholarshipsUrl": null,
     "confidence": "medium",
     "unresolvedQuestions": [
@@ -3029,7 +3553,37 @@
         "note": "The page names no academic year."
       }
     ],
-    "dates": [],
+    "dates": [
+      {
+        "id": "deadline",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "October 2027",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+            "title": "Wrocław Tech: Bachelor studies admission for foreign students",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "1 st June 2026"
+          },
+          {
+            "url": "https://rekrutacja.pwr.edu.pl/en/for-foreigners/fee-paying-basis-of-studies-and-scholarship-holders/admission/bachelor-studies/",
+            "title": "Wrocław Tech: Bachelor studies admission for foreign students",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "20 th June 2026"
+          }
+        ],
+        "note": "The 2027 dates aren't published yet. In 2026 you could apply only from 1 to 20 June."
+      }
+    ],
     "scholarshipsUrl": null,
     "confidence": "medium",
     "unresolvedQuestions": [
@@ -3181,6 +3735,55 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "High School Leaving Certificate – in the original language and translation into English or Polish (if necessary)."
+          }
+        ]
+      },
+      {
+        "id": "apostille",
+        "type": "document",
+        "summary": "If you qualify, upload your diploma with an apostille.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.students.pw.edu.pl/Resources/Application-Glossary/Legalization-apostille",
+            "title": "Warsaw University of Technology: legalization and apostille",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Candidates for B.sc. level – only on your High School Leaving Certificate (main document)"
+          },
+          {
+            "url": "https://www.students.pw.edu.pl/Resources/Application-Glossary/Legalization-apostille",
+            "title": "Warsaw University of Technology: legalization and apostille",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Apostille - on documents issued in the country's educational system that signed the \"Hague Convention for Foreign Public Documents\"."
+          }
+        ]
+      },
+      {
+        "id": "id-photo",
+        "type": "document",
+        "summary": "Upload your passport or identity card and a passport photo.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.students.pw.edu.pl/How-to-Apply/Admission-to-B.Sc",
+            "title": "Warsaw University of Technology: Admission to B.Sc.",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Candidates from the EU can also use a national ID."
+          },
+          {
+            "url": "https://www.students.pw.edu.pl/How-to-Apply/Admission-to-B.Sc",
+            "title": "Warsaw University of Technology: Admission to B.Sc.",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the passport format photo"
           }
         ]
       }
@@ -3437,6 +4040,55 @@
             "excerpt": "High School Leaving Certificate – in the original language and translation into English or Polish (if necessary)."
           }
         ]
+      },
+      {
+        "id": "apostille",
+        "type": "document",
+        "summary": "If you qualify, upload your diploma with an apostille.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.students.pw.edu.pl/Resources/Application-Glossary/Legalization-apostille",
+            "title": "Warsaw University of Technology: legalization and apostille",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Candidates for B.sc. level – only on your High School Leaving Certificate (main document)"
+          },
+          {
+            "url": "https://www.students.pw.edu.pl/Resources/Application-Glossary/Legalization-apostille",
+            "title": "Warsaw University of Technology: legalization and apostille",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Apostille - on documents issued in the country's educational system that signed the \"Hague Convention for Foreign Public Documents\"."
+          }
+        ]
+      },
+      {
+        "id": "id-photo",
+        "type": "document",
+        "summary": "Upload your passport or identity card and a passport photo.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.students.pw.edu.pl/How-to-Apply/Admission-to-B.Sc",
+            "title": "Warsaw University of Technology: Admission to B.Sc.",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Candidates from the EU can also use a national ID."
+          },
+          {
+            "url": "https://www.students.pw.edu.pl/How-to-Apply/Admission-to-B.Sc",
+            "title": "Warsaw University of Technology: Admission to B.Sc.",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the passport format photo"
+          }
+        ]
       }
     ],
     "fees": [
@@ -3689,6 +4341,55 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "High School Leaving Certificate – in the original language and translation into English or Polish (if necessary)."
+          }
+        ]
+      },
+      {
+        "id": "apostille",
+        "type": "document",
+        "summary": "If you qualify, upload your diploma with an apostille.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "Applicants with a foreign diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.students.pw.edu.pl/Resources/Application-Glossary/Legalization-apostille",
+            "title": "Warsaw University of Technology: legalization and apostille",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Candidates for B.sc. level – only on your High School Leaving Certificate (main document)"
+          },
+          {
+            "url": "https://www.students.pw.edu.pl/Resources/Application-Glossary/Legalization-apostille",
+            "title": "Warsaw University of Technology: legalization and apostille",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Apostille - on documents issued in the country's educational system that signed the \"Hague Convention for Foreign Public Documents\"."
+          }
+        ]
+      },
+      {
+        "id": "id-photo",
+        "type": "document",
+        "summary": "Upload your passport or identity card and a passport photo.",
+        "mandatory": "required",
+        "applicantCategory": "EU citizens",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.students.pw.edu.pl/How-to-Apply/Admission-to-B.Sc",
+            "title": "Warsaw University of Technology: Admission to B.Sc.",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Candidates from the EU can also use a national ID."
+          },
+          {
+            "url": "https://www.students.pw.edu.pl/How-to-Apply/Admission-to-B.Sc",
+            "title": "Warsaw University of Technology: Admission to B.Sc.",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "the passport format photo"
           }
         ]
       }

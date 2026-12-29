@@ -128,6 +128,31 @@
         "value": {
           "responsible": "student"
         }
+      },
+      {
+        "id": "school-letter",
+        "type": "document",
+        "summary": "Ask your school for a letter that your diploma lets you apply for a bachelor's degree in Bulgaria. It must be in Czech or English.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.vse.cz/english/study-at-vse/assessing-foreign-education-in-the-admissions-process/",
+            "title": "VŠE: assessing foreign education in the admissions process",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "stating that a graduate of the secondary education programme of the foreign secondary school in question is entitled to apply for admission to a bachelor’s degree programme in that foreign country"
+          },
+          {
+            "url": "https://www.vse.cz/english/study-at-vse/assessing-foreign-education-in-the-admissions-process/",
+            "title": "VŠE: assessing foreign education in the admissions process",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "an official translation of the above documents into Czech or English, if necessary."
+          }
+        ]
       }
     ],
     "fees": [
@@ -265,9 +290,7 @@
     ],
     "scholarshipsUrl": null,
     "confidence": "high",
-    "unresolvedQuestions": [
-      "Does the Bulgarian diploma need any extra certificate for the recognition of your school education at VŠE?"
-    ],
+    "unresolvedQuestions": [],
     "status": "needs_review",
     "checkedAt": "2026-12-25"
   },
@@ -381,6 +404,83 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "The entrance examination is conducted in English"
+          }
+        ]
+      },
+      {
+        "id": "cv",
+        "type": "document",
+        "summary": "Upload a CV on the faculty's template, saved as a PDF.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://econ.vse.cz/homepage/admission/admission-procedure-2/",
+            "title": "VŠE: admission procedure, Bachelor of Economics",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Use the required template; include previous studies, relevant work experience and other relevant activities. Submit as a PDF."
+          }
+        ]
+      },
+      {
+        "id": "passport",
+        "type": "document",
+        "summary": "Upload a plain copy of your passport.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://econ.vse.cz/homepage/admission/admission-procedure-2/",
+            "title": "VŠE: admission procedure, Bachelor of Economics",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A simple, uncertified copy is sufficient."
+          }
+        ]
+      },
+      {
+        "id": "diploma-post",
+        "type": "document",
+        "summary": "Post a certified copy of your diploma with an official translation into Czech or English.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://econ.vse.cz/homepage/admission/admission-procedure-2/",
+            "title": "VŠE: admission procedure, Bachelor of Economics",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "An officially certified copy of your secondary school leaving certificate (e.g., a diploma)."
+          },
+          {
+            "url": "https://econ.vse.cz/homepage/admission/admission-procedure-2/",
+            "title": "VŠE: admission procedure, Bachelor of Economics",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Official translations of the above documents into Czech or English, if they are not issued in one of these languages."
+          }
+        ]
+      },
+      {
+        "id": "school-letter",
+        "type": "document",
+        "summary": "Ask your school for a letter that your diploma lets you apply for a bachelor's degree in Bulgaria. It must be in Czech or English.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://econ.vse.cz/homepage/admission/admission-procedure-2/",
+            "title": "VŠE: admission procedure, Bachelor of Economics",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Written confirmation from the foreign secondary school or a competent authority that the certificate entitles its holder to apply for university studies in the country where it was issued."
           }
         ]
       }
@@ -499,8 +599,7 @@
     "scholarshipsUrl": null,
     "confidence": "high",
     "unresolvedQuestions": [
-      "Will the dean open the extra round with a deadline of 15 June 2027?",
-      "Does the Bulgarian diploma need any extra certificate for the recognition of your school education at VŠE?"
+      "Will the dean open the extra round with a deadline of 15 June 2027?"
     ],
     "status": "needs_review",
     "checkedAt": "2026-12-25"
@@ -660,6 +759,42 @@
         "value": {
           "responsible": "student"
         }
+      },
+      {
+        "id": "diploma-post",
+        "type": "document",
+        "summary": "Post a certified copy of your diploma, in Czech or English. Don't send the original, because you won't get it back.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://fis.vse.cz/english/wp-content/uploads/sites/2/banner/10964/recognition_Bc.pdf",
+            "title": "VŠE Faculty of Informatics and Statistics: assessment of previous education",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Send an officially certified copy of the foreign secondary education document in Czech or English. Do not send the original"
+          }
+        ]
+      },
+      {
+        "id": "school-letter",
+        "type": "document",
+        "summary": "Ask your school for a letter that your diploma lets you apply for a bachelor's degree in Bulgaria. It must be in Czech or English.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://fis.vse.cz/english/wp-content/uploads/sites/2/banner/10964/recognition_Bc.pdf",
+            "title": "VŠE Faculty of Informatics and Statistics: assessment of previous education",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "stating that you are entitled to apply for a bachelor’s degree programme in your home country in Czech or English."
+          }
+        ]
       }
     ],
     "fees": [
@@ -820,8 +955,7 @@
     "scholarshipsUrl": null,
     "confidence": "high",
     "unresolvedQuestions": [
-      "TOEFL changed its scale in 2026. Which score on the new scale does the faculty accept?",
-      "Does the Bulgarian diploma need any extra certificate for the recognition of your school education at VŠE?"
+      "TOEFL changed its scale in 2026. Which score on the new scale does the faculty accept?"
     ],
     "status": "needs_review",
     "checkedAt": "2026-12-25"
@@ -981,6 +1115,42 @@
         "value": {
           "responsible": "student"
         }
+      },
+      {
+        "id": "diploma-post",
+        "type": "document",
+        "summary": "Post a certified copy of your diploma, in Czech or English. Don't send the original, because you won't get it back.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://fis.vse.cz/english/wp-content/uploads/sites/2/banner/10964/recognition_Bc.pdf",
+            "title": "VŠE Faculty of Informatics and Statistics: assessment of previous education",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Send an officially certified copy of the foreign secondary education document in Czech or English. Do not send the original"
+          }
+        ]
+      },
+      {
+        "id": "school-letter",
+        "type": "document",
+        "summary": "Ask your school for a letter that your diploma lets you apply for a bachelor's degree in Bulgaria. It must be in Czech or English.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://fis.vse.cz/english/wp-content/uploads/sites/2/banner/10964/recognition_Bc.pdf",
+            "title": "VŠE Faculty of Informatics and Statistics: assessment of previous education",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "stating that you are entitled to apply for a bachelor’s degree programme in your home country in Czech or English."
+          }
+        ]
       }
     ],
     "fees": [
@@ -1149,8 +1319,7 @@
     "confidence": "high",
     "unresolvedQuestions": [
       "This programme takes its first students in September 2027, so there are no graduates or past results to compare.",
-      "TOEFL changed its scale in 2026. Which score on the new scale does the faculty accept?",
-      "Does the Bulgarian diploma need any extra certificate for the recognition of your school education at VŠE?"
+      "TOEFL changed its scale in 2026. Which score on the new scale does the faculty accept?"
     ],
     "status": "needs_review",
     "checkedAt": "2026-12-25"
@@ -1319,6 +1488,69 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "If you are invited, attendance is mandatory."
+          }
+        ]
+      },
+      {
+        "id": "diploma-upload",
+        "type": "document",
+        "summary": "Upload a copy of your diploma, stamped by your school or a notary, with an official translation into English or Czech. If you're still at school, upload a letter from your school that you will graduate.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/application-requirements",
+            "title": "Masaryk University, Economics: application requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A copy of your certificate (diploma, school-leaving certificate, graduation certificate) in the original language stamped and signed by your school or a notary."
+          },
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/application-requirements",
+            "title": "Masaryk University, Economics: application requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "upload an official English (or Czech) translation"
+          },
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/application-requirements",
+            "title": "Masaryk University, Economics: application requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "you may upload official confirmation from your school that you will receive it before enrolment"
+          }
+        ]
+      },
+      {
+        "id": "verification",
+        "type": "document",
+        "summary": "Email scans of a notarised copy of your diploma, its official translation and a confirmation that your school is accredited. Post them only when the faculty tells you to.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/verification-of-previous-education",
+            "title": "Masaryk University, Economics: verification of previous education",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Scan of a confirmation of accreditation of the high school"
+          },
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/verification-of-previous-education",
+            "title": "Masaryk University, Economics: verification of previous education",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "All documents must be submitted in the form of an officially certified (notarized) copy with an official translation into Czech or English"
+          },
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/verification-of-previous-education",
+            "title": "Masaryk University, Economics: verification of previous education",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "DO NOT SEND YOUR DOCUMENTS VIA POST BEFORE OUR CONFIRMATION."
           }
         ]
       }
@@ -1615,6 +1847,69 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "If you are invited, attendance is mandatory."
+          }
+        ]
+      },
+      {
+        "id": "diploma-upload",
+        "type": "document",
+        "summary": "Upload a copy of your diploma, stamped by your school or a notary, with an official translation into English or Czech. If you're still at school, upload a letter from your school that you will graduate.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/application-requirements",
+            "title": "Masaryk University, Economics: application requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "A copy of your certificate (diploma, school-leaving certificate, graduation certificate) in the original language stamped and signed by your school or a notary."
+          },
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/application-requirements",
+            "title": "Masaryk University, Economics: application requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "upload an official English (or Czech) translation"
+          },
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/application-requirements",
+            "title": "Masaryk University, Economics: application requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "you may upload official confirmation from your school that you will receive it before enrolment"
+          }
+        ]
+      },
+      {
+        "id": "verification",
+        "type": "document",
+        "summary": "Email scans of a notarised copy of your diploma, its official translation and a confirmation that your school is accredited. Post them only when the faculty tells you to.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/verification-of-previous-education",
+            "title": "Masaryk University, Economics: verification of previous education",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Scan of a confirmation of accreditation of the high school"
+          },
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/verification-of-previous-education",
+            "title": "Masaryk University, Economics: verification of previous education",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "All documents must be submitted in the form of an officially certified (notarized) copy with an official translation into Czech or English"
+          },
+          {
+            "url": "https://www.econ.muni.cz/en/admissions/bachelor-studies/verification-of-previous-education",
+            "title": "Masaryk University, Economics: verification of previous education",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "DO NOT SEND YOUR DOCUMENTS VIA POST BEFORE OUR CONFIRMATION."
           }
         ]
       }
@@ -2412,6 +2707,74 @@
         "value": {
           "responsible": "student"
         }
+      },
+      {
+        "id": "recognition-papers",
+        "type": "document",
+        "summary": "Send CTU notarised copies of your diploma and your grades, translated into Czech or English by a Czech sworn translator.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "an official copy (verified by a notary) of a foreign certificate/diploma or similar document certifying completed secondary education"
+          },
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "an official copy (verified by a notary) of diploma supplement or academic transcript"
+          },
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Documents must be officially translated into Czech or English by a Czech sworn translator."
+          }
+        ]
+      },
+      {
+        "id": "school-accreditation",
+        "type": "document",
+        "summary": "You need a confirmation that your school is accredited and that you can apply for a bachelor's degree.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted and your school is private.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "In case of private secondary school we require confirmation that a secondary/high school is accredited in a country, where the foreign school is located"
+          }
+        ]
+      },
+      {
+        "id": "study-contract",
+        "type": "document",
+        "summary": "Sign the study contract and upload it.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://fit.cvut.cz/uchazeci/podminky-pririz/bie-admissions-conditions-2027.pdf",
+            "title": "FIT CTU: conditions for admission 2027/28",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Study Contract signed by the Applicant."
+          }
+        ]
       }
     ],
     "fees": [
@@ -2462,6 +2825,27 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "Pay the fee of CZK 1,050 (approx. EUR 42 / USD 45)."
+          }
+        ]
+      },
+      {
+        "id": "recognition-fee",
+        "kind": "other",
+        "label": "Fee for recognising your school diploma",
+        "feeCategory": "Admitted applicants",
+        "appliesToBulgarian": true,
+        "amount": 950,
+        "currency": "CZK",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The applicant is obliged to pay fee in the amount of 950 CZK"
           }
         ]
       }
@@ -2591,6 +2975,27 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "no later than 15 September 2027"
+          }
+        ]
+      },
+      {
+        "id": "recognition-application",
+        "label": "Apply to have your diploma recognised at CTU",
+        "type": "document_upload",
+        "date": "2027-08-23",
+        "time": null,
+        "timezone": "Europe/Prague",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Admitted applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The submission of applications for educational assessment for the academic year 2027/2028 will close on August 23, 2027"
           }
         ]
       }
@@ -2738,6 +3143,56 @@
         "value": {
           "responsible": "school"
         }
+      },
+      {
+        "id": "recognition-papers",
+        "type": "document",
+        "summary": "Send CTU notarised copies of your diploma and your grades, translated into Czech or English by a Czech sworn translator.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "an official copy (verified by a notary) of a foreign certificate/diploma or similar document certifying completed secondary education"
+          },
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "an official copy (verified by a notary) of diploma supplement or academic transcript"
+          },
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Documents must be officially translated into Czech or English by a Czech sworn translator."
+          }
+        ]
+      },
+      {
+        "id": "school-accreditation",
+        "type": "document",
+        "summary": "You need a confirmation that your school is accredited and that you can apply for a bachelor's degree.",
+        "mandatory": "conditional",
+        "condition": "Only if you are admitted and your school is private.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "In case of private secondary school we require confirmation that a secondary/high school is accredited in a country, where the foreign school is located"
+          }
+        ]
       }
     ],
     "fees": [
@@ -2783,6 +3238,27 @@
             "excerpt": "The general admission fee of CTU Prague is 1050 CZK, approximately 42 EURO."
           }
         ]
+      },
+      {
+        "id": "recognition-fee",
+        "kind": "other",
+        "label": "Fee for recognising your school diploma",
+        "feeCategory": "Admitted applicants",
+        "appliesToBulgarian": true,
+        "amount": 950,
+        "currency": "CZK",
+        "period": "once",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The applicant is obliged to pay fee in the amount of 950 CZK"
+          }
+        ]
       }
     ],
     "dates": [
@@ -2805,6 +3281,27 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "The deadline for enrolment (the application form together with all required documents) for the academic year 2027/2028 is 31st of March 2027."
+          }
+        ]
+      },
+      {
+        "id": "recognition-application",
+        "label": "Apply to have your diploma recognised at CTU",
+        "type": "document_upload",
+        "date": "2027-08-23",
+        "time": null,
+        "timezone": "Europe/Prague",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Admitted applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.cvut.cz/en/assessment-of-education-for-applying-to-ctu",
+            "title": "CTU: assessment of education for applying to CTU",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "The submission of applications for educational assessment for the academic year 2027/2028 will close on August 23, 2027"
           }
         ]
       }
@@ -2934,6 +3431,78 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "During your interview, you will be asked about your application and motivation to study at MU Vienna."
+          }
+        ]
+      },
+      {
+        "id": "cv-letter",
+        "type": "document",
+        "summary": "Send a CV and a letter of motivation in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Curriculum vitae (personal data sheet)"
+          },
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Letter of motivation (description of reasons for applying to Modul University Vienna)"
+          }
+        ]
+      },
+      {
+        "id": "certificate",
+        "type": "document",
+        "summary": "Send your diploma and your grades in English. If you don't have the diploma yet, write to the admissions team.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "High school transcripts of records"
+          },
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "If you lack these documents, please email us at recruitment@modul.ac.at"
+          }
+        ]
+      },
+      {
+        "id": "id-photo",
+        "type": "document",
+        "summary": "Send a copy of your passport and a passport photo.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Copy of passport"
+          },
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Passport-sized photograph"
           }
         ]
       }
@@ -3149,6 +3718,78 @@
             "excerpt": "During your interview, you will be asked about your application and motivation to study at MU Vienna."
           }
         ]
+      },
+      {
+        "id": "cv-letter",
+        "type": "document",
+        "summary": "Send a CV and a letter of motivation in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Curriculum vitae (personal data sheet)"
+          },
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Letter of motivation (description of reasons for applying to Modul University Vienna)"
+          }
+        ]
+      },
+      {
+        "id": "certificate",
+        "type": "document",
+        "summary": "Send your diploma and your grades in English. If you don't have the diploma yet, write to the admissions team.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "High school transcripts of records"
+          },
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "If you lack these documents, please email us at recruitment@modul.ac.at"
+          }
+        ]
+      },
+      {
+        "id": "id-photo",
+        "type": "document",
+        "summary": "Send a copy of your passport and a passport photo.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Copy of passport"
+          },
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Passport-sized photograph"
+          }
+        ]
       }
     ],
     "fees": [
@@ -3360,6 +4001,78 @@
             "tier": 1,
             "checkedAt": "2026-12-25",
             "excerpt": "During your interview, you will be asked about your application and motivation to study at MU Vienna."
+          }
+        ]
+      },
+      {
+        "id": "cv-letter",
+        "type": "document",
+        "summary": "Send a CV and a letter of motivation in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Curriculum vitae (personal data sheet)"
+          },
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Letter of motivation (description of reasons for applying to Modul University Vienna)"
+          }
+        ]
+      },
+      {
+        "id": "certificate",
+        "type": "document",
+        "summary": "Send your diploma and your grades in English. If you don't have the diploma yet, write to the admissions team.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "High school transcripts of records"
+          },
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "If you lack these documents, please email us at recruitment@modul.ac.at"
+          }
+        ]
+      },
+      {
+        "id": "id-photo",
+        "type": "document",
+        "summary": "Send a copy of your passport and a passport photo.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Copy of passport"
+          },
+          {
+            "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+            "title": "Bachelor admissions, Modul University Vienna",
+            "tier": 1,
+            "checkedAt": "2026-12-29",
+            "excerpt": "Passport-sized photograph"
           }
         ]
       }

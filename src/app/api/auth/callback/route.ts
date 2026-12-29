@@ -16,8 +16,15 @@ export async function GET(request: NextRequest) {
   const code = searchParams.get("code");
   const supabase = await getServerSupabase();
   if (supabase && code) {
-    const { error } = await supabase.auth.exchangeCodeForSession(code);
-    if (!error) return NextResponse.redirect(`${origin}${next}`);
+    const { data, error } = await supabase.auth.exchangeCodeForSession(code);
+    if (!error) {
+      // Google doesn't tell us which language the person was reading, so a new account would get Bulgarian emails.
+      const isNew = Date.now() - Date.parse(data.user.created_at) < 5 * 60_000;
+      if (isNew && data.user.app_metadata.provider === "google" && next.startsWith("/en")) {
+        await supabase.from("profiles").update({ locale: "en" }).eq("id", data.user.id);
+      }
+      return NextResponse.redirect(`${origin}${next}`);
+    }
   }
   const tokenHash = searchParams.get("token_hash");
   const type = searchParams.get("type");
@@ -26,5 +33,7 @@ export async function GET(request: NextRequest) {
     if (!error) return NextResponse.redirect(`${origin}${next}`);
   }
   const lang = next.slice(1, 3);
-  return NextResponse.redirect(`${origin}/${lang}/login?error=callback`);
+  // Expired email links also arrive as "access_denied", but with their own code.
+  const cancelled = searchParams.get("error") === "access_denied" && !searchParams.get("error_code")?.startsWith("otp");
+  return NextResponse.redirect(`${origin}/${lang}/login?error=${cancelled ? "cancelled" : "callback"}`);
 }

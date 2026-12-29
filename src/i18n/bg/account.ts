@@ -10,6 +10,7 @@ const account: Messages = {
   "Careers they're exploring": "Професии, които разглежда",
   "Check your email": "Провери пощата си",
   "Continue with Google": "Продължи с Google",
+  "You closed the Google sign-in. Try again, or ask for a link by email.": "Затвори входа с Google. Опитай отново или поискай връзка по имейл.",
   "Continue without an account": "Продължи без профил",
   "Dashboard": "Табло",
   "Decline": "Откажи",

@@ -3,7 +3,7 @@ import { expect, it } from "vitest";
 import bg from "@/i18n/bg";
 import { scholarships } from "@/lib/scholarships";
 import { programmes } from "@/lib/catalog";
-import { guides, openRows, programmesClosing } from "@/lib/guides";
+import { comparedProgrammes, guides, openRows, programmesClosing } from "@/lib/guides";
 import admin from "@/i18n/bg/admin";
 
 it("the scholarships, guides and plan are fully translated", () => {
@@ -56,5 +56,19 @@ it("the list of open programmes is confirmed, sourced and translated", () => {
     expect(r.date > guide.openAfter!).toBe(true);
     expect(r.source.url).toMatch(/^https:/);
     for (const text of [r.label, r.applicants, r.university.country]) expect(text in bg, text).toBe(true);
+  }
+});
+
+it("the medicine comparison is sourced and translated", () => {
+  const guide = guides.find((g) => g.compares)!;
+  const rows = comparedProgrammes(guide, programmes);
+  expect(rows.length).toBeGreaterThan(30);
+  expect(rows.some((r) => r.country === "Bulgaria")).toBe(true);
+  expect(rows.some((r) => ["United Kingdom", "Switzerland", "Norway", "Turkey", "United Arab Emirates"].includes(r.country))).toBe(false);
+  // The page says the lowest fee is a maximum that depends on income.
+  expect(rows[0].programme.record!.fees.find((f) => f.kind === "tuition")!.isMaximum).toBe(true);
+  for (const r of rows) {
+    expect(r.source.url, r.programme.id).toMatch(/^https:/);
+    for (const text of [r.country, ...r.how.map((x) => x.summary), ...r.dates.map((d) => d.label)]) expect(text in bg, text).toBe(true);
   }
 });

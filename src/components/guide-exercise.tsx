@@ -49,6 +49,14 @@ export function LetterExercise({ kind }: { kind: LetterKind }) {
 }
 
 const checklists: Record<string, string[]> = {
+  medicine: [
+    "I have chosen three to five universities and opened their official pages",
+    "I know which subjects each exam covers",
+    "I have written down when registration for each exam closes",
+    "I know which English certificate I need, or that the university tests English itself",
+    "I have worked out the cost for all the years, not only the first",
+    "I have checked that the diploma is on the EU list",
+  ],
   stillOpen: [
     "I have chosen three to five programmes with different deadlines",
     "I have opened the official page of each one and written down its dates",

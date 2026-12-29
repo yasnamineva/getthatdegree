@@ -23,7 +23,7 @@ import { exchangeRates, toEur, tuitionFee } from "@/lib/records";
 import type { Locale } from "@/i18n/config";
 import type { T } from "@/i18n/translate";
 import { getLocale, getT } from "@/i18n/server";
-import { guideForRequirement, guides, programmesClosing, type Guide } from "@/lib/guides";
+import { comparingGuide, guideForRequirement, guides, programmesClosing, type Guide } from "@/lib/guides";
 import { scholarshipsFor } from "@/lib/scholarships";
 import { pageMeta, programmeIsForSearch } from "@/lib/seo";
 import { StartApplicationButton } from "./start-application-button";
@@ -231,6 +231,7 @@ type SourcedProps = {
 
 function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedProps) {
   const closingGuide = guides.find((g) => programmesClosing(g, [getProgramme(programmeId)!]).length > 0);
+  const comparing = comparingGuide(getProgramme(programmeId)!);
   const requirements = [...record.requirements].sort((a, b) => requirementOrder.indexOf(a.type) - requirementOrder.indexOf(b.type));
   const documents = requirements.filter((r) => r.type === "document");
   const required = requirements.filter((r) => r.mandatory === "required" && r.type !== "document");
@@ -377,6 +378,7 @@ function Sourced({ record, programmeId, tuition, status, t, locale }: SourcedPro
           ]}
         />
         <div className="mt-6"><Button href="/compare" variant="outline">{t("Compare with other programmes")}</Button></div>
+        {comparing && <p className="mt-5">{t("Guide")}: <Link href={`/guides/${comparing.slug}`} className="font-semibold text-primary underline underline-offset-2">{comparing.content[locale].title}</Link></p>}
       </Section>
     </>
   );

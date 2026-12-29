@@ -5,6 +5,7 @@
 import cv from "@/data/guides/cv";
 import numerusFixus from "@/data/guides/numerus-fixus";
 import stillOpen from "@/data/guides/still-open";
+import medicine from "@/data/guides/medicine-in-english";
 import motivation from "@/data/guides/motivation-letter";
 import portfolio from "@/data/guides/portfolio";
 import recommendation from "@/data/guides/recommendation-letter";
@@ -16,7 +17,7 @@ import type { DateRecord, Evidence, RequirementRecord } from "@/lib/evidence";
 import { getUniversity } from "@/lib/catalog";
 import { countriesByRegion } from "@/lib/countries";
 import { confirmedDates, isConfirmedDate, type DeadlineItem } from "@/lib/deadlines";
-import type { LetterKind, Programme } from "@/lib/types";
+import type { FieldId, LetterKind, Programme } from "@/lib/types";
 
 export type GuideExercise =
   /** Prompts whose answers open in the studio. */
@@ -37,6 +38,8 @@ export type Guide = {
   closing?: { country: string; date: string };
   /** Lists the bachelor's programmes in Europe that close after this day. Move the day forward as months pass. */
   openAfter?: string;
+  /** Compares the English-taught bachelor's programmes of one field in the EU. */
+  compares?: FieldId;
 };
 
 const updated = "2026-12-26";
@@ -44,6 +47,7 @@ const updated = "2026-12-26";
 export const guides: Guide[] = [
   { slug: "netherlands-numerus-fixus", photo: "country-netherlands", updated: "2026-12-28", content: numerusFixus, exercise: { kind: "checklist", items: "numerusFixus" }, closing: { country: "Netherlands", date: "2027-01-15" } },
   { slug: "deadlines-after-january", photo: "calendar-writing", updated: "2026-12-28", content: stillOpen, exercise: { kind: "checklist", items: "stillOpen" }, openAfter: "2027-01-15" },
+  { slug: "medicine-in-english", photo: "medical-students", updated: "2026-12-29", content: medicine, exercise: { kind: "checklist", items: "medicine" }, compares: "medicine" },
   { slug: "motivation-letter", photo: "guide-letter", updated, content: motivation, exercise: { kind: "letter", letter: "motivation" }, asksFor: /motivation(al)? (letter|statement|essay)|letter of motivation|statement of purpose|personal letter/i },
   { slug: "portfolio", photo: "guide-portfolio", updated, content: portfolio, exercise: { kind: "checklist", items: "portfolio" }, asksFor: /portfolio/i },
   { slug: "cv", photo: "documents", updated, content: cv, exercise: { kind: "checklist", items: "cv", href: "/studio/cv" }, asksFor: /\bCV\b|résumé|\bresume\b/ },
@@ -118,6 +122,37 @@ export function openRows(g: Guide, programmes: Programme[]): OpenRow[] {
   }
   return [...rows.values()].sort((a, b) => a.date.localeCompare(b.date) || a.university.name.localeCompare(b.university.name));
 }
+
+export type Compared = { programme: Programme; country: string; how: RequirementRecord[]; dates: DeadlineItem[]; source: Evidence };
+
+const outsideEu = new Set(["United Kingdom", "Switzerland", "Norway", "Turkey"]);
+const isCompared = (g: Guide, p: Programme) => {
+  const { country } = getUniversity(p.universityId);
+  return p.fieldId === g.compares && p.level === "bachelor" && p.language === "English" && (country === "Bulgaria" || europe.has(country)) && !outsideEu.has(country);
+};
+
+/** Programmes for a guide's `compares` table, cheapest first: how each chooses its students and which confirmed dates are still ahead. */
+export function comparedProgrammes(g: Guide, programmes: Programme[]): Compared[] {
+  if (!g.compares) return [];
+  return programmes
+    .filter((p) => isCompared(g, p))
+    .flatMap((programme) => {
+      const sourced = programme.record?.requirements.filter((r) => r.status === "sourced" && r.mandatory !== "optional") ?? [];
+      const first = (type: RequirementRecord["type"]) => sourced.find((r) => r.type === type);
+      const how = [first("admission_test"), first("interview")].filter((r) => r !== undefined);
+      if (how.length === 0) how.push(...[first("selection")].filter((r) => r !== undefined));
+      const source = how[0]?.evidence[0] ?? programme.record?.fees[0]?.evidence[0];
+      if (!source) return [];
+      const dates = confirmedDates(programme)
+        .filter((d) => (d.kind === "application_close" || d.kind === "selection") && d.date > g.updated && !notForUs.test(d.applicantCategory ?? "") && !lateStep.test(d.label))
+        .sort((a, b) => a.date.localeCompare(b.date));
+      return [{ programme, country: getUniversity(programme.universityId).country, how, dates, source }];
+    })
+    .sort((a, b) => (a.programme.tuitionEurPerYear ?? Infinity) - (b.programme.tuitionEurPerYear ?? Infinity) || a.programme.name.localeCompare(b.programme.name));
+}
+
+/** The guide that compares this programme with similar ones. */
+export const comparingGuide = (p: Programme) => guides.find((g) => g.compares && isCompared(g, p));
 
 /** Guides for the documents and interviews a scholarship asks for. */
 export function guidesFor(s: { requirements: RequirementRecord[] }) {

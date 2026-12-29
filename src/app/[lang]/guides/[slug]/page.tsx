@@ -13,7 +13,8 @@ import { getLocale, getT } from "@/i18n/server";
 import { getUniversity, programmes } from "@/lib/catalog";
 import { getCountry } from "@/lib/countries";
 import { formatDate } from "@/lib/format";
-import { getGuide, guides, guidesFor, openRows, programmesAsking, programmesClosing } from "@/lib/guides";
+import { money, tuitionText } from "@/lib/budget";
+import { comparedProgrammes, getGuide, guides, guidesFor, openRows, programmesAsking, programmesClosing } from "@/lib/guides";
 import { scholarshipsWithPage } from "@/lib/scholarships";
 import { pageMeta, siteUrl } from "@/lib/seo";
 import { siteName } from "@/lib/site";
@@ -51,6 +52,9 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
   const funding = scholarshipsWithPage.filter((s) => guidesFor(s).includes(guide)).slice(0, 6);
   const closing = programmesClosing(guide, programmes);
   const open = openRows(guide, programmes);
+  const compared = comparedProgrammes(guide, programmes);
+  const comparedCountries = [...new Set(compared.map((c) => c.country))];
+  const comparedFees = compared.flatMap((c) => c.programme.tuitionEurPerYear ?? []);
   const openProgrammes = new Set(open.flatMap((r) => r.programmes.map((p) => p.id))).size;
   const openCountries = new Set(open.map((r) => r.university.country)).size;
   const months = [...new Set(open.map((r) => r.date.slice(0, 7)))];
@@ -139,6 +143,37 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
               <p className="mt-6"><Link href="/universities?deadline=open" className="font-semibold text-primary underline underline-offset-2">{t("Search all programmes with an open deadline")}</Link></p>
             </Section>
           )}
+          {compared.length > 0 && (
+            <Section title={t("{n} programmes in {countries} countries, by price", { n: compared.length, countries: comparedCountries.length })} id="compared">
+              <p className="mt-4 text-lg leading-[1.7]">{t("The yearly fee goes from {from} to {to}. The lowest one is a maximum that depends on family income.", { from: money(Math.min(...comparedFees), "EUR", locale), to: money(Math.max(...comparedFees), "EUR", locale) })}</p>
+              <p className="mt-3 text-muted">{t("From the official pages of programmes in our catalogue. There may be others, so check the page of any programme you like.")}</p>
+              <ul className="mt-6 divide-y divide-line border-y border-line">
+                {compared.map(({ programme: p, country, how, dates, source }) => (
+                  <li key={p.id} className="py-6">
+                    <h3 className="text-xl font-semibold leading-snug"><Link href={`/programmes/${p.id}`} className="hover:text-primary">{programmeName(p, t)}, {t(getUniversity(p.universityId).name)}</Link></h3>
+                    <p className="mt-1 text-[15px] text-muted">{t(country)} · {t("{n} years", { n: p.durationYears })}</p>
+                    <p className="mt-2 font-semibold text-primary">{tuitionText(p, t, locale)}</p>
+                    {how.map((r) => <p key={r.id} className="mt-2 leading-[1.6]">{t(r.summary)}</p>)}
+                    {dates.length > 0 && (
+                      <ul className="mt-3 space-y-2 text-[15px] leading-[1.6]">
+                        {dates.map((d) => (
+                          <li key={d.id} className="flex flex-wrap items-baseline gap-x-3">
+                            <span><strong>{formatDate(d.date, locale)}:</strong> {t(d.label)}</span>
+                            <RemindMe small entry={calendarEntry(d, t, locale)} />
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                    <p className="mt-2 text-sm text-muted">
+                      <a href={source.url} target="_blank" rel="noreferrer" className="text-primary underline underline-offset-2">{t("Official page")} ↗</a> · {t("checked {date}", { date: formatDate(source.checkedAt, locale) })}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-6"><Link href={`/discover/fields/${guide.compares}`} className="font-semibold text-primary underline underline-offset-2">{t("All programmes in this field, including the ones in Bulgarian")}</Link></p>
+              <p className="mt-3"><Link href="/score" className="font-semibold text-primary underline underline-offset-2">{t("Work out your admission score")}</Link></p>
+            </Section>
+          )}
           {g.sections.map((s) => (
             <Section key={s.heading} title={s.heading}>
               {s.text?.map((p) => <p key={p} className="mt-4 text-lg leading-[1.7]">{p}</p>)}
@@ -221,6 +256,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
             <h2 className="font-serif text-lg font-bold">{t("On this page")}</h2>
             <ul className="mt-3 space-y-2 text-sm font-semibold text-primary">
               {open.length > 0 && <li><a href="#open" className="hover:text-primary-hover">{t("Programmes and dates")}</a></li>}
+              {compared.length > 0 && <li><a href="#compared" className="hover:text-primary-hover">{t("Programmes and dates")}</a></li>}
               {closing.length > 0 && <li><a href="#closing" className="hover:text-primary-hover">{t("Programmes and dates")}</a></li>}
               {g.example && <li><a href="#example" className="hover:text-primary-hover">{t("Example")}</a></li>}
               <li><a href="#exercise" className="hover:text-primary-hover">{t("Exercise")}</a></li>

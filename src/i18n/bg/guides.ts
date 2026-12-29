@@ -150,6 +150,15 @@ const guides: Record<string, string> = {
   "Work out your budget": "Сметни бюджета си",
   "Studying in the UK": "Обучение във Великобритания",
   "Fees may change for everyone. The UK and the EU say they are working towards an agreement on tuition fees by May 2027. Nothing is agreed yet, so plan with today's fees.": "Таксите може да се променят за всички. Великобритания и ЕС казват, че работят за споразумение за таксите до май 2027 г. Още нищо не е договорено, затова планирай с днешните такси.",
+  "I have chosen three to five universities and opened their official pages": "Избрах от три до пет университета и отворих официалните им страници",
+  "I know which subjects each exam covers": "Знам по какви предмети е всеки изпит",
+  "I have written down when registration for each exam closes": "Записах си кога приключва записването за всеки изпит",
+  "I know which English certificate I need, or that the university tests English itself": "Знам какъв сертификат по английски ми трябва или че университетът сам проверява английския",
+  "I have worked out the cost for all the years, not only the first": "Сметнах цената за всички години, не само за първата",
+  "I have checked that the diploma is on the EU list": "Проверих, че дипломата е в списъка на ЕС",
+  "{n} programmes in {countries} countries, by price": "{n} програми в {countries} държави, подредени по цена",
+  "The yearly fee goes from {from} to {to}. The lowest one is a maximum that depends on family income.": "Годишната такса е от {from} до {to}. Най-ниската е горна граница, която зависи от дохода на семейството.",
+  "All programmes in this field, including the ones in Bulgarian": "Всички програми в тази област, включително тези на български",
 };
 
 export default guides;

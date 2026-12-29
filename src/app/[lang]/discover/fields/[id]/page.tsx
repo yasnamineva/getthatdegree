@@ -8,6 +8,7 @@ import { Button, Container, SectionHeading } from "@/components/ui";
 import { getUniversity, programmes } from "@/lib/catalog";
 import { fields, riasecLabels } from "@/lib/fields";
 import { teachingLanguage } from "@/lib/matching";
+import { guides } from "@/lib/guides";
 import { tuitionText } from "@/lib/budget";
 import { getLocale, getT } from "@/i18n/server";
 import { pageMeta } from "@/lib/seo";
@@ -36,6 +37,7 @@ export default async function FieldPage({ params }: PageProps<"/[lang]/discover/
   const t = await getT();
   const locale = await getLocale();
   const label = t(field.label);
+  const guide = guides.find((g) => g.compares === field.id);
 
   return (
     <>
@@ -73,6 +75,7 @@ export default async function FieldPage({ params }: PageProps<"/[lang]/discover/
             title={t("Programmes in {field}", { field: label })}
             lead={t("{n} in our catalogue so far.", { n: inField.length })}
           />
+          {guide && <p className="mt-4 text-lg">{t("Guide")}: <Link href={`/guides/${guide.slug}`} className="font-semibold text-primary underline underline-offset-2">{guide.content[locale].title}</Link></p>}
           <ul className="mt-8 grid gap-3 md:grid-cols-2">
             {inField.map((p) => {
               const u = getUniversity(p.universityId);

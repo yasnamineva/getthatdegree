@@ -10,7 +10,7 @@ import { getLocale, getT } from "@/i18n/server";
 import { getUniversity, programmes } from "@/lib/catalog";
 import { getCountry } from "@/lib/countries";
 import { formatDate } from "@/lib/format";
-import { getGuide, guides, guidesFor, programmesAsking, programmesClosing } from "@/lib/guides";
+import { getGuide, guides, guidesFor, openRows, programmesAsking, programmesClosing } from "@/lib/guides";
 import { scholarshipsWithPage } from "@/lib/scholarships";
 import { pageMeta, siteUrl } from "@/lib/seo";
 import { siteName } from "@/lib/site";
@@ -47,6 +47,12 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
   const shown = needs.filter(({ programme }) => !seen.has(programme.universityId) && seen.add(programme.universityId)).slice(0, SHOWN);
   const funding = scholarshipsWithPage.filter((s) => guidesFor(s).includes(guide)).slice(0, 6);
   const closing = programmesClosing(guide, programmes);
+  const open = openRows(guide, programmes);
+  const openProgrammes = new Set(open.flatMap((r) => r.programmes.map((p) => p.id))).size;
+  const openCountries = new Set(open.map((r) => r.university.country)).size;
+  const months = [...new Set(open.map((r) => r.date.slice(0, 7)))];
+  const monthName = (m: string) => new Intl.DateTimeFormat(locale === "bg" ? "bg-BG" : "en-GB", { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${m}-01T00:00:00Z`));
+  const later = guides.find((x) => x.openAfter);
   const others = guides.filter((x) => x !== guide);
   const data = {
     "@context": "https://schema.org",
@@ -95,6 +101,37 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
                 ))}
               </ul>
               <p className="mt-5"><Link href={`/countries/${countryId(guide.closing.country)}`} className="font-semibold text-primary underline underline-offset-2">{t("All our programmes in {country}", { country: t(guide.closing.country) })}</Link></p>
+              {later && <p className="mt-3"><Link href={`/guides/${later.slug}`} className="font-semibold text-primary underline underline-offset-2">{later.content[locale].title}</Link></p>}
+            </Section>
+          )}
+          {open.length > 0 && (
+            <Section title={t("{n} programmes in {countries} countries, by deadline", { n: openProgrammes, countries: openCountries })} id="open">
+              <p className="mt-3 text-muted">{t("From the official pages of programmes in our catalogue. There may be others, so check the page of any programme you like.")}</p>
+              <p className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
+                {months.map((m) => <a key={m} href={`#m-${m}`} className="font-semibold text-primary underline underline-offset-2 first-letter:uppercase">{monthName(m)}</a>)}
+              </p>
+              {months.map((m) => (
+                <section key={m} id={`m-${m}`} className="scroll-mt-28">
+                  <h3 className="mt-10 text-xl font-semibold first-letter:uppercase">{monthName(m)}</h3>
+                  <ul className="mt-3 divide-y divide-line border-y border-line">
+                    {open.filter((r) => r.date.startsWith(m)).map((r) => (
+                      <li key={`${r.date}-${r.university.id}-${r.label}-${r.applicants}`} className="grid gap-x-6 gap-y-1 py-4 sm:grid-cols-[130px_minmax(0,1fr)]">
+                        <p className="font-semibold">{formatDate(r.date, locale)}</p>
+                        <div className="min-w-0">
+                          <p><Link href={`/universities/${r.university.id}`} className="font-semibold hover:text-primary">{t(r.university.name)}</Link>, {t(r.university.country)}</p>
+                          <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-1 leading-[1.5]">
+                            {r.programmes.map((p) => <li key={p.id}><Link href={`/programmes/${p.id}`} className="text-primary underline underline-offset-2">{t(p.name)}</Link></li>)}
+                          </ul>
+                          <p className="mt-1.5 text-sm text-muted">
+                            {t(r.label)} · {t(r.applicants)} · <a href={r.source.url} target="_blank" rel="noreferrer" className="underline underline-offset-2 hover:text-primary">{t("Official page")} ↗</a>, {t("checked {date}", { date: formatDate(r.source.checkedAt, locale) })}
+                          </p>
+                        </div>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              ))}
+              <p className="mt-6"><Link href="/universities?deadline=open" className="font-semibold text-primary underline underline-offset-2">{t("Search all programmes with an open deadline")}</Link></p>
             </Section>
           )}
           {g.sections.map((s) => (
@@ -178,6 +215,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
           <nav aria-label={t("On this page")}>
             <h2 className="font-serif text-lg font-bold">{t("On this page")}</h2>
             <ul className="mt-3 space-y-2 text-sm font-semibold text-primary">
+              {open.length > 0 && <li><a href="#open" className="hover:text-primary-hover">{t("Programmes and dates")}</a></li>}
               {closing.length > 0 && <li><a href="#closing" className="hover:text-primary-hover">{t("Programmes and dates")}</a></li>}
               {g.example && <li><a href="#example" className="hover:text-primary-hover">{t("Example")}</a></li>}
               <li><a href="#exercise" className="hover:text-primary-hover">{t("Exercise")}</a></li>

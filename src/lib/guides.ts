@@ -4,6 +4,7 @@
 
 import cv from "@/data/guides/cv";
 import numerusFixus from "@/data/guides/numerus-fixus";
+import stillOpen from "@/data/guides/still-open";
 import motivation from "@/data/guides/motivation-letter";
 import portfolio from "@/data/guides/portfolio";
 import recommendation from "@/data/guides/recommendation-letter";
@@ -13,6 +14,8 @@ import ucas from "@/data/guides/ucas-personal-statement";
 import interview from "@/data/guides/university-interview";
 import type { DateRecord, Evidence, RequirementRecord } from "@/lib/evidence";
 import { getUniversity } from "@/lib/catalog";
+import { countriesByRegion } from "@/lib/countries";
+import { isConfirmedDate } from "@/lib/deadlines";
 import type { LetterKind, Programme } from "@/lib/types";
 
 export type GuideExercise =
@@ -32,12 +35,15 @@ export type Guide = {
   asksFor?: RegExp;
   /** Shows the programmes in one country that choose among applicants and close on this day. */
   closing?: { country: string; date: string };
+  /** Lists the bachelor's programmes in Europe that close after this day. Move the day forward as months pass. */
+  openAfter?: string;
 };
 
 const updated = "2026-12-26";
 
 export const guides: Guide[] = [
   { slug: "netherlands-numerus-fixus", photo: "country-netherlands", updated: "2026-12-28", content: numerusFixus, exercise: { kind: "checklist", items: "numerusFixus" }, closing: { country: "Netherlands", date: "2027-01-15" } },
+  { slug: "deadlines-after-january", photo: "library-desks", updated: "2026-12-28", content: stillOpen, exercise: { kind: "checklist", items: "stillOpen" }, openAfter: "2027-01-15" },
   { slug: "motivation-letter", photo: "guide-letter", updated, content: motivation, exercise: { kind: "letter", letter: "motivation" }, asksFor: /motivation(al)? (letter|statement|essay)|letter of motivation|statement of purpose|personal letter/i },
   { slug: "portfolio", photo: "guide-portfolio", updated, content: portfolio, exercise: { kind: "checklist", items: "portfolio" }, asksFor: /portfolio/i },
   { slug: "cv", photo: "documents", updated, content: cv, exercise: { kind: "checklist", items: "cv", href: "/studio/cv" }, asksFor: /\bCV\b|résumé|\bresume\b/ },
@@ -84,6 +90,33 @@ export function programmesClosing(g: Guide, programmes: Programme[]): Closing[] 
     if (!close || !selection) return [];
     return [{ programme, selection, source: close.evidence[0], next: dates.filter((d) => d.date > date).sort((a, b) => a.date.localeCompare(b.date)) }];
   });
+}
+
+export type OpenRow = { date: string; label: string; applicants: string; university: ReturnType<typeof getUniversity>; programmes: Programme[]; source: Evidence };
+
+// Dates that don't apply to a Bulgarian citizen applying on their own.
+const notForUs = /need a visa$|non-EU|outside the EU|representatives/i;
+// Steps for people who have already applied or sat the test.
+const lateStep = /^last day to choose/i;
+const europe = new Set(countriesByRegion.europe.map((c) => c.name));
+
+/** Application deadlines for bachelor's programmes in Europe after `openAfter`, earliest first. Programmes of one university with the same deadline share a row. */
+export function openRows(g: Guide, programmes: Programme[]): OpenRow[] {
+  if (!g.openAfter) return [];
+  const after = g.openAfter;
+  const rows = new Map<string, OpenRow>();
+  for (const programme of programmes) {
+    const university = getUniversity(programme.universityId);
+    if (programme.level !== "bachelor" || !europe.has(university.country)) continue;
+    for (const d of programme.record?.dates ?? []) {
+      if (d.type !== "application_close" || !isConfirmedDate(d) || d.date! <= after || d.date! > `${after.slice(0, 4)}-09-30` || notForUs.test(d.applicantCategory) || lateStep.test(d.label)) continue;
+      const key = [d.date, university.id, d.label, d.applicantCategory].join("|");
+      const row = rows.get(key);
+      if (row) row.programmes.push(programme);
+      else rows.set(key, { date: d.date!, label: d.label, applicants: d.applicantCategory, university, programmes: [programme], source: d.evidence[0] });
+    }
+  }
+  return [...rows.values()].sort((a, b) => a.date.localeCompare(b.date) || a.university.name.localeCompare(b.university.name));
 }
 
 /** Guides for the documents and interviews a scholarship asks for. */

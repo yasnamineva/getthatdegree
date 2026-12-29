@@ -3,7 +3,7 @@ import { expect, it } from "vitest";
 import bg from "@/i18n/bg";
 import { scholarships } from "@/lib/scholarships";
 import { programmes } from "@/lib/catalog";
-import { guides, programmesClosing } from "@/lib/guides";
+import { guides, openRows, programmesClosing } from "@/lib/guides";
 import admin from "@/i18n/bg/admin";
 
 it("the scholarships, guides and plan are fully translated", () => {
@@ -45,5 +45,16 @@ it("the table of programmes that close soon is sourced and translated", () => {
   for (const r of rows) {
     expect(r.source.url, r.programme.id).toMatch(/^https:/);
     for (const text of [r.selection.summary, ...r.next.map((d) => d.label)]) expect(text in bg, text).toBe(true);
+  }
+});
+
+it("the list of open programmes is confirmed, sourced and translated", () => {
+  const guide = guides.find((g) => g.openAfter)!;
+  const rows = openRows(guide, programmes);
+  expect(rows.length).toBeGreaterThan(50);
+  for (const r of rows) {
+    expect(r.date > guide.openAfter!).toBe(true);
+    expect(r.source.url).toMatch(/^https:/);
+    for (const text of [r.label, r.applicants, r.university.country]) expect(text in bg, text).toBe(true);
   }
 });

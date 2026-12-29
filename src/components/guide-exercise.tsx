@@ -49,6 +49,14 @@ export function LetterExercise({ kind }: { kind: LetterKind }) {
 }
 
 const checklists: Record<string, string[]> = {
+  stillOpen: [
+    "I have chosen three to five programmes with different deadlines",
+    "I have opened the official page of each one and written down its dates",
+    "I know which programmes have an entrance test and when registration for it closes",
+    "I know which language certificate I need and when I can take the test",
+    "My diploma or current grades are ready, with a translation if the university asks for one",
+    "I have started with the programme that closes first",
+  ],
   numerusFixus: [
     "I have read the official page of each programme and written down its dates",
     "I have a Studielink account and my identity is checked",

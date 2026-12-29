@@ -5,13 +5,16 @@ import { programmeName } from "@/lib/programme-name";
 import { useState } from "react";
 import Link from "@/components/link";
 import { MyScholarships } from "@/components/my-scholarships";
+import { RemindMe } from "@/components/remind-me";
 import { downloadCalendar, RemindersPanel } from "@/components/reminders-panel";
 import { programmes } from "@/lib/catalog";
-import { datesToConfirm, deadlineHref, deadlineKindLabels, deadlinesFor, scholarshipDeadlines, taskItems, type DeadlineItem } from "@/lib/deadlines";
+import { datesToConfirm, deadlineHref, deadlineKindLabels, deadlinesFor, type DeadlineItem } from "@/lib/deadlines";
+import { calendarEntry } from "@/lib/calendar";
+import { myDates, myProgrammes } from "@/lib/my-dates";
 import { daysBetween, formatDate, formatMonth } from "@/lib/format";
 import { useHydrated, useStudent } from "@/lib/student-store";
-import { datedTasks, taskTitle } from "@/lib/tasks";
 import { useLocale, useT } from "@/i18n/client";
+import type { Locale } from "@/i18n/config";
 import { useToday } from "@/lib/use-today";
 import { DateFacts, OpenDates } from "../applications/date-list";
 
@@ -37,7 +40,7 @@ const FIRST_OPEN = 8;
 export function DeadlineCalendar() {
   const hydrated = useHydrated();
   const state = useStudent();
-  const { shortlist, applications } = state;
+  const { applications } = state;
   const today = useToday();
   const t = useT();
   const locale = useLocale();
@@ -48,15 +51,12 @@ export function DeadlineCalendar() {
 
   if (!hydrated || !today) return <div className="h-[420px] animate-pulse rounded-[18px] bg-sand" />;
 
-  const mine = [...new Set([...shortlist, ...applications.map((a) => a.programmeId)])];
-  const activeView = mine.length + state.savedScholarships.length === 0 ? "all" : view;
+  const mine = myProgrammes(state);
+  const personal = myDates(state, today, t);
+  const nothingMine = mine.length + state.savedScholarships.length + personal.length === 0;
+  const activeView = nothingMine ? "all" : view;
   const ids = activeView === "mine" ? mine : programmes.map((p) => p.id);
-  const withTasks = activeView === "mine" && showTasks && applications.length > 0;
-  const everything = [
-    ...deadlinesFor(ids),
-    ...scholarshipDeadlines(state.savedScholarships),
-    ...(withTasks ? taskItems(datedTasks(state, today).map((task) => ({ ...task, title: taskTitle(task, t) }))) : []),
-  ].sort((a, b) => a.date.localeCompare(b.date));
+  const everything = activeView === "mine" ? personal.filter((d) => showTasks || d.kind !== "task") : deadlinesFor(ids);
   const items = everything.filter((d) => d.date >= today);
   const past = everything.filter((d) => d.date < today && d.kind !== "task").reverse();
   const open = datesToConfirm(ids, today);
@@ -71,7 +71,7 @@ export function DeadlineCalendar() {
                 key={v}
                 type="button"
                 aria-pressed={activeView === v}
-                disabled={v === "mine" && mine.length + state.savedScholarships.length === 0}
+                disabled={v === "mine" && nothingMine}
                 onClick={() => setView(v)}
                 className={`rounded-full px-4 py-2 text-base font-semibold disabled:cursor-not-allowed disabled:opacity-40 ${activeView === v ? "bg-primary text-white" : "hover:text-primary"}`}
               >
@@ -97,7 +97,7 @@ export function DeadlineCalendar() {
           </div>
         </div>
 
-        {mine.length + state.savedScholarships.length === 0 && (
+        {nothingMine && (
           <p className="mb-8 text-sm text-muted">
             {t("You haven't shortlisted any programmes yet, so dates for all programmes are shown.")}{" "}
             <Link href="/universities" className="text-primary underline underline-offset-2">
@@ -201,7 +201,7 @@ function SuggestedTasks({ tasks }: { tasks: DeadlineItem[] }) {
   );
 }
 
-function Months({ items, today, locale }: { items: DeadlineItem[]; today: string; locale: string }) {
+function Months({ items, today, locale }: { items: DeadlineItem[]; today: string; locale: Locale }) {
   const t = useT();
   const byMonth = new Map<string, DeadlineItem[]>();
   for (const item of items) {
@@ -232,11 +232,12 @@ function Months({ items, today, locale }: { items: DeadlineItem[]; today: string
                         days <= 30 && <span className="text-xs font-semibold text-plum">{days === 0 ? t("Today") : days === 1 ? t("In 1 day") : t("In {n} days", { n: days })}</span>
                       )}
                     </div>
-                    <p className="mt-1.5 font-semibold">{t(d.label)}</p>
+                    <p className="mt-1.5 font-semibold">{d.kind === "own" ? d.label : t(d.label)}</p>
                     <Link href={deadlineHref(d)} className="text-sm text-muted hover:text-primary">
-                      {t(d.programme.name)} · {uniName(d.universityName, t)}
+                      {d.kind === "own" ? t("From your profile") : [t(d.programme.name), d.programme.name === "At your school" ? "" : uniName(d.universityName, t)].filter(Boolean).join(" · ")}
                     </Link>
-                    <DateFacts item={d} today={today} />
+                    {d.kind !== "own" && <DateFacts item={d} today={today} />}
+                    <div className="mt-1.5"><RemindMe small entry={calendarEntry(d, t, locale)} /></div>
                   </div>
                 </li>
               );

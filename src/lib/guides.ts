@@ -3,6 +3,7 @@
 // guide: it comes from the sourced records, so the source check keeps it right.
 
 import cv from "@/data/guides/cv";
+import examDates from "@/data/guides/entrance-exam-dates";
 import numerusFixus from "@/data/guides/numerus-fixus";
 import stillOpen from "@/data/guides/still-open";
 import medicine from "@/data/guides/medicine-in-english";
@@ -40,11 +41,14 @@ export type Guide = {
   openAfter?: string;
   /** Compares the English-taught bachelor's programmes of one field in the EU. */
   compares?: FieldId;
+  /** Shows the dates of the maturas and the entrance exams in Bulgaria. */
+  examDates?: true;
 };
 
 const updated = "2026-12-26";
 
 export const guides: Guide[] = [
+  { slug: "entrance-exam-dates", photo: "exam-writing", updated: "2026-12-29", content: examDates, exercise: { kind: "checklist", items: "examDates" }, examDates: true },
   { slug: "netherlands-numerus-fixus", photo: "country-netherlands", updated: "2026-12-28", content: numerusFixus, exercise: { kind: "checklist", items: "numerusFixus" }, closing: { country: "Netherlands", date: "2027-01-15" } },
   { slug: "deadlines-after-january", photo: "calendar-writing", updated: "2026-12-28", content: stillOpen, exercise: { kind: "checklist", items: "stillOpen" }, openAfter: "2027-01-15" },
   { slug: "medicine-in-english", photo: "medical-students", updated: "2026-12-29", content: medicine, exercise: { kind: "checklist", items: "medicine" }, compares: "medicine" },

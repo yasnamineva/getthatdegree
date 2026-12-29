@@ -30,6 +30,9 @@ export async function HomeExams() {
           {", "}
           {t("read on {date}", { date: formatDate(maturaSource.checkedAt, locale) })}
         </p>
+        <p className="mt-5 leading-[1.6]">
+          <Link href="/guides/entrance-exam-dates" className="font-semibold text-primary underline underline-offset-2">{t("Entrance exam dates by university")}</Link>
+        </p>
       </div>
       <div>
         <h2 className="font-serif text-[28px] font-semibold leading-[1.3] text-primary md:text-[36px]">{t("Which maturas count for university")}</h2>

@@ -86,7 +86,7 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
             </ul>
           </section>
 
-          {guides.filter((g) => g.closing?.country === country.name || openRows(g, programmes).some((r) => r.university.country === country.name)).map((g) => (
+          {guides.filter((g) => g.closing?.country === country.name || (g.examDates && country.name === "Bulgaria") || openRows(g, programmes).some((r) => r.university.country === country.name)).map((g) => (
             <Link key={g.slug} href={`/guides/${g.slug}`} className="group block rounded-[18px] bg-sand p-6">
               <h2 className="font-serif text-xl font-bold group-hover:text-primary">{g.content[locale].title}</h2>
               <p className="mt-2 leading-[1.6]">{g.content[locale].summary}</p>

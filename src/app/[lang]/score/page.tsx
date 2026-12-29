@@ -75,6 +75,7 @@ export default async function ScorePage() {
               {t("the formula is 3 × the maths exam + the maths grade from the diploma + the Bulgarian grade from the diploma. With 5.50 on the exam, 5.00 in maths and 6.00 in Bulgarian, the score is 3 × 5.50 + 5.00 + 6.00 = 27.50.")}
             </p>
             <p>{t("Does your diploma show both a class grade and a matura grade in the same subject? Sofia University then counts the matura grade as the diploma grade. Check what your university does.")}</p>
+            <p><Link href="/guides/entrance-exam-dates" className="font-semibold text-primary underline underline-offset-2">{t("Entrance exam dates by university")}</Link></p>
             <p>{t("This page is a calculator, not a promise. The university works out your official score and decides who gets a place.")}</p>
           </div>
           <div className="mt-6">

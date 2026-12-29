@@ -451,7 +451,7 @@ const messages: Messages = {
   "Bulgarian Language and Literature is compulsory, and you choose the second one. In a vocational school the second is the exam for your profession. You can add extra maturas if they raise your score.": "Български език и литература е задължителна, а втората избираш ти. В професионалните училища втората е изпитът по професията. Можеш да добавиш допълнителни матури, ако вдигат бала ти.",
   "February to June": "Февруари до юни",
   "Sign up for entrance exams, if you need them": "Запиши се за кандидатстудентски изпити, ако ти трябват",
-  "Medicine, law, architecture and the arts often have their own exams. Many universities also hold early exams from March, so you can try more than once. Each university has its own sign-up and fee.": "За медицина, право, архитектура и изкуства често има отделни изпити. Много университети провеждат и предварителни изпити от март, така че можеш да опиташ повече от веднъж. Всеки университет има свое записване и такса.",
+  "Medicine, law, architecture and the arts often have their own exams. Many universities also hold early exams from February, so you can try more than once. Each university has its own sign-up and fee.": "За медицина, право, архитектура и изкуства често има отделни изпити. Много университети провеждат и предварителни изпити от февруари, така че можеш да опиташ повече от веднъж. Всеки университет има свое записване и такса.",
   "Dates by university": "Дати по университети",
   "19 and 21 May": "19 и 21 май",
   "Sit the two compulsory maturas": "Яви се на двете задължителни матури",

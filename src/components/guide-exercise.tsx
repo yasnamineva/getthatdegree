@@ -58,6 +58,15 @@ const checklists: Record<string, string[]> = {
     "I have worked out the cost for all the years, not only the first",
     "I have checked that the diploma is on the EU list",
   ],
+  examDates: [
+    "I know which maturas and exams count for each speciality I want",
+    "I have chosen my second matura",
+    "I have written down when sign-up closes for each exam",
+    "None of my exams clash with each other or with the maturas",
+    "I know in which city the exam is, or that it is online",
+    "I know the fee and how to pay it",
+    "I have written down when I apply for the ranking in June or July",
+  ],
   stillOpen: [
     "I have chosen three to five programmes with different deadlines",
     "I have opened the official page of each one and written down its dates",

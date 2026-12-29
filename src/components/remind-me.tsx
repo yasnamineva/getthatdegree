@@ -5,6 +5,8 @@ import { Icon } from "@/components/icons";
 import { useT } from "@/i18n/client";
 import type { CalendarEntry } from "@/lib/calendar";
 import { googleCalendarUrl } from "@/lib/calendar-link";
+import { toIcsEvent } from "@/lib/deadlines";
+import { downloadFile } from "@/lib/download-file";
 import { useToday } from "@/lib/use-today";
 
 /** Adds one deadline to the visitor's own calendar. Needs no account; hidden once the date has passed. */
@@ -37,7 +39,11 @@ export function RemindMe({ entry, small = false }: { entry: CalendarEntry; small
           <>
             <p className="mt-3 flex flex-wrap gap-2.5">
               <a href={googleCalendarUrl(entry)} target="_blank" rel="noreferrer" className={option}>{t("Google Calendar")}</a>
-              <a href={entry.file} rel="nofollow" className={option}>{t("Apple or Outlook")}</a>
+              {entry.file ? (
+                <a href={entry.file} rel="nofollow" className={option}>{t("Apple or Outlook")}</a>
+              ) : (
+                <button type="button" onClick={() => downloadFile("getthatdegree.ics", toIcsEvent(entry, `own-${entry.date}-${Array.from(entry.title, (c) => c.codePointAt(0)!.toString(36)).join("").slice(0, 60)}`, today))} className={option}>{t("Apple or Outlook")}</button>
+              )}
             </p>
             <p className="mt-2.5 max-w-xl text-sm leading-[1.6] text-muted">
               {t("Google: choose when to be notified before you save. Apple and Outlook: the file asks for a reminder 14 days and 3 days before. The date in your calendar won't change if the university moves it.")}

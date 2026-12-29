@@ -4,6 +4,7 @@ import Link from "@/components/link";
 import { useState, type ReactNode } from "react";
 import { DateInput, NumberInput, TextInput } from "@/components/fields";
 import { inputClass, labelClass, selectClass } from "@/components/form";
+import { MyCalendar } from "@/components/my-calendar";
 import { Icon, IconBadge, type IconName } from "@/components/icons";
 import { Button } from "@/components/ui";
 import { languageTestName } from "@/lib/catalog";
@@ -127,6 +128,10 @@ export function ProfileEditor() {
       </aside>
 
       <div className="space-y-6">
+        <Section id="dates" icon="calendar" title={t("My calendar")} lead={t("The dates for your programmes, scholarships, maturas and exams, in one place.")}>
+          <MyCalendar />
+        </Section>
+
         <Section id="about" icon="user" title={t("About you")} lead={t("Optional. Citizenship can change your fees and which rules apply to you. Some countries ask your age for consent.")}>
           <div className="grid gap-4 sm:grid-cols-3">
             <label>

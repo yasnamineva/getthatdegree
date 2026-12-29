@@ -10,6 +10,7 @@ import { Icon } from "@/components/icons";
 import { useLocale, useT } from "@/i18n/client";
 import { useAuth } from "@/lib/auth";
 import { deadlineKindLabels, deadlinesFor, toIcs, type DeadlineItem } from "@/lib/deadlines";
+import { downloadFile } from "@/lib/download-file";
 import { formatDate } from "@/lib/format";
 import {
   cancelReminder,
@@ -31,12 +32,7 @@ import { useToday } from "@/lib/use-today";
 import type { T } from "@/i18n/translate";
 
 export function downloadCalendar(items: DeadlineItem[], today: string, t: T) {
-  const url = URL.createObjectURL(new Blob([toIcs(items, today, t)], { type: "text/calendar" }));
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = "admissions-dates.ics";
-  a.click();
-  URL.revokeObjectURL(url);
+  downloadFile("admissions-dates.ics", toIcs(items, today, t));
 }
 
 /** Opt-in email reminders for confirmed dates. Nothing is on until the student turns it on and the server confirms. */

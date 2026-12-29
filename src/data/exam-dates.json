@@ -1,0 +1,926 @@
+{
+ "announced": [
+  {
+   "universityId": "sofia-university",
+   "url": "https://www.uni-sofia.bg/index.php/bul/priem/priem_za_obrazovatelno_kvalifikacionna_stepen_bakalav_r_i_magist_r_sled_sredno_obrazovanie/kandidatstudentska_kampaniya_2027/prilozheniya/prilozhenie_1",
+   "checkedAt": "2026-12-29",
+   "signUps": [
+    {
+     "id": "april",
+     "label": "Sign up for the April exams",
+     "by": "2027-04-02",
+     "from": "2027-03-01",
+     "time": "17:00"
+    },
+    {
+     "id": "june",
+     "label": "Sign up for the June exams",
+     "by": "2027-05-31",
+     "time": "17:00"
+    }
+   ],
+   "exams": [
+    {
+     "name": "Mathematics",
+     "dates": [
+      {
+       "date": "2027-04-10"
+      },
+      {
+       "date": "2027-06-05"
+      }
+     ]
+    },
+    {
+     "name": "Chemistry",
+     "dates": [
+      {
+       "date": "2027-04-11"
+      },
+      {
+       "date": "2027-06-13"
+      }
+     ]
+    },
+    {
+     "name": "Biology",
+     "dates": [
+      {
+       "date": "2027-04-18"
+      },
+      {
+       "date": "2027-06-20"
+      }
+     ]
+    },
+    {
+     "name": "Physics",
+     "dates": [
+      {
+       "date": "2027-04-18"
+      },
+      {
+       "date": "2027-06-12"
+      }
+     ]
+    },
+    {
+     "name": "English",
+     "dates": [
+      {
+       "date": "2027-06-06"
+      }
+     ]
+    },
+    {
+     "name": "German",
+     "dates": [
+      {
+       "date": "2027-06-19"
+      }
+     ]
+    },
+    {
+     "name": "Geography",
+     "dates": [
+      {
+       "date": "2027-06-19"
+      }
+     ]
+    },
+    {
+     "name": "Interview for Fine Arts and Graphic Design",
+     "dates": [
+      {
+       "date": "2027-06-12"
+      }
+     ]
+    },
+    {
+     "name": "Interview for Music Media Technologies",
+     "dates": [
+      {
+       "date": "2027-06-06"
+      }
+     ]
+    },
+    {
+     "name": "Musical instrument or singing",
+     "dates": [
+      {
+       "date": "2027-06-19"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "tu-sofia",
+   "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
+   "checkedAt": "2026-12-29",
+   "signUps": [],
+   "signUpRule": "Sign-up for the early exams opens on 15 February and for the regular ones on 26 May. It closes two days before each exam.",
+   "exams": [
+    {
+     "name": "Mathematics",
+     "dates": [
+      {
+       "date": "2027-03-13",
+       "place": "Sofia, Plovdiv and Sliven"
+      },
+      {
+       "date": "2027-03-27",
+       "place": "Varna, Dupnitsa, Kardzhali, Montana, Pleven, Razgrad and Stara Zagora"
+      },
+      {
+       "date": "2027-04-17",
+       "place": "Burgas, Veliko Tarnovo, Vratsa, Pravets, Sandanski, Smolyan, Targovishte and Haskovo"
+      },
+      {
+       "date": "2027-06-12",
+       "place": "Sofia, Plovdiv and Sliven"
+      }
+     ]
+    },
+    {
+     "name": "English",
+     "dates": [
+      {
+       "date": "2027-04-03",
+       "place": "Sofia and Plovdiv"
+      },
+      {
+       "date": "2027-06-05",
+       "place": "Sofia and Plovdiv"
+      }
+     ]
+    },
+    {
+     "name": "German",
+     "dates": [
+      {
+       "date": "2027-04-03"
+      },
+      {
+       "date": "2027-06-05"
+      }
+     ]
+    },
+    {
+     "name": "French",
+     "dates": [
+      {
+       "date": "2027-06-05"
+      }
+     ]
+    },
+    {
+     "name": "Drawing, for Engineering Design",
+     "dates": [
+      {
+       "date": "2027-04-03"
+      },
+      {
+       "date": "2027-06-05"
+      }
+     ]
+    },
+    {
+     "name": "Composition, for Engineering Design",
+     "dates": [
+      {
+       "date": "2027-04-04"
+      },
+      {
+       "date": "2027-06-06"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "mu-sofia",
+   "url": "https://mu-sofia.bg/priem/ksk/grafik/",
+   "checkedAt": "2026-12-29",
+   "signUps": [
+    {
+     "id": "march",
+     "label": "Sign up for the March exams",
+     "by": "2027-03-24",
+     "from": "2027-03-08",
+     "time": "13:00"
+    },
+    {
+     "id": "june",
+     "label": "Sign up for the June exams",
+     "by": "2027-06-24",
+     "from": "2027-06-10",
+     "time": "13:00"
+    },
+    {
+     "id": "health",
+     "label": "Apply for nursing, midwifery, physician assistant and physiotherapy",
+     "by": "2027-07-05",
+     "from": "2027-06-15"
+    },
+    {
+     "id": "college",
+     "label": "Apply to the Medical College",
+     "by": "2027-07-06",
+     "from": "2027-06-21"
+    }
+   ],
+   "exams": [
+    {
+     "name": "Biology, for Medicine, Dental Medicine and Pharmacy",
+     "dates": [
+      {
+       "date": "2027-03-27"
+      },
+      {
+       "date": "2027-06-26"
+      }
+     ]
+    },
+    {
+     "name": "Chemistry, for Medicine, Dental Medicine and Pharmacy",
+     "dates": [
+      {
+       "date": "2027-03-28"
+      },
+      {
+       "date": "2027-06-27"
+      }
+     ]
+    },
+    {
+     "name": "Exams for nursing, midwifery, physician assistant and physiotherapy",
+     "dates": [
+      {
+       "date": "2027-07-06",
+       "to": "2027-07-08"
+      }
+     ]
+    },
+    {
+     "name": "Motivation exam for the Medical College",
+     "dates": [
+      {
+       "date": "2027-07-07",
+       "to": "2027-07-10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "mu-varna",
+   "url": "https://www.mu-varna.bg/BG/bg-grajdani1",
+   "checkedAt": "2026-12-29",
+   "signUps": [],
+   "signUpRule": "The university hasn't announced the sign-up dates yet.",
+   "exams": [
+    {
+     "name": "Biology and Chemistry, for Medicine, Dental Medicine and Pharmacy",
+     "dates": [
+      {
+       "date": "2027-04-17"
+      },
+      {
+       "date": "2027-06-30"
+      }
+     ]
+    },
+    {
+     "name": "Biology, for nursing, midwifery and other health specialities",
+     "dates": [
+      {
+       "date": "2027-04-24"
+      },
+      {
+       "date": "2027-07-08"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "mu-pleven",
+   "url": "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/5807-2021-2",
+   "checkedAt": "2026-12-29",
+   "signUps": [
+    {
+     "id": "february",
+     "label": "Sign up for the exam on 20 February",
+     "by": "2027-02-16",
+     "from": "2027-02-08"
+    },
+    {
+     "id": "march",
+     "label": "Sign up for the exam on 21 March",
+     "by": "2027-03-16",
+     "from": "2027-03-08"
+    },
+    {
+     "id": "april",
+     "label": "Sign up for the exams on 10 April",
+     "by": "2027-04-05",
+     "from": "2027-03-22"
+    },
+    {
+     "id": "june",
+     "label": "Sign up for the exam on 5 June",
+     "by": "2027-06-01",
+     "from": "2027-05-25"
+    },
+    {
+     "id": "july",
+     "label": "Sign up for the exams on 1 July",
+     "by": "2027-06-25",
+     "from": "2027-06-10"
+    }
+   ],
+   "exams": [
+    {
+     "name": "Biology and Chemistry, for Medicine and Pharmacy",
+     "dates": [
+      {
+       "date": "2027-04-10"
+      },
+      {
+       "date": "2027-07-01"
+      }
+     ]
+    },
+    {
+     "name": "Biology, for Veterinary Medicine",
+     "dates": [
+      {
+       "date": "2027-04-10"
+      },
+      {
+       "date": "2027-07-01"
+      }
+     ]
+    },
+    {
+     "name": "Biology, for nursing, midwifery and other health specialities",
+     "dates": [
+      {
+       "date": "2027-02-20"
+      },
+      {
+       "date": "2027-03-21"
+      },
+      {
+       "date": "2027-06-05"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "nbu",
+   "url": "https://nbu.bg/bg/kandidat-studenti/priem-sled-sredno-obrazovanie/top-i-specializirani-izpiti",
+   "checkedAt": "2026-12-29",
+   "signUps": [],
+   "signUpRule": "For most sessions sign-up closes the day before. For 4 to 6 March it closes on 2 March.",
+   "note": "You can take the test as many times as you like. Your best result counts.",
+   "exams": [
+    {
+     "name": "General knowledge test (TOP), online",
+     "dates": [
+      {
+       "date": "2027-01-07",
+       "to": "2027-01-09"
+      },
+      {
+       "date": "2027-01-13",
+       "to": "2027-01-15"
+      },
+      {
+       "date": "2027-01-21",
+       "to": "2027-01-23"
+      },
+      {
+       "date": "2027-01-27",
+       "to": "2027-01-29"
+      },
+      {
+       "date": "2027-02-04",
+       "to": "2027-02-06"
+      },
+      {
+       "date": "2027-02-10",
+       "to": "2027-02-12"
+      },
+      {
+       "date": "2027-02-18",
+       "to": "2027-02-20"
+      },
+      {
+       "date": "2027-02-24",
+       "to": "2027-02-26"
+      },
+      {
+       "date": "2027-03-04",
+       "to": "2027-03-06"
+      },
+      {
+       "date": "2027-03-10",
+       "to": "2027-03-12"
+      },
+      {
+       "date": "2027-03-18",
+       "to": "2027-03-20"
+      },
+      {
+       "date": "2027-03-24",
+       "to": "2027-03-26"
+      }
+     ]
+    },
+    {
+     "name": "Special exams, for some specialities",
+     "dates": [
+      {
+       "date": "2027-05-08"
+      },
+      {
+       "date": "2027-07-03"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "vtu",
+   "url": "https://www.uni-vt.bg/bul/pages/?zid=1&page=15",
+   "checkedAt": "2026-12-29",
+   "signUps": [],
+   "signUpRule": "The timetable gives no sign-up deadline. Ask the university well before the exam.",
+   "exams": [
+    {
+     "name": "Bulgarian, History and English, online",
+     "dates": [
+      {
+       "date": "2027-02-20"
+      },
+      {
+       "date": "2027-04-10"
+      },
+      {
+       "date": "2027-06-04"
+      }
+     ]
+    },
+    {
+     "name": "German, French, Spanish and Russian, online",
+     "dates": [
+      {
+       "date": "2027-03-26"
+      },
+      {
+       "date": "2027-06-02"
+      }
+     ]
+    },
+    {
+     "name": "Informatics and information technology, online",
+     "dates": [
+      {
+       "date": "2027-04-03"
+      }
+     ]
+    },
+    {
+     "name": "Fine arts, in two parts",
+     "dates": [
+      {
+       "date": "2027-04-17",
+       "to": "2027-04-18"
+      },
+      {
+       "date": "2027-06-12",
+       "to": "2027-06-13"
+      }
+     ]
+    },
+    {
+     "name": "Music, physical education, and the speech and communication check",
+     "dates": [
+      {
+       "date": "2027-04-17"
+      },
+      {
+       "date": "2027-06-05"
+      }
+     ]
+    },
+    {
+     "name": "Theology, oral",
+     "dates": [
+      {
+       "date": "2027-04-17"
+      },
+      {
+       "date": "2027-06-05"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "shu",
+   "url": "https://www.shu.bg/admission/priem-sled-sredno-obrazovanie/",
+   "checkedAt": "2026-12-29",
+   "signUps": [],
+   "signUpRule": "The timetable gives no sign-up deadline. Ask the university well before the exam.",
+   "note": "From 4 January you can also take an electronic test on any working day, in Shumen, Varna or Dobrich.",
+   "exams": [
+    {
+     "name": "Tests in Bulgarian, English, mathematics, history, biology and other subjects",
+     "dates": [
+      {
+       "date": "2027-02-20"
+      },
+      {
+       "date": "2027-04-17"
+      },
+      {
+       "date": "2027-05-29"
+      },
+      {
+       "date": "2027-07-03"
+      }
+     ]
+    },
+    {
+     "name": "Physical education and sport, practical exam",
+     "dates": [
+      {
+       "date": "2027-02-20"
+      },
+      {
+       "date": "2027-04-17"
+      },
+      {
+       "date": "2027-05-29"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "au-plovdiv",
+   "url": "https://www.au-plovdiv.bg/%D0%BF%D1%80%D0%B8%D0%B5%D0%BC-%D0%BD%D0%B0-%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%B8-%D0%B8-%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%BE%D0%BA%D1%81-%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%8A%D1%80/%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B6%D0%B4%D0%B0%D0%BD%D0%B5-%D0%B8%D0%B7%D0%BF%D0%B8%D1%82%D0%B8",
+   "checkedAt": "2026-12-29",
+   "signUps": [
+    {
+     "id": "early",
+     "label": "Sign up for the early online exams",
+     "by": "2027-04-16",
+     "from": "2027-01-04"
+    },
+    {
+     "id": "main",
+     "label": "Sign up for the exam on 19 June",
+     "by": "2027-06-18",
+     "url": "https://www.au-plovdiv.bg/%D0%BF%D1%80%D0%B8%D0%B5%D0%BC-%D0%BD%D0%B0-%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%B8-%D0%B8-%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%BE%D0%BA%D1%81-%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%8A%D1%80/%D0%BF%D0%BE%D0%B4%D0%B0%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B8-%D0%B7%D0%B0-%D0%BA%D0%B0%D0%BD%D0%B4%D0%B8%D0%B4%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%B0%D0%BD%D0%B5"
+    }
+   ],
+   "note": "You can sit the exam on every date. The highest grade counts.",
+   "exams": [
+    {
+     "name": "Biology, Bulgarian, geography or mathematics, online",
+     "dates": [
+      {
+       "date": "2027-03-13"
+      },
+      {
+       "date": "2027-04-17"
+      }
+     ]
+    },
+    {
+     "name": "Biology, Bulgarian, geography or mathematics, in Plovdiv",
+     "dates": [
+      {
+       "date": "2027-06-19"
+      },
+      {
+       "date": "2027-07-17"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "uni-svishtov",
+   "url": "https://www.uni-svishtov.bg/bg/admission/bachelor/apply-bachelor/srokove-za-kandidatstvane",
+   "checkedAt": "2026-12-29",
+   "signUps": [],
+   "signUpRule": "Sign-up opens on 21 January and closes two days before each exam.",
+   "note": "For the first ranking you need to sit the exam by 3 July.",
+   "exams": [
+    {
+     "name": "The academy's entrance exam",
+     "dates": [
+      {
+       "date": "2027-02-27"
+      },
+      {
+       "date": "2027-03-27"
+      },
+      {
+       "date": "2027-04-17"
+      },
+      {
+       "date": "2027-05-29"
+      },
+      {
+       "date": "2027-06-19"
+      },
+      {
+       "date": "2027-07-03"
+      },
+      {
+       "date": "2027-07-17"
+      },
+      {
+       "date": "2027-07-24"
+      },
+      {
+       "date": "2027-08-28"
+      },
+      {
+       "date": "2027-09-11"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "bfu",
+   "url": "https://www.bfu.bg/bg/priem-v-bsu/bakalavarski-programi/srokove-i-dati",
+   "checkedAt": "2026-12-29",
+   "signUps": [],
+   "signUpRule": "Register online at least three days before the test.",
+   "exams": [
+    {
+     "name": "Bulgarian test or the general STOP test, online",
+     "dates": [
+      {
+       "date": "2027-04-03"
+      },
+      {
+       "date": "2027-06-19"
+      },
+      {
+       "date": "2027-07-17"
+      },
+      {
+       "date": "2027-08-14"
+      },
+      {
+       "date": "2027-09-04"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "vfu",
+   "url": "https://ksp.vfu.bg/bakalavar/izpitni_sesii/",
+   "checkedAt": "2026-12-29",
+   "signUps": [],
+   "signUpRule": "Register at least seven days before the exam.",
+   "exams": [
+    {
+     "name": "Law test",
+     "dates": [
+      {
+       "date": "2027-01-20"
+      },
+      {
+       "date": "2027-02-16"
+      },
+      {
+       "date": "2027-03-09"
+      },
+      {
+       "date": "2027-04-20"
+      },
+      {
+       "date": "2027-05-11"
+      },
+      {
+       "date": "2027-06-08"
+      },
+      {
+       "date": "2027-07-13"
+      },
+      {
+       "date": "2027-08-17"
+      },
+      {
+       "date": "2027-09-07"
+      }
+     ]
+    },
+    {
+     "name": "Foreign language, mathematics, informatics, technical or science test, or an essay",
+     "dates": [
+      {
+       "date": "2027-01-19"
+      },
+      {
+       "date": "2027-02-16"
+      },
+      {
+       "date": "2027-03-09"
+      },
+      {
+       "date": "2027-04-20"
+      },
+      {
+       "date": "2027-06-08"
+      },
+      {
+       "date": "2027-07-13"
+      },
+      {
+       "date": "2027-08-17"
+      },
+      {
+       "date": "2027-09-07"
+      }
+     ]
+    },
+    {
+     "name": "Portfolio or interview for design, practical exam for choreography",
+     "dates": [
+      {
+       "date": "2027-01-19"
+      },
+      {
+       "date": "2027-02-16"
+      },
+      {
+       "date": "2027-03-09"
+      },
+      {
+       "date": "2027-04-20"
+      },
+      {
+       "date": "2027-06-08"
+      },
+      {
+       "date": "2027-07-13"
+      },
+      {
+       "date": "2027-08-17"
+      },
+      {
+       "date": "2027-09-07"
+      }
+     ]
+    },
+    {
+     "name": "Drawing for Architecture, three exams",
+     "dates": [
+      {
+       "date": "2027-01-20",
+       "to": "2027-01-22"
+      },
+      {
+       "date": "2027-02-17",
+       "to": "2027-02-19"
+      },
+      {
+       "date": "2027-03-10",
+       "to": "2027-03-12"
+      },
+      {
+       "date": "2027-04-21",
+       "to": "2027-04-23"
+      },
+      {
+       "date": "2027-06-09",
+       "to": "2027-06-11"
+      },
+      {
+       "date": "2027-07-14",
+       "to": "2027-07-16"
+      },
+      {
+       "date": "2027-08-18",
+       "to": "2027-08-20"
+      },
+      {
+       "date": "2027-09-08",
+       "to": "2027-09-10"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "tu-varna",
+   "url": "https://ksp.tu-varna.bg/index.php/bakalavri/kandidatstvane",
+   "checkedAt": "2026-12-29",
+   "signUps": [],
+   "note": "The other exams are electronic. You choose the day and book by 12:00 the day before.",
+   "exams": [
+    {
+     "name": "Drawing, for Industrial Design",
+     "dates": [
+      {
+       "date": "2027-06-14"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "universityId": "ue-varna",
+   "url": "https://ksp.ue-varna.bg/exams",
+   "checkedAt": "2026-12-29",
+   "signUps": [],
+   "note": "The exams are electronic, in Varna. You see the free dates when you register, and you can sit them as many times as you like.",
+   "exams": []
+  }
+ ],
+ "pending": [
+  {
+   "universityId": "unwe",
+   "url": "https://priem.unwe.bg/bg/pages/12795/предварителни-изпити.html",
+   "last": "In 2026 the early exams were on 18–20 February, 18–20 March and 22–24 April."
+  },
+  {
+   "universityId": "mu-plovdiv",
+   "url": "https://mu-plovdiv.bg/kandidat-studenti/"
+  },
+  {
+   "universityId": "uni-plovdiv",
+   "url": "https://uni-plovdiv.bg/pages/index/2592/",
+   "last": "In 2026 the exams were from 28 June to 2 July."
+  },
+  {
+   "universityId": "uacg",
+   "url": "https://uacg.bg/page/sled-sredno-obrazovanie",
+   "last": "In 2026 mathematics was on 5 June and drawing on 8, 10 and 12 June."
+  },
+  {
+   "universityId": "uctm",
+   "url": "https://uctm.edu/bg/case-study/bakalavur",
+   "last": "In 2026 sign-up for the early exam was from 1 to 23 April."
+  },
+  {
+   "universityId": "uni-ruse",
+   "url": "https://www.uni-ruse.bg/admission",
+   "last": "For 2026 sign-up for the early exams ran from 21 November 2025 to 7 May 2026, so ask now."
+  },
+  {
+   "universityId": "tu-gabrovo",
+   "url": "https://www.tugab.bg/",
+   "last": "In 2026 the exams were on 1 and 2 July."
+  },
+  {
+   "universityId": "trakia",
+   "url": "https://uni-sz.bg/",
+   "last": "In 2026 the early exams were on 21 March, 4 April and 25 April. The regular ones started on 22 June."
+  },
+  {
+   "universityId": "uni-burgas",
+   "url": "https://uniburgas.bg/",
+   "last": "In 2026 the exams for Medicine and Pharmacy were on 28 March, 6 June and 11–12 July."
+  },
+  {
+   "universityId": "nha",
+   "url": "https://www.nha.bg/",
+   "last": "In 2026 the first exams were on 2 July."
+  },
+  {
+   "universityId": "nsa",
+   "url": "https://nsa.bg/bg/page,1644"
+  },
+  {
+   "universityId": "swu",
+   "url": "https://www.swu.bg/bg/"
+  },
+  {
+   "universityId": "ltu",
+   "url": "https://ltu.bg/"
+  },
+  {
+   "universityId": "unibit",
+   "url": "https://www.unibit.bg/apply/apply-bachelor/regular-part-time-bachelor"
+  },
+  {
+   "universityId": "nvna",
+   "url": "https://fees.nvna.eu/admission/early-admission/early-bsc/",
+   "last": "Early admission with your school grades is open in monthly stages until 24 May 2027."
+  }
+ ]
+}

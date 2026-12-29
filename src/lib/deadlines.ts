@@ -18,7 +18,7 @@ export type DeadlineItem = {
   id: string;
   label: string;
   date: string;
-  kind: DateType | "step" | "task";
+  kind: DateType | "step" | "task" | "own";
   /** What the date belongs to. For a scholarship: `scholarship-<id>` and its name. */
   programme: Pick<Programme, "id" | "name">;
   /** Page on this site that explains it; a programme's own page when missing. */
@@ -164,6 +164,7 @@ export const deadlineKindLabels: Record<DeadlineItem["kind"], string> = {
   enrolment: "Enrolment",
   step: "Official date",
   task: "Suggested date",
+  own: "Your date",
 };
 
 /** Time and zone as the source states them; never assumes the end of the day. */
@@ -227,7 +228,12 @@ export function toIcs(items: DeadlineItem[], stamp: string, t: T = (key, vars) =
   const slug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, "-");
   const events = items.map((d) => {
     const own = d.kind === "task";
-    const description = own
+    const mine = d.kind === "own";
+    const label = own || mine ? d.label : t(d.label);
+    const alarm = (trigger: string) => ["BEGIN:VALARM", "ACTION:DISPLAY", `DESCRIPTION:${escapeIcs(label)}`, `TRIGGER:${trigger}`, "END:VALARM"];
+    const description = mine
+      ? [t("You added this date in your profile on GetThatDegree.")]
+      : own
       ? [t("Suggested by GetThatDegree as a safety buffer. Not an official deadline."), d.universityName, d.sourceUrl]
       : [
           [t(deadlineKindLabels[d.kind]), d.universityName, d.intake, d.applicantCategory].filter(Boolean).join(" · "),
@@ -242,14 +248,16 @@ export function toIcs(items: DeadlineItem[], stamp: string, t: T = (key, vars) =
       `DTSTAMP:${compact(stamp)}T000000Z`,
       `DTSTART;VALUE=DATE:${compact(d.date)}`,
       `DTEND;VALUE=DATE:${compact(nextDay(d.date))}`,
-      `SUMMARY:${escapeIcs(`[${own ? t("Suggested") : t("Official")}] ${own ? d.label : t(d.label)} — ${t(d.programme.name)}`)}`,
+      `SUMMARY:${escapeIcs(mine ? label : `[${own ? t("Suggested") : t("Official")}] ${label}${d.programme.name ? ` — ${t(d.programme.name)}` : ""}`)}`,
       `DESCRIPTION:${escapeIcs(description.join("\n"))}`,
+      // Suggested dates are a buffer already, so only real ones ring: at 9:00, 14 and 3 days before.
+      ...(own ? [] : [...alarm("-P13DT15H"), ...alarm("-P2DT15H")]),
       "END:VEVENT",
     ]
       .map(fold)
       .join("\r\n");
   });
-  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//GetThatDegree//Deadlines//EN", ...events, "END:VCALENDAR"].join("\r\n");
+  return ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//GetThatDegree//Deadlines//EN", ...events, "END:VCALENDAR", ""].join("\r\n");
 }
 
 /** One all-day event with reminders at 9:00, 14 and 3 days before. */

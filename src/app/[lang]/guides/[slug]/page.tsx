@@ -11,6 +11,7 @@ import { PhotoHero } from "@/components/photo-hero";
 import { Container } from "@/components/ui";
 import type { GuideExample } from "@/data/guides/types";
 import { getLocale, getT } from "@/i18n/server";
+import { ExamDates } from "./exam-dates";
 import { getUniversity, programmes } from "@/lib/catalog";
 import { getCountry } from "@/lib/countries";
 import { formatDate } from "@/lib/format";
@@ -87,6 +88,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
 
       <Container className="grid grid-cols-1 gap-12 py-14 md:grid-cols-[minmax(0,1fr)_280px] md:py-20">
         <article className="min-w-0 space-y-14">
+          {guide.examDates && <ExamDates />}
           {guide.closing && closing.length > 0 && (
             <Section title={t("{n} programmes that close on {date}", { n: closing.length, date: formatDate(guide.closing.date, locale) })} id="closing">
               <p className="mt-3 text-muted">{t("From the official pages of programmes in our catalogue. There may be others, so check the page of any programme you like.")}</p>
@@ -256,6 +258,14 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
           <nav aria-label={t("On this page")}>
             <h2 className="font-serif text-lg font-bold">{t("On this page")}</h2>
             <ul className="mt-3 space-y-2 text-sm font-semibold text-primary">
+              {guide.examDates && (
+                <>
+                  <li><a href="#maturas" className="hover:text-primary-hover">{t("Matura dates in 2027")}</a></li>
+                  <li><a href="#by-month" className="hover:text-primary-hover">{t("Entrance exams by month")}</a></li>
+                  <li><a href="#by-university" className="hover:text-primary-hover">{t("Entrance exam dates by university")}</a></li>
+                  <li><a href="#not-announced" className="hover:text-primary-hover">{t("Not announced for 2027 yet")}</a></li>
+                </>
+              )}
               {open.length > 0 && <li><a href="#open" className="hover:text-primary-hover">{t("Programmes and dates")}</a></li>}
               {compared.length > 0 && <li><a href="#compared" className="hover:text-primary-hover">{t("Programmes and dates")}</a></li>}
               {closing.length > 0 && <li><a href="#closing" className="hover:text-primary-hover">{t("Programmes and dates")}</a></li>}

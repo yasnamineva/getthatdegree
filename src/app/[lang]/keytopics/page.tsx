@@ -33,7 +33,7 @@ export default async function KeyTopicsPage() {
         </Container>
       </section>
 
-      <CtaBand title={t("Ready to start your applications?")} actions={[{ label: t("Next steps"), href: "/nextsteps" }]} />
+      <CtaBand title={t("Ready to start your applications?")} actions={[{ label: t("How to apply"), href: "/nextsteps" }]} />
     </>
   );
 }

@@ -6,8 +6,10 @@ import { Icon, type IconName } from "@/components/icons";
 import { getProgramme } from "@/lib/catalog";
 import { daysBetween, formatDate } from "@/lib/format";
 import { studentActions, type TaskStatus } from "@/lib/student-store";
+import { alreadyExplained } from "@/lib/glossary";
 import { fill, necessityLabels, responsibleLabels, taskStatusLabels, taskTitle, waitingFor, type Necessity, type Task } from "@/lib/tasks";
 import { useLocale, useT } from "@/i18n/client";
+import { WithTerms } from "@/components/terms";
 import type { T } from "@/i18n/translate";
 
 const statusIcons: Record<TaskStatus, { icon: IconName | null; className: string }> = {
@@ -55,7 +57,7 @@ function Badge({ necessity }: { necessity: Necessity }) {
 }
 
 /** The parts of a checklist item that don't depend on the student: also used in the draft before starting. */
-export function TaskFacts({ task, today }: { task: Task; today: string | null }) {
+export function TaskFacts({ task, today, explained }: { task: Task; today: string | null; explained?: string[] }) {
   const t = useT();
   const locale = useLocale();
   return (
@@ -67,19 +69,27 @@ export function TaskFacts({ task, today }: { task: Task; today: string | null })
         </span>
         <DueLabel task={task} today={today} />
       </p>
-      {task.detail && task.kind !== "route" && task.detail !== task.title && <p className="mt-1.5 text-sm leading-[1.55] text-foreground/85">{t(task.detail)}</p>}
+      {task.detail && task.detail !== task.title && (
+        <p className="mt-1.5 text-sm leading-[1.55] text-foreground/85">
+          <WithTerms text={t(task.detail)} skip={explained} />
+        </p>
+      )}
+      {task.later && (
+        <p className="mt-1.5 text-sm">
+          {t("You get it only in June. Until then, apply with your grades so far and ask the university by when it wants the diploma.")}
+        </p>
+      )}
       {task.necessity === "conditional" && (
         <p className="mt-1.5 text-sm">
           <span className="font-semibold">{t("Only in some cases")}:</span> {task.condition ? fill(t, task.condition, task.conditionVars) : t("The source doesn't say when it applies. Ask the university.")}
         </p>
       )}
       <details className="group mt-1.5 text-sm">
-        <summary className="inline-block cursor-pointer font-semibold text-primary">{t("Why and how")}</summary>
+        <summary className="inline-block cursor-pointer font-semibold text-primary">{t("Why and where from")}</summary>
         <div className="mt-2 space-y-2 border-l-2 border-line pl-4 leading-[1.6]">
           <p>
             <span className="font-semibold">{t("Why")}:</span> {fill(t, task.why, task.whyVars)}
           </p>
-          {task.kind === "route" && task.detail && <p>{t(task.detail)}</p>}
           {task.format && (
             <p>
               <span className="font-semibold">{t("Format")}:</span> {task.format}
@@ -89,7 +99,7 @@ export function TaskFacts({ task, today }: { task: Task; today: string | null })
           {task.source ? (
             <p>
               <a href={task.source.url} target="_blank" rel="noreferrer" className="font-semibold text-primary underline underline-offset-2">
-                {task.necessity === "guidance" ? t("About this application route") : t("Official page")} ↗
+                {t("Official page")} ↗
               </a>
               {task.source.checkedAt && <span className="text-muted"> · {t("checked {date}", { date: formatDate(task.source.checkedAt, locale) })}</span>}
             </p>
@@ -116,10 +126,12 @@ export function TaskList({
   /** Opens the submission confirmation; without it the submit task links to its application. */
   onSubmitTask?: () => void;
 }) {
+  const t = useT();
+  const explained = alreadyExplained(tasks.map((x) => (x.detail && x.detail !== x.title ? t(x.detail) : "")), useLocale());
   return (
     <ul className="divide-y divide-line">
-      {tasks.map((task) => (
-        <TaskRow key={`${task.programmeId}:${task.id}`} task={task} all={all} today={today} showProgramme={showProgramme} onSubmitTask={onSubmitTask} />
+      {tasks.map((task, i) => (
+        <TaskRow explained={explained[i]} key={`${task.programmeId}:${task.id}`} task={task} all={all} today={today} showProgramme={showProgramme} onSubmitTask={onSubmitTask} />
       ))}
     </ul>
   );
@@ -127,7 +139,7 @@ export function TaskList({
 
 const selectable: TaskStatus[] = ["not_started", "in_progress", "blocked", "completed", "not_applicable"];
 
-function TaskRow({ task, all, today, showProgramme, onSubmitTask }: { task: Task; all: Task[]; today: string | null; showProgramme: boolean; onSubmitTask?: () => void }) {
+function TaskRow({ explained, task, all, today, showProgramme, onSubmitTask }: { explained: string[]; task: Task; all: Task[]; today: string | null; showProgramme: boolean; onSubmitTask?: () => void }) {
   const t = useT();
   const locale = useLocale();
   const id = useId();
@@ -198,7 +210,7 @@ function TaskRow({ task, all, today, showProgramme, onSubmitTask }: { task: Task
             )}
           </div>
 
-          <TaskFacts task={task} today={today} />
+          <TaskFacts task={task} today={today} explained={explained} />
 
           {waiting.length > 0 && (
             <p className="mt-2 text-sm">

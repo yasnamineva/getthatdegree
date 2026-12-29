@@ -9,7 +9,7 @@ import { getCareer } from "@/lib/careers";
 import { formatDate } from "@/lib/format";
 import { nextAction, overallStrength, strength } from "@/lib/readiness";
 import { completeState, type StudentState } from "@/lib/student-state";
-import { isLate, isOpenApplication, taskTitle, tasksFor } from "@/lib/tasks";
+import { isOpenApplication, taskTitle, overdue as lateTasks, thisWeek as tasksThisWeek } from "@/lib/tasks";
 import type { T } from "@/i18n/translate";
 
 export { completeState };
@@ -37,12 +37,11 @@ export function buildDigest(saved: Partial<StudentState>, today: string, t: T, l
   const axes = strength(state);
   const open = state.applications.filter(isOpenApplication);
   const horizon = new Date(Date.parse(`${today}T00:00:00Z`) + DEADLINE_WINDOW_DAYS * 86_400_000).toISOString().slice(0, 10);
-  const weekEnd = new Date(Date.parse(`${today}T00:00:00Z`) + 7 * 86_400_000).toISOString().slice(0, 10);
 
   const deadlines: Digest["deadlines"] = [];
   const unconfirmed: string[] = [];
-  let overdue = 0;
-  let dueThisWeek = 0;
+  const overdue = lateTasks(state, today).length;
+  const dueThisWeek = tasksThisWeek(state, today).length;
   for (const a of open) {
     const p = getProgramme(a.programmeId);
     if (!p) continue;
@@ -59,11 +58,6 @@ export function buildDigest(saved: Partial<StudentState>, today: string, t: T, l
           days: Math.round((Date.parse(d.date) - Date.parse(today)) / 86_400_000),
         });
       }
-    }
-    for (const task of tasksFor(state, a, today)) {
-      if (task.done || !task.due || task.superseded) continue;
-      if (isLate(task, today)) overdue++;
-      else if (task.due <= weekEnd) dueThisWeek++;
     }
   }
   deadlines.sort((x, y) => x.days - y.days);

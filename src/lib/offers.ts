@@ -50,8 +50,8 @@ export type ReplyRule = { title: string; text: string; source: string };
 export const replyRules: Partial<Record<RouteId, ReplyRule>> & { default: ReplyRule } = {
   ucas: {
     title: "UCAS: one firm, one insurance",
-    text: "Once all your decisions are in, reply in UCAS Hub. Choose one firm choice and, if you like, one insurance choice with lower entry conditions. All other offers are declined automatically. If you miss your reply date, UCAS declines every offer for you.",
-    source: "https://www.ucas.com/undergraduate/after-you-apply/types-offer/replying-your-offers",
+    text: "Once all your decisions are in, choose one firm place and, if you like, one insurance place with lower conditions. All other offers are declined automatically. For 2027 you reply by 5 May if your last decision came by 31 March, by 2 June if it came by 12 May, and by 21 July if it came by 14 July. If you miss your date, UCAS declines every offer for you.",
+    source: "https://www.ucas.com/replies",
   },
   "common-app": {
     title: "US: commit by 1 May",
@@ -61,7 +61,7 @@ export const replyRules: Partial<Record<RouteId, ReplyRule>> & { default: ReplyR
   studielink: {
     title: "Netherlands: accept in Studielink",
     text: "Confirm your place in Studielink. A numerus fixus offer must be accepted within two weeks, or it passes to the next applicant. After accepting, finish the university's enrolment steps and pay the tuition fee.",
-    source: "https://www.studielink.nl",
+    source: "https://www.studyinnl.org/plan-your-stay/how-to-apply",
   },
   "uni-assist": {
     title: "Germany: accept, then enrol",
@@ -80,8 +80,8 @@ export const replyRules: Partial<Record<RouteId, ReplyRule>> & { default: ReplyR
   },
   "bg-direct": {
     title: "Bulgaria: confirm after the ranking",
-    text: "After each ranking, confirm your place by enrolling and paying the semester fee by the date announced. If you don't, the place goes to the next student in the following ranking.",
-    source: "https://www.mon.bg/",
+    text: "Got your first choice? Enrol by the date announced. Got a lower one? Enrol, or stay in the next ranking by handing in your original diploma and a declaration. If you do neither, you lose the place. Each university publishes its own rules, so read them before the first ranking.",
+    source: "https://www.uni-sofia.bg/index.php/bul/novini/novini_i_s_bitiya/p_rvo_klasirane_na_kandidat_studentite_za_uchebnata_2026_2027_g_v_sofijskiya_universitet",
   },
   default: {
     title: "Reply by the date in your offer",

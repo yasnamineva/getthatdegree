@@ -6,7 +6,7 @@ import { isSubmitted, statusLabel } from "@/lib/application-status";
 import { getProgramme, getUniversity } from "@/lib/catalog";
 import { overallStrength, strength } from "@/lib/readiness";
 import { completeState, type StudentState } from "@/lib/student-state";
-import { isLate, isOpenApplication, tasksFor } from "@/lib/tasks";
+import { isOpenApplication, overdue as lateTasks, thisWeek as tasksThisWeek } from "@/lib/tasks";
 
 export type Risk = "at-risk" | "watch" | "on-track";
 
@@ -37,20 +37,14 @@ const days = (from: string, to: string) => Math.round((Date.parse(to) - Date.par
 export function caseloadRow(saved: Partial<StudentState>, updatedAt: string | null, today: string): CaseloadRow {
   const state = completeState(saved);
   const axes = strength(state);
-  const weekEnd = new Date(Date.parse(`${today}T00:00:00Z`) + 7 * DAY).toISOString().slice(0, 10);
 
-  let overdue = 0;
-  let dueThisWeek = 0;
+  const overdue = lateTasks(state, today).length;
+  const dueThisWeek = tasksThisWeek(state, today).length;
   let unconfirmed = 0;
   const deadlines: CaseloadDeadline[] = [];
   for (const a of state.applications.filter(isOpenApplication)) {
     const p = getProgramme(a.programmeId);
     if (!p) continue;
-    for (const task of tasksFor(state, a, today)) {
-      if (task.done || !task.due || task.superseded) continue;
-      if (isLate(task, today)) overdue++;
-      else if (task.due <= weekEnd) dueThisWeek++;
-    }
     const submitted = isSubmitted(a.status);
     if (!submitted && !p.deadlines.some((d) => d.kind === "application" && d.date >= today)) unconfirmed++;
     for (const d of p.deadlines) {

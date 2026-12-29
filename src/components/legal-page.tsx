@@ -9,9 +9,10 @@ export async function LegalPage({ title, lead, sections }: { title: string; lead
   const t = await getT();
   const locale = await getLocale();
   const contact = [
-    [t("Name"), operator.name],
+    [t("Name"), operator.name && t(operator.name)],
     [t("Company number"), operator.companyNumber],
-    [t("Address"), operator.address],
+    [t("Address"), operator.address && t(operator.address)],
+    [t("Phone"), operator.phone],
   ].filter(([, value]) => value);
   return (
     <Container className="py-16 md:py-20">

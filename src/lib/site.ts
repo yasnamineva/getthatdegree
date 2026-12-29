@@ -29,11 +29,12 @@ export const moreNavGroups: { title: string; links: NavLink[] }[] = [
     title: "Prepare",
     links: [
       { label: "Application guides", href: "/guides" },
-      { label: "Next Steps", href: "/nextsteps" },
+      { label: "How to apply", href: "/nextsteps" },
       { label: "Key Topics", href: "/keytopics" },
       { label: "Test Prep", href: "/tests" },
       { label: "Writing Studio", href: "/studio" },
       { label: "Documents", href: "/documents" },
+      { label: "Diploma translation", href: "/diploma-translation" },
     ],
   },
   {

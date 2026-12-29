@@ -6,7 +6,7 @@ import { notFound } from "next/navigation";
 import { Container, VerificationBadge } from "@/components/ui";
 import { getProgramme, getUniversity, programmes } from "@/lib/catalog";
 import { formatDate } from "@/lib/format";
-import { getRoute } from "@/lib/routes";
+import { routeFor } from "@/lib/routes";
 import { Workspace } from "./workspace";
 import { getLocale, getT } from "@/i18n/server";
 import { pageMeta } from "@/lib/seo";
@@ -27,7 +27,7 @@ export default async function ApplicationPage({ params }: PageProps<"/[lang]/app
   const programme = getProgramme(programmeId);
   if (!programme) notFound();
   const university = getUniversity(programme.universityId);
-  const route = getRoute(programme.routeId);
+  const route = routeFor(programme, university.country);
   const t = await getT();
   const locale = await getLocale();
 

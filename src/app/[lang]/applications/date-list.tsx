@@ -13,12 +13,16 @@ export function DateFacts({ item, today }: { item: DeadlineItem; today: string |
   const locale = useLocale();
   return (
     <div className="mt-1 space-y-1 text-sm leading-[1.55]">
-      <p className="text-foreground/80">
-        {item.intake} · {t(item.applicantCategory)}
-      </p>
-      <p className="text-foreground/80">
-        {t("Time")}: {timeText(item, t)}
-      </p>
+      {item.kind !== "step" && (
+        <>
+          <p className="text-foreground/80">
+            {item.intake} · {t(item.applicantCategory)}
+          </p>
+          <p className="text-foreground/80">
+            {t("Time")}: {timeText(item, t)}
+          </p>
+        </>
+      )}
       {item.note && <p>{t(item.note)}</p>}
       <p className="text-xs text-muted">
         <a href={item.sourceUrl} target="_blank" rel="noreferrer" className="font-semibold text-primary underline underline-offset-2">

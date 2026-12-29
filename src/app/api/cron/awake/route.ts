@@ -18,5 +18,6 @@ export async function GET(request: Request) {
     const ok = await fetch(`${url}/rest/v1/rpc/awake`, { method: "POST", headers: { apikey: key }, cache: "no-store", signal: AbortSignal.timeout(10_000) }).then((r) => r.ok, () => false);
     if (ok) answered++;
   }
+  console.log(`awake: ${answered} of ${requests} requests answered`);
   return Response.json({ answered }, { status: answered ? 200 : 502 });
 }

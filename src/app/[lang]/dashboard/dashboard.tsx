@@ -3,6 +3,7 @@
 import { uniName } from "@/lib/university-name";
 import { programmeName } from "@/lib/programme-name";
 import Link from "@/components/link";
+import { Guardrails } from "@/components/guardrails";
 import { InstallApp } from "@/components/install-app";
 import { MyScholarships } from "@/components/my-scholarships";
 import { OutcomePrompt } from "@/components/outcome-prompt";
@@ -11,6 +12,7 @@ import { Button } from "@/components/ui";
 import { getProgramme, getUniversity } from "@/lib/catalog";
 import { datesToConfirm, deadlineKindLabels, deadlinesFor, scholarshipDeadlines } from "@/lib/deadlines";
 import { daysBetween, formatDate } from "@/lib/format";
+import { guardrails } from "@/lib/guardrails";
 import { getPackage } from "@/lib/packages";
 import {
   canStartApplication,
@@ -81,6 +83,8 @@ export function Dashboard() {
       </div>
 
       <Journey state={state} />
+
+      {today && <Guardrails items={guardrails(state, today)} />}
 
       <OutcomePrompt />
 

@@ -3,10 +3,11 @@
  * email; for a company also its registration number. Fill these in and every legal page shows them.
  * The email is also in the footer and on the error report form.
  */
-export const operator: { name: string | null; address: string | null; email: string; companyNumber: string | null } = {
-  name: null,
-  address: null,
+export const operator: { name: string | null; address: string | null; email: string; phone: string | null; companyNumber: string | null } = {
+  name: "Yasna Mineva",
+  address: "16 Elin Vrah St, Sofia, Bulgaria",
   email: "support@getthatdegree.com",
+  phone: "+359 876 606 960",
   companyNumber: null,
 };
 

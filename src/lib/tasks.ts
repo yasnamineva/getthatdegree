@@ -4,19 +4,21 @@
 // deadlines; anything counted back from them is labelled as our suggestion.
 
 import { isSubmitted } from "@/lib/application-status";
-import { getProgramme } from "@/lib/catalog";
+import { getProgramme, getUniversity } from "@/lib/catalog";
 import { isConfirmedDate } from "@/lib/deadlines";
 import { documentTypes, documentTypesOf, mentionsTranslation, onlyTranslation } from "@/lib/documents";
 import { isStaleDate, type DateRecord, type RequirementRecord, type ResponsibleParty } from "@/lib/evidence";
-import { getRoute } from "@/lib/routes";
+import { routeFor, type ApplicationRoute, type RouteStep } from "@/lib/routes";
+import { matura } from "@/lib/matura";
+import { SCHOOL_PREFIX, schoolSteps, taskKey } from "@/lib/school-steps";
 import type { Application, StudentState, TaskStatus } from "@/lib/student-state";
 import type { T } from "@/i18n/translate";
 import type { Programme } from "@/lib/types";
 
 export { applicationStatusLabels } from "@/lib/application-status";
 
-/** `saved` is an item the student ticked in an earlier checklist that the record doesn't list. */
-export type TaskKind = "requirement" | "document" | "date" | "confirm" | "submit" | "route" | "saved";
+/** `school` tasks are shared by all applications. `saved` is an item the student ticked in an earlier checklist that the record doesn't list. */
+export type TaskKind = "requirement" | "document" | "date" | "confirm" | "submit" | "route" | "school" | "saved";
 
 /** `guidance` = a general step of the application route, not a fact about this programme. */
 export type Necessity = "required" | "conditional" | "optional" | "guidance";
@@ -58,6 +60,8 @@ export type Task = {
   superseded?: boolean;
   /** Happens when the university calls you, so it can't block submitting. */
   afterApplying?: boolean;
+  /** A paper this student only gets in June, after the application deadline. */
+  later?: boolean;
 };
 
 export const taskStatusLabels: Record<TaskStatus, string> = {
@@ -256,8 +260,82 @@ function confirmedDateTask(d: DateRecord, target: ReturnType<typeof targetRound>
   };
 }
 
+const thisCycle = (programme: Programme) => programme.intake.includes("2027");
+
+const atSchool = (programme: Programme, grade: number | undefined) => programme.level === "bachelor" && (grade === undefined || grade < 13);
+
+/** The diploma and matura results of someone still at school don't exist yet when most deadlines pass. */
+export function diplomaComesLater(programme: Programme, grade: number | undefined, by: string | undefined) {
+  return atSchool(programme, grade) && by !== undefined && by <= matura.results;
+}
+
+/** The rule itself says what someone still at school sends instead. */
+const forPupils = /\bif you|final year|still at school|your grades|or the certificate|school report|graduat\w+ (this|in) /i;
+
+/** The rule names only the final papers, not grades so far. */
+export function onlyFinalPapers(summary: string) {
+  if (forPupils.test(summary)) return false;
+  const types = documentTypesOf(summary);
+  return types.length > 0 && types.every((x) => x === "diploma" || x === "matura");
+}
+
+/** Steps at the student's Bulgarian school. None for graduates or master's programmes. */
+function schoolTasks(programme: Programme, options: PlanOptions, suggestedDue: string | undefined, listed: Draft[], today: string | undefined): Draft[] {
+  if (!atSchool(programme, options.grade)) return [];
+  const abroad = getUniversity(programme.universityId).country !== "Bulgaria";
+  // Someone in 11th grade or below sits the maturas in a later year.
+  const dated = thisCycle(programme) && (options.grade === undefined || options.grade === 12);
+  return schoolSteps
+    .filter((s) => (abroad || !s.abroadOnly) && !(s.id === "interim" && listed.some((d) => d.responsible === "school" && !d.later)))
+    .map((s): Draft => {
+      const due = s.id === "interim" ? suggestedDue : dated ? s.on : undefined;
+      return {
+        id: `${SCHOOL_PREFIX}${s.id}`,
+        kind: "school",
+        title: s.title,
+        why: "You need it whichever university you choose. Tick it once and it's done in all your applications.",
+        detail: s.detail,
+        necessity: "guidance",
+        responsible: s.who ?? "student",
+        source: { url: s.source, checkedAt: s.checkedAt },
+        due,
+        dueKind: due ? (s.id === "interim" ? "suggested" : "official") : undefined,
+        superseded: (today !== undefined && due !== undefined && due < today && (s.event || today > matura.bulgarian)) || undefined,
+        dependsOn: [],
+      };
+    });
+}
+
+/** Official date first; otherwise counted back from the deadline and never earlier than the day the student began. */
+function routeStepDue(step: RouteStep, programme: Programme, planFrom: string | undefined, start: string | undefined): Pick<Task, "due" | "dueKind"> {
+  if (step.on && thisCycle(programme) && (!step.onAfter || (planFrom && planFrom >= step.onAfter))) return { due: step.on, dueKind: "official" };
+  if (!planFrom || step.offsetDays === undefined) return {};
+  return { due: fromStart(addDays(planFrom, Math.min(step.offsetDays, -SUBMIT_BUFFER_DAYS)), planFrom, start), dueKind: "suggested" };
+}
+
+/** A late starter gets a week for steps whose ideal date is gone, instead of a list of missed dates. */
+function fromStart(ideal: string, deadline: string, start: string | undefined) {
+  if (!start || ideal >= start) return ideal;
+  const soon = addDays(start, SUBMIT_BUFFER_DAYS);
+  const last = addDays(deadline, -1);
+  if (soon < last) return soon;
+  // Starting on the last day: everything is for today.
+  return last > start ? last : start;
+}
+
+export type PlanOptions = {
+  /** School year; 13 or more means graduated. */
+  grade?: number;
+  /** The day the student starts the plan. Suggested dates never fall before it. */
+  start?: string;
+};
+
+/** Names the exact page for a step; own-portal routes point to the programme's admissions page. */
+const stepSource = (step: RouteStep, route: ApplicationRoute, programme: Programme) =>
+  step.source ?? (route.ownPortal ? (programme.record?.admissionsUrl ?? programme.sourceUrl) : route.url);
+
 /** The checklist before the student has touched it; shown for review before an application starts. */
-export function draftChecklist(programme: Programme, today?: string): Task[] {
+export function draftChecklist(programme: Programme, today?: string, options: PlanOptions = {}): Task[] {
   const record = programme.record;
   const target = targetRound(programme, today);
   const anchor = target.round?.date;
@@ -267,7 +345,7 @@ export function draftChecklist(programme: Programme, today?: string): Task[] {
     .filter((d) => d.type === "document_upload" && isConfirmedDate(d) && d.applicantCategory === target.round?.applicantCategory && (!today || d.date! >= today))
     .map((d) => d.date!);
   const documentsBy = planFrom && [...upload, planFrom].sort()[0];
-  const suggestedDue = documentsBy && addDays(documentsBy, -DOCUMENT_BUFFER_DAYS);
+  const suggestedDue = documentsBy && fromStart(addDays(documentsBy, -DOCUMENT_BUFFER_DAYS), documentsBy, options.start);
 
   const drafts: Draft[] = (record?.dates ?? []).map((d) => confirmTask(d, programme, anchor, today)).filter((d) => d !== null);
   // Exactly one reason to look the deadline up, even when the record doesn't mention it.
@@ -298,6 +376,16 @@ export function draftChecklist(programme: Programme, today?: string): Task[] {
   }
 
   const requirements = (record?.requirements ?? []).flatMap((r) => requirementTasks(r, suggestedDue));
+  if (atSchool(programme, options.grade) && planFrom) {
+    const later = diplomaComesLater(programme, options.grade, planFrom);
+    for (const r of requirements) {
+      if (r.kind !== "document" || !r.detail || !onlyFinalPapers(r.detail)) continue;
+      // Due after June: needed to apply, but no date before the diploma exists.
+      if (later) Object.assign(r, { later: true, afterApplying: true });
+      if (later || (r.due && r.due <= matura.results)) Object.assign(r, { due: undefined, dueKind: undefined });
+      if (r.dependsOn.length === 0) r.dependsOn = [`${SCHOOL_PREFIX}diploma`];
+    }
+  }
   const originals = requirements.filter((r) => r.kind === "document" && r.responsible === "school").map((r) => r.id);
   for (const r of requirements) if (r.responsible === "translator" && r.dependsOn.length === 0) r.dependsOn = originals.filter((id) => id !== r.id);
   drafts.push(...requirements);
@@ -314,13 +402,15 @@ export function draftChecklist(programme: Programme, today?: string): Task[] {
     source: { url: target.round?.sourceUrl ?? officialPortal(programme).url, checkedAt: target.round?.checkedAt },
     due: anchor,
     dueKind: anchor ? "official" : undefined,
-    dependsOn: requirements.filter((r) => r.kind === "document" && r.necessity === "required").map((r) => r.id),
+    dependsOn: requirements.filter((r) => r.kind === "document" && r.necessity === "required" && !r.later).map((r) => r.id),
   });
 
-  const route = getRoute(programme.routeId);
+  drafts.push(...schoolTasks(programme, options, suggestedDue, requirements, today));
+
+  const route = routeFor(programme, getUniversity(programme.universityId).country);
   drafts.push(
     ...route.steps.map((step): Draft => {
-      const due = planFrom && step.offsetDays !== undefined ? addDays(planFrom, Math.min(step.offsetDays, -SUBMIT_BUFFER_DAYS)) : undefined;
+      const when = routeStepDue(step, programme, planFrom, options.start);
       return {
         id: `route:${step.id}`,
         kind: "route",
@@ -328,10 +418,9 @@ export function draftChecklist(programme: Programme, today?: string): Task[] {
         why: "A usual step on this application route. Check whether it applies to your programme.",
         detail: step.detail,
         necessity: "guidance",
-        responsible: "student",
-        source: { url: route.url },
-        due,
-        dueKind: due ? "suggested" : undefined,
+        responsible: step.who ?? "student",
+        source: { url: stepSource(step, route, programme) },
+        ...when,
         dependsOn: [],
       };
     }),
@@ -341,14 +430,24 @@ export function draftChecklist(programme: Programme, today?: string): Task[] {
 
 /** By date; undated tasks that need an answer first, other undated ones last. Stable otherwise. */
 function sortTasks(tasks: Task[]) {
-  const key = (t: Task) => (t.kind === "confirm" ? "0" : (t.due ?? (t.kind === "submit" ? "9998" : t.kind === "route" ? "9999" : "9997")));
+  const key = (t: Task) => (t.kind === "confirm" ? "0" : (t.due ?? (t.kind === "submit" ? "9998" : t.kind === "route" || t.kind === "school" ? "9999" : "9997")));
   return tasks.sort((a, b) => key(a).localeCompare(key(b)));
 }
 
 export function tasksFor(state: StudentState, application: Application, today?: string): Task[] {
   const programme = getProgramme(application.programmeId);
   if (!programme) return [];
-  return applyProgress(draftChecklist(programme, today), state, application, targetRound(programme, today).round?.date);
+  return applyProgress(draftChecklist(programme, today, { grade: state.details.grade, start: application.startedAt }), state, application, targetRound(programme, today).round?.date);
+}
+
+/** Drops repeats of a school task that several applications share. */
+export function withoutRepeats(tasks: Task[]) {
+  const seen = new Set<string>();
+  return tasks.filter((t) => {
+    if (t.kind !== "school") return true;
+    if (seen.has(t.id)) return false;
+    return seen.add(t.id);
+  });
 }
 
 /** Adds the student's own statuses and notes to a checklist. */
@@ -374,7 +473,7 @@ export function applyProgress(draft: Task[], state: Pick<StudentState, "tasks" |
     }));
 
   return [...draft, ...saved].map((task) => {
-    const own = state.taskStates[`${pid}:${task.id}`];
+    const own = state.taskStates[taskKey(pid, task.id)];
     const before = Boolean(state.tasks[`${pid}:${task.id}`]) || (task.kind === "document" && !task.id.endsWith(":translation") && Boolean(task.detail && application.documents[task.detail]));
     let status: TaskStatus = own?.status ?? (before ? "completed" : task.status);
     // Only the student's submission confirmation completes this one.
@@ -387,7 +486,7 @@ export function applyProgress(draft: Task[], state: Pick<StudentState, "tasks" |
       note: own?.note,
       reason: own?.reason,
       updatedAt: task.kind === "submit" && submitted ? (application.submission?.confirmedAt ?? own?.updatedAt) : own?.updatedAt,
-      superseded: task.superseded || (submitted && !done && (task.kind === "confirm" || Boolean(task.due && anchor && task.due <= anchor))) || undefined,
+      superseded: task.superseded || (submitted && !done && task.kind !== "school" && (task.kind === "confirm" || Boolean(task.due && anchor && task.due <= anchor))) || undefined,
     };
   });
 }
@@ -418,9 +517,7 @@ export function isLate(task: Task, today: string) {
 }
 
 function openTasks(state: StudentState, today?: string) {
-  return state.applications
-    .filter(isOpenApplication)
-    .flatMap((a) => tasksFor(state, a, today).filter((t) => !t.done && !t.superseded));
+  return withoutRepeats(state.applications.filter(isOpenApplication).flatMap((a) => tasksFor(state, a, today))).filter((t) => !t.done && !t.superseded);
 }
 
 /** Open tasks due before today, oldest first. */
@@ -438,7 +535,7 @@ export function thisWeek(state: StudentState, today: string) {
     .sort((a, b) => a.due!.localeCompare(b.due!));
 }
 
-/** Open tasks with a suggested date, for the calendar. Official dates are listed as deadlines instead. */
+/** Open tasks with a date, for the calendar. The programme's own official dates are listed as deadlines instead. */
 export function datedTasks(state: StudentState, today?: string) {
-  return openTasks(state, today).filter((t) => t.due && t.dueKind === "suggested");
+  return openTasks(state, today).filter((t) => t.due && (t.dueKind === "suggested" || t.kind === "school" || t.kind === "route"));
 }

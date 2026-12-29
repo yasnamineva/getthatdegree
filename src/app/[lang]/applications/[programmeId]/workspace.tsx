@@ -3,9 +3,10 @@
 import Link from "@/components/link";
 import { RemindersPanel } from "@/components/reminders-panel";
 import { isSubmitted, statusLabel } from "@/lib/application-status";
-import { getProgramme } from "@/lib/catalog";
+import { getProgramme, getUniversity } from "@/lib/catalog";
 import { confirmedDates, openDates } from "@/lib/deadlines";
 import { formatDate } from "@/lib/format";
+import { routeFor } from "@/lib/routes";
 import { studentActions, useHydrated, useStudent, type Application } from "@/lib/student-store";
 import { isLate, isOpenApplication, officialPortal, progress, targetRound, tasksFor, type Task } from "@/lib/tasks";
 import { useToday } from "@/lib/use-today";
@@ -13,6 +14,8 @@ import { useLocale, useT } from "@/i18n/client";
 import { ConfirmedDates, OpenDates } from "../date-list";
 import { StatusSelect, useStatusChange } from "../status-select";
 import { TaskList } from "../task-list";
+import { Guardrails } from "@/components/guardrails";
+import { guardrailsFor } from "@/lib/guardrails";
 import { ProgrammeWarnings, ReviewPlan } from "./review";
 import { SubmitCheck } from "./submit-check";
 
@@ -111,13 +114,14 @@ function Started({ application, today }: { application: Application; today: stri
       </section>
 
       <ProgrammeWarnings programme={programme} today={today} />
+      <Guardrails items={guardrailsFor(state, today, programme.id)} />
 
       {!sent && isOpenApplication(application) && <SubmitCheck state={state} application={application} today={today} />}
 
       <Checklist
         title={t("For this programme")}
         lead={programme.record ? t("From the official pages. Tasks marked conditional apply only in some cases.") : t("We haven't confirmed this programme's requirements yet.")}
-        tasks={tasks.filter((x) => x.kind !== "route")}
+        tasks={tasks.filter((x) => x.kind !== "route" && x.kind !== "school")}
         all={tasks}
         today={today}
         onSubmitTask={() => askSubmission()}
@@ -142,12 +146,22 @@ function Started({ application, today }: { application: Application; today: stri
       )}
 
       <Checklist
-        title={t("General steps for this route")}
-        lead={t("Usual steps, not facts about this programme. Skip what doesn't apply.")}
+        title={t("Step by step: {route}", { route: t(routeFor(programme, getUniversity(programme.universityId).country).name) })}
+        lead={t("How this application system works, in order. Mark a step as not needed if it doesn't apply to your programme.")}
         tasks={tasks.filter((x) => x.kind === "route")}
         all={tasks}
         today={today}
       />
+
+      {tasks.some((x) => x.kind === "school") && (
+        <Checklist
+          title={t("At your school in Bulgaria")}
+          lead={t("Your maturas and diploma. These steps are the same for all your applications: tick them once.")}
+          tasks={tasks.filter((x) => x.kind === "school")}
+          all={tasks}
+          today={today}
+        />
+      )}
 
       <section className={cardClass}>
         <h2 className="font-serif text-2xl font-bold">{t("Confirmed dates")}</h2>

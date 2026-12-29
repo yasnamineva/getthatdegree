@@ -18,7 +18,7 @@ import { getField } from "@/lib/fields";
 import { feeRange } from "@/lib/finder";
 import { formatDate } from "@/lib/format";
 import { teachingLanguage } from "@/lib/matching";
-import { getRoute } from "@/lib/routes";
+import { routeFor } from "@/lib/routes";
 import { scholarshipsAt } from "@/lib/scholarships";
 import { NextDeadline } from "../../countries/[id]/next-deadline";
 
@@ -50,7 +50,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
   const locale = await getLocale();
   const list = programmes.filter((p) => p.universityId === id).sort((a, b) => Number(Boolean(b.record)) - Number(Boolean(a.record)));
   const country = getCountry(university.country);
-  const routes = [...new Set(list.map((p) => p.routeId))].map(getRoute);
+  const routes = [...new Set(list.map((p) => routeFor(p, university.country)))];
   const languages = [...new Set(list.flatMap((p) => (p.record && p.record.teachingLanguages.length === 0 ? [] : p.language.split(" / "))))];
   const range = feeRange(list);
   const eur = (n: number) => money(n, "EUR", locale);

@@ -6,7 +6,7 @@ import { getProgramme, getUniversity, languageTestName } from "@/lib/catalog";
 import { documentNeeds, documentTypes, isDocumentReady } from "@/lib/documents";
 import { meetsMinGrade } from "@/lib/grades";
 import type { Application, StudentState } from "@/lib/student-state";
-import { addDays, isLate, isOpenApplication, tasksFor } from "@/lib/tasks";
+import { addDays, diplomaComesLater, isLate, isOpenApplication, tasksFor } from "@/lib/tasks";
 import type { T } from "@/i18n/translate";
 import type { Programme } from "@/lib/types";
 import { checkLetter, countWords, formats, letterText } from "@/lib/writing";
@@ -201,7 +201,7 @@ export function checkApplication(state: StudentState, application: Application, 
 
   const tasks = tasksFor(state, application, today);
   // General guidance and the submission itself don't count against being ready to submit.
-  const left = tasks.filter((t) => !t.done && t.kind !== "route" && t.kind !== "submit" && !t.afterApplying);
+  const left = tasks.filter((t) => !t.done && t.kind !== "route" && t.kind !== "school" && t.kind !== "submit" && !t.afterApplying);
   // Any open required document or requirement means the application isn't ready.
   const required = left.filter((t) => t.necessity === "required" && (t.kind === "requirement" || t.kind === "document")).length;
   checks.push(
@@ -260,7 +260,9 @@ export function checkApplication(state: StudentState, application: Application, 
 
   const { needs } = documentNeeds(state);
   const mine = needs.filter((n) => n.sourced.some((x) => x.programme.id === p.id));
-  const notReady = mine.filter((n) => !isDocumentReady(state.documentStatus[n.id]));
+  // A pupil can't have the diploma ready before June, so its absence isn't a gap.
+  const later = diplomaComesLater(p, state.details.grade, deadline?.date);
+  const notReady = mine.filter((n) => !isDocumentReady(state.documentStatus[n.id]) && !(later && (n.id === "diploma" || n.id === "matura")));
   if (mine.length === 0) checks.push({ level: "warn", key: "Document list not confirmed: check the official page" });
   else checks.push(
     notReady.length === 0

@@ -9,6 +9,7 @@ import { getProgramme, getUniversity, programmeRegion } from "@/lib/catalog";
 import { applyStatus, type ApplicationOutcome, type Submission } from "@/lib/application-status";
 import type { OutcomeConsent, OutcomeReport } from "@/lib/outcomes";
 import type { DecisionWeights, OfferDetails } from "@/lib/offers";
+import { taskKey } from "@/lib/school-steps";
 import { completeState, emptyState, type DocumentStatus, type StudentState, type TaskState } from "@/lib/student-state";
 import type {
   ApplicationStatus,
@@ -172,7 +173,7 @@ export const studentActions = {
   setTask(programmeId: string, taskId: string, next: Omit<TaskState, "updatedAt">) {
     if (next.status === "not_applicable" && !next.reason?.trim()) return;
     const updatedAt = new Date().toISOString();
-    write((s) => ({ ...s, taskStates: { ...s.taskStates, [`${programmeId}:${taskId}`]: { ...next, updatedAt } } }));
+    write((s) => ({ ...s, taskStates: { ...s.taskStates, [taskKey(programmeId, taskId)]: { ...next, updatedAt } } }));
   },
   updateDetails(patch: Partial<ProfileDetails>) {
     write((s) => ({ ...s, details: { ...s.details, ...patch } }));

@@ -32,7 +32,8 @@ describe("draftChecklist", () => {
   it("invents no dates without a confirmed deadline", () => {
     for (const p of [withRecord(null), withRecord({}), withRecord({ dates: [date({ date: "2027-05-01", status: "estimated" })] }), withRecord({ dates: [date({ date: null, status: "unverified" })] })]) {
       const tasks = draftChecklist(p, today);
-      expect(tasks.filter((t) => t.due)).toEqual([]);
+      // The state maturas have their own official dates, whatever the programme.
+      expect(tasks.filter((t) => t.due && t.kind !== "school")).toEqual([]);
       const confirm = tasks.filter((t) => t.title === "Confirm the deadline");
       expect(confirm).toHaveLength(1);
       expect(confirm[0].source?.url).toMatch(/^https/);
@@ -52,7 +53,10 @@ describe("draftChecklist", () => {
 
   it("labels official and suggested dates", () => {
     expect(by("submit")).toMatchObject({ due: "2027-05-01", dueKind: "official", responsible: "student" });
-    expect(by("req:diploma")).toMatchObject({ due: "2027-04-17", dueKind: "suggested", format: "PDF", responsible: "school", necessity: "required" });
+    // Someone who already has the diploma can prepare it now; a pupil gets it in June.
+    const graduate = draftChecklist(p, today, { grade: 13 });
+    expect(by("req:diploma")).toMatchObject({ due: undefined, later: true });
+    expect(graduate.find((t) => t.id === "req:diploma")).toMatchObject({ due: "2027-04-17", dueKind: "suggested", format: "PDF", responsible: "school", necessity: "required" });
     expect(tasks.filter((t) => t.kind === "route").every((t) => t.necessity === "guidance" && t.dueKind !== "official")).toBe(true);
     // Suggestions always stay before the official date.
     expect(tasks.filter((t) => t.dueKind === "suggested").every((t) => t.due! < "2027-05-01")).toBe(true);
@@ -65,8 +69,11 @@ describe("draftChecklist", () => {
 
   it("orders translation after the original and submission after required documents", () => {
     expect(by("req:diploma:translation")).toMatchObject({ dependsOn: ["req:diploma"], responsible: "translator" });
-    expect(by("submit").dependsOn).toEqual(["req:diploma", "req:diploma:translation"]);
-    expect(waitingFor(by("submit"), tasks)).toHaveLength(2);
+    const graduate = draftChecklist(p, today, { grade: 13 });
+    const submit = graduate.find((t) => t.id === "submit")!;
+    expect(submit.dependsOn).toEqual(["req:diploma", "req:diploma:translation"]);
+    expect(waitingFor(submit, graduate)).toHaveLength(2);
+    expect(by("submit").dependsOn).toEqual([]);
   });
 
   it("asks to check a stale date again and names a source and owner for every item", () => {
@@ -103,7 +110,7 @@ describe("applyProgress", () => {
     expect(applyProgress(draft(), ticked, app).find((t) => t.id === "submit")!.done).toBe(false);
     const sent = applyProgress(draft(), completeState({}), { ...app, status: "submitted" }, "2027-05-01");
     expect(sent.find((t) => t.id === "submit")!.done).toBe(true);
-    expect(sent.some((t) => isLate(t, "2028-01-01"))).toBe(false);
+    expect(sent.some((t) => t.kind !== "school" && isLate(t, "2028-01-01"))).toBe(false);
   });
 
   it("leaves tasks that don't apply out of the count", () => {
@@ -199,7 +206,7 @@ describe("real records", () => {
   });
 
   it("adds a translation only when the source asks for one", () => {
-    const has = (id: string) => draftChecklist(get(id), today).filter((t) => t.responsible === "translator");
+    const has = (id: string) => draftChecklist(get(id), today).filter((t) => t.responsible === "translator" && t.kind !== "school");
     expect(has("kuleuven-philosophy")).toEqual([]);
     expect(has("mannheim-business")).toHaveLength(1);
     expect(has("tudelft-aerospace").every((t) => t.necessity === "conditional")).toBe(true);
@@ -219,7 +226,7 @@ describe("real records", () => {
         expect(new Set(tasks.map((t) => t.id)).size).toBe(tasks.length);
         const official = new Set((p.record?.dates ?? []).filter((d) => d.status === "confirmed").map((d) => d.date));
         for (const t of tasks) {
-          if (t.dueKind === "official") expect(official.has(t.due!)).toBe(true);
+          if (t.dueKind === "official" && t.kind !== "school" && t.kind !== "route") expect(official.has(t.due!)).toBe(true);
           if (t.dueKind === "suggested") expect(t.due! < targetRound(p, day).round!.date).toBe(true);
           expect(tasks.filter((x) => t.dependsOn.includes(x.id))).toHaveLength(t.dependsOn.length);
         }

@@ -13,12 +13,12 @@ export function isConfirmedDate(d: DateRecord) {
   return d.status === "confirmed" && d.date !== null && d.evidence.length > 0 && !d.conflict;
 }
 
-/** A confirmed official date, or ("task") a suggested date from the student's checklist. */
+/** A confirmed official date, an official date from the student's checklist ("step"), or a suggested one ("task"). */
 export type DeadlineItem = {
   id: string;
   label: string;
   date: string;
-  kind: DateType | "task";
+  kind: DateType | "step" | "task";
   /** What the date belongs to. For a scholarship: `scholarship-<id>` and its name. */
   programme: Pick<Programme, "id" | "name">;
   /** Page on this site that explains it; a programme's own page when missing. */
@@ -162,6 +162,7 @@ export const deadlineKindLabels: Record<DeadlineItem["kind"], string> = {
   selection: "Selection",
   decision: "Decision",
   enrolment: "Enrolment",
+  step: "Official date",
   task: "Suggested date",
 };
 
@@ -171,25 +172,28 @@ export function timeText(d: Pick<DeadlineItem, "time" | "timezone">, t: T) {
   return d.timezone ? `${t("time not stated")} (${d.timezone})` : t("time and time zone not stated");
 }
 
-/** Checklist tasks with a suggested date (see src/lib/tasks.ts) as calendar items. Titles are expected already translated. */
-export function taskItems(tasks: { id: string; programmeId: string; title: string; due?: string }[]): DeadlineItem[] {
+/** Dated checklist tasks (see src/lib/tasks.ts) as calendar items. Titles are expected already translated. */
+export function taskItems(tasks: { id: string; programmeId: string; title: string; due?: string; kind?: string; dueKind?: string; source?: { url: string; checkedAt?: string } }[]): DeadlineItem[] {
   return tasks.flatMap((task) => {
     const programme = getProgramme(task.programmeId);
     if (!programme || !task.due) return [];
+    const official = task.dueKind === "official";
+    const school = task.kind === "school";
     return [
       {
         id: task.id,
         label: task.title,
         date: task.due,
-        kind: "task" as const,
-        programme,
-        universityName: getUniversity(programme.universityId).name,
+        kind: official ? ("step" as const) : ("task" as const),
+        programme: school ? { id: programme.id, name: "At your school" } : programme,
+        href: `/applications/${programme.id}`,
+        universityName: school ? "Bulgaria" : getUniversity(programme.universityId).name,
         time: null,
         timezone: null,
         intake: programme.intake,
         applicantCategory: "",
-        sourceUrl: programme.sourceUrl,
-        checkedAt: null,
+        sourceUrl: task.source?.url ?? programme.sourceUrl,
+        checkedAt: (official && task.source?.checkedAt) || null,
       },
     ];
   });
@@ -226,10 +230,10 @@ export function toIcs(items: DeadlineItem[], stamp: string, t: T = (key, vars) =
     const description = own
       ? [t("Suggested by GetThatDegree as a safety buffer. Not an official deadline."), d.universityName, d.sourceUrl]
       : [
-          `${t(deadlineKindLabels[d.kind])} · ${d.universityName} · ${d.intake} · ${d.applicantCategory}`,
+          [t(deadlineKindLabels[d.kind]), d.universityName, d.intake, d.applicantCategory].filter(Boolean).join(" · "),
           timeText(d, t),
           ...(d.note ? [t(d.note)] : []),
-          t("Checked on {date}. Confirm on the official source: {url}", { date: d.checkedAt ?? "", url: d.sourceUrl }),
+          d.checkedAt ? t("Checked on {date}. Confirm on the official source: {url}", { date: d.checkedAt, url: d.sourceUrl }) : d.sourceUrl,
           ...(isStaleItem(d, stamp) ? [t("Checked more than a month ago: check it again.")] : []),
         ];
     return [

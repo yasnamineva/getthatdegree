@@ -29,7 +29,7 @@ export const stageLabels: Record<DepartureStage, { title: string; when: string }
 const common: DepartureItem[] = [
   { id: "accept", stage: "secure", title: "Accept the offer and pay any deposit", detail: "Reply by the date in the offer and decline the places you won't take.", href: "/offers" },
   { id: "conditions", stage: "secure", title: "Meet your conditions and send final results", detail: "Send your Matura results and diploma as soon as you have them. Universities set their own deadlines for this.", href: "/offers" },
-  { id: "diploma", stage: "paperwork", title: "Legalise and translate your diploma", detail: "Check whether the university needs an apostille, a certified translation or recognition of your diploma.", href: "/documents" },
+  { id: "diploma", stage: "paperwork", title: "Get your diploma ready for abroad", detail: "Check whether your country wants a translation, an apostille or recognition. Many EU countries need only a translation, so don't pay for more than that.", href: "/diploma-translation" },
   { id: "id", stage: "paperwork", title: "Check your passport or ID card", detail: "It should be valid for your whole first year. EU destinations accept the Bulgarian ID card." },
   { id: "originals", stage: "paperwork", title: "Pack originals and copies", detail: "Diploma, birth certificate, ID, translations and passport photos. Keep scans in the cloud as well." },
   { id: "card", stage: "money", title: "Set up a card that works abroad", detail: "Use a card without foreign-currency fees until you open a local account." },
@@ -37,6 +37,15 @@ const common: DepartureItem[] = [
   { id: "intro", stage: "arrive", title: "Join the introduction week", detail: "Register for the university's introduction programme and collect your student card." },
   { id: "community", stage: "arrive", title: "Find other Bulgarian students", detail: "Most cities have a Bulgarian student society. They're the quickest way to get local tips." },
 ];
+
+/** Bulgarian health insurance while studying abroad, from the tax agency's published answers. */
+const homeInsurance: DepartureItem = {
+  id: "home-insurance",
+  stage: "money",
+  title: "Keep your Bulgarian health insurance in order",
+  detail: "The state pays it for full-time students up to 26, abroad too. The National Revenue Agency needs a certificate from your university that shows the study period, translated into Bulgarian. If you work in another EU country, you are insured there instead. Ask the agency how to send the document.",
+  href: "https://nra.bg/wps/portal/nra/osiguryavane/zdravno-osiguryavane/studenti/",
+};
 
 const ehic: DepartureItem = {
   id: "ehic",
@@ -69,7 +78,7 @@ const byCountry: Record<string, DepartureItem[]> = {
   ],
   "united-kingdom": [
     { id: "cas", stage: "paperwork", title: "Get your CAS from the university", detail: "Once you meet your conditions, the university issues a Confirmation of Acceptance for Studies, which you need for the visa.", href: "https://www.gov.uk/student-visa" },
-    { id: "visa-uk", stage: "paperwork", title: "Apply for a Student visa", detail: "Bulgarians without settled or pre-settled status need one. You pay the visa fee and the Immigration Health Surcharge, and usually show funds held for 28 days.", href: "https://www.gov.uk/student-visa" },
+    { id: "visa-uk", stage: "paperwork", title: "Apply for a Student visa", detail: "Bulgarians without settled or pre-settled status need one. It costs £558 from outside the UK, plus the yearly health surcharge, and usually takes up to 3 weeks. Bulgarians normally don't have to send proof of money with the application, but you must have it and may be asked. Under 18 you also need your parents' written consent.", href: "https://www.gov.uk/student-visa" },
     { id: "halls", stage: "money", title: "Apply for university halls", detail: "Halls are often guaranteed for first-years who make the university their firm choice. Check the deadline.", href: "https://www.ucas.com/undergraduate/student-life/accommodation" },
     { id: "finance-uk", stage: "money", title: "Check your fee status and funding", detail: "Without settled or pre-settled status you'll usually pay international fees and won't qualify for UK student loans.", href: "https://www.ukcisa.org.uk/" },
   ],
@@ -126,7 +135,7 @@ const byCountry: Record<string, DepartureItem[]> = {
 const cardWorksIn = (countryId: string) => countryId !== "bulgaria" && (countryId === "switzerland" || getCountryById(countryId)?.euEea === true);
 
 export function departureChecklist(countryId: string): DepartureItem[] {
-  const items = [...common];
+  const items = countryId === "bulgaria" ? common : [...common, homeInsurance];
   if (cardWorksIn(countryId)) items.push(ehic);
   if (countryId === "bulgaria") return [...common.filter((i) => i.stage === "secure"), ...byCountry.bulgaria];
   return [...items, ...(byCountry[countryId] ?? [])];

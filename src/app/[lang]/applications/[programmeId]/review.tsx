@@ -4,7 +4,11 @@ import { useState } from "react";
 import Link from "@/components/link";
 import { PrimaryButton } from "@/components/form";
 import { Icon } from "@/components/icons";
+import { Guardrails } from "@/components/guardrails";
 import { VerificationBadge } from "@/components/ui";
+import { guardrailsFor } from "@/lib/guardrails";
+import { routeFor } from "@/lib/routes";
+import { getUniversity } from "@/lib/catalog";
 import { confirmedDates, openDates } from "@/lib/deadlines";
 import { formatDate } from "@/lib/format";
 import { canStartApplication, studentActions, useStudent } from "@/lib/student-store";
@@ -12,6 +16,7 @@ import { draftChecklist, targetRound, taskTitle, type Task } from "@/lib/tasks";
 import type { Programme } from "@/lib/types";
 import { useLocale, useT } from "@/i18n/client";
 import { ConfirmedDates, OpenDates } from "../date-list";
+import { alreadyExplained } from "@/lib/glossary";
 import { TaskFacts } from "../task-list";
 
 const card = "rounded-[18px] border border-line bg-background p-6";
@@ -49,8 +54,9 @@ export function ReviewPlan({ programme, today }: { programme: Programme; today: 
   const state = useStudent();
   const [read, setRead] = useState(false);
   const check = canStartApplication(state, programme.id);
-  const tasks = draftChecklist(programme, today);
-  const own = tasks.filter((x) => x.kind !== "route");
+  const tasks = draftChecklist(programme, today, { grade: state.details.grade, start: today });
+  const own = tasks.filter((x) => x.kind !== "route" && x.kind !== "school");
+  const school = tasks.filter((x) => x.kind === "school");
   const general = tasks.filter((x) => x.kind === "route");
   const dates = confirmedDates(programme)
     .filter((d) => d.date >= today)
@@ -83,6 +89,7 @@ export function ReviewPlan({ programme, today }: { programme: Programme; today: 
       </section>
 
       <ProgrammeWarnings programme={programme} today={today} />
+      <Guardrails items={guardrailsFor(state, today, programme.id, true)} />
 
       <section className={card}>
         <h2 className="font-serif text-2xl font-bold">{t("Confirmed dates")}</h2>
@@ -96,7 +103,13 @@ export function ReviewPlan({ programme, today }: { programme: Programme; today: 
       </section>
 
       <DraftTasks title={t("For this programme")} lead={programme.record ? t("From the official pages. Tasks marked conditional apply only in some cases.") : undefined} tasks={own} today={today} />
-      <DraftTasks title={t("General steps for this route")} lead={t("Usual steps, not facts about this programme. Skip what doesn't apply.")} tasks={general} today={today} />
+      <DraftTasks
+        title={t("Step by step: {route}", { route: t(routeFor(programme, getUniversity(programme.universityId).country).name) })}
+        lead={t("How this application system works, in order.")}
+        tasks={general}
+        today={today}
+      />
+      {school.length > 0 && <DraftTasks title={t("At your school in Bulgaria")} lead={t("Your maturas and diploma. These steps are the same for all your applications.")} tasks={school} today={today} />}
 
       <section className={card}>
         <h2 className="font-serif text-2xl font-bold">{t("Start this application")}</h2>
@@ -136,6 +149,7 @@ export function ReviewPlan({ programme, today }: { programme: Programme; today: 
 
 function DraftTasks({ title, lead, tasks, today }: { title: string; lead?: string; tasks: Task[]; today: string }) {
   const t = useT();
+  const explained = alreadyExplained(tasks.map((x) => (x.detail && x.detail !== x.title ? t(x.detail) : "")), useLocale());
   return (
     <section className={card}>
       <h2 className="font-serif text-2xl font-bold">
@@ -143,10 +157,10 @@ function DraftTasks({ title, lead, tasks, today }: { title: string; lead?: strin
       </h2>
       {lead && <p className="mt-1 text-sm text-muted">{lead}</p>}
       <ol className="mt-3 divide-y divide-line">
-        {tasks.map((task) => (
+        {tasks.map((task, i) => (
           <li key={task.id} className="py-4">
             <p className="font-semibold leading-snug">{taskTitle(task, t)}</p>
-            <TaskFacts task={task} today={today} />
+            <TaskFacts task={task} today={today} explained={explained[i]} />
           </li>
         ))}
       </ol>

@@ -19,7 +19,7 @@ import { compareWithProfile, type ComparisonStatus } from "@/lib/eligibility";
 import { effectiveDateStatus, type Evidence } from "@/lib/evidence";
 import { fields } from "@/lib/fields";
 import { tuitionFee } from "@/lib/records";
-import { getRoute } from "@/lib/routes";
+import { getRoute, routeFor } from "@/lib/routes";
 import { awardText, conditionsOf, deadlineOf, documentsOf, openToBulgarians, scholarships } from "@/lib/scholarships";
 import type { FieldId, LanguageTestId, Programme, ProfileDetails, StudyLevel } from "@/lib/types";
 
@@ -352,7 +352,7 @@ export function runAssistantTool(name: string, input: Record<string, unknown>, t
     case "get_programme": {
       const p = getProgramme(str(input.id) ?? "");
       if (!p) return fail("Unknown programme id. Use search_programmes first.");
-      const route = getRoute(p.routeId);
+      const route = routeFor(p, getUniversity(p.universityId).country);
       const r = p.record;
       const calculator = scoreFormulas.some((f) => f.programmeIds.includes(p.id)) ? `/score#${p.id}` : null;
       return {

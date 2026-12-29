@@ -3,6 +3,7 @@ import { Icon } from "@/components/icons";
 import { SidePhoto } from "@/components/side-photo";
 import { Rows } from "@/components/rows";
 import { AppHero } from "@/components/hero";
+import { WithTerms } from "@/components/terms";
 import { Container, CtaBand } from "@/components/ui";
 import { bulgarianSteps, formLabels } from "@/lib/documents";
 import { DocumentsPlanner } from "./documents-planner";
@@ -32,10 +33,10 @@ export default async function DocumentsPage() {
         <Container className="py-16 md:py-20">
           <h2 className="font-serif text-[28px] font-semibold leading-[1.3] md:text-[36px]">{t("From Bulgarian school papers to an accepted application")}</h2>
           <p className="mt-3 max-w-2xl text-white/75">
-            {t("The usual order, as general guidance. Get an apostille or a sworn translation only if the university or the issuing office asks for it.")}
+            {t("If you translate first and then need an apostille, you pay for a second translation.")}
           </p>
           <div className="mt-10 grid gap-10 md:grid-cols-[minmax(0,6fr)_minmax(0,5fr)] md:gap-16">
-            <Rows dark ordered items={bulgarianSteps.map((s) => ({ note: t(s.when), title: t(s.title), text: t(s.detail) }))} />
+            <Rows dark ordered items={bulgarianSteps.map((s) => ({ note: t(s.when), title: t(s.title), text: <WithTerms dark text={t(s.detail)} /> }))} />
             <div className="md:sticky md:top-28 md:self-start"><SidePhoto photo="translations-apostilles" className="h-[280px] md:h-[460px]" /></div>
           </div>
         </Container>
@@ -60,7 +61,7 @@ export default async function DocumentsPage() {
 
       <CtaBand
         title={t("Not sure about a document?")}
-        actions={[{ label: t("Write to us"), href: "/contact" }]}
+        actions={[{ label: t("Translation and apostille by country"), href: "/diploma-translation" }, { label: t("Write to us"), href: "/contact" }]}
       />
     </>
   );

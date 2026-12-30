@@ -1,0 +1,876 @@
+{
+ "from": "2025-12-01",
+ "to": "2026-11-30",
+ "readers": {
+  "sofia-university": {
+   "bg": 23851,
+   "en": 28348
+  },
+  "tu-sofia": {
+   "bg": 4825,
+   "en": 3259
+  },
+  "mu-plovdiv": {
+   "bg": 2524,
+   "en": 2958
+  },
+  "mu-sofia": {
+   "bg": 2667,
+   "en": 6128
+  },
+  "unwe": {
+   "bg": 14444,
+   "en": 11570
+  },
+  "aubg": {
+   "bg": 6844,
+   "en": 9153
+  },
+  "nbu": {
+   "bg": 7509,
+   "en": 4344
+  },
+  "unibit": {
+   "bg": 3394,
+   "en": 1023
+  },
+  "tu-varna": {
+   "bg": 1790,
+   "en": 2196
+  },
+  "uacg": {
+   "bg": 5513,
+   "en": 1841
+  },
+  "uctm": {
+   "bg": 1991,
+   "en": 763
+  },
+  "uni-ruse": {
+   "bg": 2970,
+   "en": 2238
+  },
+  "tu-gabrovo": {
+   "bg": 985,
+   "en": 1005
+  },
+  "mu-varna": {
+   "bg": 2462,
+   "en": 3571
+  },
+  "mu-pleven": {
+   "bg": 1045,
+   "en": 1987
+  },
+  "trakia": {
+   "bg": 2288,
+   "en": 1890
+  },
+  "ltu": {
+   "bg": 2047,
+   "en": 1125
+  },
+  "uni-plovdiv": {
+   "bg": 4824,
+   "en": 2590
+  },
+  "vtu": {
+   "bg": 6179,
+   "en": 3005
+  },
+  "swu": {
+   "bg": 5207,
+   "en": 4745
+  },
+  "ue-varna": {
+   "bg": 2335,
+   "en": 1682
+  },
+  "uni-burgas": {
+   "bg": 2029,
+   "en": 0
+  },
+  "uni-svishtov": {
+   "bg": 3857,
+   "en": 1295
+  },
+  "uva": {
+   "bg": 189,
+   "en": 55009
+  },
+  "tu-delft": {
+   "bg": 0,
+   "en": 69417
+  },
+  "leiden": {
+   "bg": 924,
+   "en": 94193
+  },
+  "rug": {
+   "bg": 957,
+   "en": 43074
+  },
+  "maastricht": {
+   "bg": 0,
+   "en": 27265
+  },
+  "eur": {
+   "bg": 0,
+   "en": 32102
+  },
+  "tue": {
+   "bg": 0,
+   "en": 26078
+  },
+  "tum": {
+   "bg": 392,
+   "en": 85168
+  },
+  "rwth": {
+   "bg": 0,
+   "en": 58896
+  },
+  "mannheim": {
+   "bg": 266,
+   "en": 16639
+  },
+  "constructor": {
+   "bg": 58,
+   "en": 17489
+  },
+  "univie": {
+   "bg": 2989,
+   "en": 77636
+  },
+  "tu-wien": {
+   "bg": 376,
+   "en": 23408
+  },
+  "wu": {
+   "bg": 662,
+   "en": 22618
+  },
+  "aarhus": {
+   "bg": 0,
+   "en": 41209
+  },
+  "dtu": {
+   "bg": 0,
+   "en": 26872
+  },
+  "cbs": {
+   "bg": 0,
+   "en": 17686
+  },
+  "edinburgh": {
+   "bg": 351,
+   "en": 223654
+  },
+  "ucl": {
+   "bg": 658,
+   "en": 352832
+  },
+  "kcl": {
+   "bg": 715,
+   "en": 262201
+  },
+  "oxford": {
+   "bg": 3805,
+   "en": 1007700
+  },
+  "cambridge": {
+   "bg": 3376,
+   "en": 693852
+  },
+  "manchester": {
+   "bg": 341,
+   "en": 146132
+  },
+  "glasgow": {
+   "bg": 354,
+   "en": 143447
+  },
+  "ual": {
+   "bg": 0,
+   "en": 51574
+  },
+  "tcd": {
+   "bg": 0,
+   "en": 248076
+  },
+  "ucd": {
+   "bg": 0,
+   "en": 92464
+  },
+  "bocconi": {
+   "bg": 0,
+   "en": 66046
+  },
+  "polimi": {
+   "bg": 363,
+   "en": 35535
+  },
+  "unibo": {
+   "bg": 3557,
+   "en": 242537
+  },
+  "ie": {
+   "bg": 0,
+   "en": 45192
+  },
+  "uc3m": {
+   "bg": 0,
+   "en": 42628
+  },
+  "upf": {
+   "bg": 0,
+   "en": 23103
+  },
+  "sciences-po": {
+   "bg": 328,
+   "en": 150892
+  },
+  "ku-leuven": {
+   "bg": 0,
+   "en": 96966
+  },
+  "lund": {
+   "bg": 234,
+   "en": 76110
+  },
+  "kth": {
+   "bg": 0,
+   "en": 70281
+  },
+  "helsinki": {
+   "bg": 158,
+   "en": 46968
+  },
+  "aalto": {
+   "bg": 0,
+   "en": 38090
+  },
+  "charles": {
+   "bg": 1718,
+   "en": 108177
+  },
+  "eth": {
+   "bg": 664,
+   "en": 212692
+  },
+  "ehl": {
+   "bg": 0,
+   "en": 10922
+  },
+  "umich": {
+   "bg": 376,
+   "en": 490501
+  },
+  "nyu": {
+   "bg": 640,
+   "en": 498369
+  },
+  "toronto": {
+   "bg": 114,
+   "en": 218792
+  },
+  "ubc": {
+   "bg": 730,
+   "en": 154083
+  },
+  "mcgill": {
+   "bg": 214,
+   "en": 292390
+  },
+  "melbourne": {
+   "bg": 0,
+   "en": 119293
+  },
+  "unsw": {
+   "bg": 0,
+   "en": 94211
+  },
+  "radboud": {
+   "bg": 0,
+   "en": 37726
+  },
+  "twente": {
+   "bg": 0,
+   "en": 26167
+  },
+  "utrecht": {
+   "bg": 260,
+   "en": 54615
+  },
+  "vu-amsterdam": {
+   "bg": 0,
+   "en": 35319
+  },
+  "wageningen": {
+   "bg": 0,
+   "en": 27113
+  },
+  "saxion": {
+   "bg": 0,
+   "en": 5468
+  },
+  "fontys": {
+   "bg": 380,
+   "en": 9764
+  },
+  "vub": {
+   "bg": 0,
+   "en": 23842
+  },
+  "warwick": {
+   "bg": 0,
+   "en": 151612
+  },
+  "bristol": {
+   "bg": 0,
+   "en": 117557
+  },
+  "birmingham": {
+   "bg": 192,
+   "en": 145712
+  },
+  "york": {
+   "bg": 253,
+   "en": 80695
+  },
+  "aberdeen": {
+   "bg": 342,
+   "en": 78646
+  },
+  "st-andrews": {
+   "bg": 459,
+   "en": 234300
+  },
+  "galway": {
+   "bg": 0,
+   "en": 39175
+  },
+  "ucc": {
+   "bg": 0,
+   "en": 51588
+  },
+  "gothenburg": {
+   "bg": 0,
+   "en": 23363
+  },
+  "malmo": {
+   "bg": 0,
+   "en": 7770
+  },
+  "uppsala": {
+   "bg": 238,
+   "en": 90555
+  },
+  "sdu": {
+   "bg": 0,
+   "en": 22138
+  },
+  "aalborg": {
+   "bg": 0,
+   "en": 16197
+  },
+  "lut": {
+   "bg": 0,
+   "en": 17300
+  },
+  "tampere": {
+   "bg": 0,
+   "en": 14270
+  },
+  "dit": {
+   "bg": 48,
+   "en": 5062
+  },
+  "modul": {
+   "bg": 0,
+   "en": 3836
+  },
+  "usi": {
+   "bg": 0,
+   "en": 10289
+  },
+  "epfl": {
+   "bg": 74,
+   "en": 82156
+  },
+  "vse": {
+   "bg": 0,
+   "en": 8896
+  },
+  "ctu": {
+   "bg": 178,
+   "en": 17149
+  },
+  "muni": {
+   "bg": 198,
+   "en": 21862
+  },
+  "polytechnique": {
+   "bg": 430,
+   "en": 83222
+  },
+  "tse": {
+   "bg": 0,
+   "en": 6377
+  },
+  "ieseg": {
+   "bg": 0,
+   "en": 7264
+  },
+  "hunimed": {
+   "bg": 0,
+   "en": 7756
+  },
+  "unicatt": {
+   "bg": 1534,
+   "en": 30588
+  },
+  "luiss": {
+   "bg": 0,
+   "en": 19971
+  },
+  "unipd": {
+   "bg": 669,
+   "en": 77583
+  },
+  "uam": {
+   "bg": 0,
+   "en": 14939
+  },
+  "shu": {
+   "bg": 3330,
+   "en": 1184
+  },
+  "au-plovdiv": {
+   "bg": 1976,
+   "en": 998
+  },
+  "vfu": {
+   "bg": 2628,
+   "en": 2284
+  },
+  "bfu": {
+   "bg": 1919,
+   "en": 1714
+  },
+  "nsa": {
+   "bg": 3338,
+   "en": 2871
+  },
+  "nvna": {
+   "bg": 4009,
+   "en": 2790
+  },
+  "uif": {
+   "bg": 2507,
+   "en": 0
+  },
+  "nha": {
+   "bg": 4569,
+   "en": 1418
+  },
+  "jagiellonian": {
+   "bg": 1428,
+   "en": 78817
+  },
+  "wroclaw-medical": {
+   "bg": 0,
+   "en": 2814
+  },
+  "agh": {
+   "bg": 0,
+   "en": 15318
+  },
+  "wroclaw-tech": {
+   "bg": 0,
+   "en": 7390
+  },
+  "warsaw-tech": {
+   "bg": 0,
+   "en": 14530
+  },
+  "sgh": {
+   "bg": 0,
+   "en": 7909
+  },
+  "vilnius": {
+   "bg": 90,
+   "en": 40187
+  },
+  "vilnius-tech": {
+   "bg": 0,
+   "en": 7348
+  },
+  "ktu": {
+   "bg": 0,
+   "en": 7669
+  },
+  "lsmu": {
+   "bg": 0,
+   "en": 3497
+  },
+  "semmelweis": {
+   "bg": 0,
+   "en": 17100
+  },
+  "corvinus": {
+   "bg": 0,
+   "en": 23400
+  },
+  "elte": {
+   "bg": 0,
+   "en": 47930
+  },
+  "pecs": {
+   "bg": 0,
+   "en": 17879
+  },
+  "debrecen": {
+   "bg": 136,
+   "en": 15186
+  },
+  "comenius": {
+   "bg": 269,
+   "en": 13301
+  },
+  "upjs": {
+   "bg": 0,
+   "en": 3621
+  },
+  "zagreb": {
+   "bg": 237,
+   "en": 20552
+  },
+  "rijeka": {
+   "bg": 40,
+   "en": 5147
+  },
+  "ljubljana": {
+   "bg": 240,
+   "en": 29394
+  },
+  "primorska": {
+   "bg": 0,
+   "en": 5230
+  },
+  "auth": {
+   "bg": 704,
+   "en": 28562
+  },
+  "nkua": {
+   "bg": 546,
+   "en": 38114
+  },
+  "unic": {
+   "bg": 0,
+   "en": 8492
+  },
+  "euc": {
+   "bg": 0,
+   "en": 6103
+  },
+  "umf-iasi": {
+   "bg": 0,
+   "en": 3576
+  },
+  "umf-cluj": {
+   "bg": 0,
+   "en": 5029
+  },
+  "umfcd": {
+   "bg": 0,
+   "en": 12903
+  },
+  "ubb": {
+   "bg": 0,
+   "en": 25859
+  },
+  "nova-ims": {
+   "bg": 0,
+   "en": 4141
+  },
+  "iseg": {
+   "bg": 0,
+   "en": 21765
+  },
+  "iscte": {
+   "bg": 0,
+   "en": 9703
+  },
+  "evora": {
+   "bg": 0,
+   "en": 5247
+  },
+  "catolica-lisbon": {
+   "bg": 73,
+   "en": 9080
+  },
+  "lusofona": {
+   "bg": 0,
+   "en": 4094
+  },
+  "um-malta": {
+   "bg": 164,
+   "en": 28906
+  },
+  "mcast": {
+   "bg": 0,
+   "en": 4100
+  },
+  "tartu": {
+   "bg": 426,
+   "en": 41798
+  },
+  "taltech": {
+   "bg": 47,
+   "en": 11285
+  },
+  "tallinn-university": {
+   "bg": 0,
+   "en": 8194
+  },
+  "ebs-tallinn": {
+   "bg": 0,
+   "en": 3901
+  },
+  "rsu": {
+   "bg": 0,
+   "en": 7061
+  },
+  "university-latvia": {
+   "bg": 0,
+   "en": 13794
+  },
+  "bi-norwegian": {
+   "bg": 0,
+   "en": 12697
+  },
+  "nhh": {
+   "bg": 0,
+   "en": 11456
+  },
+  "kristiania": {
+   "bg": 0,
+   "en": 3891
+  },
+  "fu-berlin": {
+   "bg": 0,
+   "en": 65805
+  },
+  "tu-berlin": {
+   "bg": 124,
+   "en": 37297
+  },
+  "uni-stuttgart": {
+   "bg": 129,
+   "en": 18119
+  },
+  "hsrw": {
+   "bg": 0,
+   "en": 6785
+  },
+  "fh-wien": {
+   "bg": 0,
+   "en": 1485
+  },
+  "mci": {
+   "bg": 0,
+   "en": 3003
+  },
+  "uibk": {
+   "bg": 0,
+   "en": 19947
+  },
+  "uantwerpen": {
+   "bg": 97,
+   "en": 16346
+  },
+  "bu": {
+   "bg": 734,
+   "en": 304028
+  },
+  "gatech": {
+   "bg": 0,
+   "en": 153852
+  },
+  "waterloo": {
+   "bg": 0,
+   "en": 140147
+  },
+  "monash": {
+   "bg": 0,
+   "en": 133739
+  },
+  "auckland": {
+   "bg": 0,
+   "en": 56236
+  },
+  "canterbury": {
+   "bg": 0,
+   "en": 55967
+  },
+  "aus": {
+   "bg": 0,
+   "en": 17559
+  },
+  "khalifa": {
+   "bg": 0,
+   "en": 19610
+  },
+  "sabanci": {
+   "bg": 0,
+   "en": 11503
+  },
+  "metu": {
+   "bg": 195,
+   "en": 36053
+  },
+  "via": {
+   "bg": 53,
+   "en": 32
+  },
+  "via-animation": {
+   "bg": 0,
+   "en": 2667
+  }
+ },
+ "students": {
+  "Australia": {
+   "year": 2024,
+   "count": 24
+  },
+  "Austria": {
+   "year": 2024,
+   "count": 1370
+  },
+  "Belgium": {
+   "year": 2024,
+   "count": 215
+  },
+  "Canada": {
+   "year": 2024,
+   "count": 39
+  },
+  "Croatia": {
+   "year": 2024,
+   "count": 11
+  },
+  "Cyprus": {
+   "year": 2024,
+   "count": 46
+  },
+  "Czech Republic": {
+   "year": 2024,
+   "count": 114
+  },
+  "Denmark": {
+   "year": 2024,
+   "count": 268
+  },
+  "Estonia": {
+   "year": 2024,
+   "count": 6
+  },
+  "Finland": {
+   "year": 2024,
+   "count": 78
+  },
+  "France": {
+   "year": 2024,
+   "count": 619
+  },
+  "Germany": {
+   "year": 2024,
+   "count": 5013
+  },
+  "Greece": {
+   "year": 2024,
+   "count": 253
+  },
+  "Hungary": {
+   "year": 2024,
+   "count": 42
+  },
+  "Ireland": {
+   "year": 2022,
+   "count": 60
+  },
+  "Italy": {
+   "year": 2024,
+   "count": 571
+  },
+  "Latvia": {
+   "year": 2024,
+   "count": 4
+  },
+  "Lithuania": {
+   "year": 2024,
+   "count": 1
+  },
+  "Malta": {
+   "year": 2023,
+   "count": 23
+  },
+  "Netherlands": {
+   "year": 2019,
+   "count": 2994
+  },
+  "New Zealand": {
+   "year": 2024,
+   "count": 3
+  },
+  "Norway": {
+   "year": 2024,
+   "count": 38
+  },
+  "Poland": {
+   "year": 2024,
+   "count": 40
+  },
+  "Portugal": {
+   "year": 2024,
+   "count": 20
+  },
+  "Romania": {
+   "year": 2024,
+   "count": 124
+  },
+  "Slovakia": {
+   "year": 2024,
+   "count": 16
+  },
+  "Slovenia": {
+   "year": 2024,
+   "count": 19
+  },
+  "Spain": {
+   "year": 2024,
+   "count": 523
+  },
+  "Sweden": {
+   "year": 2024,
+   "count": 138
+  },
+  "Switzerland": {
+   "year": 2024,
+   "count": 229
+  },
+  "Turkey": {
+   "year": 2024,
+   "count": 5645
+  },
+  "United Kingdom": {
+   "year": 2024,
+   "count": 1545
+  },
+  "United States": {
+   "year": 2023,
+   "count": 490
+  }
+ }
+}

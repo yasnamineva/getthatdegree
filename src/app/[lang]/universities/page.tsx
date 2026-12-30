@@ -9,6 +9,7 @@ import { Container, Notice } from "@/components/ui";
 import { countries, programmes, universities } from "@/lib/catalog";
 import { getCountry } from "@/lib/countries";
 import { fields } from "@/lib/fields";
+import { byPopularity } from "@/lib/popularity";
 import { Finder } from "./finder";
 
 export async function generateMetadata(): Promise<Metadata> {
@@ -63,7 +64,7 @@ export default async function UniversitiesPage() {
                   {facts ? <Link href={`/countries/${facts.id}`} className="hover:text-primary">{t(name)}</Link> : t(name)}
                 </h3>
                 <ul className="mt-2">
-                  {universities.filter((u) => u.country === name).map((u) => (
+                  {universities.filter((u) => u.country === name).sort(byPopularity).map((u) => (
                     <li key={u.id}>
                       <Link href={`/universities/${u.id}`} className="block py-1.5 text-sm hover:text-primary hover:underline">{uniName(u.name, t)}</Link>
                     </li>

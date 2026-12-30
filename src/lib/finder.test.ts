@@ -1,8 +1,10 @@
 import { formatYears } from "@/lib/format";
 import bg from "@/i18n/bg";
 import { subjects, subjectsOf } from "@/lib/subjects";
+import { popularityOf } from "@/lib/popularity";
+import articles from "../../scripts/lib/popularity-articles.json";
 import { describe, expect, it } from "vitest";
-import { getUniversity, programmes } from "@/lib/catalog";
+import { getUniversity, programmes, universities } from "@/lib/catalog";
 import { elsewhereOnly, scholarships, scholarshipsAt } from "@/lib/scholarships";
 import { activeCount, countryCounts, feeRange, findProgrammes, groupByUniversity, noFilters, readFilters, similarProgrammes, startOf, subjectCounts, writeFilters, type FinderContext, type Filters } from "@/lib/finder";
 
@@ -12,12 +14,17 @@ const unclearCount = () => programmes.filter((p) => startOf(p).season === null).
 const ids = (f: Partial<Filters>, c = ctx) => find(f, c).results.map((p) => p.id);
 
 describe("finder", () => {
-  it("returns everything without filters, sourced programmes first", () => {
+  it("returns everything without filters, the most popular universities first", () => {
     const { results, unconfirmed } = find({});
     expect(results).toHaveLength(programmes.length);
     expect(unconfirmed).toBe(0);
-    const withRecord = results.filter((p) => p.record).length;
-    expect(results.slice(0, withRecord).every((p) => p.record)).toBe(true);
+    const order = results.map((p) => popularityOf(getUniversity(p.universityId)));
+    expect(order).toEqual([...order].sort((a, b) => b - a));
+    expect(results[0].universityId).toBe("sofia-university");
+  });
+
+  it("has looked for a Wikipedia article for every university", () => {
+    expect(universities.filter((u) => !(u.id in articles)).map((u) => u.id)).toEqual([]);
   });
 
   it("matches every word, in any order, in either language, ignoring accents", () => {

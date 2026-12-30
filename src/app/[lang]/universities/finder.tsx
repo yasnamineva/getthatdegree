@@ -46,7 +46,7 @@ const PAGE = 20;
 const MAX_COMPARE = 4;
 
 const sortLabels: Record<Sort, string> = {
-  official: "Official information first",
+  popular: "Most popular",
   fit: "Best match for you",
   fee: "Lowest fee",
   deadline: "Nearest deadline",
@@ -314,6 +314,12 @@ export function Finder({ countries, fields }: Props) {
             )}
           </div>
 
+          {filters.sort === "popular" && total > 1 && (
+            <p className="mt-3 text-sm text-muted">
+              {t("By interest from Bulgaria. Popular doesn't mean better.")}{" "}
+              <Link href="/independence#order" className="font-semibold text-primary underline underline-offset-2">{t("How we order the list")}</Link>
+            </p>
+          )}
           {filters.sort === "fit" && hydrated && !personal && (
             <p className="mt-4 rounded-[12px] border border-primary/30 bg-primary/5 px-4 py-3 text-sm">
               {t("To sort by match, we need to know what you're looking for.")}{" "}

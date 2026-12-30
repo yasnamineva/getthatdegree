@@ -16,6 +16,7 @@ import { costsMeta, livingCost } from "@/lib/costs";
 import { getCountry } from "@/lib/countries";
 import { getField } from "@/lib/fields";
 import { feeRange } from "@/lib/finder";
+import { byPopularity } from "@/lib/popularity";
 import { formatDate } from "@/lib/format";
 import { teachingLanguage } from "@/lib/matching";
 import { routeFor } from "@/lib/routes";
@@ -57,7 +58,7 @@ export default async function UniversityPage({ params }: PageProps<"/[lang]/univ
   const living = livingCost(university.city, university.country);
   const funding = scholarshipsAt(id, university.country, [...new Set(list.map((p) => p.level))]).slice(0, 4);
   const officialFunding = [...new Set(list.map((p) => p.record?.scholarshipsUrl).filter((url) => typeof url === "string"))];
-  const nearby = universities.filter((u) => u.country === university.country && u.id !== id).slice(0, 6);
+  const nearby = universities.filter((u) => u.country === university.country && u.id !== id).sort(byPopularity).slice(0, 6);
 
   const facts: [string, ReactNode][] = [
     [t("City"), t(university.city)],

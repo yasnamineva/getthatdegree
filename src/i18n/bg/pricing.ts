@@ -101,16 +101,16 @@ const pricing: Messages = {
   "How results are ordered": "Как подреждаме резултатите",
   "No payment plays a part in any of these lists.": "Плащания не участват в нито един от тези списъци.",
   "University search": "Търсене на университети",
-  "Programmes whose official pages we have read come first. The rest of the order is simply the order in our catalogue. You can sort by fee, deadline, name or fit instead. When a fee or date is unknown, it goes last.":
-    "Първо са програмите, чиито официални страници сме прочели. Останалият ред е просто редът в каталога ни. Можете да подредите и по такса, срок, име или съвпадение. Програмите с неизвестна такса или дата отиват накрая.",
+  "First come the universities that get the most interest from Bulgaria. We count how often their Bulgarian Wikipedia article was opened in 12 months. For universities abroad we add the English article, which counts more the more Bulgarians study in that country, according to UNESCO. You can sort by fee, deadline, name or fit instead. When a fee or date is unknown, it goes last.":
+    "Първо са университетите, към които има най-голям интерес от България. Броим колко пъти за 12 месеца е отваряна статията за тях в българската Уикипедия. За университетите в чужбина добавяме и английската статия, която тежи толкова повече, колкото повече българи учат в тази държава по данни на ЮНЕСКО. Можете да подредите и по такса, срок, име или съвпадение. Програмите с неизвестна такса или дата отиват накрая.",
   "First comes the fit label, from strong fit to not matching now. Within a label we add up points for subject, school results, language, budget, place and dates. If cost is your priority, budget counts double. Ties go to English-taught programmes if you asked for them, then to the lower yearly cost, then to the name.":
     "Първо гледаме съвпадението: от силно до несъвпадащо в момента. При еднакво съвпадение събираме точки за специалност, училищни резултати, език, бюджет, място и дати. Ако цената е приоритет, бюджетът се брои двойно. При равенство напред са програмите на английски, ако сте ги поискали, после тези с по-ниски годишни разходи, а накрая решава името.",
   "It searches the same catalogue. The closest match to your words comes first, then the lower known fee, then the name.":
     "Търси в същия каталог. Първо е най-близкото до думите ви, после по-ниската известна такса, после името.",
   "Examples on the home page": "Примерите на началната страница",
   "Our team picks the countries shown there. They are examples, not a ranking.": "Екипът ни избира държавите там. Те са примери, а не класация.",
-  "This order has a weak spot: a good programme can appear lower because we haven't read its official pages yet. And no list here ranks how good a university is.":
-    "Този ред има слабо място: добра програма може да е по-назад, защото още не сме прочели официалните ѝ страници. И нито един списък тук не показва колко добър е един университет.",
+  "This order has a weak spot: a small university can be excellent and still appear low, because few people look it up. And no list here ranks how good a university is.":
+    "Този ред има слабо място: малък университет може да е отличен и пак да е по-назад, защото малко хора го търсят. И нито един списък тук не показва колко добър е един университет.",
   "How agencies are paid": "Как се плаща на агенциите",
   "Some agencies are free for families because universities pay them. The Bulgarian agency UNIFY says this openly: its services are free for students applying to the universities it represents, and those universities pay it.":
     "Някои агенции са безплатни за семействата, защото им плащат университетите. Българската агенция UNIFY го казва открито: услугите ѝ са безплатни за кандидатите в университетите, които представлява, а тези университети ѝ плащат.",

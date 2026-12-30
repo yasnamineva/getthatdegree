@@ -12,7 +12,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 // A public promise: change it together with the terms, and update the date.
-const policyDate = "2026-12-24";
+const policyDate = "2026-12-30";
 const unifyPage = "https://www.unify.bg/blog/unify-bezplatno-kandidatstvane-v-Holandia";
 
 const refused = [
@@ -28,7 +28,7 @@ const refused = [
 const orders = [
   {
     title: "University search",
-    text: "Programmes whose official pages we have read come first. The rest of the order is simply the order in our catalogue. You can sort by fee, deadline, name or fit instead. When a fee or date is unknown, it goes last.",
+    text: "First come the universities that get the most interest from Bulgaria. We count how often their Bulgarian Wikipedia article was opened in 12 months. For universities abroad we add the English article, which counts more the more Bulgarians study in that country, according to UNESCO. You can sort by fee, deadline, name or fit instead. When a fee or date is unknown, it goes last.",
   },
   {
     title: "University Wizard",
@@ -87,7 +87,7 @@ export default async function IndependencePage() {
         </section>
       </Container>
 
-      <section className="bg-sand">
+      <section id="order" className="scroll-mt-24 bg-sand">
         <Container className="py-16 md:py-20">
           <SectionHeading title={t("How results are ordered")} lead={t("No payment plays a part in any of these lists.")} />
           <dl className="mt-10 grid gap-x-12 gap-y-8 md:grid-cols-2">
@@ -99,7 +99,7 @@ export default async function IndependencePage() {
             ))}
           </dl>
           <p className="mt-10 max-w-2xl leading-[1.6]">
-            {t("This order has a weak spot: a good programme can appear lower because we haven't read its official pages yet. And no list here ranks how good a university is.")}
+            {t("This order has a weak spot: a small university can be excellent and still appear low, because few people look it up. And no list here ranks how good a university is.")}
           </p>
         </Container>
       </section>

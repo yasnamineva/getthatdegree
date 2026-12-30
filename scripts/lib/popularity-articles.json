@@ -1,0 +1,645 @@
+{
+ "sofia-university": {
+  "bg": "Софийски университет",
+  "en": "Sofia University"
+ },
+ "tu-sofia": {
+  "bg": "Технически университет – София",
+  "en": "Technical University, Sofia"
+ },
+ "mu-plovdiv": {
+  "bg": "Медицински университет (Пловдив)",
+  "en": "Plovdiv Medical University"
+ },
+ "mu-sofia": {
+  "bg": "Медицински университет – София",
+  "en": "Medical University, Sofia"
+ },
+ "unwe": {
+  "bg": "Университет за национално и световно стопанство",
+  "en": "University of National and World Economy"
+ },
+ "aubg": {
+  "bg": "Американски университет в България",
+  "en": "American University in Bulgaria"
+ },
+ "nbu": {
+  "bg": "Нов български университет",
+  "en": "New Bulgarian University"
+ },
+ "unibit": {
+  "bg": "Университет по библиотекознание и информационни технологии",
+  "en": "University of Library Studies and Information Technologies"
+ },
+ "tu-varna": {
+  "bg": "Технически университет – Варна",
+  "en": "Technical University of Varna"
+ },
+ "uacg": {
+  "bg": "Университет по архитектура, строителство и геодезия",
+  "en": "University of Architecture, Civil Engineering and Geodesy"
+ },
+ "uctm": {
+  "bg": "Химикотехнологичен и металургичен университет",
+  "en": "University of Chemical Technology and Metallurgy"
+ },
+ "uni-ruse": {
+  "bg": "Русенски университет",
+  "en": "University of Ruse"
+ },
+ "tu-gabrovo": {
+  "bg": "Технически университет – Габрово",
+  "en": "Technical University of Gabrovo"
+ },
+ "mu-varna": {
+  "bg": "Медицински университет (Варна)",
+  "en": "Medical University of Varna"
+ },
+ "mu-pleven": {
+  "bg": "Медицински университет (Плевен)",
+  "en": "Medical University Pleven"
+ },
+ "trakia": {
+  "bg": "Тракийски университет",
+  "en": "Trakia University"
+ },
+ "ltu": {
+  "bg": "Лесотехнически университет",
+  "en": "University of Forestry, Sofia"
+ },
+ "uni-plovdiv": {
+  "bg": "Пловдивски университет",
+  "en": "Plovdiv University \"Paisii Hilendarski\""
+ },
+ "vtu": {
+  "bg": "Великотърновски университет",
+  "en": "Veliko Tarnovo University"
+ },
+ "swu": {
+  "bg": "Югозападен университет",
+  "en": "South-West University \"Neofit Rilski\""
+ },
+ "ue-varna": {
+  "bg": "Икономически университет – Варна",
+  "en": "University of Economics Varna"
+ },
+ "uni-burgas": {
+  "bg": "Университет „Проф. д-р Асен Златаров“"
+ },
+ "uni-svishtov": {
+  "bg": "Стопанска академия „Димитър А. Ценов“",
+  "en": "D. A. Tsenov Academy of Economics"
+ },
+ "uva": {
+  "bg": "Амстердамски университет",
+  "en": "University of Amsterdam"
+ },
+ "tu-delft": {
+  "en": "Delft University of Technology"
+ },
+ "leiden": {
+  "bg": "Лайденски университет",
+  "en": "Leiden University"
+ },
+ "rug": {
+  "bg": "Гронингенски университет",
+  "en": "University of Groningen"
+ },
+ "maastricht": {
+  "en": "Maastricht University"
+ },
+ "eur": {
+  "en": "Erasmus University Rotterdam"
+ },
+ "tue": {
+  "en": "Eindhoven University of Technology"
+ },
+ "tum": {
+  "bg": "Мюнхенски технически университет",
+  "en": "Technical University of Munich"
+ },
+ "rwth": {
+  "en": "RWTH Aachen University"
+ },
+ "mannheim": {
+  "bg": "Манхаймски университет",
+  "en": "University of Mannheim"
+ },
+ "constructor": {
+  "bg": "Университет „Якобс“ в Бремен",
+  "en": "Constructor University"
+ },
+ "univie": {
+  "bg": "Виенски университет",
+  "en": "University of Vienna"
+ },
+ "tu-wien": {
+  "bg": "Виенски технически университет",
+  "en": "TU Wien"
+ },
+ "wu": {
+  "bg": "Виенски икономически университет",
+  "en": "Vienna University of Economics and Business"
+ },
+ "aarhus": {
+  "en": "Aarhus University"
+ },
+ "dtu": {
+  "en": "Technical University of Denmark"
+ },
+ "cbs": {
+  "en": "Copenhagen Business School"
+ },
+ "edinburgh": {
+  "bg": "Единбургски университет",
+  "en": "University of Edinburgh"
+ },
+ "ucl": {
+  "bg": "Лондонски университетски колеж",
+  "en": "University College London"
+ },
+ "kcl": {
+  "bg": "Кралски колеж Лондон",
+  "en": "King's College London"
+ },
+ "oxford": {
+  "bg": "Оксфордски университет",
+  "en": "University of Oxford"
+ },
+ "cambridge": {
+  "bg": "Кеймбриджки университет",
+  "en": "University of Cambridge"
+ },
+ "manchester": {
+  "bg": "Манчестърски университет",
+  "en": "University of Manchester"
+ },
+ "glasgow": {
+  "bg": "Глазгоуски университет",
+  "en": "University of Glasgow"
+ },
+ "ual": {
+  "en": "University of the Arts London"
+ },
+ "tcd": {
+  "en": "Trinity College Dublin"
+ },
+ "ucd": {
+  "en": "University College Dublin"
+ },
+ "bocconi": {
+  "bg": "Университет „Бокони“",
+  "en": "Bocconi University"
+ },
+ "polimi": {
+  "bg": "Миланска политехника",
+  "en": "Polytechnic University of Milan"
+ },
+ "unibo": {
+  "bg": "Болонски университет",
+  "en": "University of Bologna"
+ },
+ "ie": {
+  "en": "IE University"
+ },
+ "uc3m": {
+  "en": "Charles III University of Madrid"
+ },
+ "upf": {
+  "en": "Pompeu Fabra University"
+ },
+ "sciences-po": {
+  "bg": "Институт за политически науки в Париж",
+  "en": "Sciences Po"
+ },
+ "ku-leuven": {
+  "en": "KU Leuven"
+ },
+ "lund": {
+  "bg": "Лундски университет",
+  "en": "Lund University"
+ },
+ "kth": {
+  "en": "KTH Royal Institute of Technology"
+ },
+ "helsinki": {
+  "bg": "Хелзинкски университет",
+  "en": "University of Helsinki"
+ },
+ "aalto": {
+  "en": "Aalto University"
+ },
+ "charles": {
+  "bg": "Карлов университет",
+  "en": "Charles University"
+ },
+ "eth": {
+  "bg": "Швейцарски федерален технологичен институт в Цюрих",
+  "en": "ETH Zurich"
+ },
+ "ehl": {
+  "en": "École hôtelière de Lausanne"
+ },
+ "umich": {
+  "bg": "Мичигански университет",
+  "en": "University of Michigan"
+ },
+ "nyu": {
+  "bg": "Нюйоркски университет",
+  "en": "New York University"
+ },
+ "toronto": {
+  "bg": "Университет на Торонто",
+  "en": "University of Toronto"
+ },
+ "ubc": {
+  "bg": "Университет на Британска Колумбия",
+  "en": "University of British Columbia"
+ },
+ "mcgill": {
+  "bg": "Университет „Макгил“",
+  "en": "McGill University"
+ },
+ "melbourne": {
+  "en": "University of Melbourne"
+ },
+ "unsw": {
+  "en": "University of New South Wales"
+ },
+ "radboud": {
+  "en": "Radboud University Nijmegen"
+ },
+ "twente": {
+  "en": "University of Twente"
+ },
+ "utrecht": {
+  "bg": "Утрехтски университет",
+  "en": "Utrecht University"
+ },
+ "vu-amsterdam": {
+  "en": "Vrije Universiteit Amsterdam"
+ },
+ "wageningen": {
+  "en": "Wageningen University & Research"
+ },
+ "saxion": {
+  "en": "Saxion University of Applied Sciences"
+ },
+ "fontys": {
+  "bg": "Фонтис",
+  "en": "Fontys University of Applied Sciences"
+ },
+ "vub": {
+  "en": "Vrije Universiteit Brussel"
+ },
+ "warwick": {
+  "en": "University of Warwick"
+ },
+ "bristol": {
+  "en": "University of Bristol"
+ },
+ "birmingham": {
+  "bg": "Бирмингамски университет",
+  "en": "University of Birmingham"
+ },
+ "york": {
+  "bg": "Йоркски университет",
+  "en": "University of York"
+ },
+ "aberdeen": {
+  "bg": "Абърдийнски университет",
+  "en": "University of Aberdeen"
+ },
+ "st-andrews": {
+  "bg": "Университет на Сейнт Андрюс",
+  "en": "University of St Andrews"
+ },
+ "galway": {
+  "en": "University of Galway"
+ },
+ "ucc": {
+  "en": "University College Cork"
+ },
+ "gothenburg": {
+  "en": "University of Gothenburg"
+ },
+ "malmo": {
+  "en": "Malmö University"
+ },
+ "uppsala": {
+  "bg": "Упсалски университет",
+  "en": "Uppsala University"
+ },
+ "sdu": {
+  "en": "University of Southern Denmark"
+ },
+ "aalborg": {
+  "en": "Aalborg University"
+ },
+ "lut": {
+  "en": "LUT University"
+ },
+ "tampere": {
+  "en": "Tampere University"
+ },
+ "dit": {
+  "bg": "Дегендорфски университет за приложни науки",
+  "en": "Deggendorf Institute of Technology"
+ },
+ "modul": {
+  "en": "Modul University Vienna"
+ },
+ "usi": {
+  "en": "Università della Svizzera italiana"
+ },
+ "epfl": {
+  "bg": "Федерално политехническо училище в Лозана",
+  "en": "École Polytechnique Fédérale de Lausanne"
+ },
+ "vse": {
+  "en": "Prague University of Economics and Business"
+ },
+ "ctu": {
+  "bg": "Чешко висше техническо училище в Прага",
+  "en": "Czech Technical University in Prague"
+ },
+ "muni": {
+  "bg": "Масариков университет",
+  "en": "Masaryk University"
+ },
+ "polytechnique": {
+  "bg": "Екол политекник",
+  "en": "École polytechnique"
+ },
+ "tse": {
+  "en": "Toulouse School of Economics"
+ },
+ "ieseg": {
+  "en": "IÉSEG School of Management"
+ },
+ "hunimed": {
+  "en": "Humanitas University"
+ },
+ "unicatt": {
+  "bg": "Католически университет на Светото сърце",
+  "en": "Università Cattolica del Sacro Cuore"
+ },
+ "luiss": {
+  "en": "Luiss University"
+ },
+ "unipd": {
+  "bg": "Падуански университет",
+  "en": "University of Padua"
+ },
+ "uam": {
+  "en": "Autonomous University of Madrid"
+ },
+ "shu": {
+  "bg": "Шуменски университет",
+  "en": "Shumen University"
+ },
+ "au-plovdiv": {
+  "bg": "Аграрен университет",
+  "en": "Agricultural University of Plovdiv"
+ },
+ "vfu": {
+  "bg": "Варненски свободен университет",
+  "en": "Varna Free University"
+ },
+ "bfu": {
+  "bg": "Бургаски свободен университет",
+  "en": "Burgas Free University"
+ },
+ "nsa": {
+  "bg": "Национална спортна академия",
+  "en": "National Sports Academy \"Vasil Levski\""
+ },
+ "nvna": {
+  "bg": "Висше военноморско училище (Варна)",
+  "en": "Nikola Vaptsarov Naval Academy"
+ },
+ "uif": {
+  "bg": "Висше училище по застраховане и финанси"
+ },
+ "nha": {
+  "bg": "Национална художествена академия",
+  "en": "National Academy of Art"
+ },
+ "jagiellonian": {
+  "bg": "Ягелонски университет",
+  "en": "Jagiellonian University"
+ },
+ "wroclaw-medical": {
+  "en": "Wrocław Medical University"
+ },
+ "agh": {
+  "en": "AGH University of Kraków"
+ },
+ "wroclaw-tech": {
+  "en": "Wrocław University of Science and Technology"
+ },
+ "warsaw-tech": {
+  "en": "Warsaw University of Technology"
+ },
+ "sgh": {
+  "en": "SGH Warsaw School of Economics"
+ },
+ "vilnius": {
+  "bg": "Вилнюски университет",
+  "en": "Vilnius University"
+ },
+ "vilnius-tech": {
+  "en": "Vilnius Gediminas Technical University"
+ },
+ "ktu": {
+  "en": "Kaunas University of Technology"
+ },
+ "lsmu": {
+  "en": "Lithuanian University of Health Sciences"
+ },
+ "semmelweis": {
+  "en": "Semmelweis University"
+ },
+ "corvinus": {
+  "en": "Corvinus University of Budapest"
+ },
+ "elte": {
+  "en": "Eötvös Loránd University"
+ },
+ "pecs": {
+  "en": "University of Pécs"
+ },
+ "debrecen": {
+  "bg": "Дебреценски университет",
+  "en": "University of Debrecen"
+ },
+ "comenius": {
+  "bg": "Университет „Коменски“",
+  "en": "Comenius University"
+ },
+ "upjs": {
+  "en": "Pavol Jozef Šafárik University"
+ },
+ "zagreb": {
+  "bg": "Загребски университет",
+  "en": "University of Zagreb"
+ },
+ "rijeka": {
+  "bg": "Университет на Риека",
+  "en": "University of Rijeka"
+ },
+ "ljubljana": {
+  "bg": "Люблянски университет",
+  "en": "University of Ljubljana"
+ },
+ "primorska": {
+  "en": "University of Primorska"
+ },
+ "auth": {
+  "bg": "Солунски университет",
+  "en": "Aristotle University of Thessaloniki"
+ },
+ "nkua": {
+  "bg": "Атински университет",
+  "en": "National and Kapodistrian University of Athens"
+ },
+ "unic": {
+  "en": "University of Nicosia"
+ },
+ "euc": {
+  "en": "European University Cyprus"
+ },
+ "umf-iasi": {
+  "en": "Grigore T. Popa University of Medicine and Pharmacy"
+ },
+ "umf-cluj": {
+  "en": "Iuliu Hațieganu University of Medicine and Pharmacy"
+ },
+ "umfcd": {
+  "en": "Carol Davila University of Medicine and Pharmacy"
+ },
+ "ubb": {
+  "en": "Babeș-Bolyai University"
+ },
+ "nova-ims": {
+  "en": "NOVA University of Lisbon"
+ },
+ "iseg": {
+  "en": "University of Lisbon"
+ },
+ "iscte": {
+  "en": "ISCTE – University Institute of Lisbon"
+ },
+ "evora": {
+  "en": "University of Évora"
+ },
+ "catolica-lisbon": {
+  "bg": "Португалски католически университет",
+  "en": "Catholic University of Portugal"
+ },
+ "lusofona": {
+  "en": "Universidade Lusófona"
+ },
+ "um-malta": {
+  "bg": "Малтийски университет",
+  "en": "University of Malta"
+ },
+ "mcast": {
+  "en": "Malta College of Arts, Science and Technology"
+ },
+ "tartu": {
+  "bg": "Тартуски университет",
+  "en": "University of Tartu"
+ },
+ "taltech": {
+  "bg": "Талински технически университет",
+  "en": "Tallinn University of Technology"
+ },
+ "tallinn-university": {
+  "en": "Tallinn University"
+ },
+ "ebs-tallinn": {
+  "en": "Estonian Business School"
+ },
+ "rsu": {
+  "en": "Riga Stradiņš University"
+ },
+ "university-latvia": {
+  "en": "University of Latvia"
+ },
+ "bi-norwegian": {
+  "en": "BI Norwegian Business School"
+ },
+ "nhh": {
+  "en": "Norwegian School of Economics"
+ },
+ "kristiania": {
+  "en": "Kristiania University College"
+ },
+ "fu-berlin": {
+  "en": "Free University of Berlin"
+ },
+ "tu-berlin": {
+  "bg": "Технически университет – Берлин",
+  "en": "Technische Universität Berlin"
+ },
+ "uni-stuttgart": {
+  "bg": "Щутгартски университет",
+  "en": "University of Stuttgart"
+ },
+ "hsrw": {
+  "en": "Rhine-Waal University of Applied Sciences"
+ },
+ "fh-wien": {
+  "en": "FHWien of WKW"
+ },
+ "mci": {
+  "en": "MCI Management Center Innsbruck"
+ },
+ "uibk": {
+  "en": "University of Innsbruck"
+ },
+ "uantwerpen": {
+  "bg": "Антверпенски университет",
+  "en": "University of Antwerp"
+ },
+ "bu": {
+  "bg": "Бостънски университет",
+  "en": "Boston University"
+ },
+ "gatech": {
+  "en": "Georgia Tech"
+ },
+ "waterloo": {
+  "en": "University of Waterloo"
+ },
+ "monash": {
+  "en": "Monash University"
+ },
+ "auckland": {
+  "en": "University of Auckland"
+ },
+ "canterbury": {
+  "en": "University of Canterbury"
+ },
+ "aus": {
+  "en": "American University of Sharjah"
+ },
+ "khalifa": {
+  "en": "Khalifa University"
+ },
+ "sabanci": {
+  "en": "Sabancı University"
+ },
+ "metu": {
+  "bg": "Близкоизточен технически университет",
+  "en": "Middle East Technical University"
+ },
+ "via": {
+  "bg": "Университетски колеж ВИА",
+  "en": "Via University College"
+ },
+ "via-animation": {
+  "en": "The Animation Workshop"
+ }
+}

@@ -8,10 +8,11 @@ import { getUniversity } from "@/lib/catalog";
 import { getField } from "@/lib/fields";
 import { daysBetween } from "@/lib/format";
 import { fitLabels, type FitLabel } from "@/lib/matching";
+import { byPopularity } from "@/lib/popularity";
 import { getSubject, subjectsOf } from "@/lib/subjects";
 import type { Programme, University } from "@/lib/types";
 
-export const sorts = ["official", "fit", "fee", "deadline", "name"] as const;
+export const sorts = ["popular", "fit", "fee", "deadline", "name"] as const;
 export type Sort = (typeof sorts)[number];
 export type View = "programmes" | "universities";
 export type DeadlineFilter = "" | "open" | "month";
@@ -62,7 +63,7 @@ export const noFilters: Filters = {
   unknown: false,
   sourced: false,
   shortlisted: false,
-  sort: "official",
+  sort: "popular",
 };
 
 type Params = { get(name: string): string | null; getAll(name: string): string[] };
@@ -91,7 +92,7 @@ export function readFilters(params: Params): Filters {
     unknown: params.get("unknown") === "1",
     sourced: params.get("sourced") === "1",
     shortlisted: params.get("shortlist") === "1",
-    sort: sorts.includes(sort) ? sort : "official",
+    sort: sorts.includes(sort) ? sort : "popular",
   };
 }
 
@@ -112,7 +113,7 @@ export function writeFilters(f: Filters): string {
   if (f.unknown) p.set("unknown", "1");
   if (f.sourced) p.set("sourced", "1");
   if (f.shortlisted) p.set("shortlist", "1");
-  if (f.sort !== "official") p.set("sort", f.sort);
+  if (f.sort !== "popular") p.set("sort", f.sort);
   return p.toString();
 }
 
@@ -228,8 +229,9 @@ export function findProgrammes(list: Programme[], f: Filters, ctx: FinderContext
     return verdict === "yes" || (verdict === "unknown" && f.unknown);
   });
   const official = (a: Programme, b: Programme) => Number(Boolean(b.record)) - Number(Boolean(a.record));
+  const popular = (a: Programme, b: Programme) => byPopularity(getUniversity(a.universityId), getUniversity(b.universityId));
   const order: Record<Sort, (a: Programme, b: Programme) => number> = {
-    official,
+    popular,
     name: (a, b) => a.name.localeCompare(b.name),
     fee: (a, b) => nullsLast(tuitionFor(a, ctx.euCitizen), tuitionFor(b, ctx.euCitizen)),
     deadline: (a, b) => nullsLast(nextApplicationDate(a, ctx.today), nextApplicationDate(b, ctx.today)),
@@ -240,13 +242,13 @@ export function findProgrammes(list: Programme[], f: Filters, ctx: FinderContext
       return fitLabels.indexOf(x.fit) - fitLabels.indexOf(y.fit) || (y.score ?? -1) - (x.score ?? -1);
     },
   };
-  return { results: results.sort((a, b) => order[f.sort](a, b) || official(a, b)), unconfirmed };
+  return { results: results.sort((a, b) => order[f.sort](a, b) || official(a, b) || popular(a, b)), unconfirmed };
 }
 
 /** How many programmes each country would give with the other filters kept. */
 export function countryCounts(list: Programme[], f: Filters, ctx: FinderContext) {
   const counts = new Map<string, number>();
-  for (const p of findProgrammes(list, { ...f, countries: [], sort: "official" }, ctx).results) {
+  for (const p of findProgrammes(list, { ...f, countries: [], sort: "popular" }, ctx).results) {
     const { country } = getUniversity(p.universityId);
     counts.set(country, (counts.get(country) ?? 0) + 1);
   }
@@ -256,7 +258,7 @@ export function countryCounts(list: Programme[], f: Filters, ctx: FinderContext)
 /** How many programmes each subject would give with the other filters kept. */
 export function subjectCounts(list: Programme[], f: Filters, ctx: FinderContext) {
   const counts = new Map<string, number>();
-  for (const p of findProgrammes(list, { ...f, subject: "", sort: "official" }, ctx).results)
+  for (const p of findProgrammes(list, { ...f, subject: "", sort: "popular" }, ctx).results)
     for (const id of subjectsOf(p)) counts.set(id, (counts.get(id) ?? 0) + 1);
   return counts;
 }

@@ -58,9 +58,11 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET" || url.origin !== self.location.origin) return;
 
   if (request.mode === "navigate") {
+    const plan = url.pathname.startsWith("/en") ? "/en/plan" : "/bg/plan";
+    // With internet, other pages load as usual: one failed request must not send anyone to the plan.
+    if (navigator.onLine && url.pathname !== plan) return;
     event.respondWith(
       fetch(request).catch(async () => {
-        const plan = url.pathname.startsWith("/en") ? "/en/plan" : "/bg/plan";
         if (url.pathname !== plan) return Response.redirect(plan);
         return (await caches.match(plan)) ?? Response.error();
       }),

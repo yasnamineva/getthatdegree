@@ -27,10 +27,6 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   partialPrefetching: true,
   experimental: { globalNotFound: true },
-  // Short address for the Instagram profile. The visit counter reads the rest of the link.
-  redirects: async () => [
-    { source: "/ig", destination: "/bg?utm_source=instagram&utm_medium=social&utm_campaign=2026-12-29-profile", permanent: false },
-  ],
   headers: async () => [
     {
       source: "/:path*",

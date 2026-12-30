@@ -4,6 +4,9 @@ import { refreshSession } from "@/lib/supabase/proxy";
 
 const COOKIE = "uniplatform-locale";
 
+/** Short addresses for our profiles: the home page, with the part the visit counter reads. */
+const shortLinks = new Map([["/ig", { utm_source: "instagram", utm_medium: "social", utm_campaign: "2026-12-29-profile" }]]);
+
 /** Saved choice first, then the browser's languages, then Bulgarian. */
 function pickLocale(request: NextRequest) {
   const saved = request.cookies.get(COOKIE)?.value;
@@ -22,7 +25,9 @@ export async function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
   if (locales.some((l) => pathname === `/${l}` || pathname.startsWith(`/${l}/`))) return refreshSession(request);
   const url = request.nextUrl.clone();
-  url.pathname = `/${pickLocale(request)}${pathname === "/" ? "" : pathname}`;
+  const short = shortLinks.get(pathname.toLowerCase());
+  for (const [key, value] of Object.entries(short ?? {})) url.searchParams.set(key, value);
+  url.pathname = `/${pickLocale(request)}${short || pathname === "/" ? "" : pathname}`;
   return NextResponse.redirect(url);
 }
 

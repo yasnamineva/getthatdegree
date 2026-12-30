@@ -2,9 +2,11 @@ import { formatYears } from "@/lib/format";
 import bg from "@/i18n/bg";
 import { subjects, subjectsOf } from "@/lib/subjects";
 import { popularityOf } from "@/lib/popularity";
+import { programmeName } from "@/lib/programme-name";
+import { uniName } from "@/lib/university-name";
 import articles from "../../scripts/lib/popularity-articles.json";
 import { describe, expect, it } from "vitest";
-import { getUniversity, programmes, universities } from "@/lib/catalog";
+import { countries, getUniversity, programmes, universities } from "@/lib/catalog";
 import { elsewhereOnly, scholarships, scholarshipsAt } from "@/lib/scholarships";
 import { activeCount, countryCounts, feeRange, findProgrammes, groupByUniversity, noFilters, readFilters, similarProgrammes, startOf, subjectCounts, writeFilters, type FinderContext, type Filters } from "@/lib/finder";
 
@@ -86,7 +88,7 @@ describe("finder", () => {
     expect(ids({ subject: "dentistry" })).toContain("semmelweis-dentistry");
     expect(ids({ subject: "dentistry" })).not.toContain("semmelweis-medicine");
     expect(ids({ subject: "data-science", field: "mathematics" })).toContain("wageningen-data-science");
-    const counts = subjectCounts(programmes, { ...noFilters, subject: "law", countries: ["Bulgaria"] }, ctx);
+    const counts = subjectCounts(programmes, { ...noFilters, view: "programmes", subject: "law", countries: ["Bulgaria"] }, ctx);
     expect(counts.get("nursing")).toBe(ids({ subject: "nursing", countries: ["Bulgaria"] }).length);
     const inBulgarian = { ...ctx, t: (k: string) => (bg as Record<string, string>)[k] ?? k };
     expect(ids({ q: "киберсигурност естония" }, inBulgarian)).toEqual(["taltech-cyber-security"]);
@@ -146,8 +148,37 @@ describe("finder", () => {
   });
 
   it("counts countries with their own filter ignored", () => {
-    const counts = countryCounts(programmes, { ...noFilters, countries: ["Italy"], level: "bachelor" }, ctx);
+    const counts = countryCounts(programmes, { ...noFilters, view: "programmes", countries: ["Italy"], level: "bachelor" }, ctx);
     expect(counts.get("Netherlands")).toBe(ids({ countries: ["Netherlands"], level: "bachelor" }).length);
+  });
+
+  it("shows next to each country and subject exactly what choosing it gives, in both views", () => {
+    for (const view of ["programmes", "universities"] as const)
+      for (const base of [{}, { level: "master" }, { maxFee: 3000 }, { q: "sofia" }]) {
+        const f: Filters = { ...noFilters, ...base, view };
+        const size = (change: Partial<Filters>) => {
+          const { results } = find({ ...f, ...change });
+          return view === "universities" ? groupByUniversity(results).length : results.length;
+        };
+        const byCountry = countryCounts(programmes, f, ctx);
+        const bySubject = subjectCounts(programmes, f, ctx);
+        for (const c of countries) expect(byCountry.get(c) ?? 0, `${view} ${c}`).toBe(size({ countries: [c] }));
+        for (const s of subjects) expect(bySubject.get(s.id) ?? 0, `${view} ${s.id}`).toBe(size({ subject: s.id }));
+      }
+  });
+
+  it("says how many universities the unconfirmed facts leave out", () => {
+    const some = find({ maxFee: 3000 });
+    const all = find({ maxFee: 3000, unknown: true });
+    expect(groupByUniversity(some.results).length + some.unconfirmedUniversities).toBe(groupByUniversity(all.results).length);
+  });
+
+  it("sorts by the name on the page: universities in one view, programmes in the other", () => {
+    const inBulgarian = { ...ctx, t: (k: string) => (bg as Record<string, string>)[k] ?? k };
+    const names = groupByUniversity(find({ sort: "name" }, inBulgarian).results).map((g) => uniName(g.university.name, inBulgarian.t));
+    expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b)));
+    const list = find({ sort: "name", view: "programmes" }, inBulgarian).results.map((p) => programmeName(p, inBulgarian.t));
+    expect(list).toEqual([...list].sort((a, b) => a.localeCompare(b)));
   });
 
   it("groups by university without losing programmes", () => {

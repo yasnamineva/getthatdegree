@@ -284,7 +284,7 @@ export function Finder({ countries, fields }: Props) {
             />
             <div className="space-y-2.5 border-t border-line pt-4">
               {programmes.some((p) => !p.record) && <Check checked={filters.sourced} onChange={(sourced) => apply({ sourced })}>{t("Only with official information")}</Check>}
-              <Check checked={filters.shortlisted} onChange={(shortlisted) => apply({ shortlisted })}>{t("Only my shortlist ({n})", { n: student.shortlist.length })}</Check>
+              <Check checked={filters.shortlisted} onChange={(shortlisted) => apply({ shortlisted })}>{t("Only my shortlist ({n})", { n: byUniversity ? new Set(student.shortlist.map((id) => getProgramme(id)?.universityId).filter(Boolean)).size : student.shortlist.length })}</Check>
             </div>
           </div>
         </aside>
@@ -330,6 +330,10 @@ export function Finder({ countries, fields }: Props) {
             <p className="mt-4 rounded-[12px] border border-amber/60 bg-amber/10 px-4 py-3 text-sm">
               {filters.unknown
                 ? t("The list includes programmes where we haven't confirmed the fee, length, start or deadline you filter by.")
+                : byUniversity && found.unconfirmedUniversities > 0
+                  ? found.unconfirmedUniversities === 1
+                    ? t("1 more university might match, but we haven't confirmed the fee, length, start or deadline of its programmes.")
+                    : t("{n} more universities might match, but we haven't confirmed the fee, length, start or deadline of their programmes.", { n: found.unconfirmedUniversities })
                 : found.unconfirmed === 1
                   ? t("1 more programme might match, but we haven't confirmed its fee, length, start or deadline.")
                   : t("{n} more programmes might match, but we haven't confirmed their fee, length, start or deadline.", { n: found.unconfirmed })}{" "}

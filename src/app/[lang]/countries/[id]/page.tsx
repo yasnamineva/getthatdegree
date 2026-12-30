@@ -97,7 +97,7 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
             <div className="flex flex-wrap items-baseline justify-between gap-4">
               <h2 className="font-serif text-2xl font-bold">{t("Programmes in {country}", { country: t(country.name) })}</h2>
               <Link
-                href={`/universities?country=${encodeURIComponent(country.name)}`}
+                href={`/universities?view=programmes&country=${encodeURIComponent(country.name)}`}
                 className="text-sm font-semibold text-primary hover:text-primary-hover"
               >
                 {t("Filter in the directory")} →

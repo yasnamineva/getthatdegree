@@ -59,6 +59,8 @@ const finder: Messages = {
   "The list includes programmes where we haven't confirmed the fee, length, start or deadline you filter by.": "В списъка има и програми, за които още не сме потвърдили таксата, продължителността, началото или срока, по които филтрираш.",
   "1 more programme might match, but we haven't confirmed its fee, length, start or deadline.": "Още 1 програма може да отговаря, но не сме потвърдили таксата, продължителността, началото или срока ѝ.",
   "{n} more programmes might match, but we haven't confirmed their fee, length, start or deadline.": "Още {n} програми може да отговарят, но не сме потвърдили таксата, продължителността, началото или срока им.",
+  "1 more university might match, but we haven't confirmed the fee, length, start or deadline of its programmes.": "Още 1 университет може да отговаря, но не сме потвърдили таксата, продължителността, началото или срока на програмите му.",
+  "{n} more universities might match, but we haven't confirmed the fee, length, start or deadline of their programmes.": "Още {n} университета може да отговарят, но не сме потвърдили таксата, продължителността, началото или срока на програмите им.",
   "Hide them": "Скрий ги",
   "Show them too": "Покажи и тях",
   "Nothing matches all of these filters": "Нищо не отговаря на всички тези филтри",

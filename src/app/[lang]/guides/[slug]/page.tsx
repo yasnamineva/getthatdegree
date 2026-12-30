@@ -143,7 +143,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
                   </ul>
                 </section>
               ))}
-              <p className="mt-6"><Link href="/universities?deadline=open" className="font-semibold text-primary underline underline-offset-2">{t("Search all programmes with an open deadline")}</Link></p>
+              <p className="mt-6"><Link href="/universities?view=programmes&deadline=open" className="font-semibold text-primary underline underline-offset-2">{t("Search all programmes with an open deadline")}</Link></p>
             </Section>
           )}
           {compared.length > 0 && (

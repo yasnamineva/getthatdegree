@@ -9,8 +9,10 @@ import { getField } from "@/lib/fields";
 import { daysBetween } from "@/lib/format";
 import { fitLabels, type FitLabel } from "@/lib/matching";
 import { byPopularity } from "@/lib/popularity";
+import { programmeName } from "@/lib/programme-name";
 import { getSubject, subjectsOf } from "@/lib/subjects";
 import type { Programme, University } from "@/lib/types";
+import { uniName } from "@/lib/university-name";
 
 export const sorts = ["popular", "fit", "fee", "deadline", "name"] as const;
 export type Sort = (typeof sorts)[number];
@@ -214,6 +216,8 @@ export type Found = {
   results: Programme[];
   /** Programmes left out only because we haven't confirmed the fact being filtered on. */
   unconfirmed: number;
+  /** Universities that aren't in the results only because of that. */
+  unconfirmedUniversities: number;
 };
 
 /** Known values first, in order; unknown ones last. */
@@ -221,18 +225,20 @@ const nullsLast = (a: number | string | null | undefined, b: number | string | n
   a == null ? (b == null ? 0 : 1) : b == null ? -1 : a < b ? -1 : a > b ? 1 : 0;
 
 export function findProgrammes(list: Programme[], f: Filters, ctx: FinderContext): Found {
-  let unconfirmed = 0;
+  const left: Programme[] = [];
   const results = list.filter((p) => {
     if (!matchesChoices(p, f, ctx)) return false;
     const verdict = facts(p, f, ctx);
-    if (verdict === "unknown" && !f.unknown) unconfirmed++;
+    if (verdict === "unknown" && !f.unknown) left.push(p);
     return verdict === "yes" || (verdict === "unknown" && f.unknown);
   });
   const official = (a: Programme, b: Programme) => Number(Boolean(b.record)) - Number(Boolean(a.record));
   const popular = (a: Programme, b: Programme) => byPopularity(getUniversity(a.universityId), getUniversity(b.universityId));
+  const universityName = (p: Programme) => uniName(getUniversity(p.universityId).name, ctx.t);
   const order: Record<Sort, (a: Programme, b: Programme) => number> = {
     popular,
-    name: (a, b) => a.name.localeCompare(b.name),
+    // By the names on the page: the university's when the list shows universities.
+    name: (a, b) => (f.view === "universities" ? universityName(a).localeCompare(universityName(b)) : 0) || programmeName(a, ctx.t).localeCompare(programmeName(b, ctx.t)),
     fee: (a, b) => nullsLast(tuitionFor(a, ctx.euCitizen), tuitionFor(b, ctx.euCitizen)),
     deadline: (a, b) => nullsLast(nextApplicationDate(a, ctx.today), nextApplicationDate(b, ctx.today)),
     fit: (a, b) => {
@@ -242,26 +248,29 @@ export function findProgrammes(list: Programme[], f: Filters, ctx: FinderContext
       return fitLabels.indexOf(x.fit) - fitLabels.indexOf(y.fit) || (y.score ?? -1) - (x.score ?? -1);
     },
   };
-  return { results: results.sort((a, b) => order[f.sort](a, b) || official(a, b) || popular(a, b)), unconfirmed };
+  const listed = new Set(results.map((p) => p.universityId));
+  return {
+    results: results.sort((a, b) => order[f.sort](a, b) || official(a, b) || popular(a, b)),
+    unconfirmed: left.length,
+    unconfirmedUniversities: new Set(left.map((p) => p.universityId).filter((id) => !listed.has(id))).size,
+  };
 }
 
-/** How many programmes each country would give with the other filters kept. */
-export function countryCounts(list: Programme[], f: Filters, ctx: FinderContext) {
-  const counts = new Map<string, number>();
-  for (const p of findProgrammes(list, { ...f, countries: [], sort: "popular" }, ctx).results) {
-    const { country } = getUniversity(p.universityId);
-    counts.set(country, (counts.get(country) ?? 0) + 1);
-  }
-  return counts;
+/** Counts what the student is looking at: programmes, or the universities that offer them. */
+function countBy(results: Programme[], view: View, keysOf: (p: Programme) => string[]) {
+  const seen = new Map<string, Set<string>>();
+  for (const p of results)
+    for (const key of keysOf(p)) seen.set(key, (seen.get(key) ?? new Set()).add(view === "universities" ? p.universityId : p.id));
+  return new Map([...seen].map(([key, ids]) => [key, ids.size]));
 }
 
-/** How many programmes each subject would give with the other filters kept. */
-export function subjectCounts(list: Programme[], f: Filters, ctx: FinderContext) {
-  const counts = new Map<string, number>();
-  for (const p of findProgrammes(list, { ...f, subject: "", sort: "popular" }, ctx).results)
-    for (const id of subjectsOf(p)) counts.set(id, (counts.get(id) ?? 0) + 1);
-  return counts;
-}
+/** How many results each country would give in the current view, with the other filters kept. */
+export const countryCounts = (list: Programme[], f: Filters, ctx: FinderContext) =>
+  countBy(findProgrammes(list, { ...f, countries: [], sort: "popular" }, ctx).results, f.view, (p) => [getUniversity(p.universityId).country]);
+
+/** How many results each subject would give in the current view, with the other filters kept. */
+export const subjectCounts = (list: Programme[], f: Filters, ctx: FinderContext) =>
+  countBy(findProgrammes(list, { ...f, subject: "", sort: "popular" }, ctx).results, f.view, subjectsOf);
 
 export type UniversityGroup = { university: University; programmes: Programme[] };
 

@@ -108,8 +108,8 @@ const notForUs = /need a visa$|non-EU|outside the EU|representatives/i;
 const lateStep = /^last day to choose/i;
 const europe = new Set(countriesByRegion.europe.map((c) => c.name));
 
-/** Application deadlines for bachelor's programmes in Europe after `openAfter`, earliest first. Programmes of one university with the same deadline share a row. */
-export function openRows(g: Guide, programmes: Programme[]): OpenRow[] {
+/** Application deadlines for bachelor's programmes in Europe after `openAfter` and not before `from`, earliest first. Programmes of one university with the same deadline share a row. */
+export function openRows(g: Guide, programmes: Programme[], from = ""): OpenRow[] {
   if (!g.openAfter) return [];
   const after = g.openAfter;
   const rows = new Map<string, OpenRow>();
@@ -117,7 +117,7 @@ export function openRows(g: Guide, programmes: Programme[]): OpenRow[] {
     const university = getUniversity(programme.universityId);
     if (programme.level !== "bachelor" || !europe.has(university.country)) continue;
     for (const d of programme.record?.dates ?? []) {
-      if (d.type !== "application_close" || !isConfirmedDate(d) || d.date! <= after || d.date! > `${after.slice(0, 4)}-09-30` || notForUs.test(d.applicantCategory) || lateStep.test(d.label)) continue;
+      if (d.type !== "application_close" || !isConfirmedDate(d) || d.date! <= after || d.date! < from || d.date! > `${after.slice(0, 4)}-09-30` || notForUs.test(d.applicantCategory) || lateStep.test(d.label)) continue;
       const key = [d.date, university.id, d.label, d.applicantCategory].join("|");
       const row = rows.get(key);
       if (row) row.programmes.push(programme);

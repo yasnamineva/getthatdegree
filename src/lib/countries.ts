@@ -146,7 +146,7 @@ export const countryFacts: Country[] = [
     tuitionNonEu: [23000, 45000],
     livingCostMonthly: [1100, 1800],
     mainRoutes: ["ucas"],
-    applicationWindow: "15 October for Oxford, Cambridge and medicine; mid/late January for most courses",
+    applicationWindow: "15 October for Oxford, Cambridge and most medicine, dentistry and veterinary courses; 13 January for most others",
     keyFacts: [
       "Since Brexit most EU students pay international fees and cannot get UK student loans",
       "One UCAS application covers up to 5 choices with a single personal statement",

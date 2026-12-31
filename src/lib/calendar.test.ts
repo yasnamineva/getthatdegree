@@ -25,6 +25,16 @@ const entries = [
   ]),
 ];
 
+describe("guide with what is still open", () => {
+  it("drops a deadline the day after it passes", () => {
+    const guide = guides.find((g) => g.openAfter)!;
+    const all = openRows(guide, programmes);
+    const day = all[0].date;
+    expect(openRows(guide, programmes, day)).toHaveLength(all.length);
+    expect(openRows(guide, programmes, `${day}~`).every((r) => r.date > day)).toBe(true);
+  });
+});
+
 describe("calendar reminders", () => {
   it("every reminder shown on the site opens a file with the same date", async () => {
     expect(entries.length).toBeGreaterThan(500);

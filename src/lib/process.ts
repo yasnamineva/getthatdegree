@@ -12,7 +12,7 @@ export const processCountries: ProcessCountry[] = [
   { country: "Netherlands", countryId: "netherlands", by: "15 January for numerus fixus, 1 May for most others", route: routes.studielink },
   { country: "Germany", countryId: "germany", by: "Usually 15 July; some programmes 31 May or earlier", route: routes["uni-assist"] },
   { country: "Austria", countryId: "austria", by: "March to May for programmes with an entrance test, 5 September for most others", route: national("Austria") },
-  { country: "United Kingdom", countryId: "united-kingdom", by: "13 January; Oxford, Cambridge and medicine closed on 15 October", route: routes.ucas },
+  { country: "United Kingdom", countryId: "united-kingdom", by: "13 January; Oxford, Cambridge and most medicine, dentistry and veterinary courses closed on 15 October", route: routes.ucas },
   { country: "Denmark", countryId: "denmark", by: "15 March at 12:00 noon Danish time", route: routes.optagelse },
   { country: "Italy", countryId: "italy", by: "Several rounds between January and summer, different at each university", route: routes.universitaly },
   { country: "Spain", countryId: "spain", by: "Early routes from February to April; public universities in June and July", route: national("Spain") },

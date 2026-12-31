@@ -69,7 +69,7 @@ const countries: Messages = {
   "Usually 15 July for the winter semester (earlier for restricted programmes)": "Обикновено 15 юли за зимния семестър (по-рано за програмите с ограничен прием)",
   "General admission until early September; programmes with entrance tests register in spring": "Общ прием до началото на септември; за програмите с приемни тестове регистрацията е през пролетта",
   "15 March (quota 2) via optagelse.dk": "15 март (квота 2) чрез optagelse.dk",
-  "15 October for Oxford, Cambridge and medicine; mid/late January for most courses": "15 октомври за Оксфорд, Кеймбридж и медицина; средата/края на януари за повечето специалности",
+  "15 October for Oxford, Cambridge and most medicine, dentistry and veterinary courses; 13 January for most others": "15 октомври за Оксфорд, Кеймбридж и повечето програми по медицина, дентална и ветеринарна медицина; 13 януари за повечето други",
   "CAO application by 1 February (late applications until 1 May)": "Кандидатстване през CAO до 1 февруари (късни кандидатури до 1 май)",
   "Several rounds between January and May at many universities": "Няколко кръга между януари и май в много университети",
   "Public universities June–July; private universities apply on a rolling basis": "Държавните университети юни–юли; частните приемат кандидатури текущо",

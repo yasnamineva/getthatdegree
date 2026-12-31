@@ -35,6 +35,8 @@ const messages: Messages = {
     "За бъдещи студенти на Amsterdam University College, които започват през септември 2027 г. и чийто семеен доход е под границата.",
   "€3,000 a year for up to three years. There are no full scholarships in 2027.":
     "3000 € на година за най-много три години. През 2027 г. няма пълни стипендии.",
+  "Apply to the college itself first. The regular deadline is 1 February 2027. A late round until 1 May 2027 may open, with far fewer places.":
+    "Първо кандидатстваш в самия колеж. Редовният срок е 1 февруари 2027 г. Може да има и късен прием до 1 май 2027 г., но с много по-малко места.",
   "You must start in September 2027 and have already applied to the college. People of any nationality can ask.":
     "Трябва да започваш през септември 2027 г. и вече да си кандидатствал(а) в колежа. Гражданството няма значение.",
   "It is meant for people who haven't been to university yet. If you have, your chance is smaller.":

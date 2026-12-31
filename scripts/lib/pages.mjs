@@ -10,6 +10,7 @@ const TIMEOUT_MS = 25_000;
 const MAX_BYTES = 20_000_000;
 const HOSTS_AT_ONCE = 16;
 const PAUSE_MS = 400;
+const userAgent = "Mozilla/5.0 (compatible; programme-facts/1.0)";
 
 const named = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", ndash: "–", mdash: "—", rsquo: "’", lsquo: "‘", rdquo: "”", ldquo: "“", euro: "€", pound: "£", eacute: "é", egrave: "è", agrave: "à", uuml: "ü", ouml: "ö", auml: "ä", szlig: "ß", oslash: "ø", aring: "å", aelig: "æ", shy: "", zwnj: "", ccedil: "ç", ge: "≥", le: "≤", bdquo: "„", sbquo: "‚", laquo: "«", raquo: "»", ensp: " ", emsp: " ", thinsp: " ", hellip: "…", middot: "·", bull: "•", deg: "°", times: "×", Uuml: "Ü", Ouml: "Ö", Auml: "Ä", ograve: "ò", igrave: "ì", ugrave: "ù", iacute: "í", oacute: "ó", aacute: "á", uacute: "ú", ntilde: "ñ", ecirc: "ê", ocirc: "ô", icirc: "î", acirc: "â" };
 
@@ -68,11 +69,46 @@ const readable = (page) => (page.text.length + (page.raw?.length ?? 0) < 400 ? {
 /** The University of Malta shows the fees for non-EU students unless this says otherwise. */
 const cookieFor = (url) => (/^https:\/\/www\.um\.edu\.mt\/courses\//.test(url) ? { Cookie: "t4-geolocation-in-european-union=1" } : {});
 
+const usInRobots = /^(claude(bot|-user|-web|-searchbot)?|anthropic-ai)$/;
+
+/** Whether a site's robots.txt lets us read this address. An AI reads the pages, so rules that name Claude count as much as the ones for everyone. */
+export function mayRead(robots, url) {
+  const groups = [];
+  let agentsBefore = false;
+  for (const line of robots.split(/\r?\n/)) {
+    const [, key, value] = /^\s*(user-agent|allow|disallow)\s*:\s*([^#]*)/i.exec(line) ?? [];
+    if (!key) continue;
+    const isAgent = key.toLowerCase() === "user-agent";
+    if (isAgent && !agentsBefore) groups.push({ agents: [], rules: [] });
+    if (isAgent) groups.at(-1).agents.push(value.trim().toLowerCase());
+    else if (value.trim()) groups.at(-1)?.rules.push({ allow: key.toLowerCase() === "allow", path: value.trim() });
+    agentsBefore = isAgent;
+  }
+  const { pathname, search } = new URL(url);
+  const allowed = (rules) => {
+    const fits = rules.filter(({ path }) => new RegExp(`^${path.replace(/[.+?^${}()|[\]\\]/g, "\\$&").replace(/\*+/g, ".*").replace(/\\\$$/, "$")}`).test(pathname + search));
+    fits.sort((a, b) => b.path.length - a.path.length || b.allow - a.allow); // the longest rule decides
+    return fits[0]?.allow ?? true;
+  };
+  return [usInRobots, /^\*$/].every((who) => allowed(groups.filter((g) => g.agents.some((a) => who.test(a))).flatMap((g) => g.rules)));
+}
+
+/** A site without a readable robots.txt has set no rules. */
+async function robotsOf(origin) {
+  try {
+    const response = await fetch(`${origin}/robots.txt`, { headers: { "User-Agent": userAgent }, signal: AbortSignal.timeout(TIMEOUT_MS) });
+    const text = response.ok ? await response.text() : "";
+    return /^\s*</.test(text) ? "" : text;
+  } catch {
+    return "";
+  }
+}
+
 async function open(url) {
   if (needsScripts.test(url)) return { error: "filled in by scripts" };
   try {
     const response = await fetch(url, {
-      headers: { "User-Agent": "Mozilla/5.0 (compatible; programme-facts/1.0)", Accept: "text/html,application/pdf,*/*", "Accept-Language": "en,bg;q=0.8", ...cookieFor(url) },
+      headers: { "User-Agent": userAgent, Accept: "text/html,application/pdf,*/*", "Accept-Language": "en,bg;q=0.8", ...cookieFor(url) },
       signal: AbortSignal.timeout(TIMEOUT_MS),
     });
     if (!response.ok) return { error: String(response.status) };
@@ -101,16 +137,22 @@ export async function readPages(urls) {
     const sites = [...Map.groupBy(list, (u) => new URL(u).host).values()];
     await Promise.all(
       Array.from({ length: HOSTS_AT_ONCE }, async () => {
-        for (let site = sites.shift(); site; site = sites.shift())
+        for (let site = sites.shift(); site; site = sites.shift()) {
+          const robots = await robotsOf(new URL(site[0]).origin);
           for (const url of site) {
+            if (!mayRead(robots, url)) {
+              pages.set(url, { error: "refused by robots.txt" });
+              continue;
+            }
             pages.set(url, await open(url));
             await pause(PAUSE_MS);
           }
+        }
       }),
     );
   };
   await round([...new Set(urls)]);
-  // A refusal (401, 403, 429) is an answer: never knock again.
-  await round([...pages].filter(([, p]) => p.error && !/^4|text/.test(p.error)).map(([u]) => u));
+  // A refusal (401, 403, 429, robots.txt) is an answer: never knock again.
+  await round([...pages].filter(([, p]) => p.error && !/^4|text|robots/.test(p.error)).map(([u]) => u));
   return pages;
 }

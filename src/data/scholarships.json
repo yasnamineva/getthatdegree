@@ -7853,6 +7853,37 @@
         ]
       },
       {
+        "id": "college-first",
+        "type": "other",
+        "summary": "Apply to the college itself first. The regular deadline is 1 February 2027. A late round until 1 May 2027 may open, with far fewer places.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/admissions/application-deadlines",
+            "title": "Amsterdam University College: application deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "1 February 2027 (regular)"
+          },
+          {
+            "url": "https://www.auc.nl/admissions/application-deadlines",
+            "title": "Amsterdam University College: application deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "1 May 2027 (late)*"
+          },
+          {
+            "url": "https://www.auc.nl/admissions/application-deadlines",
+            "title": "Amsterdam University College: application deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "far fewer offers are made in the late application round"
+          }
+        ]
+      },
+      {
         "id": "new",
         "type": "academic",
         "summary": "It is meant for people who haven't been to university yet. If you have, your chance is smaller.",

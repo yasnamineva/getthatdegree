@@ -20,6 +20,7 @@ import { comparedProgrammes, getGuide, guides, guidesFor, openRows, programmesAs
 import { scholarshipsWithPage } from "@/lib/scholarships";
 import { pageMeta, siteUrl } from "@/lib/seo";
 import { siteName } from "@/lib/site";
+import { today } from "@/lib/today";
 
 export function generateStaticParams() {
   return guides.map((g) => ({ slug: g.slug }));
@@ -53,7 +54,7 @@ export default async function GuidePage({ params }: PageProps<"/[lang]/guides/[s
   const shown = needs.filter(({ programme }) => !seen.has(programme.universityId) && seen.add(programme.universityId)).slice(0, SHOWN);
   const funding = scholarshipsWithPage.filter((s) => guidesFor(s).includes(guide)).slice(0, 6);
   const closing = programmesClosing(guide, programmes);
-  const open = openRows(guide, programmes);
+  const open = guide.openAfter ? openRows(guide, programmes, await today()) : [];
   const compared = comparedProgrammes(guide, programmes);
   const comparedCountries = [...new Set(compared.map((c) => c.country))];
   const comparedFees = compared.flatMap((c) => c.programme.tuitionEurPerYear ?? []);

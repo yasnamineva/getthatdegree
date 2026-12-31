@@ -219,7 +219,8 @@ const messages: Messages = {
   "The first phase opens in summer, after the maturas. Check the dates on the DGES site in June.": "Първата фаза започва през лятото, след матурите. През юни виж датите на сайта на DGES.",
   "Each phase has its own short enrolment period. If you miss it, you lose the place.": "Всяка фаза има кратък срок за записване. Ако го изпуснеш, губиш мястото.",
   "Public universities (Spain)": "Държавни университети (Испания)",
-  "Public universities want an accreditation of your Bulgarian diploma from UNEDasiss, which turns your average into a Spanish admission grade. Some also have an early route with their own form.": "Държавните университети искат акредитация на българската диплома от UNEDasiss, която превръща средния ти успех в испанска оценка за прием. Някои имат и ранен прием със собствен формуляр.",
+  "Public universities want an accreditation of your Bulgarian diploma from UNEDasiss, which turns your matura marks into a Spanish admission grade of up to 10. Your school average doesn't count for it. Some also have an early route with their own form.":
+    "Държавните университети искат акредитация на българската диплома от UNEDasiss, която превръща оценките ти от матурите в испанска оценка за достъп до 10 точки. Средният успех от училище не се брои за нея. Някои имат и ранен прием със собствен формуляр.",
   "Each university or region has its own application.": "Всеки университет или регион има своя кандидатура.",
   "UNEDasiss charges for the accreditation; the university may charge for the application.": "UNEDasiss взима такса за акредитацията, а университетът може да вземе и за кандидатурата.",
   "Read the university's rules for EU diplomas": "Прочети правилата на университета за дипломи от ЕС",
@@ -412,7 +413,7 @@ const messages: Messages = {
   "Bulgarians without settled or pre-settled status need one. It costs £558 from outside the UK, plus the yearly health surcharge, and usually takes up to 3 weeks. Bulgarians normally don't have to send proof of money with the application, but you must have it and may be asked. Under 18 you also need your parents' written consent.": "Българите без settled или pre-settled status се нуждаят от нея. Струва 558 £, когато кандидатстваш извън Великобритания, плюс годишната здравна такса, и обикновено отнема до 3 седмици. Българите обикновено не прилагат доказателство за пари, но трябва да ги имаш и може да ти ги поискат. Под 18 години трябва и писмено съгласие от родителите.",
   "15 January for numerus fixus, 1 May for most others": "15 януари за numerus fixus, 1 май за повечето други",
   "Usually 15 July; some programmes 31 May or earlier": "Обикновено 15 юли; за някои програми 31 май или по-рано",
-  "13 January; Oxford, Cambridge and medicine closed on 15 October": "13 януари; за Оксфорд, Кеймбридж и медицина срокът мина на 15 октомври",
+  "13 January; Oxford, Cambridge and most medicine, dentistry and veterinary courses closed on 15 October": "13 януари; за Оксфорд, Кеймбридж и повечето програми по медицина, дентална и ветеринарна медицина срокът мина на 15 октомври",
   "15 March at 12:00 noon Danish time": "15 март, 12:00 на обяд датско време",
   "Several rounds between January and summer, different at each university": "Няколко кръга от януари до лятото, различни за всеки университет",
   "Early routes from February to April; public universities in June and July": "Ранен прием от февруари до април; държавните университети през юни и юли",

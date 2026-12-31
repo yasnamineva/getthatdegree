@@ -135,11 +135,11 @@ const spain: ApplicationRoute = {
   name: "Public universities (Spain)",
   url: "https://unedasiss.uned.es/home",
   description:
-    "Public universities want an accreditation of your Bulgarian diploma from UNEDasiss, which turns your average into a Spanish admission grade. Some also have an early route with their own form.",
+    "Public universities want an accreditation of your Bulgarian diploma from UNEDasiss, which turns your matura marks into a Spanish admission grade of up to 10. Your school average doesn't count for it. Some also have an early route with their own form.",
   choices: "Each university or region has its own application.",
   fees: "UNEDasiss charges for the accreditation; the university may charge for the application.",
   steps: [
-    { id: "requirements", title: "Read the university's rules for EU diplomas", detail: "Check whether you need extra subject exams (PCE) to reach the grade it wants, and whether there is an early route.", offsetDays: -90 },
+    { id: "requirements", title: "Read the university's rules for EU diplomas", detail: "Check whether you need extra subject exams (PCE) to reach the grade it wants, and whether there is an early route.", source: "https://unedasiss.uned.es/archivos_publicos/qweb_paginas/16730/Eq_ad_BOE-A-2025-10777.pdf", offsetDays: -90 },
     { id: "submit", title: "Apply to the university", detail: "The early route takes your grades so far. The general one opens in summer, after the maturas.", offsetDays: -7 },
     { id: "comparability", title: "Get the UNEDasiss accreditation", detail: "Send your diploma with a sworn translation into Spanish. Documents from EU countries don't need an apostille.", source: "https://www.uned.es/universidad/facultades/en/politicas-sociologia/bienvenida/facultad/tramites-administrativos/convalidacion-estudios-extranjeros.html" },
     { id: "enrol", title: "Enrol", detail: "Hand in the accreditation and your diploma by the date the university gives." },

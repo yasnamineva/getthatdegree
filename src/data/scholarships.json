@@ -7538,5 +7538,3840 @@
     "requirements": [],
     "awards": [],
     "dates": []
+  },
+  {
+    "id": "ceu-awards",
+    "name": "CEU tuition awards in Vienna",
+    "provider": "Central European University",
+    "kind": "scholarship",
+    "countries": [
+      "Austria"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": [
+      "social-sciences",
+      "humanities",
+      "economics",
+      "law",
+      "environment",
+      "computing"
+    ],
+    "citizenship": "any",
+    "basis": "merit",
+    "who": "Applicants from any country to a full-time bachelor's or master's at CEU in Vienna.",
+    "covers": "Bachelor's: up to half of the tuition fee. Master's: usually 50 to 80% of the fee, and sometimes a monthly stipend.",
+    "url": "https://www.ceu.edu/admissions/financial-aid",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "any-country",
+        "type": "other",
+        "summary": "Candidates from any country can apply.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/financial-aid",
+            "title": "Central European University: funding your studies",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Candidates from any country can apply for CEU financial aid."
+          }
+        ]
+      },
+      {
+        "id": "tick",
+        "type": "other",
+        "summary": "You don't fill in a separate form. You ask for financial aid inside the application to the university, in the Funding section.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/financial-aid",
+            "title": "Central European University: funding your studies",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "To be considered, indicate your interest for financial aid in the CEU Application Form ( 'Funding' section)."
+          }
+        ]
+      },
+      {
+        "id": "rounds",
+        "type": "other",
+        "summary": "CEU gives its own money only in the first two admission rounds. In April and July you can still apply, but without this aid.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/bachelor",
+            "title": "Central European University: apply to a bachelor's programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Institutional (CEU) financial aid awards will be made in the first two rounds only."
+          }
+        ]
+      },
+      {
+        "id": "few",
+        "type": "selection",
+        "summary": "For a bachelor's there are only a few awards, for the strongest applicants.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/financial-aid",
+            "title": "Central European University: funding your studies",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "A small number of Partial Tuition Awards is available for outstanding applicants to our undergraduate programs."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need an English certificate when you apply, for example IELTS Academic 6.5. Some students are exempt.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/bachelor",
+            "title": "Central European University: apply to a bachelor's programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "IELTS (Academic; not older than two years at the time of application)\n6.5"
+          }
+        ]
+      },
+      {
+        "id": "fee",
+        "type": "other",
+        "summary": "The full bachelor's fee is €8,000 a year, so you pay at least about half of it yourself.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/tuition-fees",
+            "title": "Central European University: tuition and other fees",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Tuition for each of CEU’s bachelor’s degree programs is €8,000 per year."
+          }
+        ]
+      },
+      {
+        "id": "doc-transcript",
+        "type": "document",
+        "summary": "Transcript for your last two years of school, in English or translated by a registered translator",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/bachelor",
+            "title": "Central European University: apply to a bachelor's programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The transcript and the diploma should be issued in English by your high school or translated by the issuing institution or a registered translator."
+          }
+        ]
+      },
+      {
+        "id": "doc-letter",
+        "type": "document",
+        "summary": "Motivation letter of up to 300 words",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/bachelor",
+            "title": "Central European University: apply to a bachelor's programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Submit a letter of motivation of max. 300 words in length"
+          }
+        ]
+      },
+      {
+        "id": "doc-reference",
+        "type": "document",
+        "summary": "One confidential recommendation in English, sent by your teacher or counsellor",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/bachelor",
+            "title": "Central European University: apply to a bachelor's programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Have one confidential letter of recommendation, in English, submitted by a teacher or counselor supporting your application."
+          }
+        ]
+      },
+      {
+        "id": "doc-cv",
+        "type": "document",
+        "summary": "CV",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/bachelor",
+            "title": "Central European University: apply to a bachelor's programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Upload a CV in reverse chronological order and bullet-point format."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "bachelor",
+        "kind": "other",
+        "label": "Bachelor's: off the tuition fee",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 4000,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/financial-aid",
+            "title": "Central European University: funding your studies",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "which may cover up to 50% of the tuition fee (up to €4,000 per academic year)"
+          }
+        ],
+        "isMaximum": true
+      },
+      {
+        "id": "master",
+        "kind": "other",
+        "label": "Master's: monthly stipend for some students",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 750,
+        "currency": "EUR",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/financial-aid",
+            "title": "Central European University: funding your studies",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Master’s Stipend Award (300 EUR/month up to 750 EUR/month)"
+          }
+        ],
+        "isMaximum": true
+      }
+    ],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Last round with financial aid",
+        "type": "application_close",
+        "date": "2027-02-02",
+        "time": "23:59",
+        "timezone": "Europe/Vienna",
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.ceu.edu/admissions/bachelor",
+            "title": "Central European University: apply to a bachelor's programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Deadline: February 2, 2027 (23:59, Central European Time)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "auc-asf-pathway",
+    "name": "ASF Pathway Scholarship, Amsterdam University College",
+    "provider": "AUC Scholarship Fund, for the college of the University of Amsterdam and Vrije Universiteit Amsterdam",
+    "kind": "scholarship",
+    "countries": [
+      "Netherlands"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "any",
+    "basis": "merit-need",
+    "who": "Future students of Amsterdam University College who start in September 2027 and whose family income is below the limit.",
+    "covers": "€3,000 a year for up to three years. There are no full scholarships in 2027.",
+    "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "applied",
+        "type": "other",
+        "summary": "You must start in September 2027 and have already applied to the college. People of any nationality can ask.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "You must be planning to start your studies at AUC in September 2027, and have already submitted an application for admission to AUC"
+          },
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Applications are open to all prospective students of any nationality"
+          }
+        ]
+      },
+      {
+        "id": "new",
+        "type": "academic",
+        "summary": "It is meant for people who haven't been to university yet. If you have, your chance is smaller.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "If you have already been to university, then you are less likely to be selected for a scholarship"
+          }
+        ]
+      },
+      {
+        "id": "income",
+        "type": "other",
+        "summary": "Your parents' yearly income before tax must be below €77,000 together, if you don't get Dutch student finance.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "If you are not Dutch and not eligible for Dutch student finance, the threshold is EUR 77,000."
+          },
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Your family income is the total annual gross income (before tax) of both your parents or guardians."
+          }
+        ]
+      },
+      {
+        "id": "basis",
+        "type": "selection",
+        "summary": "They look at your school marks, your activities and how much your family needs the money.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The ASF Pathway Scholarships are awarded based on merit and financial need."
+          }
+        ]
+      },
+      {
+        "id": "late",
+        "type": "other",
+        "summary": "The form is due to open by 1 February 2027. Late applications aren't accepted.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Applications for ASF Pathway Scholarships are scheduled to open by 1 February 2027."
+          },
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships/asf-form.html",
+            "title": "Amsterdam University College: ASF application form",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "late applications cannot be accepted"
+          }
+        ]
+      },
+      {
+        "id": "repay",
+        "type": "other",
+        "summary": "If you leave without graduating, you pay back everything you received.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "You will be expected to reimburse the AUC Scholarship Fund in full for the scholarship instalments you have already received."
+          }
+        ]
+      },
+      {
+        "id": "renew",
+        "type": "academic",
+        "summary": "You ask for it again at the end of the first and the second year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "you will need to submit a renewal request at the end of your first and second year"
+          }
+        ]
+      },
+      {
+        "id": "doc-income",
+        "type": "document",
+        "summary": "Proof of family income, such as your parents' latest tax returns",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "you will need to upload documents showing your family income, such as your parents’ most recent tax returns"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "Scholarship",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 3000,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "you will receive an annual scholarship of EUR 3000, paid in instalments"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": "2027-04-01",
+        "time": "23:59",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+            "title": "Amsterdam University College: ASF scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The Selection Committee will review all eligible applications received by 23:59 (Dutch time) on 1 April 2027."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "studienstiftung",
+    "name": "Studienstiftung scholarship",
+    "provider": "German Academic Scholarship Foundation (Studienstiftung des deutschen Volkes)",
+    "kind": "scholarship",
+    "countries": [
+      "Germany"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "merit",
+    "who": "EU citizens who have started a full degree in Germany and are in their first or second semester.",
+    "covers": "€300 a month for everyone, and up to €855 a month more, depending on your family's income. You don't pay it back.",
+    "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftung",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "EU citizens can apply even without the right to BAföG, if you study in Germany for your whole degree.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/voraussetzungen",
+            "title": "Studienstiftung: conditions (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "können Sie sich dennoch um ein Stipendium bewerben oder dafür vorgeschlagen werden, wenn Sie dauerhaft in Deutschland studieren und hier einen Abschluss anstreben"
+          }
+        ]
+      },
+      {
+        "id": "semester",
+        "type": "academic",
+        "summary": "You must be in the first or second semester of your first degree in the winter when you register. You can't apply from school in Bulgaria.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftung",
+            "title": "Studienstiftung: applying by yourself, with a test (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Das Wintersemester der Anmeldung zum Test ist Ihr 1. oder 2. Fachsemester eines grundständigen Studiengangs"
+          }
+        ]
+      },
+      {
+        "id": "test",
+        "type": "admission_test",
+        "summary": "You take a test on a computer, in a test centre or at home. The next one is in February or March 2027.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftung",
+            "title": "Studienstiftung: applying by yourself, with a test (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Sie können den Test entweder in einem Testzentrum oder zu Hause via „Proctoring“ ablegen."
+          },
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftung",
+            "title": "Studienstiftung: applying by yourself, with a test (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Der Test findet im Februar/März 2027 statt."
+          }
+        ]
+      },
+      {
+        "id": "seminar",
+        "type": "interview",
+        "summary": "If you do well, you apply and go to a selection weekend, usually in June or July.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftung",
+            "title": "Studienstiftung: applying by yourself, with a test (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Die Auswahlseminare finden in der Regel von Juni bis Juli statt."
+          }
+        ]
+      },
+      {
+        "id": "arts",
+        "type": "subject",
+        "summary": "Art and design students have a different procedure.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftung",
+            "title": "Studienstiftung: applying by yourself, with a test (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Ausgenommen sind Studierende der künstlerischen und gestalterischen Fächer"
+          }
+        ]
+      },
+      {
+        "id": "full-time",
+        "type": "academic",
+        "summary": "You must study full time.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/voraussetzungen",
+            "title": "Studienstiftung: conditions (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Nur ein Studium in Vollzeit kann von der Studienstiftung gefördert werden"
+          }
+        ]
+      },
+      {
+        "id": "one",
+        "type": "other",
+        "summary": "You can't have it together with the Deutschlandstipendium.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/voraussetzungen",
+            "title": "Studienstiftung: conditions (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "schließt eine gleichzeitige (finanzielle wie ideelle) Förderung durch das Deutschlandstipendium"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "lump",
+        "kind": "other",
+        "label": "Study allowance for everyone",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 300,
+        "currency": "EUR",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/finanzielle-foerderung",
+            "title": "Studienstiftung: financial support (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Alle Geförderten erhalten eine monatliche Studienkostenpauschale von 300 Euro."
+          }
+        ]
+      },
+      {
+        "id": "living",
+        "kind": "other",
+        "label": "Living costs, depending on family income",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 855,
+        "currency": "EUR",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/finanzielle-foerderung",
+            "title": "Studienstiftung: financial support (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "ein Lebenshaltungsstipendium von monatlich bis zu 855 Euro"
+          }
+        ],
+        "isMaximum": true
+      }
+    ],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Last day to register for the test",
+        "type": "application_close",
+        "date": "2027-02-11",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftung",
+            "title": "Studienstiftung: applying by yourself, with a test (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Die nächste Anmeldephase beginnt am 7. Januar 2027 um 8:00 Uhr und endet am 11. Februar 2027."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bard-berlin-aid",
+    "name": "Bard College Berlin financial aid",
+    "provider": "Bard College Berlin",
+    "kind": "aid",
+    "countries": [
+      "Germany"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": [
+      "humanities",
+      "arts-design",
+      "social-sciences",
+      "economics"
+    ],
+    "citizenship": "any",
+    "basis": "need",
+    "who": "Applicants to a first bachelor's degree at Bard College Berlin whose family can't pay the full price.",
+    "covers": "From €3,000 a year up to the whole price with a room and food, depending on your family's income.",
+    "url": "https://berlin.bard.edu/admissions/finances/financial-aid/index.php",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "any-country",
+        "type": "other",
+        "summary": "Your nationality doesn't matter. The aid depends on what your family can pay.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/finances/financial-aid/index.php",
+            "title": "Bard College Berlin: financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Financial aid is available to qualified BA and Academy Year applicants based on demonstrated need, regardless of nationality."
+          }
+        ]
+      },
+      {
+        "id": "rounds",
+        "type": "other",
+        "summary": "The regular round closes on January 10 and the last round for EU citizens on May 1. The page gives these days without a year, but says it accepts applications for autumn 2027.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/how-to-apply/application-requirements",
+            "title": "Bard College Berlin: requirements for the BA programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "We are now accepting applications for entry in Fall 2027."
+          },
+          {
+            "url": "https://berlin.bard.edu/admissions/how-to-apply/application-requirements",
+            "title": "Bard College Berlin: requirements for the BA programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Application/Financial Aid Application due: January 10"
+          },
+          {
+            "url": "https://berlin.bard.edu/admissions/how-to-apply/application-requirements",
+            "title": "Bard College Berlin: requirements for the BA programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Application/Financial Aid Application due: May 1"
+          }
+        ]
+      },
+      {
+        "id": "first-degree",
+        "type": "academic",
+        "summary": "It is for your first degree. If you already have one, you can't get it.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/finances/financial-aid/index.php",
+            "title": "Bard College Berlin: financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Applicants who have already completed a prior degree are not eligible for financial aid."
+          }
+        ]
+      },
+      {
+        "id": "one-form",
+        "type": "other",
+        "summary": "One financial aid form puts you forward for every scholarship you qualify for.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/finances/scholarships",
+            "title": "Bard College Berlin: scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "By submitting a financial aid application, you are automatically considered for every scholarship for which you qualify."
+          }
+        ]
+      },
+      {
+        "id": "grades",
+        "type": "academic",
+        "summary": "Scholarship students usually have very high school marks, for example 34 points in the IB.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/finances/scholarships",
+            "title": "Bard College Berlin: scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Scholarship recipients typically have a predicted IB score of at least 34"
+          }
+        ]
+      },
+      {
+        "id": "price",
+        "type": "other",
+        "summary": "The full price with a room and food is €38,250 a year, so count what is left after the aid.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/finances/tuition-and-fees/",
+            "title": "Bard College Berlin: tuition and fees",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "On-campus Comprehensive Fee €38,250"
+          }
+        ]
+      },
+      {
+        "id": "gpa",
+        "type": "academic",
+        "summary": "To keep a scholarship you need an average of at least 3 (B) at the college.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/finances/scholarships",
+            "title": "Bard College Berlin: scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Scholarship recipients must maintain a GPA of 3 or higher."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need English at C1, for example IELTS Academic 7.0, unless you study at a school that teaches in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/how-to-apply/application-requirements",
+            "title": "Bard College Berlin: requirements for the BA programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Applicants who are not native English speakers must provide proof of English proficiency at C1 level"
+          },
+          {
+            "url": "https://berlin.bard.edu/admissions/how-to-apply/application-requirements",
+            "title": "Bard College Berlin: requirements for the BA programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "IELTS Academic 7.0"
+          }
+        ]
+      },
+      {
+        "id": "doc-form",
+        "type": "document",
+        "summary": "Financial aid form for the 2027-2028 year",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/finances/financial-aid/index.php",
+            "title": "Bard College Berlin: financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "2027-2028 Academic Year Financial Aid Application"
+          }
+        ]
+      },
+      {
+        "id": "doc-income",
+        "type": "document",
+        "summary": "Papers about your family's income, such as tax returns",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/finances/financial-aid/index.php",
+            "title": "Bard College Berlin: financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Gather supporting documents (e.g. tax returns, income statements, etc.)"
+          }
+        ]
+      },
+      {
+        "id": "doc-references",
+        "type": "document",
+        "summary": "At least two recommendations from teachers, in English or German",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/how-to-apply/application-requirements",
+            "title": "Bard College Berlin: requirements for the BA programme",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "All applicants are asked to submit at least two academic letters of recommendation as part of their application."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "range",
+        "kind": "other",
+        "label": "From €3,000 a year up to the full price",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://berlin.bard.edu/admissions/finances/scholarships",
+            "title": "Bard College Berlin: scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Scholarships and financial aid range from €3,000 per year up to the full comprehensive fee."
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "kaist-undergraduate",
+    "name": "KAIST scholarship for a bachelor's in South Korea",
+    "provider": "KAIST, Korea Advanced Institute of Science and Technology",
+    "kind": "scholarship",
+    "countries": [
+      "South Korea"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": [
+      "computing",
+      "engineering",
+      "mathematics",
+      "natural-sciences"
+    ],
+    "citizenship": "any",
+    "basis": "automatic",
+    "who": "Every international student admitted to a bachelor's at KAIST who asks for it in the application.",
+    "covers": "The full tuition fee for four years, KRW 350,000 a month and health insurance.",
+    "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "automatic",
+        "type": "selection",
+        "summary": "If KAIST admits you, you get the scholarship. The hard part is getting in.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+            "title": "KAIST: scholarship for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Upon being selected for admission, you will automatically be entitled to the KAIST Scholarship."
+          }
+        ]
+      },
+      {
+        "id": "tick",
+        "type": "other",
+        "summary": "There is no separate application. You tick \"KAIST scholarship\" in the online form.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+            "title": "KAIST: scholarship for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "There is no separate process for applying scholarship"
+          },
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+            "title": "KAIST: scholarship for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Just check “KAIST scholarship” on the Statement of Financial Resources section on online application for admission"
+          }
+        ]
+      },
+      {
+        "id": "citizen",
+        "type": "other",
+        "summary": "You can't apply if you also have Korean citizenship.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/before/sub02",
+            "title": "KAIST: who can apply",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Applicants who hold Korean Citizenship(dual citizenship) are not eligible to apply as foreign students"
+          }
+        ]
+      },
+      {
+        "id": "school",
+        "type": "academic",
+        "summary": "To start in autumn 2027, you must finish school by 31 August 2027.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/before/sub02",
+            "title": "KAIST: who can apply",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Candidates who have graduated or will graduate from his or her high school by August 31st, 2027."
+          }
+        ]
+      },
+      {
+        "id": "major",
+        "type": "subject",
+        "summary": "Everyone starts without a major and chooses one after the first year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/before/sub02",
+            "title": "KAIST: who can apply",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "At the end of their second semester, students can choose whichever major they want."
+          }
+        ]
+      },
+      {
+        "id": "keep",
+        "type": "academic",
+        "summary": "From the second year you need an average above 2.7 out of 4.3 to keep it.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+            "title": "KAIST: scholarship for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Students must maintain GPA over 2.7 out of 4.3 at KAIST after their freshman year"
+          }
+        ]
+      },
+      {
+        "id": "left",
+        "type": "other",
+        "summary": "By KAIST's own estimate, a room, food and books cost KRW 279,917 a month more than the scholarship covers.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/coa",
+            "title": "KAIST: cost of attendance",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "KRW 279,917/M"
+          }
+        ]
+      },
+      {
+        "id": "doc-letter",
+        "type": "document",
+        "summary": "Recommendation letter, sent by 21 January 2027",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
+            "title": "KAIST: calendar for 2027 admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "January 21, 2027, 6:00 PM (KST)"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "tuition",
+        "kind": "other",
+        "label": "Full tuition fee for 8 semesters",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "total",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+            "title": "KAIST: scholarship for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Full tuition fee: tuition exemption for 8 semesters"
+          }
+        ]
+      },
+      {
+        "id": "living",
+        "kind": "other",
+        "label": "Living costs",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 350000,
+        "currency": "KRW",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
+            "title": "KAIST: scholarship for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Living expenses: 350,000 KRW per month"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Application deadline, regular round",
+        "type": "application_close",
+        "date": "2027-01-14",
+        "time": "18:00",
+        "timezone": "Asia/Seoul",
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline",
+            "title": "KAIST: calendar for 2027 admissions",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "November 10, 2026 ~ January 14, 2027, 6:00 PM (KST)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "constructor-achievement",
+    "name": "Academic Achievement Scholarship, Constructor University",
+    "provider": "Constructor University, Bremen",
+    "kind": "scholarship",
+    "countries": [
+      "Germany"
+    ],
+    "universityId": "constructor",
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "any",
+    "basis": "merit",
+    "who": "First-year applicants to a bachelor's or master's at Constructor University in Bremen.",
+    "covers": "Part of the tuition fee, up to €11,000 a year. Living costs aren't covered.",
+    "url": "https://constructor.university/scholarships",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "automatic",
+        "type": "other",
+        "summary": "You don't apply separately. Everyone who applies to the university is considered.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/scholarships",
+            "title": "Constructor University: scholarships for autumn 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "No separate application is required. All students applying to bachelor’s and master’s programs are considered for an academic achievement scholarship"
+          }
+        ]
+      },
+      {
+        "id": "grades",
+        "type": "academic",
+        "summary": "The amount depends on your average mark from school. You learn it right after you are admitted.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/scholarships",
+            "title": "Constructor University: scholarships for autumn 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "based on their school grade point average (GPA). Students are informed about their scholarship amount immediately following admission."
+          }
+        ]
+      },
+      {
+        "id": "full-ride",
+        "type": "admission_test",
+        "summary": "The full-tuition Talent Scholarships need an online exam. Its registration for the coming intake has already closed.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/scholarships",
+            "title": "Constructor University: scholarships for autumn 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Register for and complete the scholarship examination by 29.10.2026, 14:00 UTC ."
+          }
+        ]
+      },
+      {
+        "id": "alumni",
+        "type": "selection",
+        "summary": "There are also two alumni scholarships of €3,000 a year for bachelor's students. The university contacts the ones it chooses.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/scholarships",
+            "title": "Constructor University: scholarships for autumn 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Two scholarships of €3,000 per academic year for the standard duration of studies."
+          }
+        ]
+      },
+      {
+        "id": "deferral",
+        "type": "other",
+        "summary": "Part of the remaining fee can wait until after your studies. That is a debt, not a scholarship.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/scholarships",
+            "title": "Constructor University: scholarships for autumn 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The Tuition Deferral of up to €10,000 is an option, not a requirement."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "For a bachelor's you need English, for example IELTS 6.5.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Constructor University: applying for a bachelor's",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "British Council IELTS (Int'l. English Language Testing System) 6.5"
+          }
+        ]
+      },
+      {
+        "id": "doc-transcripts",
+        "type": "document",
+        "summary": "School reports for the last 2–3 years",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Constructor University: applying for a bachelor's",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "are required to submit transcripts or report cards covering the last 2-3 years of their high school education"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "Off the tuition fee",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 11000,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://constructor.university/scholarships",
+            "title": "Constructor University: scholarships for autumn 2027",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Partial tuition coverage – up to €11,000 per academic year"
+          }
+        ],
+        "isMaximum": true
+      }
+    ],
+    "dates": [
+      {
+        "id": "early",
+        "label": "Bachelor's, early round",
+        "type": "application_close",
+        "date": "2027-02-01",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Constructor University: applying for a bachelor's",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Early Action: October 1, 2026 – February 1, 2027"
+          }
+        ]
+      },
+      {
+        "id": "close",
+        "label": "Bachelor's, last day to apply",
+        "type": "application_close",
+        "date": "2027-07-31",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://constructor.university/admission-aid/application-information-undergraduate",
+            "title": "Constructor University: applying for a bachelor's",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Rolling Admissions (Visa and No Visa): February 2, 2027 – July 31, 2027"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "turkiye-burslari",
+    "name": "Türkiye Scholarships",
+    "provider": "Government of Türkiye",
+    "kind": "scholarship",
+    "countries": [
+      "Turkey"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "any",
+    "basis": "merit",
+    "who": "People from any country who want a full bachelor's or master's in Türkiye.",
+    "covers": "The tuition fee, a place in a dormitory, health insurance, one return journey and money every month.",
+    "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "any-country",
+        "type": "other",
+        "summary": "Citizens of all countries can apply, except people who have or had Turkish citizenship.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+            "title": "Türkiye Scholarships: conditions",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Citizens of all countries"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "type": "other",
+        "summary": "You must be under 21 for a bachelor's and under 30 for a master's.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+            "title": "Türkiye Scholarships: conditions",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "For associate and bachelor's degree programmes: Under 21 years of age."
+          },
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+            "title": "Türkiye Scholarships: conditions",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "For master’s programs: being under the age of 30"
+          }
+        ]
+      },
+      {
+        "id": "grades",
+        "type": "academic",
+        "summary": "You need marks of at least 70% for a bachelor's, 75% for a master's and 90% for medicine, dentistry or pharmacy.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+            "title": "Türkiye Scholarships: conditions",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "For associate and bachelor's degree candidates %70"
+          },
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+            "title": "Türkiye Scholarships: conditions",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "For graduate candidates: 75%"
+          },
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
+            "title": "Türkiye Scholarships: conditions",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "For candidates of Health Sciences (Medicine, Dentistry and Pharmacy): 90%"
+          }
+        ]
+      },
+      {
+        "id": "when",
+        "type": "other",
+        "summary": "Applications are open every year from 10 January to 20 February.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/fulltimeprograms",
+            "title": "Türkiye Scholarships: full-time programmes",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "are received between 10 January and 20 February, which is the application period every year"
+          }
+        ]
+      },
+      {
+        "id": "test",
+        "type": "admission_test",
+        "summary": "Bachelor's candidates take a test of 30 questions in mathematics, geometry and logic.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/evaluationandselectionprocess",
+            "title": "Türkiye Scholarships: how students are chosen",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "A 30-question quantitative test consisting of mathematics, geometry, and logic questions is held for undergraduate candidates"
+          }
+        ]
+      },
+      {
+        "id": "turkish",
+        "type": "language",
+        "summary": "If you don't have Turkish at C1, you first spend a year on a Turkish course, also when your degree is in English.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/applysteps",
+            "title": "Türkiye Scholarships: how to apply",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "must attend 1-year Turkish Language Course and attain the C1 Level Certificate by the end of their academic year"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "bachelor",
+        "kind": "other",
+        "label": "Bachelor's: money every month",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 6500,
+        "currency": "TRY",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships",
+            "title": "Türkiye Scholarships: what you get",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "6.500 TL at Associate’s and Bachelor’s levels"
+          }
+        ]
+      },
+      {
+        "id": "master",
+        "kind": "other",
+        "label": "Master's: money every month",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 9500,
+        "currency": "TRY",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships",
+            "title": "Türkiye Scholarships: what you get",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "9.500 TL at Master's level"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "last": "2026-02-20",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+            "title": "Türkiye Scholarships: 2026 applications",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Application Dates: 10 January – 20 February 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nyuad-aid",
+    "name": "NYU Abu Dhabi financial aid",
+    "provider": "New York University Abu Dhabi",
+    "kind": "aid",
+    "countries": [
+      "United Arab Emirates"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "any",
+    "basis": "need",
+    "who": "Applicants to a bachelor's at NYU Abu Dhabi, from any country, whose family can't pay the full price.",
+    "covers": "A grant that depends on your family's income. The university decides the amount and doesn't promise full cover.",
+    "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/financial-support.html",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "any-country",
+        "type": "other",
+        "summary": "Students from every country can ask for it.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/financial-support.html",
+            "title": "NYU Abu Dhabi: scholarships and financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "NYU Abu Dhabi accepts applications for financial support from all students, regardless of citizenship."
+          }
+        ]
+      },
+      {
+        "id": "need-only",
+        "type": "other",
+        "summary": "For non-Emirati students there are no grants for marks alone, only for need.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/financial-support.html",
+            "title": "NYU Abu Dhabi: scholarships and financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "All financial aid grants offered by NYUAD (for non-Emirati citizens) are based on financial need."
+          }
+        ]
+      },
+      {
+        "id": "admission",
+        "type": "other",
+        "summary": "You also apply to the university itself. The regular round closes on 5 January, before the aid form.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://nyuad.nyu.edu/en/apply/undergraduate/apply/key-dates-and-deadlines.html",
+            "title": "NYU Abu Dhabi: key dates and deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Regular Decision January 5 April 1"
+          }
+        ]
+      },
+      {
+        "id": "css",
+        "type": "other",
+        "summary": "The aid form is the CSS Profile on the College Board website. It was switched off after a security problem and should open again on 15 January.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid/apply-for-financial-aid.html",
+            "title": "NYU Abu Dhabi: apply for financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The CSS Profile application is currently disabled after a security incident impacting College Board products and is anticipated to reopen on January 15."
+          }
+        ]
+      },
+      {
+        "id": "admission-aid-form",
+        "type": "other",
+        "summary": "The page gives 22 January for the aid form in the second early round and 1 February in the regular round, without a year. Check both on the page.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid/apply-for-financial-aid.html",
+            "title": "NYU Abu Dhabi: apply for financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The Early Decision II financial aid deadline has been extended to January 22 in order to accommodate this delay. (Updated 12/22/26)"
+          },
+          {
+            "url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid/apply-for-financial-aid.html",
+            "title": "NYU Abu Dhabi: apply for financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Regular Decision February 1"
+          }
+        ]
+      },
+      {
+        "id": "parents",
+        "type": "other",
+        "summary": "If your parents are divorced or separated, each of them fills in a separate form.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid/apply-for-financial-aid.html",
+            "title": "NYU Abu Dhabi: apply for financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Applicants with divorced, separated, or unmarried parents will need to have both parents submit their own separate CSS Profile application."
+          }
+        ]
+      },
+      {
+        "id": "once",
+        "type": "other",
+        "summary": "The decision counts for your whole degree. The university doesn't look at the amount again later.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/financial-support.html",
+            "title": "NYU Abu Dhabi: scholarships and financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "NYUAD does not re-evaluate for renewable institutional aid in subsequent academic years"
+          }
+        ]
+      },
+      {
+        "id": "price",
+        "type": "other",
+        "summary": "For 2027-2028 the tuition fee alone is $71,662.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid/cost-of-attendance.html",
+            "title": "NYU Abu Dhabi: cost of attendance",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Estimated Cost of Attendance in 2027-2028"
+          },
+          {
+            "url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid/cost-of-attendance.html",
+            "title": "NYU Abu Dhabi: cost of attendance",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "$71,662"
+          }
+        ]
+      },
+      {
+        "id": "form-fee",
+        "type": "other",
+        "summary": "The form costs $25. You can ask the university for a code that pays for it.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://nyuad.nyu.edu/en/apply/undergraduate/scholarships-and-financial-aid/apply-for-financial-aid.html",
+            "title": "NYU Abu Dhabi: apply for financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The CSS Profile is USD 25 for the initial application to one institution"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "need",
+        "kind": "other",
+        "label": "A grant that depends on your family's income",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/financial-support.html",
+            "title": "NYU Abu Dhabi: scholarships and financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Award amounts vary depending on the student's financial need as determined by NYU's Office of Financial Aid."
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "amherst-aid",
+    "name": "Amherst College financial aid",
+    "provider": "Amherst College, Massachusetts",
+    "kind": "aid",
+    "countries": [
+      "United States"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "any",
+    "basis": "need",
+    "who": "Anyone admitted to Amherst College, from any country, whose family can't pay the full price.",
+    "covers": "Everything your family can't pay, by the college's own calculation, without a loan in the offer.",
+    "url": "https://www.amherst.edu/offices/financialaid/international_students",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "blind",
+        "type": "other",
+        "summary": "Asking for money doesn't change your chance of getting in.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.amherst.edu/admission/apply/international",
+            "title": "Amherst College: international applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Amherst will admit international students without regard to their level of financial need or request for financial aid"
+          }
+        ]
+      },
+      {
+        "id": "full-need",
+        "type": "other",
+        "summary": "The college covers all the need it calculates for every international student it admits.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.amherst.edu/admission/apply/international",
+            "title": "Amherst College: international applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Amherst meets 100% of calculated financial need for all international students who are admitted to the college and apply for need-based financial aid"
+          }
+        ]
+      },
+      {
+        "id": "after",
+        "type": "other",
+        "summary": "From outside the USA you send the money papers only after you are admitted.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.amherst.edu/offices/financialaid/international_students/appleton",
+            "title": "Amherst College: international students applying for aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "has decided to limit the financial aid requirements for international applicants to those who have been NOTIFIED of their ADMISSION to Amherst"
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need an English test if you didn't study in English in the last two years. A result such as IELTS 7.5 is recommended.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.amherst.edu/admission/apply/international",
+            "title": "Amherst College: international applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "7.5 overall band score on IELTS Academic"
+          }
+        ]
+      },
+      {
+        "id": "doc-css",
+        "type": "document",
+        "summary": "CSS Profile form for 2027/28",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.amherst.edu/offices/financialaid/international_students/appleton",
+            "title": "Amherst College: international students applying for aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Complete the 2027-28 CSS Profile form and submit it to the College Board."
+          }
+        ]
+      },
+      {
+        "id": "doc-income",
+        "type": "document",
+        "summary": "Your parents' income and tax papers for 2025, with your own translation into English",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.amherst.edu/offices/financialaid/international_students/appleton",
+            "title": "Amherst College: international students applying for aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "your original 2025 documentation of income and taxes paid/withheld for your parents"
+          },
+          {
+            "url": "https://www.amherst.edu/offices/financialaid/international_students/appleton",
+            "title": "Amherst College: international students applying for aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "it does not need to be a paid translation service; your own translation is sufficient"
+          }
+        ]
+      },
+      {
+        "id": "doc-references",
+        "type": "document",
+        "summary": "Two recommendations from teachers",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.amherst.edu/admission/apply/firstyear",
+            "title": "Amherst College: first-year applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Two Teacher Recommendations"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "need",
+        "kind": "other",
+        "label": "All the financial need Amherst calculates",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.amherst.edu/offices/financialaid/international_students",
+            "title": "Amherst College: aid for international students",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Amherst meets the full calculated financial need of all admitted students."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Application deadline, regular round",
+        "type": "application_close",
+        "date": "2027-01-05",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.amherst.edu/admission/apply/firstyear",
+            "title": "Amherst College: first-year applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Regular Decision - Deadline is Jan. 5, 2027"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yale-aid",
+    "name": "Yale College financial aid",
+    "provider": "Yale University",
+    "kind": "aid",
+    "countries": [
+      "United States"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "any",
+    "basis": "need",
+    "who": "Anyone admitted to Yale College, from any country, whose family can't pay the full price.",
+    "covers": "Everything your family can't pay, by Yale's own calculation, without a loan.",
+    "url": "https://admissions.yale.edu/financial-aid",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "full-need",
+        "type": "other",
+        "summary": "Citizenship doesn't matter. Yale covers the whole need and doesn't ask you to borrow.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admissions.yale.edu/financial-aid",
+            "title": "Yale: affording Yale",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "our aid offers meet 100% of demonstrated need - regardless of a student’s citizenship or immigration status - without requiring loans"
+          }
+        ]
+      },
+      {
+        "id": "blind",
+        "type": "other",
+        "summary": "Your family's money plays no part in the decision to admit you.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admissions.yale.edu/financial-aid",
+            "title": "Yale: affording Yale",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "A family’s ability to pay is not a factor in the admissions process—for any student, anywhere in the world."
+          }
+        ]
+      },
+      {
+        "id": "income",
+        "type": "other",
+        "summary": "If your parents earn under $100,000 a year and have typical savings, they pay nothing.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admissions.yale.edu/financial-aid",
+            "title": "Yale: affording Yale",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Families with annual incomes below $100,000 and typical assets qualify for a zero parent share award."
+          }
+        ]
+      },
+      {
+        "id": "when",
+        "type": "other",
+        "summary": "The regular round for the university closes on 2 January. The aid papers come later.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admissions.yale.edu/application-deadlines",
+            "title": "Yale: application deadlines",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The deadline to submit an application for first-year admission is January 2."
+          }
+        ]
+      },
+      {
+        "id": "sat",
+        "type": "admission_test",
+        "summary": "You need the SAT or the ACT. The matura can't replace it.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admissions.yale.edu/international",
+            "title": "Yale: international applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "First-year and transfer applicants must submit scores from the SAT or ACT."
+          },
+          {
+            "url": "https://admissions.yale.edu/international",
+            "title": "Yale: international applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "including international leaving exams or English proficiency exams will not fulfill Yale’s testing requirement"
+          }
+        ]
+      },
+      {
+        "id": "ask",
+        "type": "other",
+        "summary": "Say in the application that you want aid.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://finaid.yale.edu/prospective-students",
+            "title": "Yale: aid for future students",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "International students who are interested in applying for need-based financial aid should indicate their interest on their admissions application"
+          }
+        ]
+      },
+      {
+        "id": "doc-income",
+        "type": "document",
+        "summary": "Your family's income papers for 2025",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://finaid.yale.edu/prospective-students",
+            "title": "Yale: aid for future students",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "For the 2027-28 Academic Year, Yale requires 2025 income documentation."
+          }
+        ]
+      },
+      {
+        "id": "doc-translation",
+        "type": "document",
+        "summary": "Certified translations of school papers that aren't in English",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admissions.yale.edu/international",
+            "title": "Yale: international applicants",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "We are not able to accept any documents that you have translated yourself."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "need",
+        "kind": "other",
+        "label": "All the financial need Yale calculates",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://admissions.yale.edu/financial-aid",
+            "title": "Yale: affording Yale",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "our aid offers meet 100% of demonstrated need"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "aid",
+        "label": "Aid papers, regular round",
+        "type": "document_upload",
+        "date": "2027-02-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://finaid.yale.edu/prospective-students",
+            "title": "Yale: aid for future students",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Regular Decision: February 15, 2027"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ie-awards",
+    "name": "IE Awards, IE University",
+    "provider": "IE University, Madrid and Segovia",
+    "kind": "scholarship",
+    "countries": [
+      "Spain"
+    ],
+    "universityId": "ie",
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "any",
+    "basis": "merit-need",
+    "who": "Students already admitted to a bachelor's at IE University whose family needs help with the fee.",
+    "covers": "From 10% to 60% of the tuition fee.",
+    "url": "https://www.ie.edu/financial-aid/undergraduate/awardsandscholarships/",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "both",
+        "type": "selection",
+        "summary": "They look at both your results and your family's money.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ie.edu/financial-aid/undergraduate/awardsandscholarships/",
+            "title": "IE University: undergraduate awards and scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "All IE Awards require the submission of a financial aid application and are assessed based on both merit and financial need."
+          }
+        ]
+      },
+      {
+        "id": "after",
+        "type": "other",
+        "summary": "You ask for it after the university admits you, and before your programme starts.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ie.edu/financial-aid/undergraduate/how-to-apply/",
+            "title": "IE University: how to apply for financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "You can submit your financial aid application right after having been granted admission until the start of your program."
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "type": "other",
+        "summary": "The award holds only while there are places left in the programme, so don't wait until summer.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ie.edu/financial-aid/undergraduate/how-to-apply/",
+            "title": "IE University: how to apply for financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "will remain valid for the selected intake, as long as there are still places available"
+          }
+        ]
+      },
+      {
+        "id": "one",
+        "type": "other",
+        "summary": "You can name up to three awards, but you get only one.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ie.edu/financial-aid/undergraduate/how-to-apply/",
+            "title": "IE University: how to apply for financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "you can select up to three scholarships and/or awards, but you can only be awarded one"
+          }
+        ]
+      },
+      {
+        "id": "direct",
+        "type": "other",
+        "summary": "There are also Direct Awards for results alone. They come with the admission, without a form.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ie.edu/financial-aid/undergraduate/awardsandscholarships/",
+            "title": "IE University: undergraduate awards and scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "These merit-based awards are granted automatically upon admission—no separate financial aid application is required."
+          }
+        ]
+      },
+      {
+        "id": "answer",
+        "type": "other",
+        "summary": "The answer comes 1–3 weeks after your family sends its part.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ie.edu/financial-aid/undergraduate/how-to-apply/",
+            "title": "IE University: how to apply for financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "1-3 weeks after you and your family submit your completed financial aid application, you will receive your resolution"
+          }
+        ]
+      },
+      {
+        "id": "doc-family",
+        "type": "document",
+        "summary": "Questionnaire about your parents' money, which they fill in themselves",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ie.edu/financial-aid/undergraduate/how-to-apply/",
+            "title": "IE University: how to apply for financial aid",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Parents, or guardians, must provide information about their financial situation."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "percent",
+        "kind": "other",
+        "label": "10% to 60% of the tuition fee",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ie.edu/financial-aid/undergraduate/awardsandscholarships/",
+            "title": "IE University: undergraduate awards and scholarships",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "may cover between 10% and 60% of tuition fees"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "naumann-eu",
+    "name": "Friedrich Naumann Foundation scholarship for EU students",
+    "provider": "Friedrich Naumann Foundation for Freedom",
+    "kind": "scholarship",
+    "countries": [
+      "Germany"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "merit",
+    "who": "EU citizens who study full time or start next semester, and who have the right to German BAföG support.",
+    "covers": "€300 a month for everyone, plus an amount that depends on your family's income. You don't pay it back.",
+    "url": "https://www.freiheit.org/de/stipendien-fuer-eu-studierende-1",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "bafog",
+        "type": "other",
+        "summary": "You need the right to BAföG, the German state aid. Citizens of other EU countries have it only in some cases, so ask the student aid office first.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.freiheit.org/de/stipendien-fuer-eu-studierende-1",
+            "title": "Friedrich Naumann Foundation: scholarships for EU students (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Wir können Dich nur fördern, wenn Du BAföG-berechtigt bist."
+          },
+          {
+            "url": "https://www.xn--bafg-7qa.de/bafoeg/de/bafoeg-verstehen/wer-wird-gefoerdert/wer-wird-gefoerdert_node.html",
+            "title": "BAföG, official site: who gets support (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Aber auch Bürgerinnen und Bürger der Europäischen Union und Staatsangehörige von Drittstaaten können unter bestimmten Voraussetzungen BAföG"
+          }
+        ]
+      },
+      {
+        "id": "early",
+        "type": "other",
+        "summary": "You can apply in your last term at school, before a university has admitted you.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.freiheit.org/de/stipendien",
+            "title": "Friedrich Naumann Foundation: scholarships, questions and answers (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Der frühestmögliche Zeitpunkt einer Bewerbung ist Dein letztes Schulhalbjahr."
+          },
+          {
+            "url": "https://www.freiheit.org/de/stipendien",
+            "title": "Friedrich Naumann Foundation: scholarships, questions and answers (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Ja, Du kannst Dich auch ohne Zulassung schon bewerben."
+          }
+        ]
+      },
+      {
+        "id": "when",
+        "type": "other",
+        "summary": "You can apply every year from 1 to 30 April and from 1 to 31 October.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.freiheit.org/de/bewerbungsportal",
+            "title": "Friedrich Naumann Foundation: application portal (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Bewerbungsphasen (Studium) gehen immer vom 1. bis 30. April, bzw. vom 1. bis 31. Oktober."
+          }
+        ]
+      },
+      {
+        "id": "values",
+        "type": "selection",
+        "summary": "They choose by your liberal and social engagement, your personality and your results.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.freiheit.org/de/stipendien",
+            "title": "Friedrich Naumann Foundation: scholarships, questions and answers (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Dabei kommt es auf das Gesamtbild aus Deinem liberalen und gesellschaftlichen Engagement, Deiner Persönlichkeit und Deinen fachlichen Leistungen an."
+          }
+        ]
+      },
+      {
+        "id": "german",
+        "type": "language",
+        "summary": "You apply in German, but you don't need a language certificate.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.freiheit.org/de/stipendien",
+            "title": "Friedrich Naumann Foundation: scholarships, questions and answers (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "auch die Bewerbungsunterlagen sind auf Deutsch einzureichen"
+          },
+          {
+            "url": "https://www.freiheit.org/de/stipendien",
+            "title": "Friedrich Naumann Foundation: scholarships, questions and answers (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Nein, für die Bewerbung musst Du keinen Sprachtest vorweisen."
+          }
+        ]
+      },
+      {
+        "id": "interview",
+        "type": "interview",
+        "summary": "The interview is on a fixed weekend at the end of February or August. There is no other date.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.freiheit.org/de/bewerbungsportal",
+            "title": "Friedrich Naumann Foundation: application portal (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Die Auswahlgespräche finden i.d.R. am letzten Wochenende, welche komplett in den Monaten August/Februar liegen, statt."
+          },
+          {
+            "url": "https://www.freiheit.org/de/stipendien",
+            "title": "Friedrich Naumann Foundation: scholarships, questions and answers (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Nein, es werden keine Alternativtermine für Auswahlgespräche angeboten."
+          }
+        ]
+      },
+      {
+        "id": "doc-references",
+        "type": "document",
+        "summary": "Two references, sent online through your own link",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.freiheit.org/de/stipendien",
+            "title": "Friedrich Naumann Foundation: scholarships, questions and answers (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Erforderlich sind zwei Gutachten."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "lump",
+        "kind": "other",
+        "label": "Study allowance for everyone",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 300,
+        "currency": "EUR",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.freiheit.org/de/stipendien-fuer-eu-studierende-1",
+            "title": "Friedrich Naumann Foundation: scholarships for EU students (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "eine monatliche Studienkostenpauschale in Höhe von 300,00 Euro"
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "ebert-foreign-students",
+    "name": "Friedrich Ebert Foundation scholarship for foreign students",
+    "provider": "Friedrich Ebert Foundation (FES)",
+    "kind": "scholarship",
+    "countries": [
+      "Germany"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "any",
+    "basis": "merit",
+    "who": "Foreign students who already study in Germany, have very good marks and take part in social or political life.",
+    "covers": "€992 a month and the cost of health insurance. You don't pay it back.",
+    "url": "https://www.fes.de/studienfoerderung/stipendium/grundfoerderung-fuer-auslaender-innen",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "in-germany",
+        "type": "other",
+        "summary": "You must already study at a German university that the state recognises.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fes.de/studienfoerderung/stipendium/grundfoerderung-fuer-auslaender-innen",
+            "title": "Friedrich Ebert Foundation: scholarship for foreign students (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "bereits an einer deutschen, staatlichen oder staatlich anerkannten Hochschule oder Fachhochschule studieren"
+          }
+        ]
+      },
+      {
+        "id": "when-bachelor",
+        "type": "academic",
+        "summary": "In a bachelor's you can apply after the first semester and up to three semesters before the end.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fes.de/studienfoerderung/stipendium/grundfoerderung-fuer-auslaender-innen",
+            "title": "Friedrich Ebert Foundation: scholarship for foreign students (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "nach dem ersten Semester und bis drei Semester vor Ende der Regelstudienzeit"
+          }
+        ]
+      },
+      {
+        "id": "when-master",
+        "type": "academic",
+        "summary": "For a master's that starts in autumn, you apply by the end of November of the first semester.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fes.de/studienfoerderung/stipendium/grundfoerderung-fuer-auslaender-innen",
+            "title": "Friedrich Ebert Foundation: scholarship for foreign students (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "vor oder zu Beginn des ersten Hochschulsemesters des Masterstudiums (Wintersemester:bis zum 30.11., Sommersemester: bis zum 31.05.)"
+          }
+        ]
+      },
+      {
+        "id": "german",
+        "type": "language",
+        "summary": "You need German at B2, also when your programme is in English. A certificate isn't necessary.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fes.de/studienfoerderung/stipendium/grundfoerderung-fuer-auslaender-innen",
+            "title": "Friedrich Ebert Foundation: scholarship for foreign students (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Wir akzeptieren ein Sprachniveau von B2, auch ohne Zertifikat."
+          }
+        ]
+      },
+      {
+        "id": "values",
+        "type": "selection",
+        "summary": "They look for people who are active in society and share the values of social democracy.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fes.de/studienfoerderung/stipendium/grundfoerderung-fuer-auslaender-innen",
+            "title": "Friedrich Ebert Foundation: scholarship for foreign students (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "sich mit den Werten der Sozialen Demokratie identifizieren"
+          }
+        ]
+      },
+      {
+        "id": "wait",
+        "type": "other",
+        "summary": "The decision takes three to seven months.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fes.de/studienfoerderung/bewerbung",
+            "title": "Friedrich Ebert Foundation: how to apply (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Von der Bewerbung bis zur Entscheidung kann es drei bis sieben Monate dauern."
+          }
+        ]
+      },
+      {
+        "id": "doc-cv",
+        "type": "document",
+        "summary": "Detailed CV with your social and political activity",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fes.de/studienfoerderung/bewerbung",
+            "title": "Friedrich Ebert Foundation: how to apply (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "ausführlicher Lebenslauf mit Informationen über die bisherige Ausbildung und das gesellschaftspolitische Engagement"
+          }
+        ]
+      },
+      {
+        "id": "doc-references",
+        "type": "document",
+        "summary": "Two references from university teachers",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fes.de/studienfoerderung/bewerbung",
+            "title": "Friedrich Ebert Foundation: how to apply (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "zwei Gutachten von Hochschullehrer:innen"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "month",
+        "kind": "other",
+        "label": "Money every month",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 992,
+        "currency": "EUR",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fes.de/studienfoerderung/stipendium/grundfoerderung-fuer-auslaender-innen",
+            "title": "Friedrich Ebert Foundation: scholarship for foreign students (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Die finanzielle Förderung beträgt 992 Euro. Die Kosten für die Krankenversicherung werden übernommen. Stipendiat:innen mit Kind erhalten zusätzlich 255 Euro im Monat."
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "fr-crous-grant",
+    "name": "French need-based grant (bourse Crous)",
+    "provider": "French state, through the Crous student offices",
+    "kind": "grant",
+    "countries": [
+      "France"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "need",
+    "who": "EU students in France who have worked there or have a parent with income there.",
+    "covers": "From €1,454 to €6,335 a year, paid over 10 months, depending on your family's income.",
+    "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "link",
+        "type": "other",
+        "summary": "Coming straight from Bulgaria isn't enough. You must have had a job in France, full time or part time, or one of your parents must have income there.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+            "title": "Service Public: need-based grant for students (French)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Avoir occupé un emploi en France, à temps plein ou partiel, en tant que salarié ou non"
+          },
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+            "title": "Service Public: need-based grant for students (French)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Justifier qu'un de vos parents a perçu des revenus en France"
+          }
+        ]
+      },
+      {
+        "id": "study",
+        "type": "academic",
+        "summary": "You must study full time at a university or school that is allowed to take students with this grant.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+            "title": "Service Public: need-based grant for students (French)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Vous suivez des études supérieures à plein temps"
+          },
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+            "title": "Service Public: need-based grant for students (French)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "L'établissement est un établissement d'enseignement public ou privé habilité à recevoir des boursiers"
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "type": "other",
+        "summary": "You must be under 28 on 1 September when you ask for the first time.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+            "title": "Service Public: need-based grant for students (French)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Vous devez avoir moins de 28 ans lors de votre 1 re demande de bourse"
+          }
+        ]
+      },
+      {
+        "id": "income",
+        "type": "other",
+        "summary": "They look at your parents' income from two years before. For 2026-2027 that was the income in 2024.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+            "title": "Service Public: need-based grant for students (French)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Pour l'année universitaire 2026-2027, les revenus retenus sont ceux perçus en 2024"
+          }
+        ]
+      },
+      {
+        "id": "one-file",
+        "type": "other",
+        "summary": "You ask with one online file, the DSE, which is also for a room in a student residence.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+            "title": "Service Public: need-based grant for students (French)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Vous devez constituer votre dossier social étudiant (DSE) sur internet pour faire une demande de bourse."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "max",
+        "kind": "other",
+        "label": "Highest amount, level 7, for 2026/27",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 6335,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+            "title": "Service Public: need-based grant for students (French)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Montant 2026-2027 de la bourse selon l'échelon"
+          },
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+            "title": "Service Public: need-based grant for students (French)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "6 335 €"
+          }
+        ],
+        "isMaximum": true
+      }
+    ],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "last": "2026-05-31",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
+            "title": "Service Public: need-based grant for students (French)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Pour l'année universitaire 2026-2027, vous devez saisir votre demande entre le 1 er mars et le 31 mai 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "at-studienbeihilfe",
+    "name": "Austrian student grant (Studienbeihilfe)",
+    "provider": "Austrian state student grant office (Studienbeihilfenbehörde)",
+    "kind": "grant",
+    "countries": [
+      "Austria"
+    ],
+    "levels": [
+      "bachelor",
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "need",
+    "who": "EU students in Austria who work there, have a parent working there, or already have strong ties to the country.",
+    "covers": "Money every month, depending on your family's income.",
+    "url": "https://www.stipendium.at/stipendien/studienbeihilfe",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "link",
+        "type": "other",
+        "summary": "Coming straight from Bulgaria isn't enough. You or a parent must work in Austria, or you must have lived there for five years, or already have a real tie to the country.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.stipendium.at/stipendien/studienbeihilfe",
+            "title": "Austrian student grant office: Studienbeihilfe (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "sich bereits mindestens fünf Jahre ununterbrochen und rechtmäßig im Inland aufhalten"
+          },
+          {
+            "url": "https://www.stipendium.at/stipendien/studienbeihilfe",
+            "title": "Austrian student grant office: Studienbeihilfe (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "sie selbst oder ein Elternteil „Wanderarbeitnehmerin“ oder \"Wanderarbeitnehmer\" sind, oder wenn sie bereits eine tatsächliche Verbindung zur österreichischen Gesellschaft hergestellt haben"
+          }
+        ]
+      },
+      {
+        "id": "ask-first",
+        "type": "other",
+        "summary": "The rules for foreigners are complicated and change. The office itself says to ask it before you count on the money.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.stipendium.at/stipendien/studienbeihilfe",
+            "title": "Austrian student grant office: Studienbeihilfe (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Für detaillierte Informationen ist eine Kontaktaufnahme mit der zuständigen Stipendienstelle unbedingt notwendig."
+          }
+        ]
+      },
+      {
+        "id": "age",
+        "type": "other",
+        "summary": "You must start the degree before you turn 33.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.stipendium.at/stipendien/studienbeihilfe",
+            "title": "Austrian student grant office: Studienbeihilfe (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "muss das jeweilige Studium vor Vollendung des 33. Lebensjahres begonnen haben"
+          }
+        ]
+      },
+      {
+        "id": "results",
+        "type": "academic",
+        "summary": "By the end of the application period for the third semester you must show your exam results. If not, you pay the grant back.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.stipendium.at/stipendien/studienbeihilfe",
+            "title": "Austrian student grant office: Studienbeihilfe (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Spätestens bis zum Ende der Antragsfrist für das dritte Semester müssen Studienerfolgsnachweise vorgelegt werden. Ansonsten ist die erhaltene Studienbeihilfe zurückzuzahlen"
+          }
+        ]
+      },
+      {
+        "id": "when",
+        "type": "other",
+        "summary": "You ask after you enrol: from 20 September to 15 December, or from 20 February to 15 May.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.stipendium.at/fristen/fristen-zur-antragstellung",
+            "title": "Austrian student grant office: deadlines (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Die Antragsfristen für Studienbeihilfe laufen im Wintersemester von 20. September bis 15. Dezember und im Sommersemester von 20. Februar bis 15. Mai."
+          }
+        ]
+      },
+      {
+        "id": "doc-income",
+        "type": "document",
+        "summary": "Proof of your parents' income, with a certified translation into German",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.stipendium.at/stipendien/studienbeihilfe",
+            "title": "Austrian student grant office: Studienbeihilfe (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Nichtdeutschsprachige Einkommensnachweise müssen in beglaubigter Übersetzung vorgelegt werden!"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "base",
+        "kind": "other",
+        "label": "Basic amount, before your family's income is counted",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 451,
+        "currency": "EUR",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.stipendium.at/stipendien/studienbeihilfe",
+            "title": "Austrian student grant office: how much you get (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "in Höhe von € 451,-"
+          }
+        ]
+      },
+      {
+        "id": "away",
+        "kind": "other",
+        "label": "Added when you live away from your parents because of your studies",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 336,
+        "currency": "EUR",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.stipendium.at/stipendien/studienbeihilfe",
+            "title": "Austrian student grant office: how much you get (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Eine Erhöhung um € 336,- gibt es für:"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Application deadline, winter semester",
+        "type": "application_close",
+        "date": null,
+        "last": "2026-12-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2027/28",
+        "intake": "2027/28",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.stipendium.at/fristen/fristen-zur-antragstellung",
+            "title": "Austrian student grant office: deadlines (German)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "beginnt die Antragsfrist am 20. September 2026 und endet am 15. Dezember 2026"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ie-free-fees",
+    "name": "Irish Free Fees Initiative",
+    "provider": "Irish state, through the Higher Education Authority",
+    "kind": "aid",
+    "countries": [
+      "Ireland"
+    ],
+    "levels": [
+      "bachelor"
+    ],
+    "fields": "any",
+    "citizenship": "eu",
+    "basis": "automatic",
+    "who": "EU citizens in their first full-time bachelor's in Ireland who have lived in the EU for three of the last five years.",
+    "covers": "The state pays the tuition fee. You pay only a yearly student contribution.",
+    "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+    "round": "2027/28",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "eu",
+        "type": "other",
+        "summary": "You must be a citizen of an EU country.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "an EU Member State"
+          }
+        ]
+      },
+      {
+        "id": "residence",
+        "type": "other",
+        "summary": "You must have lived in the EU, the EEA, Switzerland or the UK for at least three of the five years before you start. Living in Bulgaria counts.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "ordinarily resident in an EU/EEA/Swiss State/United Kingdom for at least three of the five years preceding their entry to their third-level course"
+          }
+        ]
+      },
+      {
+        "id": "contribution",
+        "type": "other",
+        "summary": "You still pay the student contribution. For 2026/27 it is €2,350 a year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "are required to pay a student contribution charge of €2,350 per year (2026/27 academic year)"
+          }
+        ]
+      },
+      {
+        "id": "first",
+        "type": "academic",
+        "summary": "It doesn't cover a second bachelor's.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "students pursuing a second undergraduate course."
+          }
+        ]
+      },
+      {
+        "id": "repeat",
+        "type": "academic",
+        "summary": "If you repeat a year, you pay the tuition fee for it.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Tuition fees will also not be paid in respect of students undertaking a repeat year of study at the same year level."
+          }
+        ]
+      },
+      {
+        "id": "who-decides",
+        "type": "other",
+        "summary": "The university decides if you qualify, by your situation on the day you start.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The higher education institution you are attending will assess your eligibility"
+          },
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Eligibility under the scheme is determined at date of entry to the course."
+          }
+        ]
+      },
+      {
+        "id": "where",
+        "type": "other",
+        "summary": "It works only at the universities and colleges on the official list.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The courses must be followed in one of the eligible institutions."
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "fees",
+        "kind": "other",
+        "label": "The tuition fee, without the student contribution",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "year",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "title": "Higher Education Authority: Free Fees Initiative",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Tuition fees may be paid in respect of full-time undergraduate students undertaking approved courses in eligible institutions."
+          }
+        ]
+      }
+    ],
+    "dates": []
+  },
+  {
+    "id": "thanks-to-scandinavia",
+    "name": "Thanks to Scandinavia scholarship for Bulgarians",
+    "provider": "Thanks To Scandinavia foundation, with Fulbright Bulgaria",
+    "kind": "scholarship",
+    "countries": [
+      "United States"
+    ],
+    "levels": [
+      "master"
+    ],
+    "fields": "any",
+    "citizenship": "bulgarian",
+    "basis": "merit",
+    "who": "Bulgarian citizens with a bachelor's degree who are chosen for a Fulbright grant for a master's in the USA.",
+    "covers": "$20,000 for the tuition fee, on top of the Fulbright grant.",
+    "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+    "round": "2028/29",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "citizen",
+        "type": "other",
+        "summary": "You must be a Bulgarian citizen. People who also have US citizenship or a green card can't apply.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+            "title": "Fulbright Bulgaria: Thanks to Scandinavia scholarship (Bulgarian)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "лица с двойно гражданство (българско и американско) и притежатели на работна виза/зелена карта не могат да кандидатстват"
+          }
+        ]
+      },
+      {
+        "id": "fulbright",
+        "type": "selection",
+        "summary": "Fulbright must nominate you first. Then the foundation chooses who gets this money too.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+            "title": "Fulbright Bulgaria: Thanks to Scandinavia scholarship (Bulgarian)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "кандидатите трябва първо да бъдат номинирани за Фулбрайтова стипендия за магистърски и докторски програми"
+          }
+        ]
+      },
+      {
+        "id": "places",
+        "type": "selection",
+        "summary": "There are two scholarships a year.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+            "title": "Fulbright Bulgaria: Thanks to Scandinavia scholarship (Bulgarian)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Предоставят се 2 стипендии на година"
+          }
+        ]
+      },
+      {
+        "id": "fields",
+        "type": "subject",
+        "summary": "Every field is possible, but human rights, history, sociology and Jewish studies are preferred.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+            "title": "Fulbright Bulgaria: Thanks to Scandinavia scholarship (Bulgarian)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "За предпочитане е кандидатите да специализират в някоя от следните области: човешки права, история, социология, еврейски изследвания, междукултурна комуникация"
+          }
+        ]
+      },
+      {
+        "id": "lived-usa",
+        "type": "other",
+        "summary": "You can't apply if you study in the USA now or lived there for five years in a row in the last six.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+            "title": "Fulbright Bulgaria: Thanks to Scandinavia scholarship (Bulgarian)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "не се допускат до участие в конкурса лица, които в момента се обучават в САЩ и такива, които са живели в САЩ през 5 последователни от последните 6 години"
+          }
+        ]
+      },
+      {
+        "id": "tests",
+        "type": "language",
+        "summary": "You need excellent English. Nominated candidates get free vouchers for TOEFL, GRE or GMAT.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+            "title": "Fulbright Bulgaria: Thanks to Scandinavia scholarship (Bulgarian)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "номинираните кандидати получават безплатни ваучери за американските стандартизирани тестове TOEFL, GRE или GMAT"
+          }
+        ]
+      },
+      {
+        "id": "early",
+        "type": "other",
+        "summary": "You apply to Fulbright about a year before you apply to American universities.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+            "title": "Fulbright Bulgaria: Thanks to Scandinavia scholarship (Bulgarian)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Кандидатстването в Комисия Фулбрайт предшества с една година кандидатстването в американски университети."
+          }
+        ]
+      },
+      {
+        "id": "doc-references",
+        "type": "document",
+        "summary": "Three recommendations, completed online in English",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+            "title": "Fulbright Bulgaria: Thanks to Scandinavia scholarship (Bulgarian)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "2. Три препоръки."
+          }
+        ]
+      },
+      {
+        "id": "doc-diplomas",
+        "type": "document",
+        "summary": "Translated and certified copies of your university diplomas",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+            "title": "Fulbright Bulgaria: Thanks to Scandinavia scholarship (Bulgarian)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Копия от преведени и легализирани университетски дипломи"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "award",
+        "kind": "other",
+        "label": "For the tuition fee",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 20000,
+        "currency": "USD",
+        "period": "total",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.thankstoscandinavia.org/?p=2600",
+            "title": "Thanks To Scandinavia: scholarships at any U.S. university",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Each scholarship is $20,000."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "last": "2026-05-08",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2028/29",
+        "intake": "2028/29",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
+            "title": "Fulbright Bulgaria: Thanks to Scandinavia scholarship (Bulgarian)",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Краен срок за кандидатстване: 8 май 2026 г."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ens-international-selection",
+    "name": "ENS-PSL International Selection in Paris",
+    "provider": "École normale supérieure – PSL",
+    "kind": "scholarship",
+    "countries": [
+      "France"
+    ],
+    "levels": [
+      "master"
+    ],
+    "fields": [
+      "natural-sciences",
+      "mathematics",
+      "computing",
+      "humanities",
+      "social-sciences",
+      "economics",
+      "languages"
+    ],
+    "citizenship": "any",
+    "basis": "merit",
+    "who": "Students at a university outside France, under 26, with excellent results in the sciences or the humanities.",
+    "covers": "€1,000 a month for three years and a room on campus, up to a master's degree and the ENS diploma.",
+    "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+    "round": "2028/29",
+    "checkedAt": "2026-12-31",
+    "requirements": [
+      {
+        "id": "age",
+        "type": "other",
+        "summary": "You must be under 26 on the day applications open.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Candidates must be under 26 years old on the opening day of applications"
+          }
+        ]
+      },
+      {
+        "id": "sciences",
+        "type": "academic",
+        "summary": "For the sciences you need at least one finished year at a foreign university when you apply, and two when you start.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Candidates must justify at least one year of undergraduate studies awarded by a foreign university. They must justify at least two years of undergraduate studies at the time of their enrollment"
+          }
+        ]
+      },
+      {
+        "id": "humanities",
+        "type": "academic",
+        "summary": "For the humanities you need three years of university. You can apply during the third.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Must provide proof of completion of at least three years of study toward a foreign university degree."
+          },
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "You may apply if you are currently in your 3rd year of studies."
+          }
+        ]
+      },
+      {
+        "id": "exams",
+        "type": "admission_test",
+        "summary": "If you are shortlisted, you take written and oral exams online in February or March.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "oral and written tests remotely for shortlisted candidates"
+          }
+        ]
+      },
+      {
+        "id": "french",
+        "type": "language",
+        "summary": "In the humanities one exam is in written French. In the sciences you choose French or English at the interview.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "A written exam in French, related to the candidate’s discipline"
+          },
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "During the interviews (oral tests), the candidate chooses to answer either in French or in English."
+          }
+        ]
+      },
+      {
+        "id": "once",
+        "type": "other",
+        "summary": "You can try only once.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Candidates must not have applied to the International Selection before."
+          }
+        ]
+      },
+      {
+        "id": "doc-letter",
+        "type": "document",
+        "summary": "Cover letter of 1–3 pages with your study plan",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Argued cover letter (between 1 and 3 pages"
+          }
+        ]
+      },
+      {
+        "id": "doc-references",
+        "type": "document",
+        "summary": "2–4 recommendations, sent through the platform",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "2 to 4 letters of recommendation"
+          }
+        ]
+      },
+      {
+        "id": "doc-school",
+        "type": "document",
+        "summary": "High school diploma and university transcript",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "High school diploma\nUniversity transcript"
+          }
+        ]
+      }
+    ],
+    "awards": [
+      {
+        "id": "grant",
+        "kind": "other",
+        "label": "Money every month, for three years",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": 1000,
+        "currency": "EUR",
+        "period": "month",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "benefiting from a 1000 euros grant for 3 years"
+          },
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "The next payments are made monthly, between the 5th and the 10th."
+          }
+        ]
+      },
+      {
+        "id": "room",
+        "kind": "other",
+        "label": "A room on campus",
+        "feeCategory": "Scholarship amount",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": "total",
+        "academicYear": null,
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "from a room on one of the ENS-PSL campuses"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "close",
+        "label": "Application deadline",
+        "type": "application_close",
+        "date": null,
+        "last": "2026-12-15",
+        "time": null,
+        "timezone": null,
+        "academicYear": "2028/29",
+        "intake": "2028/29",
+        "applicantCategory": "All applicants",
+        "status": "unverified",
+        "evidence": [
+          {
+            "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
+            "title": "ENS-PSL: international selection",
+            "tier": 1,
+            "checkedAt": "2026-12-31",
+            "excerpt": "Application : From 16 October 2026 (14.00, Paris time) to 15 December 2026 (14.00, Paris time)"
+          }
+        ]
+      }
+    ]
   }
 ]

@@ -127,7 +127,7 @@ export function scholarshipsAt(universityId: string, country: string, levels: St
 }
 
 /** For one university or a few that this catalogue doesn't list or doesn't name, so never offered on another university's page. */
-export const elsewhereOnly = new Set(["paris-saclay-masters", "stirling-europe", "coventry-eu-bursary", "worcester-eu-fee", "uca-creative-europe", "bournemouth-european-access", "portsmouth-eu-scholarship", "strathclyde-eu-engagement", "brunel-eu-bursary", "lancaster-eu", "greenwich-eu-bursary", "sunderland-eu", "westminster-eu-qualifications", "us-need-blind", "mit-aid", "knight-hennessy"]);
+export const elsewhereOnly = new Set(["paris-saclay-masters", "stirling-europe", "coventry-eu-bursary", "worcester-eu-fee", "uca-creative-europe", "bournemouth-european-access", "portsmouth-eu-scholarship", "strathclyde-eu-engagement", "brunel-eu-bursary", "lancaster-eu", "greenwich-eu-bursary", "sunderland-eu", "westminster-eu-qualifications", "us-need-blind", "mit-aid", "knight-hennessy", "ceu-awards", "auc-asf-pathway", "bard-berlin-aid", "kaist-undergraduate", "nyuad-aid", "amherst-aid", "yale-aid", "ens-international-selection"]);
 
 /** For one programme: also by field. */
 export const scholarshipsFor = (universityId: string, country: string, level: StudyLevel, field: FieldId) =>

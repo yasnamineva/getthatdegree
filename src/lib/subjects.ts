@@ -53,7 +53,7 @@ export const subjects: Subject[] = [
   { id: "econometrics", label: "Econometrics", fieldId: "economics", title: /econometrics/ },
   { id: "law", label: "Law", fieldId: "law", title: /\blaws?\b|recht|^право$/ },
   { id: "international-relations", label: "International Relations", fieldId: "social-sciences", title: /international (relations|studies|politics)|commercial diplomacy|международни отношения/ },
-  { id: "politics", label: "Politics & PPE", fieldId: "social-sciences", title: /politics|public policy/ },
+  { id: "politics", label: "Politics & PPE", fieldId: "social-sciences", title: /politics|political science|public policy/ },
   { id: "european-studies", label: "European Studies", fieldId: "social-sciences", title: /european studies/ },
   { id: "social-sciences", label: "Social Sciences", fieldId: "social-sciences", title: /social sciences|global studies|digital society|sciences po|sustainable societies|development studies/ },
   { id: "security-studies", label: "National Security", fieldId: "social-sciences", title: /национална сигурност/ },

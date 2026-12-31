@@ -1,0 +1,2239 @@
+[
+  {
+    "programmeId": "edinburgh-law",
+    "officialTitle": "Law LLB (Hons)",
+    "award": "LLB (Hons)",
+    "degreeLevel": "bachelor",
+    "campus": "Edinburgh (Central Area)",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 4,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://study.ed.ac.uk/programmes/undergraduate/168-law-ordinary-and-honours",
+    "admissionsUrl": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-diploma",
+        "type": "academic",
+        "summary": "In recent years most applicants needed from A*A*A to A*AA at A level to get an offer. For a Bulgarian diploma that means from 5.8 overall with two state exams at 5.95, to 5.7 overall with state exams at 5.95 and 5.8.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/168-law-ordinary-and-honours/entry-requirements",
+            "title": "University of Edinburgh: Law (Ordinary and Honours) LLB (Hons), LLB (Ord) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "These are the range of grades most applicants needed to receive an offer in recent years: from A*A*A to A*AA"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "A*A*A 5.8 overall with two State Exams at 5.95"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "A*AA 5.7 overall with one State Exam at 5.95 and one State Exam at 5.8"
+          }
+        ]
+      },
+      {
+        "id": "english-subject",
+        "type": "subject",
+        "summary": "You need English as a school subject at A-level grade B. In general, Edinburgh counts grade B as 5.5 in a Bulgarian state exam.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/168-law-ordinary-and-honours/entry-requirements",
+            "title": "University of Edinburgh: Law (Ordinary and Honours) LLB (Hons), LLB (Ord) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "English Literature, English Language or combined English at B"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Subject at B 5.5 in State Exam"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "English"
+          ]
+        }
+      },
+      {
+        "id": "scots-law",
+        "type": "other",
+        "summary": "You study Scots law. The degree prepares you to work as a lawyer in Scotland. To work in England and Wales you must re-qualify.",
+        "mandatory": "required",
+        "applicantCategory": "Students on the course",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/168-law-ordinary-and-honours",
+            "title": "University of Edinburgh: Law (Ordinary and Honours) LLB (Hons), LLB (Ord), 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "This programme is intended as a qualifying degree for professional practice in Scotland."
+          },
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/168-law-ordinary-and-honours",
+            "title": "University of Edinburgh: Law (Ordinary and Honours) LLB (Hons), LLB (Ord), 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "There are rules in place which enable a Scots-qualified solicitor or advocate to re-qualify as a solicitor or barrister in England and Wales."
+          }
+        ]
+      },
+      {
+        "id": "professional-diploma",
+        "type": "other",
+        "summary": "To become a lawyer in Scotland you need one more diploma after this degree.",
+        "mandatory": "conditional",
+        "condition": "If you want to work as a lawyer in Scotland.",
+        "applicantCategory": "Graduates",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/168-law-ordinary-and-honours",
+            "title": "University of Edinburgh: Law (Ordinary and Honours) LLB (Hons), LLB (Ord), 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "you will need to complete the Diploma in Professional Legal Practice after you graduate."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You must prove your English, for example with IELTS Academic 6.5 with 5.5 in each part, or Cambridge 176 with 162 in each part.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/168-law-ordinary-and-honours/entry-requirements",
+            "title": "University of Edinburgh: Law (Ordinary and Honours) LLB (Hons), LLB (Ord) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "IELTS Academic: total 6.5 with at least 5.5 in each component."
+          },
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/168-law-ordinary-and-honours/entry-requirements",
+            "title": "University of Edinburgh: Law (Ordinary and Honours) LLB (Hons), LLB (Ord) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "C1 Advanced (CAE) / C2 Proficiency (CPE): total 176 with at least 162 in each component."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "at least 5.5 in each component"
+            },
+            {
+              "test": "cambridge",
+              "min": 176,
+              "components": "at least 162 in each component"
+            }
+          ]
+        }
+      },
+      {
+        "id": "personal-statement",
+        "type": "document",
+        "summary": "A personal statement is part of your UCAS application.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You must submit a fully completed UCAS application that includes: a personal statement a reference"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "reference",
+        "type": "document",
+        "summary": "A reference is part of your UCAS application.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You must submit a fully completed UCAS application that includes: a personal statement a reference"
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      },
+      {
+        "id": "predicted-grades",
+        "type": "document",
+        "summary": "If you haven't finished school yet, your referee should add your predicted grades. Without them Edinburgh is very unlikely to consider you.",
+        "mandatory": "conditional",
+        "condition": "If you have not finished your diploma when you apply.",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "We need to see predicted grades for all qualifications you have not yet completed."
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Without predicted grades we cannot assess your application fully, and it is very unlikely to be considered in the selection process."
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "International/EU fee rate",
+        "appliesToBulgarian": true,
+        "amount": 31100,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "The columns are Scotland, Rest of UK and International/EU. The amount stays the same each year of your course.",
+        "evidence": [
+          {
+            "url": "https://www.uwp.is.ed.ac.uk/edweb2-proxies/tuition-fees/index.php?env=live&study_level=ug&study_year=2027",
+            "title": "University of Edinburgh: Undergraduate tuition fees 2027-2028, full table",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Law (LLB Hons) UTLLBLAWHO1F School of Law £1,820.00 £10,050.00 £31,100.00"
+          },
+          {
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-new-students",
+            "title": "University of Edinburgh: Full-time fees for new students 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Tuition fees for full-time undergraduate study if you are starting your studies in 2027-2028."
+          },
+          {
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/policy/undergraduate/rates",
+            "title": "University of Edinburgh: Tuition fee rates policy",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "EU nationals assessed as international fee rate, particularly those joining a programme of study from 2021-22 session onwards"
+          },
+          {
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/policy/undergraduate/rates",
+            "title": "University of Edinburgh: Tuition fee rates policy",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "you will be charged a fixed annual fee based on your start date"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "UK, EU and international applicants (not medicine or veterinary medicine)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/168-law-ordinary-and-honours",
+            "title": "University of Edinburgh: Law (Ordinary and Honours) LLB (Hons), LLB (Ord), 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "2027 entry UCAS deadline: 13 January 2027 (6:00pm GMT) This is the deadline for all UK, EU and international applicants to non-medicine and veterinary medicine programmes."
+          },
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-30",
+            "excerpt": "13 Jan (18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Which exact grade in the Bulgarian diploma will this course ask for? The university publishes the range most applicants needed in recent years, not one minimum.",
+      "Does the matura in English as a foreign language meet the English subject rule? The page speaks of English Literature or English Language A level and doesn't name the matura. Ask admissions before you apply.",
+      "The programme page names no admission test. We didn't find a sentence that says you don't need the LNAT."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-30"
+  },
+  {
+    "programmeId": "edinburgh-psychology",
+    "officialTitle": "Psychology BSc (Hons)",
+    "award": "BSc (Hons)",
+    "degreeLevel": "bachelor",
+    "campus": "Edinburgh (Central Area)",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 4,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://study.ed.ac.uk/programmes/undergraduate/370-psychology",
+    "admissionsUrl": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-diploma",
+        "type": "academic",
+        "summary": "In recent years most applicants needed from A*A*A* to AAA at A level to get an offer. For a Bulgarian diploma that means from 5.95 overall with two state exams at 5.95, to 5.6 overall with two state exams at 5.8.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/370-psychology/entry-requirements",
+            "title": "University of Edinburgh: Psychology BSc (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "These are the range of grades most applicants needed to receive an offer in recent years: from A*A*A* to AAA"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "A*A*A* 5.95 overall with two State Exams at 5.95"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "AAA 5.6 overall with two State Exams at 5.8"
+          }
+        ]
+      },
+      {
+        "id": "science-subject",
+        "type": "subject",
+        "summary": "You need one subject from a list, such as Biology, Chemistry, Physics, Mathematics, Geography, Computer Science or Psychology, at A-level grade B. Edinburgh counts that as 5.5 in the state exam.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/370-psychology/entry-requirements",
+            "title": "University of Edinburgh: Psychology BSc (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Biology or Human Biology at B Chemistry at B Computer Science or equivalent at B Environmental Science at B Geography at B Geology at B Life and Health Science at B Mathematics at B Physics at B Psychology at B Statistics at B"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Subject at B 5.5 in State Exam"
+          }
+        ]
+      },
+      {
+        "id": "mathematics",
+        "type": "subject",
+        "summary": "You also need Mathematics at GCSE grade A, which Edinburgh counts as 5.5 in the state exam. Two subjects at grade B, Mathematics and Physics, also work: 5.3 in each.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/370-psychology/entry-requirements",
+            "title": "University of Edinburgh: Psychology BSc (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Mathematics at A or 7, or Mathematics and Physics both at B or 6"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Subject at A/7 5.5 in State Exam"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Subject at B/6 5.3 in State Exam"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You must prove your English, for example with IELTS Academic 6.5 with 5.5 in each part, or Cambridge 176 with 162 in each part.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/370-psychology/entry-requirements",
+            "title": "University of Edinburgh: Psychology BSc (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "IELTS Academic: total 6.5 with at least 5.5 in each component."
+          },
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/370-psychology/entry-requirements",
+            "title": "University of Edinburgh: Psychology BSc (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "C1 Advanced (CAE) / C2 Proficiency (CPE): total 176 with at least 162 in each component."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "at least 5.5 in each component"
+            },
+            {
+              "test": "cambridge",
+              "min": 176,
+              "components": "at least 162 in each component"
+            }
+          ]
+        }
+      },
+      {
+        "id": "personal-statement",
+        "type": "document",
+        "summary": "A personal statement is part of your UCAS application.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You must submit a fully completed UCAS application that includes: a personal statement a reference"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "reference",
+        "type": "document",
+        "summary": "A reference is part of your UCAS application.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You must submit a fully completed UCAS application that includes: a personal statement a reference"
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      },
+      {
+        "id": "predicted-grades",
+        "type": "document",
+        "summary": "If you haven't finished school yet, your referee should add your predicted grades. Without them Edinburgh is very unlikely to consider you.",
+        "mandatory": "conditional",
+        "condition": "If you have not finished your diploma when you apply.",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "We need to see predicted grades for all qualifications you have not yet completed."
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Without predicted grades we cannot assess your application fully, and it is very unlikely to be considered in the selection process."
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "International/EU fee rate",
+        "appliesToBulgarian": true,
+        "amount": 40900,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "The columns are Scotland, Rest of UK and International/EU. The amount stays the same each year of your course.",
+        "evidence": [
+          {
+            "url": "https://www.uwp.is.ed.ac.uk/edweb2-proxies/tuition-fees/index.php?env=live&study_level=ug&study_year=2027",
+            "title": "University of Edinburgh: Undergraduate tuition fees 2027-2028, full table",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Psychology (BSc Hons) - 4 Years (Full-time) UTBSCPSYCH1F School of Philosophy, Psychology and Language Sciences £1,820.00 £10,050.00 £40,900.00"
+          },
+          {
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-new-students",
+            "title": "University of Edinburgh: Full-time fees for new students 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Tuition fees for full-time undergraduate study if you are starting your studies in 2027-2028."
+          },
+          {
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/policy/undergraduate/rates",
+            "title": "University of Edinburgh: Tuition fee rates policy",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "EU nationals assessed as international fee rate, particularly those joining a programme of study from 2021-22 session onwards"
+          },
+          {
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/policy/undergraduate/rates",
+            "title": "University of Edinburgh: Tuition fee rates policy",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "you will be charged a fixed annual fee based on your start date"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "UK, EU and international applicants (not medicine or veterinary medicine)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/370-psychology",
+            "title": "University of Edinburgh: Psychology BSc (Hons), 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "2027 entry UCAS deadline: 13 January 2027 (6:00pm GMT) This is the deadline for all UK, EU and international applicants to non-medicine and veterinary medicine programmes."
+          },
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-30",
+            "excerpt": "13 Jan (18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Which exact grade in the Bulgarian diploma will this course ask for? The university publishes the range most applicants needed in recent years, not one minimum.",
+      "Is there another way to show the Mathematics level if you don't take the matura in Mathematics? The Bulgaria page speaks only of a state exam."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-30"
+  },
+  {
+    "programmeId": "edinburgh-mechanical-engineering",
+    "officialTitle": "Mechanical Engineering BEng (Hons)",
+    "award": "BEng (Hons)",
+    "degreeLevel": "bachelor",
+    "campus": "Edinburgh (King's Buildings campus)",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 4,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering",
+    "admissionsUrl": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "bulgarian-diploma",
+        "type": "academic",
+        "summary": "In recent years most applicants needed from AAA to ABB at A level to get an offer. For a Bulgarian diploma that means from 5.6 overall with two state exams at 5.8, to 5.4 overall with state exams at 5.8 and 5.5.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering/entry-requirements",
+            "title": "University of Edinburgh: Mechanical Engineering BEng (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "These are the range of grades most applicants needed to receive an offer in recent years: from AAA to ABB in one set of exams"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "AAA 5.6 overall with two State Exams at 5.8"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "ABB 5.4 overall with one State Exam at 5.8 and one State Exam at 5.5"
+          }
+        ]
+      },
+      {
+        "id": "subjects",
+        "type": "subject",
+        "summary": "You need Mathematics and one more subject, such as Physics, Chemistry, Biology or Computer Science, at A-level grade B. Edinburgh counts that as 5.5 in the state exam. It prefers Physics.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering/entry-requirements",
+            "title": "University of Edinburgh: Mechanical Engineering BEng (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Mathematics at B one of Physics, Biology, Chemistry, Computer Science/Computing, Design and Technology (excluding Food Technology) or Engineering at B Applicants with Physics preferred."
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Subject at B 5.5 in State Exam"
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "science-gcse",
+        "type": "subject",
+        "summary": "You also need Physics or Science at GCSE grade B, which Edinburgh counts as 5.3 in the state exam.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering/entry-requirements",
+            "title": "University of Edinburgh: Mechanical Engineering BEng (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Physics or Science at B or 6"
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Subject at B/6 5.3 in State Exam"
+          }
+        ]
+      },
+      {
+        "id": "second-year-entry",
+        "type": "academic",
+        "summary": "With higher grades you may start in Year 2 and finish in 3 years, if there are places.",
+        "mandatory": "optional",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering/entry-requirements",
+            "title": "University of Edinburgh: Mechanical Engineering BEng (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You may be able to enter this programme in Year 2 rather than Year 1 if we have places available, and if you meet our requirements."
+          },
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering",
+            "title": "University of Edinburgh: Mechanical Engineering BEng (Hons), 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "some students may be eligible to enter in Year 2 and complete the programme in 3 years."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You must prove your English, for example with IELTS Academic 6.5 with 5.5 in each part, or Cambridge 176 with 162 in each part.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering/entry-requirements",
+            "title": "University of Edinburgh: Mechanical Engineering BEng (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "IELTS Academic: total 6.5 with at least 5.5 in each component."
+          },
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering/entry-requirements",
+            "title": "University of Edinburgh: Mechanical Engineering BEng (Hons) entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "C1 Advanced (CAE) / C2 Proficiency (CPE): total 176 with at least 162 in each component."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "at least 5.5 in each component"
+            },
+            {
+              "test": "cambridge",
+              "min": 176,
+              "components": "at least 162 in each component"
+            }
+          ]
+        }
+      },
+      {
+        "id": "personal-statement",
+        "type": "document",
+        "summary": "A personal statement is part of your UCAS application.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You must submit a fully completed UCAS application that includes: a personal statement a reference"
+          }
+        ],
+        "value": {
+          "responsible": "student"
+        }
+      },
+      {
+        "id": "reference",
+        "type": "document",
+        "summary": "A reference is part of your UCAS application.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You must submit a fully completed UCAS application that includes: a personal statement a reference"
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      },
+      {
+        "id": "predicted-grades",
+        "type": "document",
+        "summary": "If you haven't finished school yet, your referee should add your predicted grades. Without them Edinburgh is very unlikely to consider you.",
+        "mandatory": "conditional",
+        "condition": "If you have not finished your diploma when you apply.",
+        "applicantCategory": "Applicants from Bulgaria",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "We need to see predicted grades for all qualifications you have not yet completed."
+          },
+          {
+            "url": "https://www.ed.ac.uk/studying/international/european-union-undergraduate-entry-requirements/a-f/bulgaria",
+            "title": "University of Edinburgh: Entry requirements for students from Bulgaria",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Without predicted grades we cannot assess your application fully, and it is very unlikely to be considered in the selection process."
+          }
+        ],
+        "value": {
+          "responsible": "referee"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "International/EU fee rate",
+        "appliesToBulgarian": true,
+        "amount": 40900,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "The columns are Scotland, Rest of UK and International/EU. The amount stays the same each year of your course.",
+        "evidence": [
+          {
+            "url": "https://www.uwp.is.ed.ac.uk/edweb2-proxies/tuition-fees/index.php?env=live&study_level=ug&study_year=2027",
+            "title": "University of Edinburgh: Undergraduate tuition fees 2027-2028, full table",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Mechanical Engineering (BEng Hons) UTMCHEB School of Engineering £1,820.00 £10,050.00 £40,900.00"
+          },
+          {
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-new-students",
+            "title": "University of Edinburgh: Full-time fees for new students 2027-2028",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Tuition fees for full-time undergraduate study if you are starting your studies in 2027-2028."
+          },
+          {
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/policy/undergraduate/rates",
+            "title": "University of Edinburgh: Tuition fee rates policy",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "EU nationals assessed as international fee rate, particularly those joining a programme of study from 2021-22 session onwards"
+          },
+          {
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/policy/undergraduate/rates",
+            "title": "University of Edinburgh: Tuition fee rates policy",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "you will be charged a fixed annual fee based on your start date"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "UK, EU and international applicants (not medicine or veterinary medicine)",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://study.ed.ac.uk/programmes/undergraduate/82-mechanical-engineering",
+            "title": "University of Edinburgh: Mechanical Engineering BEng (Hons), 2027 entry",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "2027 entry UCAS deadline: 13 January 2027 (6:00pm GMT) This is the deadline for all UK, EU and international applicants to non-medicine and veterinary medicine programmes."
+          },
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-30",
+            "excerpt": "13 Jan (18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "high",
+    "unresolvedQuestions": [
+      "Which exact grade in the Bulgarian diploma will this course ask for? The university publishes the range most applicants needed in recent years, not one minimum.",
+      "Can you use a Bulgarian diploma to start in Year 2? The page gives only A-level grades for this."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-30"
+  },
+  {
+    "programmeId": "kcl-psychology",
+    "officialTitle": "Psychology BSc",
+    "award": "BSc",
+    "degreeLevel": "bachelor",
+    "campus": "London (Guy's and Denmark Hill campuses)",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc",
+    "admissionsUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc/entry-requirements",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "academic-a-level",
+        "type": "academic",
+        "summary": "The required level is A*AA at A level. The page has a country list for other diplomas, but we couldn't read the line for Bulgaria.",
+        "mandatory": "required",
+        "applicantCategory": "A-level applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc/entry-requirements",
+            "title": "King's College London: Psychology BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Required grades: A*AA"
+          }
+        ]
+      },
+      {
+        "id": "science-subject",
+        "type": "subject",
+        "summary": "You need grade A in one of these: Biology, Chemistry, Mathematics, Physics or Psychology.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc/entry-requirements",
+            "title": "King's College London: Psychology BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "A-level (or equivalent) grade A in one of Biology, Chemistry, Mathematics, Physics or Psychology."
+          }
+        ]
+      },
+      {
+        "id": "mathematics",
+        "type": "subject",
+        "summary": "You need Mathematics at GCSE grade 6/B. If you didn't take GCSEs, King's looks for an equal level in your school subjects.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc/entry-requirements",
+            "title": "King's College London: Psychology BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Mathematics grade 6/B."
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc/entry-requirements",
+            "title": "King's College London: Psychology BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "However, we will look for evidence of the equivalency in your studies."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "placement-year",
+        "type": "other",
+        "summary": "You can choose a 4-year version with a year abroad or a year of professional placement. Each has its own UCAS code.",
+        "mandatory": "optional",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc",
+            "title": "King's College London: Psychology BSc",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "C800, C801 (with year abroad), C802 (with professional placement year)"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc",
+            "title": "King's College London: Psychology BSc",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Three years (or four years with a year abroad or a professional placement year)"
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need King's English band B, for example IELTS Academic 7.0 with 6.5 in each skill, or Cambridge 185 with 176 in each skill.",
+        "mandatory": "required",
+        "applicantCategory": "International applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/psychology-bsc/entry-requirements",
+            "title": "King's College London: Psychology BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "English language band: B"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+            "title": "King's College London: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "IELTS (Academic) 7.0 overall with a minimum of 6.5 in each skill"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+            "title": "King's College London: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "185 overall with a minimum of 176 in each skill"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 7,
+              "components": "minimum 6.5 in each skill"
+            },
+            {
+              "test": "cambridge",
+              "min": 185,
+              "components": "minimum 176 in each skill"
+            }
+          ]
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "International",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "unverified",
+        "note": "EU students who start in 2021 or later pay the international fee. We couldn't confirm the amount for 2027. Check it on the King's page.",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/tuition-fees",
+            "title": "King's College London: Undergraduate tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "students from the EU, EEA or Switzerland starting their course in 2021 or later will no longer be eligible for home fee status, and will instead pay the international tuition fee rate."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Applicants to most undergraduate courses",
+        "status": "confirmed",
+        "note": "From the UCAS calendar for most courses. The deadline field on the King's page was empty when we read it.",
+        "evidence": [
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-30",
+            "excerpt": "13 Jan (18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Which Bulgarian diploma grade equals A*AA? It is in a country list on the entry page that we couldn't read.",
+      "What is the international fee for 2027/28? The data of the fees page holds two different figures, GBP 45,400 and GBP 40,000, without a year."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-30"
+  },
+  {
+    "programmeId": "kcl-computer-science",
+    "officialTitle": "Computer Science BSc",
+    "award": "BSc",
+    "degreeLevel": "bachelor",
+    "campus": "London (Strand Campus)",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc",
+    "admissionsUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc/entry-requirements",
+    "applicationPortal": {
+      "name": "UCAS",
+      "url": "https://www.ucas.com/"
+    },
+    "requirements": [
+      {
+        "id": "academic-a-level",
+        "type": "academic",
+        "summary": "The required level is A*A*A at A level. The page has a country list for other diplomas, but we couldn't read the line for Bulgaria.",
+        "mandatory": "required",
+        "applicantCategory": "A-level applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc/entry-requirements",
+            "title": "King's College London: Computer Science BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Required grades: A*A*A"
+          }
+        ]
+      },
+      {
+        "id": "mathematics",
+        "type": "subject",
+        "summary": "You need grade A in Mathematics or Further Mathematics.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc/entry-requirements",
+            "title": "King's College London: Computer Science BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "A-level (or equivalent) grade A in Mathematics or Further Mathematics."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "resits",
+        "type": "selection",
+        "summary": "King's accepts retaken exams, but may prefer applicants who got the grades in the usual time.",
+        "mandatory": "conditional",
+        "condition": "If you have retaken exams.",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc/entry-requirements",
+            "title": "King's College London: Computer Science BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "your application for this programme will be reviewed alongside other strong applicants who might be viewed more favourably if they achieved the required grades within a standard timeframe"
+          }
+        ]
+      },
+      {
+        "id": "year-in-industry",
+        "type": "other",
+        "summary": "During the course you can apply to move to a version with a year of work in industry.",
+        "mandatory": "optional",
+        "applicantCategory": "Students on the course",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc",
+            "title": "King's College London: Computer Science BSc",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You can apply to transfer to this pathway during your studies"
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need King's English band D, for example IELTS Academic 6.5 with 6.0 in each skill, or Cambridge 176 with 169 in each skill.",
+        "mandatory": "required",
+        "applicantCategory": "International applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/courses/computer-science-bsc/entry-requirements",
+            "title": "King's College London: Computer Science BSc entry requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "English language band: D"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+            "title": "King's College London: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "IELTS (Academic) 6.5 overall with a minimum of 6.0 in each skill"
+          },
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
+            "title": "King's College London: English language requirements",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "176 overall with a minimum of 169 in each skill"
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "minimum 6.0 in each skill"
+            },
+            {
+              "test": "cambridge",
+              "min": 176,
+              "components": "minimum 169 in each skill"
+            }
+          ]
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-international",
+        "kind": "tuition",
+        "label": "Annual tuition fee",
+        "feeCategory": "International",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": "GBP",
+        "period": "year",
+        "academicYear": null,
+        "status": "unverified",
+        "note": "EU students who start in 2021 or later pay the international fee. We couldn't confirm the amount for 2027. Check it on the King's page.",
+        "evidence": [
+          {
+            "url": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/tuition-fees",
+            "title": "King's College London: Undergraduate tuition fees",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "students from the EU, EEA or Switzerland starting their course in 2021 or later will no longer be eligible for home fee status, and will instead pay the international tuition fee rate."
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "ucas-equal-consideration",
+        "label": "UCAS equal consideration deadline",
+        "type": "application_close",
+        "date": "2027-01-13",
+        "time": "18:00",
+        "timezone": "Europe/London",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "Applicants to most undergraduate courses",
+        "status": "confirmed",
+        "note": "From the UCAS calendar for most courses. The deadline field on the King's page was empty when we read it.",
+        "evidence": [
+          {
+            "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
+            "title": "UCAS: Dates and deadlines for uni applications",
+            "tier": 2,
+            "checkedAt": "2026-12-30",
+            "excerpt": "13 Jan (18:00 UK time) Equal consideration date for applications for most undergraduate courses"
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Which Bulgarian diploma grade equals A*A*A? It is in a country list on the entry page that we couldn't read.",
+      "What is the international fee for 2027/28? The data of the fees page holds two different figures, GBP 42,900 and GBP 35,800, without a year.",
+      "The entry page names no admission test. We didn't find a sentence that says you don't need one."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-30"
+  },
+  {
+    "programmeId": "uva-business-administration",
+    "officialTitle": "Business Administration",
+    "award": "BSc",
+    "degreeLevel": "bachelor",
+    "campus": "Roeterseiland campus, Amsterdam",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.uva.nl/en/programmes/bachelors/business-administration/business-administration.html",
+    "admissionsUrl": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/international-prior-education",
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "requirements": [
+      {
+        "id": "selection",
+        "type": "selection",
+        "summary": "The English track has 500 places. Your ranking number decides if you get one.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants for the English track",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/international-prior-education",
+            "title": "Business Administration: application with international prior education, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "The English track is a numerus fixus programme with only 500 spots available."
+          },
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+            "title": "Business Administration: selection for the English track, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "If your ranking number is between 1 and 500? Then you will immediately be offered a place."
+          }
+        ]
+      },
+      {
+        "id": "ranking",
+        "type": "selection",
+        "summary": "The best 225 test results are ranked by score. A lottery ranks the middle group, two thirds of the others. The lowest third comes last.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants for the English track",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+            "title": "Business Administration: selection for the English track, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Group 1 : the 225 candidates with the highest test scores. They receive a ranking number based on their test results."
+          },
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+            "title": "Business Administration: selection for the English track, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Group 2 : the middle group, consisting of two thirds of the remaining candidates. This middle group receives their ranking number based on a lottery."
+          }
+        ]
+      },
+      {
+        "id": "selection-test",
+        "type": "admission_test",
+        "summary": "You take an online test of 2.5 hours in mathematics, economics, and strategy and organisation. The study material comes about a week before.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants for the English track",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+            "title": "Business Administration: selection for the English track, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "The selection test is online and lasts 2.5 hours."
+          },
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+            "title": "Business Administration: selection for the English track, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "The test assesses your academic ability in Mathematics, Economics, and Strategy & Organisation."
+          }
+        ],
+        "value": {
+          "admissionTest": "UvA Business Administration selection test"
+        }
+      },
+      {
+        "id": "maths",
+        "type": "subject",
+        "summary": "Mathematics must be one of the subjects of your final exams at school.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/international-prior-education/entry-requirements",
+            "title": "Business Administration: entry requirements, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "In addition, mathematics must be one of the subjects of your final examinations."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "Your school diploma must be equal to the Dutch VWO diploma. UvA's diploma finder shows the rule for each country.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/international-prior-education/entry-requirements",
+            "title": "Business Administration: entry requirements, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Your secondary school diploma should be equivalent to the level and content of a Dutch VWO secondary school diploma."
+          }
+        ]
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need proof of English, for example IELTS Academic 6.5 with at least 6.0 in each part. Only tests taken in a test centre count.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/international-prior-education/entry-requirements",
+            "title": "Business Administration: entry requirements, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "overall band score of 6.5 with a minimum of 6.0 per subscore."
+          },
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/international-prior-education/entry-requirements",
+            "title": "Business Administration: entry requirements, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Only in-centre tests are accepted."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6.5,
+              "components": "6.0 in each part"
+            }
+          ]
+        }
+      },
+      {
+        "id": "english-timing",
+        "type": "language",
+        "summary": "You must take the English test before the application deadline of 15 January 2027. The result can arrive later.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/international-prior-education/entry-requirements",
+            "title": "Business Administration: entry requirements, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Sufficient test scores received after the application deadline are accepted, as long as your English proficiency test was taken before the application deadline."
+          }
+        ]
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EEA nationals taking a first Dutch degree at this level.",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees/tuition-fees.html",
+            "title": "Tuition fees, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "full-time students | €2,771"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Studielink deadline and last day to sign up for the selection test (English track)",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+            "title": "Business Administration: selection for the English track, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Make sure you have enrolled in Studielink and signed up for the selection test by 15 January 2027, at the latest."
+          },
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/international-prior-education",
+            "title": "Business Administration: application with international prior education, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "The English track has an early application deadline: 15 January 2027"
+          }
+        ]
+      },
+      {
+        "id": "selection-test-1",
+        "label": "First date for the online selection test",
+        "type": "selection",
+        "date": "2027-02-17",
+        "time": "17:00",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "note": "You take the test once, on this date or on 27 February 2027. The page is about the September 2027 intake.",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+            "title": "Business Administration: selection for the English track, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Wednesday 17 February (17:00, 17:15 and 17:30 CET)"
+          }
+        ]
+      },
+      {
+        "id": "selection-test-2",
+        "label": "Second date for the online selection test",
+        "type": "selection",
+        "date": "2027-02-27",
+        "time": "14:00",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "note": "You take the test once, on this date or on 17 February 2027. The page is about the September 2027 intake.",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+            "title": "Business Administration: selection for the English track, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Saturday 27 February (14:00, 14:15 and 14:30 CET)"
+          }
+        ]
+      },
+      {
+        "id": "ranking-number",
+        "label": "You get your ranking number",
+        "type": "decision",
+        "date": "2027-04-15",
+        "time": null,
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/business-administration/application-and-admission/selection-procedure",
+            "title": "Business Administration: selection for the English track, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "On 15 April 2027, you will receive an email from Studielink with your ranking number."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Which overall grade and which mathematics grade does UvA ask for with a Bulgarian diploma? The answer is in UvA's diploma finder, which we couldn't read automatically.",
+      "Does a school diploma without a state matura in mathematics count, or do you need a mathematics certificate?",
+      "Is there an application fee for a non-Dutch diploma? The pages we read name none."
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-30"
+  },
+  {
+    "programmeId": "uva-political-science",
+    "officialTitle": "Political Science",
+    "award": "BSc",
+    "degreeLevel": "bachelor",
+    "campus": "Roeterseiland campus, Amsterdam",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.uva.nl/en/programmes/bachelors/political-science/political-science.html",
+    "admissionsUrl": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "requirements": [
+      {
+        "id": "lottery",
+        "type": "selection",
+        "summary": "The English track has 325 places, given by lottery. Your grades don't count for it, and there is no test.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants for the English track",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Your grades do not matter for the lottery."
+          },
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Everyone who registered on time gets a random ranking number."
+          },
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "If your ranking number is between 1 and 325:"
+          }
+        ]
+      },
+      {
+        "id": "two-programmes",
+        "type": "other",
+        "summary": "You can register for up to two Dutch programmes with limited places in one year, and accept only one offer.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants to programmes with limited places",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Please note that you may register for a maximum of two numerus fixus programmes per academic year across the Netherlands."
+          },
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "If you receive an offer for both programmes, you may only accept one offer."
+          }
+        ]
+      },
+      {
+        "id": "attempts",
+        "type": "other",
+        "summary": "You can enter this lottery twice. An application still active after 15 January 2027 counts as one try.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants for the English track",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You can participate in the lottery for the UvA Bachelor’s programme in Political Science twice."
+          },
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You have an active application for the Bachelor's in Political Science in Studielink after 15 January 2027"
+          }
+        ]
+      },
+      {
+        "id": "after-admission",
+        "type": "document",
+        "summary": "After you are admitted, you post certified copies of your diploma and grades, and your original English test score.",
+        "mandatory": "conditional",
+        "condition": "After you are admitted.",
+        "applicantCategory": "Admitted applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You must send certified copies of your diplomas and transcripts, and the original of your English test score by regular post."
+          }
+        ],
+        "value": {
+          "responsible": "student",
+          "format": "Certified copies by post"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EEA nationals taking a first Dutch degree at this level.",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/education/fees-and-funding/tuition-fees/tuition-fees.html",
+            "title": "Tuition fees, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "full-time students | €2,771"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-open",
+        "label": "Studielink opens",
+        "type": "application_open",
+        "date": "2026-10-01",
+        "time": null,
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Register for the Bachelor's in Political Science (English track) in Studielink between 1 October 2026 and 15 January 2027."
+          }
+        ]
+      },
+      {
+        "id": "application-close",
+        "label": "Studielink deadline for the lottery (English track)",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": null,
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Application deadline: 15 January 2027"
+          },
+          {
+            "url": "https://www.uva.nl/en/bachelors/bachelorsprogrammes/political-science/application-and-admission/lottery-procedure",
+            "title": "Political Science: lottery procedure, University of Amsterdam",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "If you register after 15 January 2027, you cannot take part in the lottery for the 2027–2028 academic year."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Which grade and which subjects does UvA Political Science ask for with a Bulgarian diploma? We couldn't open the page for international applicants.",
+      "Which English test score do you need, and by what date must you take the test?",
+      "On which day in mid-April 2027 do the ranking numbers come out?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-30"
+  },
+  {
+    "programmeId": "leiden-international-relations",
+    "officialTitle": "International Relations and Organisations",
+    "award": "BSc",
+    "degreeLevel": "bachelor",
+    "campus": "The Hague",
+    "teachingLanguages": [
+      "English"
+    ],
+    "durationYears": 3,
+    "studyMode": "full_time",
+    "academicYear": "2027/28",
+    "intake": "September 2027",
+    "activeForIntake": true,
+    "programmeUrl": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations",
+    "admissionsUrl": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/application-selection-and-placement",
+    "applicationPortal": {
+      "name": "Studielink",
+      "url": "https://www.studielink.nl"
+    },
+    "requirements": [
+      {
+        "id": "diploma",
+        "type": "academic",
+        "summary": "You need the general-stream Bulgarian diploma with an academic profile and a final overall grade of at least 5.0. Arts, sports and some vocational profiles aren't accepted.",
+        "mandatory": "required",
+        "applicantCategory": "Bulgarian Diploma za Sredno Obrazovanie",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/binaries/content/assets/algemeen/onderwijs/general-admission-diploma-requirements.pdf",
+            "title": "General admission: diploma requirements 2027/2028, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "with a final overall grade of at least 5.0, in a general, academic profile."
+          },
+          {
+            "url": "https://www.universiteitleiden.nl/binaries/content/assets/algemeen/onderwijs/general-admission-diploma-requirements.pdf",
+            "title": "General admission: diploma requirements 2027/2028, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "examples of profiles that are not accepted: Arts, Sports,"
+          }
+        ],
+        "value": {
+          "minGradeBg": 5
+        }
+      },
+      {
+        "id": "selection",
+        "type": "selection",
+        "summary": "There are 400 places. Your ranking is 30% your school grades and 70% an online assessment.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/binaries/content/assets/sociale-wetenschappen/politieke-wetenschap/voorlichting/numerusfixus/faq-selection-and-placement-2026-2027.pdf",
+            "title": "International Relations and Organisations: questions about selection, 2027, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Grades from previous education– 30%"
+          },
+          {
+            "url": "https://www.universiteitleiden.nl/binaries/content/assets/sociale-wetenschappen/politieke-wetenschap/voorlichting/numerusfixus/faq-selection-and-placement-2026-2027.pdf",
+            "title": "International Relations and Organisations: questions about selection, 2027, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Online assessment – 70%"
+          },
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/application-selection-and-placement",
+            "title": "International Relations and Organisations: application, selection and placement, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Initially, places are offered to candidates with a ranking number between 1 and 400 (which equals the numerus fixus)."
+          }
+        ]
+      },
+      {
+        "id": "online-assessment",
+        "type": "admission_test",
+        "summary": "The online assessment has 40 multiple-choice questions on international relations and statistics. You have three hours, and you get the material two weeks before.",
+        "mandatory": "required",
+        "applicantCategory": "All applicants",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/binaries/content/assets/sociale-wetenschappen/politieke-wetenschap/voorlichting/numerusfixus/faq-selection-and-placement-2026-2027.pdf",
+            "title": "International Relations and Organisations: questions about selection, 2027, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "40 multiple-choice questions related to"
+          },
+          {
+            "url": "https://www.universiteitleiden.nl/binaries/content/assets/sociale-wetenschappen/politieke-wetenschap/voorlichting/numerusfixus/faq-selection-and-placement-2026-2027.pdf",
+            "title": "International Relations and Organisations: questions about selection, 2027, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "You have three hours to take and submit the test."
+          }
+        ],
+        "value": {
+          "admissionTest": "Leiden IRO online assessment"
+        }
+      },
+      {
+        "id": "maths",
+        "type": "subject",
+        "summary": "You need mathematics in every year until you finish school, with probability and statistics in it. Leiden may ask for an extra mathematics test.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/admission-requirements",
+            "title": "International Relations and Organisations: admission requirements, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "you must have had mathematics education until you graduated from school. Additionally, your curriculum must contain the areas of probability and statistics."
+          },
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/admission-requirements",
+            "title": "International Relations and Organisations: admission requirements, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "In some cases, an additional mathematics test may be required."
+          }
+        ],
+        "value": {
+          "subjects": [
+            "Mathematics"
+          ]
+        }
+      },
+      {
+        "id": "english",
+        "type": "language",
+        "summary": "You need proof of English, for example IELTS Academic 6.0 with at least 6.0 in each part. The result can't be older than two years.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/admission-requirements",
+            "title": "International Relations and Organisations: admission requirements, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Minimum score of 6.0 overall and 6.0 for each separate component."
+          },
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/admission-requirements",
+            "title": "International Relations and Organisations: admission requirements, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Note that English test results may not be more than two years old."
+          }
+        ],
+        "value": {
+          "languageTests": [
+            {
+              "test": "ielts",
+              "min": 6,
+              "components": "6.0 in each part"
+            },
+            {
+              "test": "pte",
+              "min": 61,
+              "components": "61 in each part"
+            }
+          ]
+        }
+      },
+      {
+        "id": "doc-records",
+        "type": "document",
+        "summary": "Your school records so far, and your diploma once you have it.",
+        "mandatory": "required",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/required-documents",
+            "title": "International Relations and Organisations: required documents, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Please upload your academic records of all attended secondary and higher education (completed and uncompleted)"
+          }
+        ],
+        "value": {
+          "responsible": "school"
+        }
+      },
+      {
+        "id": "doc-translation",
+        "type": "document",
+        "summary": "Official translations of your documents.",
+        "mandatory": "conditional",
+        "condition": "If the documents aren't in English, Dutch, German or French.",
+        "applicantCategory": "Applicants with a non-Dutch diploma",
+        "status": "sourced",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/required-documents",
+            "title": "International Relations and Organisations: required documents, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "accompanied by official translations if they are not in English, Dutch, German or French."
+          }
+        ],
+        "value": {
+          "responsible": "translator"
+        }
+      }
+    ],
+    "fees": [
+      {
+        "id": "tuition-statutory",
+        "kind": "tuition",
+        "label": "Statutory tuition fee",
+        "feeCategory": "EU/EEA statutory fee",
+        "appliesToBulgarian": true,
+        "amount": 2771,
+        "currency": "EUR",
+        "period": "year",
+        "academicYear": "2027/28",
+        "status": "sourced",
+        "note": "For EU/EEA nationals taking a first Dutch degree at this level.",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/tuition-fee",
+            "title": "International Relations and Organisations: tuition fees, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "The statutory tuition fee of the academic year 2027-2028 for first-year bachelor's students is: €2771,-."
+          }
+        ]
+      },
+      {
+        "id": "application-fee",
+        "kind": "application_fee",
+        "label": "Application fee",
+        "feeCategory": "Applicants with a non-Dutch diploma",
+        "appliesToBulgarian": true,
+        "amount": null,
+        "currency": null,
+        "period": null,
+        "academicYear": null,
+        "status": "unverified",
+        "note": "You pay an application fee in uSis by 31 January 2027. This programme's pages don't name the amount.",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/binaries/content/assets/sociale-wetenschappen/politieke-wetenschap/voorlichting/numerusfixus/faq-selection-and-placement-2026-2027.pdf",
+            "title": "International Relations and Organisations: questions about selection, 2027, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "31 January 2027: application in uSis closes (ID, diplomas, transcripts, and application fee)"
+          }
+        ]
+      }
+    ],
+    "dates": [
+      {
+        "id": "application-close",
+        "label": "Studielink deadline",
+        "type": "application_close",
+        "date": "2027-01-15",
+        "time": "23:59",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/application-selection-and-placement",
+            "title": "International Relations and Organisations: application, selection and placement, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "close on 15 January 2027 (23:59 CET)."
+          }
+        ]
+      },
+      {
+        "id": "documents-close",
+        "label": "Grades, documents and application fee in uSis",
+        "type": "document_upload",
+        "date": "2027-01-31",
+        "time": "23:59",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/application-selection-and-placement",
+            "title": "International Relations and Organisations: application, selection and placement, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "Deadline for submitting grade average: 31 January 2027, 23:59 CET."
+          }
+        ]
+      },
+      {
+        "id": "online-assessment",
+        "label": "Online assessment closes",
+        "type": "selection",
+        "date": "2027-02-19",
+        "time": "23:59",
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "note": "It opens on 18 February 2027 at 13:00.",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/application-selection-and-placement",
+            "title": "International Relations and Organisations: application, selection and placement, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "from Thursday 18 February 2027, 13:00 CET"
+          },
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/application-selection-and-placement",
+            "title": "International Relations and Organisations: application, selection and placement, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "to Friday 19 February 2027, 23:59 CET ."
+          }
+        ]
+      },
+      {
+        "id": "ranking-number",
+        "label": "You get your ranking number",
+        "type": "decision",
+        "date": "2027-04-15",
+        "time": null,
+        "timezone": "Europe/Amsterdam",
+        "academicYear": "2027/28",
+        "intake": "September 2027",
+        "applicantCategory": "All applicants",
+        "status": "confirmed",
+        "note": "You then have two weeks to accept an offer.",
+        "evidence": [
+          {
+            "url": "https://www.universiteitleiden.nl/en/education/study-programmes/bachelor/political-science/international-relations-and-organisations/admission-and-application/application-selection-and-placement",
+            "title": "International Relations and Organisations: application, selection and placement, Leiden University",
+            "tier": 1,
+            "checkedAt": "2026-12-30",
+            "excerpt": "On 15 April 2027 you will receive your ranking number from Studielink by e-mail."
+          }
+        ]
+      }
+    ],
+    "scholarshipsUrl": null,
+    "confidence": "medium",
+    "unresolvedQuestions": [
+      "Does the mathematics in your profile cover enough probability and statistics? Leiden's Admissions Office decides this.",
+      "How much is the application fee for this programme?",
+      "By what date must the English test result arrive?"
+    ],
+    "status": "needs_review",
+    "checkedAt": "2026-12-30"
+  }
+]

@@ -21,7 +21,7 @@ export async function readCatalogue() {
   const files = await readdir(`${root}src/lib/catalogue`);
   const bulgarian = files.filter((n) => n.startsWith("bg-")).sort();
   // Same order as the catalogue: Bulgaria, the first programmes, then the groups added later.
-  const added = ["nl", "uk", "nordic", "dach", "south", "bg", "pl", "hu", "gr", "pt", "no", "eu", "ov", "nl2", "via", "ucas-nl"].map((g) => `w-${g}.ts`);
+  const added = ["nl", "uk", "nordic", "dach", "south", "bg", "pl", "hu", "gr", "pt", "no", "eu", "ov", "nl2", "via", "ucas-nl", "jan"].map((g) => `w-${g}.ts`);
   const source = (await Promise.all([...bulgarian.map((n) => `catalogue/${n}`), "catalog.ts", ...added.map((n) => `catalogue/${n}`)].map((n) => readFile(`${root}src/lib/${n}`, "utf8")))).join("\n");
   const countryOf = new Map([...source.matchAll(/\{\s*id: "([^"]+)",\s*name: "[^"]*",\s*city: "[^"]*",\s*country: "([^"]+)"/g)].map((m) => [m[1], m[2]]));
   const programmes = [...source.matchAll(/\bid: "([^"]+)",\s*universityId: "([^"]+)",([\s\S]*?)\}/g)];

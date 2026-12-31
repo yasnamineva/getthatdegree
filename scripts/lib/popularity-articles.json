@@ -641,5 +641,20 @@
  },
  "via-animation": {
   "en": "The Animation Workshop"
+ },
+ "lse": {
+  "bg": "Лондонско училище по икономика и политически науки",
+  "en": "London School of Economics"
+ },
+ "durham": {
+  "en": "Durham University"
+ },
+ "exeter": {
+  "bg": "Ексетърски университет",
+  "en": "University of Exeter"
+ },
+ "qmul": {
+  "bg": "Лондонски университет „Кралица Мери“",
+  "en": "Queen Mary University of London"
  }
 }

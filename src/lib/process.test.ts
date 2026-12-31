@@ -35,6 +35,21 @@ describe("routeFor", () => {
   });
 });
 
+describe("admission tests held after applications close", () => {
+  const testTask = (id: string) => draftChecklist(programmes.find((p) => p.id === id)!, "2026-12-31", { grade: 12 }).filter((t) => t.title === "Take the test: {test}");
+
+  it("have no suggested day before the deadline, because the day is official and later", () => {
+    for (const id of ["univie-psychology", "tudelft-computer-science", "tcd-medicine", "uva-business-administration", "lse-finance"]) {
+      expect(testTask(id).length, id).toBeGreaterThan(0);
+      for (const t of testTask(id)) expect([t.due, t.afterApplying], id).toEqual([undefined, true]);
+    }
+  });
+
+  it("keep a day when the result must be ready before the deadline", () => {
+    expect(testTask("durham-law")[0].due).toBeDefined();
+  });
+});
+
 describe("school steps", () => {
   const nl = inCountry("Netherlands")[0].id;
   const bg = inCountry("Bulgaria")[0].id;

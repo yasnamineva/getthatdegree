@@ -566,6 +566,34 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "page": "https://commons.wikimedia.org/wiki/File:The_Maughan_Library,_King%27s_College,_London.jpg"
   },
+  "lse": {
+    "title": "LSE Old Building entrance, Houghton Street",
+    "author": "Shadowssettle",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LSE_Old_Building_Entrance,_Houghton_Street.jpg"
+  },
+  "durham": {
+    "title": "Durham Castle, April 2017",
+    "author": "Carla Brain",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Durham_Castle,_April_2017_(14)_(33459522640).jpg"
+  },
+  "exeter": {
+    "title": "University of Exeter, Streatham Campus",
+    "author": "Simon Cobb",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:University_of_Exeter,_Streatham_Campus_(2021-05-07)_05.jpg"
+  },
+  "qmul": {
+    "title": "Queens' Building, Queen Mary University of London",
+    "author": "Ewan Munro",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Queens%27_Building_(2899476115).jpg"
+  },
   "oxford": {
     "title": "Tom Quad, Christ Church, Oxford",
     "author": "Dmitry Djouce",

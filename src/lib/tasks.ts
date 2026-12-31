@@ -138,7 +138,14 @@ const afterOffer = /\b(admitted|enrol|after you pass|if you pass|after (an|the|y
 /** A language certificate some universities want only from those they admit. */
 const languageAtEnrolment = /\b(to be admitted|by personal admission|(when|before) you enrol|to enrol|at enrolment)\b/i;
 
-function requirementTasks(r: RequirementRecord, suggestedDue: string | undefined): Draft[] {
+/** The university holds its own test after applications close, or only for those it invites. Its day is listed as a date. */
+function testComesLater(r: RequirementRecord, dates: DateRecord[], close: string | undefined) {
+  if (r.type !== "admission_test") return false;
+  if (/\binvites?\b/i.test(r.condition ?? "")) return true;
+  return close !== undefined && dates.some((d) => d.type === "selection" && d.date && d.date > close && /\b(test|exam|examination|assessment)s?\b/i.test(d.label));
+}
+
+function requirementTasks(r: RequirementRecord, suggestedDue: string | undefined, testLater = false): Draft[] {
   const source = r.evidence[0] && { url: r.evidence[0].url, checkedAt: r.evidence[0].checkedAt };
   const type = r.type === "document" ? documentTypesOf(r.summary)[0] : undefined;
   const translationOnly = r.type === "document" && onlyTranslation(r.summary);
@@ -146,7 +153,7 @@ function requirementTasks(r: RequirementRecord, suggestedDue: string | undefined
   // Papers for after an offer can't be due before the application deadline.
   if (r.mandatory === "conditional" && afterOffer.test(`${r.condition ?? ""} ${r.summary}`)) suggestedDue = undefined;
   // These happen when the university says so, usually after the application.
-  const afterApplying = r.type === "selection" || r.type === "interview" || (r.type === "language" && languageAtEnrolment.test(r.summary)) || undefined;
+  const afterApplying = testLater || r.type === "selection" || r.type === "interview" || (r.type === "language" && languageAtEnrolment.test(r.summary)) || undefined;
   if (afterApplying) suggestedDue = undefined;
   const owner = r.value?.responsible;
   const base: Draft = {
@@ -378,7 +385,7 @@ export function draftChecklist(programme: Programme, today?: string, options: Pl
     });
   }
 
-  const requirements = (record?.requirements ?? []).flatMap((r) => requirementTasks(r, suggestedDue));
+  const requirements = (record?.requirements ?? []).flatMap((r) => requirementTasks(r, suggestedDue, testComesLater(r, record?.dates ?? [], anchor)));
   if (atSchool(programme, options.grade) && planFrom) {
     const later = diplomaComesLater(programme, options.grade, planFrom);
     for (const r of requirements) {

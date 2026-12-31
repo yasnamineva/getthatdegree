@@ -286,7 +286,9 @@ const aboutDiploma = /letter that your diploma|compares your diploma/i;
 /** Common documents a requirement sentence names; one rule can cover several school papers. Empty when we can't tell. */
 export function documentTypesOf(summary: string): DocumentTypeId[] {
   if (aboutDiploma.test(summary)) return [];
-  const found = documentPatterns.filter(([, pattern]) => pattern.test(summary)).map(([id]) => id);
+  // A "diploma statement" is a form the school fills in before the diploma exists.
+  const text = summary.replace(/diploma statement/gi, "school statement");
+  const found = documentPatterns.filter(([, pattern]) => pattern.test(text)).map(([id]) => id);
   if (found.length === 0) return [];
   return schoolPapers.has(found[0]) ? [...new Set(found.filter((id) => schoolPapers.has(id)))] : [found[0]];
 }

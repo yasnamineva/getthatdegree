@@ -64,7 +64,7 @@
             "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
             "title": "UCAS: Dates and deadlines for uni applications",
             "tier": 2,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "(18:00 UK time) Equal consideration date for applications for most undergraduate courses"
           }
         ]
@@ -77,7 +77,7 @@
       "Still to check: title, degree, length, grades, Bulgarian diploma equivalent, English level and fee."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2027-01-01"
   },
   {
     "programmeId": "kcl-nursing",
@@ -112,7 +112,7 @@
             "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
             "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Required grades: BBC"
           }
         ]
@@ -129,7 +129,7 @@
             "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
             "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Five GCSEs at grade 4/C including English Language, Mathematics and Science."
           }
         ]
@@ -146,28 +146,28 @@
             "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
             "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "English language band: B"
           },
           {
             "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
             "title": "King's College London: English language requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "7.0 overall with a minimum of 6.5 in each skill"
           },
           {
             "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
             "title": "King's College London: English language requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "185 overall with a minimum of 176 in each skill"
           },
           {
             "url": "https://www.kcl.ac.uk/study/undergraduate/how-to-apply/english-language-requirements",
             "title": "King's College London: English language requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "69 overall with a minimum of 62 in each communicative skill"
           }
         ],
@@ -175,7 +175,7 @@
           "languageTests": [
             {
               "test": "ielts",
-              "min": 7.0,
+              "min": 7,
               "components": "minimum 6.5 in each skill"
             },
             {
@@ -203,14 +203,14 @@
             "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
             "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "No offers are made without an interview."
           },
           {
             "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
             "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Interviews are held between November and May"
           }
         ]
@@ -227,7 +227,7 @@
             "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
             "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "King's is only able to accept applicants who will be 18 years of age on 1st November on the first year of this programme."
           }
         ]
@@ -244,7 +244,7 @@
             "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
             "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "All offers of a place, and continued enrolment, are made subject to a satisfactory Disclosure and Barring Service"
           }
         ]
@@ -261,7 +261,7 @@
             "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
             "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "all offer holders will be required to complete the Occupational Health Clearance process."
           }
         ]
@@ -278,7 +278,7 @@
             "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
             "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "We are looking particularly for evidence of appropriate commitment to, and realistic appreciation of,"
           }
         ],
@@ -298,7 +298,7 @@
             "url": "https://www.kcl.ac.uk/study/undergraduate/courses/nursing-with-registration-as-an-adult-nurse-bsc/requirements",
             "title": "King's College London: Nursing with Registration as an Adult Nurse BSc entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "the personal statement, and reference."
           }
         ],
@@ -325,7 +325,7 @@
             "url": "https://www.kcl.ac.uk/study/undergraduate/fees-and-funding/tuition-fees",
             "title": "King's College London: Undergraduate tuition fees",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "will instead pay the international tuition fee rate."
           }
         ]
@@ -349,7 +349,7 @@
             "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
             "title": "UCAS: Dates and deadlines for uni applications",
             "tier": 2,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "(18:00 UK time) Equal consideration date for applications for most undergraduate courses"
           }
         ]
@@ -364,7 +364,7 @@
       "Which application deadline does the King's course page show?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2027-01-01"
   },
   {
     "programmeId": "cambridge-medicine",
@@ -399,14 +399,14 @@
             "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements",
             "title": "University of Cambridge: International entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "would be based on an overall score of 5.8, and 6.0 in 2 relevant Matura subjects."
           },
           {
             "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
             "title": "University of Cambridge: Medicine, MB and BChir",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "A*A*A"
           }
         ],
@@ -426,7 +426,7 @@
             "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-entry-requirements",
             "title": "University of Cambridge: International entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "We recommend that prospective applicants take a third relevant subject to the highest level possible within their school."
           }
         ]
@@ -443,14 +443,14 @@
             "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
             "title": "University of Cambridge: Medicine, MB and BChir",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "A Levels/IB Higher Levels (or the equivalent) in:"
           },
           {
             "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
             "title": "University of Cambridge: Medicine, MB and BChir",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Colleges usually require A* in Chemistry."
           }
         ],
@@ -472,21 +472,21 @@
             "url": "https://www.undergraduate.study.cam.ac.uk/apply/before/entry-requirements",
             "title": "University of Cambridge: Entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "IELTS Academic – normally a minimum overall grade of 7.5, usually with 7.0 or above in each element"
           },
           {
             "url": "https://www.undergraduate.study.cam.ac.uk/apply/before/entry-requirements",
             "title": "University of Cambridge: Entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "C2 Proficiency – accepted with a minimum overall score of 200, with no element lower than 185"
           },
           {
             "url": "https://www.undergraduate.study.cam.ac.uk/apply/before/entry-requirements",
             "title": "University of Cambridge: Entry requirements",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "School-leaving qualifications that demonstrate English language attainment at C1 level or above."
           }
         ],
@@ -517,14 +517,14 @@
             "url": "https://www.undergraduate.study.cam.ac.uk/apply/how/medicine-admission-test",
             "title": "University of Cambridge: University Clinical Aptitude Test (UCAT)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "You need to take the UCAT if you are applying to:"
           },
           {
             "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
             "title": "University of Cambridge: Medicine, MB and BChir",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "There is no minimum threshold for UCAT score."
           }
         ],
@@ -545,7 +545,7 @@
             "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
             "title": "University of Cambridge: Medicine, MB and BChir",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "We assess applicants through a mixture of academic record, UCAT and interviews."
           }
         ]
@@ -562,7 +562,7 @@
             "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
             "title": "University of Cambridge: Medicine, MB and BChir",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "will not be 18 years old on 1 November of year 1."
           }
         ]
@@ -580,7 +580,7 @@
             "url": "https://www.undergraduate.study.cam.ac.uk/courses/medicine-mb-bchir",
             "title": "University of Cambridge: Medicine, MB and BChir",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "a criminal record check. In the UK this is called a DBS (Disclosure and Barring Service) check."
           }
         ]
@@ -597,7 +597,7 @@
             "url": "https://www.undergraduate.study.cam.ac.uk/apply/application-dates-deadlines",
             "title": "University of Cambridge: Application dates and deadlines",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Deadline to submit My Cambridge Application (6pm UK time)."
           }
         ],
@@ -624,14 +624,14 @@
             "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
             "title": "University of Cambridge: International fees and costs",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Medical and Veterinary Science (including for this purpose the Second M.B. and Second Vet.M.B. Examinations) | £70,554"
           },
           {
             "url": "https://www.undergraduate.study.cam.ac.uk/fees-and-finance/tuition-fees",
             "title": "University of Cambridge: Tuition fees",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "many of these students are now classified as international/overseas students."
           }
         ]
@@ -757,7 +757,7 @@
       "Does a Bulgarian diploma count as proof of C1 English? The page's examples don't name it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2027-01-01"
   },
   {
     "programmeId": "ual-graphic-communication",
@@ -841,7 +841,7 @@
           "languageTests": [
             {
               "test": "ielts",
-              "min": 6.0,
+              "min": 6,
               "components": "at least 5.5 in reading, writing, listening and speaking"
             }
           ]
@@ -992,7 +992,7 @@
             "url": "https://www.ucas.com/applying/applying-to-university/dates-and-deadlines-for-uni-applications",
             "title": "UCAS: Dates and deadlines for uni applications",
             "tier": 2,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "(18:00 UK time) Equal consideration date for applications for most undergraduate courses"
           }
         ]
@@ -1041,7 +1041,7 @@
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements/where-did-you-obtain-your-degree",
             "title": "TU Delft: Where did you obtain your degree?",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "A 4 year Bakalavr (Бакалавър) degree with a final cumulative grade point average (CGPA) of 4.5/6 or better."
           }
         ]
@@ -1058,7 +1058,7 @@
             "url": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science/admission-and-application/eu-efta-applicants-with-an-international-bachelor-degree",
             "title": "TU Delft: MSc Computer Science, EU/EFTA applicants with an international bachelor degree",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "an engineering bachelor degree in Computer Science or a closely related field with good scores for key subjects."
           }
         ]
@@ -1075,28 +1075,28 @@
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
             "title": "TU Delft: MSc admission requirements, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Minimum overall score: 7.0"
           },
           {
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
             "title": "TU Delft: MSc admission requirements, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Minimum score for each section: 6.5."
           },
           {
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
             "title": "TU Delft: MSc admission requirements, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Minimum overall score for both tests: 185."
           },
           {
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements",
             "title": "TU Delft: MSc admission requirements, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "The test date printed on your certificate must be no older than two years on the day you submit your application."
           }
         ],
@@ -1104,7 +1104,7 @@
           "languageTests": [
             {
               "test": "ielts",
-              "min": 7.0,
+              "min": 7,
               "components": "minimum 6.5 in each section"
             },
             {
@@ -1126,7 +1126,7 @@
             "url": "https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science/admission-and-application/eu-efta-applicants-with-an-international-bachelor-degree",
             "title": "TU Delft: MSc Computer Science, EU/EFTA applicants with an international bachelor degree",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "are also required to take the GRE revised General Test."
           }
         ],
@@ -1146,7 +1146,7 @@
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/required-documents",
             "title": "TU Delft: MSc required documents, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Upload an official document issued by your university confirming that you have completed your Bachelor's degree."
           }
         ],
@@ -1166,7 +1166,7 @@
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/required-documents",
             "title": "TU Delft: MSc required documents, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Upload your most recent official academic transcript issued by your university."
           }
         ],
@@ -1186,7 +1186,7 @@
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/required-documents",
             "title": "TU Delft: MSc required documents, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "A clear and relevant essay in English (1,000 – 1,500 words) addressing the following:"
           }
         ],
@@ -1207,14 +1207,14 @@
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/required-documents",
             "title": "TU Delft: MSc required documents, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "An extensive curriculum vitae (resume) written in English."
           },
           {
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/required-documents",
             "title": "TU Delft: MSc required documents, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "The CV may contain a maximum of 3 pages."
           }
         ],
@@ -1235,7 +1235,7 @@
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/application-procedure",
             "title": "TU Delft: MSc application procedure, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "You may apply for one MSc programme only."
           }
         ]
@@ -1258,14 +1258,14 @@
             "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances",
             "title": "TU Delft: Tuition fee and finances",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "2026/2027 2027/2028 | Statutory rate € 2.694 € 2.771"
           },
           {
             "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances",
             "title": "TU Delft: Tuition fee and finances",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Dutch or that of another EU/EEA country, Swiss, or Surinamese."
           }
         ]
@@ -1287,7 +1287,7 @@
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/application-procedure",
             "title": "TU Delft: MSc application procedure, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "All applicants are required to pay"
           }
         ]
@@ -1311,7 +1311,7 @@
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/dates-deadlines",
             "title": "TU Delft: MSc dates and deadlines, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "1 April (23:59 CEST)"
           }
         ]
@@ -1333,7 +1333,7 @@
             "url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/dates-deadlines",
             "title": "TU Delft: MSc dates and deadlines, international diploma",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "1 July (23:59 CEST)"
           }
         ]
@@ -1348,7 +1348,7 @@
       "The 4.5 out of 6 is a university average, not a school diploma grade, so it isn't stored as a comparable diploma grade."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2027-01-01"
   },
   {
     "programmeId": "tum-informatics-msc",
@@ -1383,7 +1383,7 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "a recognized undergraduate degree (e.g. a Bachelor's) and the successful completion of the aptitude assessment procedure"
           }
         ]
@@ -1400,14 +1400,14 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "The aptitude assessment is a two-part procedure after the submission of an official application to a program."
           },
           {
             "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
             "title": "TUM School of Computation, Information and Technology: Master Informatics",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "The written test takes 90 minutes and includes approx. 20-30 questions (in English)."
           }
         ]
@@ -1424,21 +1424,21 @@
             "url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
             "title": "TUM: Language certificates",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "IELTS Academic with a minimum overall band score of 6.5"
           },
           {
             "url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
             "title": "TUM: Language certificates",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "PTE Academic with an Overall Score of at least 65 points."
           },
           {
             "url": "https://www.tum.de/en/studies/application/application-info-portal/admission-requirements/language-certificates",
             "title": "TUM: Language certificates",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "English language proficiency cannot be proven by school grades in any case."
           }
         ],
@@ -1468,7 +1468,7 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "must have their documents reviewed in advance through uni-assist (Preliminary Documentation)."
           }
         ],
@@ -1488,7 +1488,7 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Degree Certificate and Diploma or Subject and Grade Transcript of Studies to Date"
           }
         ],
@@ -1508,7 +1508,7 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Curricular Analysis"
           }
         ],
@@ -1528,7 +1528,7 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Module Catalog"
           }
         ],
@@ -1548,7 +1548,7 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Essay (in English)"
           }
         ],
@@ -1569,7 +1569,7 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Letter of Motivation (in English)"
           }
         ],
@@ -1590,7 +1590,7 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Complete and Current Résumé"
           }
         ],
@@ -1610,7 +1610,7 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Passport"
           }
         ],
@@ -1637,14 +1637,14 @@
             "url": "https://www.tum.de/en/studies/fees/tuition",
             "title": "TUM: Tuition fees",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "are from an EU/EEA country or an equivalent state (EU member states as well as Iceland, Liechtenstein, and Norway),"
           },
           {
             "url": "https://www.tum.de/en/studies/fees",
             "title": "TUM: Study fees and costs",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "International students from third countries, i.e. countries that do not belong to the European Economic Area"
           }
         ]
@@ -1666,7 +1666,7 @@
             "url": "https://www.tum.de/en/studies/fees",
             "title": "TUM: Study fees and costs",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "97.00 Euro in Munich, Garching and Weihenstephan."
           }
         ]
@@ -1690,14 +1690,14 @@
             "url": "https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc",
             "title": "TUM: Informatics, Master of Science (M.Sc.)",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Winter semester: 01.02. – 31.05."
           },
           {
             "url": "https://www.cit.tum.de/en/cit/studies/degree-programs/master-informatics/",
             "title": "TUM School of Computation, Information and Technology: Master Informatics",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "February 1 – May 31: compulsory application deadline."
           }
         ]
@@ -1719,7 +1719,7 @@
             "url": "https://www.tum.de/en/studies/application/application-info-portal/uni-assist",
             "title": "TUM: uni-assist",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "July 15 for Master applications."
           }
         ]
@@ -1734,7 +1734,7 @@
       "What is the semester fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2027-01-01"
   },
   {
     "programmeId": "bocconi-msc-finance",
@@ -1769,14 +1769,14 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "The qualification must be acquired by and no later than October 2027"
           },
           {
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Preferential consideration for admission is given to applicants whose undergraduate studies are still underway"
           }
         ]
@@ -1793,7 +1793,7 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "No particular scores are required to participate in the selections."
           }
         ]
@@ -1810,28 +1810,28 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Check the threshold scores required to participate in the selection process."
           },
           {
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/gmat-and-gre-test",
             "title": "Bocconi University: GMAT and GRE test",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "minimum 500"
           },
           {
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/gmat-and-gre-test",
             "title": "Bocconi University: GMAT and GRE test",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "minimum 485"
           },
           {
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "You can take the test up to 3 times per academic year"
           }
         ],
@@ -1852,14 +1852,14 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "For selection purposes, English certifications are not required."
           },
           {
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "a valid English language requirement MUST be provided by the enrollment deadline and in any case by the end of June 2027."
           }
         ]
@@ -1876,14 +1876,14 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "The Dossier/Motivation supporting the candidate's application must be in English."
           },
           {
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Applications will not be evaluated if any of these three elements are missing."
           }
         ],
@@ -1911,7 +1911,7 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/fees",
             "title": "Bocconi University: Master of Science fees",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "tuition and fees at Bocconi are set at € 19,300 per year."
           }
         ]
@@ -1932,7 +1932,7 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Pay the application fee of €100"
           }
         ]
@@ -1956,14 +1956,14 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Each round closes at 3 p.m. (Italian time) on the date indicated."
           },
           {
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "26 January 2027 | Application deadline"
           }
         ]
@@ -1984,7 +1984,7 @@
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "04 March 2027 | Results"
           }
         ]
@@ -2005,7 +2005,7 @@
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "18 March 2027 | Enrollment deadline"
           }
         ]
@@ -2026,14 +2026,14 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Each round closes at 3 p.m. (Italian time) on the date indicated."
           },
           {
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "11 March 2027 | Application deadline"
           }
         ]
@@ -2054,7 +2054,7 @@
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "13 April 2027 | Results"
           }
         ]
@@ -2075,7 +2075,7 @@
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "27 April 2027 | Enrollment deadline"
           }
         ]
@@ -2096,14 +2096,14 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Each round closes at 3 p.m. (Italian time) on the date indicated."
           },
           {
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "29 April 2027 | Application deadline"
           }
         ]
@@ -2124,7 +2124,7 @@
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "10 June 2027 | Results"
           }
         ]
@@ -2145,7 +2145,7 @@
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "18 June 2027 | Enrollment deadline"
           }
         ]
@@ -2168,14 +2168,14 @@
             "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/application-and-admissions/admissions",
             "title": "Bocconi University: Master of Science admissions, 2027/28",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "by the enrollment deadline and in any case by the end of June 2027."
           },
           {
             "url": "https://unibocconi.it/en/applying-bocconi/master-science-programs/timeline",
             "title": "Bocconi University: Master of Science timeline",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "30 June 2026 | Deadline for meeting the English language requirement"
           }
         ]
@@ -2191,7 +2191,7 @@
       "Does the general MSc fee apply to this programme without changes?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2027-01-01"
   },
   {
     "programmeId": "kth-sustainable-technology",
@@ -2226,14 +2226,14 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Academic qualifications from an internationally recognised university equivalent to a Swedish bachelor's degree."
           },
           {
             "url": "https://www.kth.se/en/studies/master/admissions/entry-requirements-for-master-s-studies-1.6915",
             "title": "KTH: Entry requirements for master's studies",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "You can meet the requirement if you are in the final year of your bachelor's studies."
           }
         ]
@@ -2250,14 +2250,14 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "A technical bachelor's degree, or other corresponding technical, natural or science degree relevant for the programme"
           },
           {
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "corresponding to at least 180 ECTS credits."
           }
         ]
@@ -2274,14 +2274,14 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "English proficiency equivalent to the Swedish upper secondary course English 6/English Level 2."
           },
           {
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "an overall IELTS score of 6.5 or a TOEFL score of 4.5."
           }
         ],
@@ -2306,14 +2306,14 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Grades, relevant courses to the programme, English skills, basic mathematical knowledge,"
           },
           {
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "The evaluation scale is 1-75."
           }
         ]
@@ -2330,7 +2330,7 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Official certificates of your completed degrees."
           }
         ],
@@ -2350,7 +2350,7 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Official transcript of courses and grades completed in your degree."
           }
         ],
@@ -2370,7 +2370,7 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "A copy of passport with personal data and photograph, or other identification document."
           }
         ],
@@ -2390,7 +2390,7 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "If you do not submit a complete summary sheet, it will negatively affect your evaluation score."
           }
         ],
@@ -2410,7 +2410,7 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "It must be written in English."
           }
         ],
@@ -2431,7 +2431,7 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "it must be in English and less than 500 words."
           }
         ],
@@ -2452,7 +2452,7 @@
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/entry-requirements-for-sustainable-technology-1.8722",
             "title": "KTH: Entry requirements for Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Two letters of recommendation describing why you are the right choice for admission."
           }
         ],
@@ -2479,7 +2479,7 @@
             "url": "https://www.kth.se/en/studies/master/admissions/application-and-tuition-fees-for-master-s-studies-1.65817",
             "title": "KTH: Application and tuition fees for master's studies",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "If you are a citizen of EU, EEA or Switzerland, you generally do not pay application and tuition fees."
           }
         ]
@@ -2501,7 +2501,7 @@
             "url": "https://www.kth.se/en/studies/master/admissions/application-and-tuition-fees-for-master-s-studies-1.65817",
             "title": "KTH: Application and tuition fees for master's studies",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "If you are a citizen of EU, EEA or Switzerland, you generally do not pay application and tuition fees."
           }
         ]
@@ -2552,21 +2552,21 @@
             "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
             "title": "University Admissions: Autumn semester dates",
             "tier": 2,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "15 January 2027 | Application deadline + last day to rank your courses*"
           },
           {
             "url": "https://www.kth.se/en/studies/master/admissions/how-to-apply-for-masters-studies-1.68487",
             "title": "KTH: How to apply for master's studies",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Submit your application by 15 January"
           },
           {
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/msc-sustainable-technology-1.8721",
             "title": "KTH: MSc Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Application deadlines for studies starting August 2027"
           }
         ]
@@ -2588,21 +2588,21 @@
             "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
             "title": "University Admissions: Autumn semester dates",
             "tier": 2,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "1 February | Supporting documentation deadline"
           },
           {
             "url": "https://www.kth.se/en/studies/master/admissions/how-to-apply-for-masters-studies-1.68487",
             "title": "KTH: How to apply for master's studies",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Submit your required documents by 1 February"
           },
           {
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/msc-sustainable-technology-1.8721",
             "title": "KTH: MSc Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Application deadlines for studies starting August 2027"
           }
         ]
@@ -2624,21 +2624,21 @@
             "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
             "title": "University Admissions: Autumn semester dates",
             "tier": 2,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "1 April | Admissions results published for Master's"
           },
           {
             "url": "https://www.kth.se/en/studies/master/admissions/how-to-apply-for-masters-studies-1.68487",
             "title": "KTH: How to apply for master's studies",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Check the admission results on 1 April"
           },
           {
             "url": "https://www.kth.se/en/studies/master/sustainable-technology/msc-sustainable-technology-1.8721",
             "title": "KTH: MSc Sustainable Technology",
             "tier": 1,
-            "checkedAt": "2026-12-23",
+            "checkedAt": "2027-01-01",
             "excerpt": "Application deadlines for studies starting August 2027"
           }
         ]
@@ -2652,6 +2652,6 @@
       "Is the programme also open in the second admissions round (April 2027)? KTH only names the January deadline."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2027-01-01"
   }
 ]

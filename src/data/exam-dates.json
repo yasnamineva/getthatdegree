@@ -117,7 +117,7 @@
   {
    "universityId": "tu-sofia",
    "url": "https://priem.tu-sofia.bg/media/traki_files/70905fe79e7d4aeaa6ab3909e46d5e09.pdf",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [],
    "signUpRule": "Sign-up for the early exams opens on 15 February and for the regular ones on 26 May. It closes two days before each exam.",
    "exams": [
@@ -201,7 +201,7 @@
   {
    "universityId": "mu-sofia",
    "url": "https://mu-sofia.bg/priem/ksk/grafik/",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [
     {
      "id": "march",
@@ -276,7 +276,7 @@
   {
    "universityId": "mu-varna",
    "url": "https://www.mu-varna.bg/BG/bg-grajdani1",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [],
    "signUpRule": "The university hasn't announced the sign-up dates yet.",
    "exams": [
@@ -307,7 +307,7 @@
   {
    "universityId": "mu-pleven",
    "url": "https://www.mu-pleven.bg/index.php/bg/priem2026-mobile/bulgarian-students/5807-2021-2",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [
     {
      "id": "february",
@@ -382,7 +382,7 @@
   {
    "universityId": "nbu",
    "url": "https://nbu.bg/bg/kandidat-studenti/priem-sled-sredno-obrazovanie/top-i-specializirani-izpiti",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [],
    "signUpRule": "For most sessions sign-up closes the day before. For 4 to 6 March it closes on 2 March.",
    "note": "You can take the test as many times as you like. Your best result counts.",
@@ -533,7 +533,7 @@
   {
    "universityId": "shu",
    "url": "https://www.shu.bg/admission/priem-sled-sredno-obrazovanie/",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [],
    "signUpRule": "The timetable gives no sign-up deadline. Ask the university well before the exam.",
    "note": "From 4 January you can also take an electronic test on any working day, in Shumen, Varna or Dobrich.",
@@ -574,7 +574,7 @@
   {
    "universityId": "au-plovdiv",
    "url": "https://www.au-plovdiv.bg/%D0%BF%D1%80%D0%B8%D0%B5%D0%BC-%D0%BD%D0%B0-%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%82%D0%B8-%D0%B8-%D0%B4%D0%BE%D0%BA%D1%82%D0%BE%D1%80%D0%B0%D0%BD%D1%82%D0%B8/%D0%BE%D0%BA%D1%81-%D0%B1%D0%B0%D0%BA%D0%B0%D0%BB%D0%B0%D0%B2%D1%8A%D1%80/%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%BA-%D0%B7%D0%B0-%D0%BF%D1%80%D0%BE%D0%B2%D0%B5%D0%B6%D0%B4%D0%B0%D0%BD%D0%B5-%D0%B8%D0%B7%D0%BF%D0%B8%D1%82%D0%B8",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [
     {
      "id": "early",
@@ -618,7 +618,7 @@
   {
    "universityId": "uni-svishtov",
    "url": "https://www.uni-svishtov.bg/bg/admission/bachelor/apply-bachelor/srokove-za-kandidatstvane",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [],
    "signUpRule": "Sign-up opens on 21 January and closes two days before each exam.",
    "note": "For the first ranking you need to sit the exam by 3 July.",
@@ -663,7 +663,7 @@
   {
    "universityId": "bfu",
    "url": "https://www.bfu.bg/bg/priem-v-bsu/bakalavarski-programi/srokove-i-dati",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [],
    "signUpRule": "Register online at least three days before the test.",
    "exams": [
@@ -692,7 +692,7 @@
   {
    "universityId": "vfu",
    "url": "https://ksp.vfu.bg/bakalavar/izpitni_sesii/",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [],
    "signUpRule": "Register at least seven days before the exam.",
    "exams": [
@@ -828,7 +828,7 @@
   {
    "universityId": "tu-varna",
    "url": "https://ksp.tu-varna.bg/index.php/bakalavri/kandidatstvane",
-   "checkedAt": "2026-12-29",
+   "checkedAt": "2027-01-01",
    "signUps": [],
    "note": "The other exams are electronic. You choose the day and book by 12:00 the day before.",
    "exams": [

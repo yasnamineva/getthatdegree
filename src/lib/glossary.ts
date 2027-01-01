@@ -221,7 +221,7 @@ export const terms: Term[] = [
   {
     id: "unedasiss",
     label: "UNEDasiss",
-    text: "The Spanish service that turns your diploma average into a Spanish admission grade from 5 to 10. You can add subject exams (PCE) to raise it up to 14.",
+    text: "The Spanish service that turns your matura marks into a Spanish admission grade from 5 to 10. Your school average doesn't count for it. You can add subject exams (PCE) to raise it up to 14.",
     match: { en: word("UNEDasiss"), bg: word("UNEDasiss") },
     source: "https://unedasiss.uned.es/home",
     group: "abroad",

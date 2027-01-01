@@ -301,7 +301,7 @@ const messages: Messages = {
   "TOLC and IMAT": "TOLC и IMAT",
   "Italian admission tests. TOLC is for engineering, economics and other subjects, and you can take it several times. IMAT is for medicine in English and has one date a year.": "Италиански приемни тестове. TOLC е за инженерство, икономика и други области и можеш да го държиш няколко пъти. IMAT е за медицина на английски и има една дата в годината.",
   "UNEDasiss": "UNEDasiss",
-  "The Spanish service that turns your diploma average into a Spanish admission grade from 5 to 10. You can add subject exams (PCE) to raise it up to 14.": "Испанската служба, която превръща средния успех от дипломата в испанска оценка за прием от 5 до 10. С изпити по предмети (PCE) можеш да я вдигнеш до 14.",
+  "The Spanish service that turns your matura marks into a Spanish admission grade from 5 to 10. Your school average doesn't count for it. You can add subject exams (PCE) to raise it up to 14.": "Испанската служба, която превръща оценките ти от матурите в испанска оценка за достъп от 5 до 10. Средният успех от училище не се брои за нея. С изпити по предмети (PCE) можеш да я вдигнеш до 14.",
   "CAS": "CAS",
   "A number the UK university gives you once your place is confirmed. You can't apply for the Student visa without it.": "Номер, който британският университет ти дава, когато мястото ти е потвърдено. Без него не можеш да кандидатстваш за студентска виза.",
   "Health surcharge (IHS)": "Здравна такса (IHS)",

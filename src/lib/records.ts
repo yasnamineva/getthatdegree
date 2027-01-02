@@ -19,6 +19,7 @@ import wNl2 from "@/data/records/w-nl2.json";
 import wVia from "@/data/records/w-via.json";
 import wUcasNl from "@/data/records/w-ucas-nl.json";
 import wJan from "@/data/records/w-jan.json";
+import wTr from "@/data/records/w-tr.json";
 import wUk from "@/data/records/w-uk.json";
 import wNordic from "@/data/records/w-nordic.json";
 import wDach from "@/data/records/w-dach.json";
@@ -35,7 +36,7 @@ import fx from "@/data/fx.json";
 import type { DateType, FeeRecord, ProgrammeRecord } from "@/lib/evidence";
 import type { Deadline, DeadlineKind, EntryRequirements, LanguageTestId } from "@/lib/types";
 
-export const records = [...netherlands, ...ukIreland, ...dachBulgaria, ...southNorth, ...bulgaria2, ...europe2, ...ukMasters, ...overseas, ...bgA, ...bgB, ...bgC, ...bgD, ...wNl, ...wUk, ...wNordic, ...wDach, ...wSouth, ...wBg, ...wPl, ...wHu, ...wGr, ...wPt, ...wNo, ...wEu, ...wOv, ...wNl2, ...wVia, ...wUcasNl, ...wJan] as unknown as ProgrammeRecord[];
+export const records = [...netherlands, ...ukIreland, ...dachBulgaria, ...southNorth, ...bulgaria2, ...europe2, ...ukMasters, ...overseas, ...bgA, ...bgB, ...bgC, ...bgD, ...wNl, ...wUk, ...wNordic, ...wDach, ...wSouth, ...wBg, ...wPl, ...wHu, ...wGr, ...wPt, ...wNo, ...wEu, ...wOv, ...wNl2, ...wVia, ...wUcasNl, ...wJan, ...wTr] as unknown as ProgrammeRecord[];
 
 const byProgramme = new Map(records.map((r) => [r.programmeId, r]));
 

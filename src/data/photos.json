@@ -2035,5 +2035,47 @@
     "licence": "Pexels",
     "licenceUrl": "https://www.pexels.com/license/",
     "page": "https://www.pexels.com/photo/ethnic-female-student-strolling-with-folder-in-street-6147378/"
+  },
+  "koc": {
+    "title": "KoçUniversity2",
+    "author": "Jorge1767",
+    "licence": "Public domain",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Ko%C3%A7University2.jpg"
+  },
+  "bilkent": {
+    "title": "Bilkent-University",
+    "author": "Bilkent University",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Bilkent-University.jpg"
+  },
+  "trakya": {
+    "title": "Karaağaç Tren İstasyonu, Trakya Üniversitesi Karaağaç Yerleşkesi 2015-1",
+    "author": "Hamdigumus",
+    "licence": "CC0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Karaa%C4%9Fa%C3%A7_Tren_%C4%B0stasyonu,_Trakya_%C3%9Cniversitesi_Karaa%C4%9Fa%C3%A7_Yerle%C5%9Fkesi_2015-1.jpg"
+  },
+  "uludag": {
+    "title": "Mimarlık Fakültesi",
+    "author": "Ollios",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mimarl%C4%B1k_Fak%C3%BCltesi.jpg"
+  },
+  "ege": {
+    "title": "Ege Üniversitesi Atatürk Kültür Merkezi",
+    "author": "Satirdan kahraman",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ege_%C3%9Cniversitesi_Atat%C3%BCrk_K%C3%BClt%C3%BCr_Merkezi.jpg"
+  },
+  "bogazici": {
+    "title": "Bosphorus University",
+    "author": "Bertilvidet",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Bosphorus_University.jpg"
   }
 }

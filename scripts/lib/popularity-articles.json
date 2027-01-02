@@ -656,5 +656,27 @@
  "qmul": {
   "bg": "Лондонски университет „Кралица Мери“",
   "en": "Queen Mary University of London"
+ },
+ "koc": {
+  "bg": "Университет „Коч“",
+  "en": "Koç University"
+ },
+ "bilkent": {
+  "en": "Bilkent University"
+ },
+ "bogazici": {
+  "bg": "Босфорски университет",
+  "en": "Boğaziçi University"
+ },
+ "ege": {
+  "bg": "Егейски университет",
+  "en": "Ege University"
+ },
+ "uludag": {
+  "en": "Bursa Uludağ University"
+ },
+ "trakya": {
+  "bg": "Тракийски университет (Турция)",
+  "en": "Trakya University"
  }
 }

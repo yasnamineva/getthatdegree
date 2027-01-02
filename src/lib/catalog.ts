@@ -11,6 +11,7 @@ import * as wNl2 from "@/lib/catalogue/w-nl2";
 import * as wVia from "@/lib/catalogue/w-via";
 import * as wUcasNl from "@/lib/catalogue/w-ucas-nl";
 import * as wJan from "@/lib/catalogue/w-jan";
+import * as wTr from "@/lib/catalogue/w-tr";
 import * as wUk from "@/lib/catalogue/w-uk";
 import * as wNordic from "@/lib/catalogue/w-nordic";
 import * as wDach from "@/lib/catalogue/w-dach";
@@ -33,7 +34,7 @@ import type {
   University,
 } from "@/lib/types";
 
-const added = [wNl, wUk, wNordic, wDach, wSouth, wBg, wPl, wHu, wGr, wPt, wNo, wEu, wOv, wNl2, wVia, wUcasNl, wJan];
+const added = [wNl, wUk, wNordic, wDach, wSouth, wBg, wPl, wHu, wGr, wPt, wNo, wEu, wOv, wNl2, wVia, wUcasNl, wJan, wTr];
 
 export const universities: University[] = [
   // Bulgaria

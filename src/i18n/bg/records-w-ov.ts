@@ -510,12 +510,14 @@ const messages: Messages = {
     "Кандидатствай за Emirates ID",
   "The Emirates ID card is mandatory for all residents.":
     "Картата Emirates ID е задължителна за всички жители.",
-  "Sabancı takes applications from 1 January to 27 August 2027; METU opened on 1 June in 2026":
-    "Sabancı приема кандидатури от 1 януари до 27 август 2027 г.; METU през 2026 г. започна на 1 юни",
+  "Sabancı takes applications from 1 January to 27 August 2027; sign-up for the spring TR-YÖS exam runs from 14 January to 3 February":
+    "Sabancı приема кандидатури от 1 януари до 27 август 2027 г.; записването за пролетния изпит TR-YÖS е от 14 януари до 3 февруари",
   "Bulgarian citizens can visit without a visa for up to 90 days in any 180, but students need a residence permit":
     "Българските граждани влизат без виза до 90 дни в рамките на 180, но студентите имат нужда от разрешение за пребиваване",
-  "You apply directly to each university, and each one publishes which diploma scores it accepts":
-    "Кандидатстваш директно във всеки университет, а всеки публикува с какъв успех от дипломата приема",
+  "You apply directly to each university. Some accept your diploma grade, such as Sabancı; others don't, such as Boğaziçi and Ege, and want an exam such as TR-YÖS":
+    "Кандидатстваш директно във всеки университет. Някои приемат успеха от дипломата, например Sabancı, а други не, например Boğaziçi и Ege: там трябва изпит като TR-YÖS",
+  "TR-YÖS is the Turkish exam for students from abroad: the next one is on 11 April 2027":
+    "TR-YÖS е турският изпит за студенти от чужбина: следващият е на 11 април 2027 г.",
   "State universities such as METU cost far less than private ones such as Sabancı":
     "Държавните университети като METU са много по-евтини от частните като Sabancı",
   "Scans with an official translation into Turkish or English to apply; originals and an equivalence certificate when you enrol.":

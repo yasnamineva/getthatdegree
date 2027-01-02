@@ -2862,7 +2862,7 @@
       {
         "id": "entry-exam",
         "type": "admission_test",
-        "summary": "The Bulgarian diploma isn't on Boğaziçi's list, so you need an international exam and must have the result when you apply. With the SAT you need at least 1350 of 1600 in total and 700 of 800 in mathematics. With TR-YÖS you need at least 450 of 500. You can't add up the best parts of two SAT days.",
+        "summary": "The Bulgarian diploma isn't on Boğaziçi's list, so you need another result from that list and must have it when you apply: an international exam, or a diploma such as the IB. With the SAT you need at least 1350 of 1600 in total and 700 of 800 in mathematics. With TR-YÖS you need at least 450 of 500. You can't add up the best parts of two SAT days.",
         "mandatory": "required",
         "applicantCategory": "Foreign nationals",
         "status": "sourced",
@@ -2873,6 +2873,13 @@
             "tier": 1,
             "checkedAt": "2027-01-02",
             "excerpt": "International student applicants must have at least one of the following exam / diploma results at the minimum required scores when applying."
+          },
+          {
+            "url": "https://globalstudents.bogazici.edu.tr/en/pages/accepted-exams-diplomas/6015",
+            "title": "Boğaziçi University: Accepted Exams / Diplomas",
+            "tier": 1,
+            "checkedAt": "2027-01-02",
+            "excerpt": "The IB diploma total score must be at least 36/45"
           },
           {
             "url": "https://globalstudents.bogazici.edu.tr/en/pages/accepted-exams-diplomas/6015",
@@ -3368,7 +3375,7 @@
       {
         "id": "entry-exam",
         "type": "admission_test",
-        "summary": "The Bulgarian diploma isn't on Boğaziçi's list, so you need an international exam and must have the result when you apply. With the SAT you need at least 1300 of 1600. With TR-YÖS you need at least 450 of 500. Law has no separate minimum in mathematics.",
+        "summary": "The Bulgarian diploma isn't on Boğaziçi's list, so you need another result from that list and must have it when you apply: an international exam, or a diploma such as the IB. With the SAT you need at least 1300 of 1600. With TR-YÖS you need at least 450 of 500. Law has no separate minimum in mathematics.",
         "mandatory": "required",
         "applicantCategory": "Foreign nationals",
         "status": "sourced",
@@ -3379,6 +3386,13 @@
             "tier": 1,
             "checkedAt": "2027-01-02",
             "excerpt": "International student applicants must have at least one of the following exam / diploma results at the minimum required scores when applying."
+          },
+          {
+            "url": "https://globalstudents.bogazici.edu.tr/en/pages/accepted-exams-diplomas/6015",
+            "title": "Boğaziçi University: Accepted Exams / Diplomas",
+            "tier": 1,
+            "checkedAt": "2027-01-02",
+            "excerpt": "The IB diploma total score must be at least 36/45"
           },
           {
             "url": "https://globalstudents.bogazici.edu.tr/en/pages/accepted-exams-diplomas/6015",
@@ -3881,7 +3895,7 @@
       {
         "id": "entry-exam",
         "type": "admission_test",
-        "summary": "The Bulgarian diploma isn't on Boğaziçi's list, so you need an international exam and must have the result when you apply. With the SAT you need at least 1300 of 1600. With TR-YÖS you need at least 450 of 500. Psychology has no separate minimum in mathematics.",
+        "summary": "The Bulgarian diploma isn't on Boğaziçi's list, so you need another result from that list and must have it when you apply: an international exam, or a diploma such as the IB. With the SAT you need at least 1300 of 1600. With TR-YÖS you need at least 450 of 500. Psychology has no separate minimum in mathematics.",
         "mandatory": "required",
         "applicantCategory": "Foreign nationals",
         "status": "sourced",
@@ -3892,6 +3906,13 @@
             "tier": 1,
             "checkedAt": "2027-01-02",
             "excerpt": "International student applicants must have at least one of the following exam / diploma results at the minimum required scores when applying."
+          },
+          {
+            "url": "https://globalstudents.bogazici.edu.tr/en/pages/accepted-exams-diplomas/6015",
+            "title": "Boğaziçi University: Accepted Exams / Diplomas",
+            "tier": 1,
+            "checkedAt": "2027-01-02",
+            "excerpt": "The IB diploma total score must be at least 36/45"
           },
           {
             "url": "https://globalstudents.bogazici.edu.tr/en/pages/accepted-exams-diplomas/6015",

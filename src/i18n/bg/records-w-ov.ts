@@ -514,8 +514,8 @@ const messages: Messages = {
     "Sabancı приема кандидатури от 1 януари до 27 август 2027 г.; записването за пролетния изпит TR-YÖS е от 14 януари до 3 февруари",
   "Bulgarian citizens can visit without a visa for up to 90 days in any 180, but students need a residence permit":
     "Българските граждани влизат без виза до 90 дни в рамките на 180, но студентите имат нужда от разрешение за пребиваване",
-  "You apply directly to each university. Some accept your diploma grade, such as Sabancı; others don't, such as Boğaziçi and Ege, and want an exam such as TR-YÖS":
-    "Кандидатстваш директно във всеки университет. Някои приемат успеха от дипломата, например Sabancı, а други не, например Boğaziçi и Ege: там трябва изпит като TR-YÖS",
+  "You apply directly to each university. Some accept your diploma grade, such as Sabancı; others don't, such as Boğaziçi and Ege, and want another result, such as the TR-YÖS exam":
+    "Кандидатстваш директно във всеки университет. Някои приемат успеха от дипломата, например Sabancı, а други не, например Boğaziçi и Ege: там трябва друг резултат, например от изпита TR-YÖS",
   "TR-YÖS is the Turkish exam for students from abroad: the next one is on 11 April 2027":
     "TR-YÖS е турският изпит за студенти от чужбина: следващият е на 11 април 2027 г.",
   "State universities such as METU cost far less than private ones such as Sabancı":

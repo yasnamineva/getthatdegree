@@ -154,7 +154,7 @@ export const info: CountryInfo[] = [
       applicationWindow: "Sabancı takes applications from 1 January to 27 August 2027; sign-up for the spring TR-YÖS exam runs from 14 January to 3 February",
       keyFacts: [
         "Bulgarian citizens can visit without a visa for up to 90 days in any 180, but students need a residence permit",
-        "You apply directly to each university. Some accept your diploma grade, such as Sabancı; others don't, such as Boğaziçi and Ege, and want an exam such as TR-YÖS",
+        "You apply directly to each university. Some accept your diploma grade, such as Sabancı; others don't, such as Boğaziçi and Ege, and want another result, such as the TR-YÖS exam",
         "TR-YÖS is the Turkish exam for students from abroad: the next one is on 11 April 2027",
         "State universities such as METU cost far less than private ones such as Sabancı",
       ],

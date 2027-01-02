@@ -12,6 +12,7 @@ import { formatDate } from "@/lib/format";
 import { money, roundEstimate } from "@/lib/budget";
 import { commonGaps, dimensionLabels, fitInfo, fitLabels, matchProgrammes, teachingLanguage, type FitLabel, type ProgrammeMatch } from "@/lib/matching";
 import { matchScholarships } from "@/lib/scholarships";
+import { countAction } from "@/lib/count-action";
 import { studentActions, useHydrated, useStudent } from "@/lib/student-store";
 import { useToday } from "@/lib/use-today";
 import { useLocale, useT } from "@/i18n/client";
@@ -105,7 +106,10 @@ export function Results() {
             {notShortlisted.length > 0 && (
               <button
                 type="button"
-                onClick={() => studentActions.addToShortlist(notShortlisted.slice(0, 10).map((m) => m.programme.id))}
+                onClick={() => {
+                  studentActions.addToShortlist(notShortlisted.slice(0, 10).map((m) => m.programme.id));
+                  countAction("Saved a programme");
+                }}
                 className="group inline-flex h-[46px] items-center gap-1 rounded-full bg-primary px-6 font-semibold text-white transition-colors hover:bg-primary-hover"
               >
                 {t("Shortlist the first {n}", { n: Math.min(10, notShortlisted.length) })}

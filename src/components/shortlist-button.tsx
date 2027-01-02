@@ -1,6 +1,7 @@
 "use client";
 
 import { useT } from "@/i18n/client";
+import { countAction } from "@/lib/count-action";
 import { studentActions, useStudent } from "@/lib/student-store";
 
 export function ShortlistButton({ programmeId, compact = false }: { programmeId: string; compact?: boolean }) {
@@ -12,7 +13,10 @@ export function ShortlistButton({ programmeId, compact = false }: { programmeId:
     <button
       type="button"
       aria-pressed={saved}
-      onClick={() => studentActions.toggleShortlist(programmeId)}
+      onClick={() => {
+        studentActions.toggleShortlist(programmeId);
+        if (!saved) countAction("Saved a programme");
+      }}
       className={`inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-full border text-sm font-semibold transition-colors ${
         compact ? "px-3 py-1.5" : "px-5 py-3"
       } ${

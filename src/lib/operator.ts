@@ -12,4 +12,4 @@ export const operator: { name: string | null; address: string | null; email: str
 };
 
 /** When the legal texts last changed. Change it together with the texts. */
-export const legalUpdated = "2026-12-29";
+export const legalUpdated = "2027-01-02";

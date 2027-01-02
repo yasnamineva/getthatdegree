@@ -1,3 +1,5 @@
+import { operator } from "@/lib/operator";
+
 // Rules for the visit counter: what is left out before anything is sent. The
 // counter (Vercel Web Analytics) uses no cookies and we never identify visitors.
 
@@ -43,4 +45,33 @@ export function postFrom(search: string): { post: string; from: string } | null 
   const from = query.get("utm_source") ?? "";
   if (!/^\d{4}-\d{2}-\d{2}-[a-z0-9-]{1,50}$/.test(post)) return null;
   return { post, from: /^[a-z]{2,20}$/.test(from) ? from : "other" };
+}
+
+/** The useful things we count, by the names shown in Vercel. Never which programme, scholarship, date or page it was. */
+export type UsefulAction = "Saved a programme" | "Saved a scholarship" | "Added a date to a calendar" | "Opened an official page" | "Started an email to us";
+
+/** For an action we send only the language, because the full address would say which programme it was. */
+export function actionUrl(address: string): string | null {
+  const counted = countedUrl(address);
+  if (!counted) return null;
+  const url = new URL(counted);
+  return url.origin + (url.pathname.match(/^\/[a-z]{2}(?=\/|$)/)?.[0] ?? "/");
+}
+
+/** Outside pages that aren't a university's, a scholarship's or an authority's. */
+const notOfficial = /(^|\.)(google\.com|wikimedia\.org|creativecommons\.org|pexels\.com|pixabay\.com|vercel\.com|facebook\.com|instagram\.com|tiktok\.com)$/;
+
+/** What opening a link means for us, if anything. `ours` is the site's own host. */
+export function actionOf(href: string, ours: string): UsefulAction | null {
+  let url: URL;
+  try {
+    url = new URL(href);
+  } catch {
+    return null;
+  }
+  const to = url.protocol === "mailto:" ? url.pathname : url.hostname === "mail.google.com" ? url.searchParams.get("to") : null;
+  if (to === operator.email) return "Started an email to us";
+  if (url.hostname === "calendar.google.com" || (url.host === ours && url.pathname.startsWith("/api/calendar/"))) return "Added a date to a calendar";
+  if (!/^https?:$/.test(url.protocol) || url.host === ours || notOfficial.test(url.hostname)) return null;
+  return "Opened an official page";
 }

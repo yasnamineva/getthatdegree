@@ -312,7 +312,8 @@
       "The programme page names no admission test. We didn't find a sentence that says you don't need the LNAT."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-30"
+    "checkedAt": "2026-12-30",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "edinburgh-psychology",
@@ -615,7 +616,8 @@
       "Is there another way to show the Mathematics level if you don't take the matura in Mathematics? The Bulgaria page speaks only of a state exam."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-30"
+    "checkedAt": "2026-12-30",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "edinburgh-mechanical-engineering",
@@ -935,7 +937,8 @@
       "Can you use a Bulgarian diploma to start in Year 2? The page gives only A-level grades for this."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-30"
+    "checkedAt": "2026-12-30",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "kcl-psychology",
@@ -1146,7 +1149,8 @@
       "What is the international fee for 2027/28? The data of the fees page holds two different figures, GBP 45,400 and GBP 40,000, without a year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "kcl-computer-science",
@@ -1345,7 +1349,8 @@
       "The entry page names no admission test. We didn't find a sentence that says you don't need one."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "uva-business-administration",
@@ -1660,7 +1665,8 @@
       "Is there an application fee for a non-Dutch diploma? The pages we read name none."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "uva-political-science",
@@ -1868,7 +1874,8 @@
       "On which day in mid-April 2027 do the ranking numbers come out?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "leiden-international-relations",
@@ -2234,6 +2241,7 @@
       "By what date must the English test result arrive?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   }
 ]

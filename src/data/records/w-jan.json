@@ -354,7 +354,8 @@
       "How many LSE scholarships can a Bulgarian student get, and by when?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "lse-psychology",
@@ -739,7 +740,8 @@
       "Does Bulgaria accept this degree for work as a psychologist?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "durham-law",
@@ -1024,7 +1026,8 @@
       "Which Durham scholarships can a Bulgarian student get?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "durham-general-engineering",
@@ -1238,7 +1241,8 @@
       "Which Durham scholarships can a Bulgarian student get?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "exeter-law",
@@ -1570,7 +1574,8 @@
       "Will there be a second round of the scholarship?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "exeter-marine-biology",
@@ -1939,7 +1944,8 @@
       "Does Exeter ask for proof of mathematics besides the matura? UK students need a grade in it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "qmul-economics-finance",
@@ -2186,7 +2192,8 @@
       "The list of Bulgarian schools has no date. Ask if it is still used for 2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "tcd-medicine",
@@ -2797,7 +2804,8 @@
       "What total will be needed in 2027? The scoring is new, so the points from earlier years don't tell you."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "galway-medicine",
@@ -3441,7 +3449,8 @@
       "What total will be needed in 2027? The scoring is new, so the points from earlier years don't tell you."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2026-12-31",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "tudelft-computer-science",
@@ -4099,7 +4108,8 @@
       "The Bulgaria entry on the country page names no school year. Confirm that it applies to 2027/28."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2027-01-01"
   },
   {
     "programmeId": "tue-architecture",
@@ -4621,7 +4631,8 @@
       "TOEFL has separate minimum scores for the old and the new scale, so we don't compare it automatically. Check the language page if you take TOEFL."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "tue-mechanical-engineering",
@@ -5108,7 +5119,8 @@
       "TOEFL has separate minimum scores for the old and the new scale, so we don't compare it automatically. Check the language page if you take TOEFL."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "tue-chemical-engineering",
@@ -5596,7 +5608,8 @@
       "TOEFL has separate minimum scores for the old and the new scale, so we don't compare it automatically. Check the language page if you take TOEFL."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "eur-international-business-administration",
@@ -6068,7 +6081,8 @@
       "Can your Bulgarian school give you the diploma, with a sworn translation, before 1 August?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   },
   {
     "programmeId": "eur-psychology",
@@ -6477,6 +6491,7 @@
       "TOEFL has separate minimum scores for the old and the new scale, so we don't compare it automatically. Check the admission page if you take TOEFL."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31"
   }
 ]

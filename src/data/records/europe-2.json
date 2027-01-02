@@ -366,7 +366,8 @@
       "The 2027 test material is due by March 2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "aarhus-business",
@@ -761,7 +762,8 @@
       "The page does not state the length. Three years is based on the bachelor's project being in the sixth semester."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "dtu-general-engineering",
@@ -1178,7 +1180,8 @@
       "By which date must the English test result be in?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "polimi-product-design",
@@ -1545,7 +1548,8 @@
       "How does a Bulgarian family prove its income to pay less than the maximum?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ie-bba",
@@ -2049,7 +2053,8 @@
       "The Early Round and Round 1 for 2027-2028 are already closed."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uc3m-computer-science",
@@ -2440,7 +2445,8 @@
       "Check that the degree still has Early Admission places before you pay the application fee."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "upf-translation",
@@ -2599,7 +2605,8 @@
       "The portal lists 240 ECTS credits but not the length in years."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-23",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "aalto-digital-systems",
@@ -2907,7 +2914,8 @@
       "The campus was not on the page read, so confirm it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2027-01-01"
   },
   {
     "programmeId": "eth-mathematics",
@@ -3259,7 +3267,8 @@
       "The page read does not state the length of the degree."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ehl-hospitality",
@@ -3675,6 +3684,7 @@
       "Housing (from CHF 27,035 over four years) and health insurance are extra."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   }
 ]

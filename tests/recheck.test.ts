@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { decode, holds, htmlToText } from "../scripts/lib/pages.mjs";
-import { applyAnswer, compareQuotes, numbersIn, quoteHasDate, withdraw } from "../scripts/lib/recheck.mjs";
+import { applyAnswer, compareQuotes, factsOf, markChanges, numbersIn, quoteHasDate, withdraw } from "../scripts/lib/recheck.mjs";
 import { answersFromWork, recheck } from "../scripts/recheck-sources.mjs";
 import { checkRecord } from "@/lib/record-quality";
 import { date, evidence, fee, record, requirement } from "./fixtures";
@@ -31,6 +31,16 @@ describe("reading official pages", () => {
 });
 
 describe("the source check", () => {
+  it("dates a change only when a fact changed, not when it was only checked again", () => {
+    const entries = [{}, {}, { changedAt: "2026-11-05" }].map((over) => record({ checkedAt: "2026-12-01", fees: [fee()], ...over }));
+    const before = entries.map((e) => ({ facts: factsOf(e), checkedAt: e.checkedAt }));
+    for (const e of entries) e.checkedAt = "2027-01-01";
+    entries[0].fees[0].amount = 999;
+    entries[1].fees[0].evidence[0].excerpt = "The same fee in other words";
+    markChanges(entries, before, "2027-01-01");
+    expect(entries.map((e) => e.changedAt)).toEqual(["2027-01-01", "2026-12-01", "2026-11-05"]);
+  });
+
   const tuition = (over = {}) => fee({ amount: 2600, currency: "EUR", period: "year", academicYear: "2026/27", status: "sourced", note: "2026/27 fee.", evidence: [proof("Tuition is €2,600 per year")], ...over });
   const run = (r: ReturnType<typeof record>, text: string, reply?: object, from: typeof state = state, on = today) => {
     const client = reply && { beta: { messages: { stream: () => ({ finalMessage: async () => ({ stop_reason: "end_turn", usage: { input_tokens: 1, output_tokens: 1 }, content: [{ type: "text", text: JSON.stringify({ answers: [reply] }) }] }) }) } } };

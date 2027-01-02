@@ -304,7 +304,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "pu-psychology",
@@ -606,7 +607,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "pu-english-philology",
@@ -884,7 +886,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "pu-law",
@@ -1171,7 +1174,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vtu-law",
@@ -1400,7 +1404,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "vtu-english-philology",
@@ -1609,7 +1614,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "vtu-psychology",
@@ -1818,7 +1824,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "swu-law",
@@ -2093,7 +2100,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "swu-psychology",
@@ -2357,7 +2365,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "swu-computer-systems",
@@ -2625,7 +2634,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uev-mobile-web",
@@ -3042,7 +3052,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uev-finance",
@@ -3398,7 +3409,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uev-international-business",
@@ -3780,7 +3792,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uburgas-software-engineering",
@@ -4032,7 +4045,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uburgas-nursing",
@@ -4285,7 +4299,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uburgas-medicine",
@@ -4586,7 +4601,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "svishtov-finance",
@@ -4945,7 +4961,8 @@
       "We found no official list of the lowest admitted scores for this programme."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "svishtov-accounting",
@@ -5303,6 +5320,7 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   }
 ]

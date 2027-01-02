@@ -77,7 +77,8 @@
       "Still to check: title, degree, length, grades, Bulgarian diploma equivalent, English level and fee."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "kcl-nursing",
@@ -364,7 +365,8 @@
       "Which application deadline does the King's course page show?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "cambridge-medicine",
@@ -757,7 +759,8 @@
       "Does a Bulgarian diploma count as proof of C1 English? The page's examples don't name it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ual-graphic-communication",
@@ -1006,7 +1009,8 @@
       "Confirm with UAL that a Bulgarian citizen living in Bulgaria pays the international fee."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-23",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tudelft-cs-msc",
@@ -1348,7 +1352,8 @@
       "The 4.5 out of 6 is a university average, not a school diploma grade, so it isn't stored as a comparable diploma grade."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tum-informatics-msc",
@@ -1734,7 +1739,8 @@
       "What is the semester fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bocconi-msc-finance",
@@ -2191,7 +2197,8 @@
       "Does the general MSc fee apply to this programme without changes?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "kth-sustainable-technology",
@@ -2652,6 +2659,7 @@
       "Is the programme also open in the second admissions round (April 2027)? KTH only names the January deadline."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   }
 ]

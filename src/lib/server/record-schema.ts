@@ -92,6 +92,7 @@ const shape = {
   confidence: oneOf("high", "medium", "low", "unknown"),
   unresolvedQuestions: list(text, { max: 40 }),
   checkedAt: isoDate,
+  changedAt: optional(isoDate),
 };
 
 const content = obj(shape);

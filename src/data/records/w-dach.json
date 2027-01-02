@@ -292,7 +292,8 @@
     "confidence": "high",
     "unresolvedQuestions": [],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "vse-economics",
@@ -602,7 +603,8 @@
       "Will the dean open the extra round with a deadline of 15 June 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "vse-economic-data-science",
@@ -958,7 +960,8 @@
       "TOEFL changed its scale in 2026. Which score on the new scale does the faculty accept?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "vse-business-information-systems",
@@ -1322,7 +1325,8 @@
       "TOEFL changed its scale in 2026. Which score on the new scale does the faculty accept?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "muni-business-management-finance",
@@ -1681,7 +1685,8 @@
       "The fee for 2027/28 is not marked with a year. Has it changed?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "muni-economics-public-policy",
@@ -2040,7 +2045,8 @@
       "The fee for 2027/28 is not marked with a year. Has it changed?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "muni-general-medicine",
@@ -2297,7 +2303,8 @@
       "Exams in June and July are only for EU citizens. Which dates are open to you?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "muni-dentistry",
@@ -2554,7 +2561,8 @@
       "Exams in June and July are only for EU citizens. Which dates are open to you?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ctu-informatics",
@@ -3007,7 +3015,8 @@
       "Can an EU citizen upload an identity card instead of a passport?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "ctu-electrical-engineering-computer-science",
@@ -3313,7 +3322,8 @@
       "TOEFL changed its scale in 2026. Which score on the new scale does the faculty accept?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "modul-applied-data-science",
@@ -3598,7 +3608,8 @@
       "What will the tuition fee be for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "modul-international-management",
@@ -3883,7 +3894,8 @@
       "What will the tuition fee be for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "modul-tourism-hospitality",
@@ -4168,7 +4180,8 @@
       "What will the tuition fee be for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "usi-informatics",
@@ -4375,7 +4388,8 @@
       "What are the special conditions if you have no admission certificate from a Bulgarian university?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "usi-economics",
@@ -4603,7 +4617,8 @@
       "Which certificate do you need for the Italian-taught track?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "usi-architecture",
@@ -4845,7 +4860,8 @@
       "Will there be a selection test for autumn 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "epfl-computer-science",
@@ -5146,7 +5162,8 @@
       "Are the 2027/28 rules the same? The page says its rules apply to the current year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "epfl-architecture",
@@ -5447,7 +5464,8 @@
       "Are the 2027/28 rules the same? The page says its rules apply to the current year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "epfl-mechanical-engineering",
@@ -5748,7 +5766,8 @@
       "Are the 2027/28 rules the same? The page says its rules apply to the current year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "dit-artificial-intelligence",
@@ -5980,7 +5999,8 @@
       "Which German level do you need by the end of the degree under the new rules?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "dit-international-management",
@@ -6195,7 +6215,8 @@
       "The online version of the test costs about USD 27. Is that still the price for 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "dit-tourism-management",
@@ -6400,7 +6421,8 @@
       "Does the DAAD or Anabin database accept your type of Bulgarian diploma for direct entry?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "constructor-international-business",
@@ -6767,7 +6789,8 @@
       "Does a Bulgarian diploma give direct admission to a German university, so that you can enrol without SAT or ACT?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "constructor-psychology",
@@ -7135,7 +7158,8 @@
       "Does a Bulgarian diploma give direct admission to a German university, so that you can enrol without SAT or ACT?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "univie-psychology",
@@ -7486,7 +7510,8 @@
       "Are there extra conditions for a Bulgarian diploma, such as proof of a right to study in Bulgaria? The pages read do not mention Bulgaria."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "univie-communication",
@@ -7861,7 +7886,8 @@
       "Are there extra conditions for a Bulgarian diploma, such as proof of a right to study in Bulgaria? The pages read do not mention Bulgaria."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "univie-international-law",
@@ -8272,6 +8298,7 @@
       "Does this three-year degree qualify you for the legal professions in Austria or Bulgaria? The page read does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   }
 ]

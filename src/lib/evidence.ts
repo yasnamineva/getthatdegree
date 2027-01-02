@@ -146,6 +146,8 @@ export type ProgrammeRecord = {
   unresolvedQuestions: string[];
   status: RecordStatus;
   checkedAt: string;
+  /** The day a fact last changed; a check that finds everything the same leaves it alone. The sitemap shows it. */
+  changedAt?: string;
   /** Filled only by a human decision in the admin console. */
   review?: { decision: "approved"; reviewedAt: string };
 };

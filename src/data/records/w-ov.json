@@ -218,7 +218,8 @@
       "Can a Bulgarian citizen get need-based aid from Boston University? The aid figures on the tuition page don't say who qualifies."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bu-mechanical-engineering",
@@ -439,7 +440,8 @@
       "Can a Bulgarian citizen get need-based aid from Boston University? The aid figures on the tuition page don't say who qualifies."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bu-graphic-design",
@@ -668,7 +670,8 @@
       "Can a Bulgarian citizen get need-based aid from Boston University? The aid figures on the tuition page don't say who qualifies."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "gatech-computer-science",
@@ -951,7 +954,8 @@
       "Georgia Tech encourages students whose curriculum has no calculus course to show extra mastery. Does the Bulgarian syllabus have enough?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "gatech-aerospace-engineering",
@@ -1234,7 +1238,8 @@
       "Georgia Tech encourages students whose curriculum has no calculus course to show extra mastery. Does the Bulgarian syllabus have enough?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "gatech-business",
@@ -1517,7 +1522,8 @@
       "Georgia Tech encourages students whose curriculum has no calculus course to show extra mastery. Does the Bulgarian syllabus have enough?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "waterloo-computer-science",
@@ -1774,7 +1780,8 @@
       "The 2027/28 tuition for Waterloo is not published yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "waterloo-mechanical-engineering",
@@ -2033,7 +2040,8 @@
       "The 2027/28 tuition for Waterloo is not published yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "waterloo-accounting-finance",
@@ -2270,7 +2278,8 @@
       "The 2027/28 tuition for Waterloo is not published yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ubc-commerce",
@@ -2478,7 +2487,8 @@
       "Which subjects and grades does UBC ask for from a Bulgarian diploma? Its page shows this only through a country selector we couldn't read."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ubc-computer-science",
@@ -2665,7 +2675,8 @@
       "Which subjects and grades does UBC ask for from a Bulgarian diploma? Its page shows this only through a country selector we couldn't read."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mcgill-commerce",
@@ -2943,7 +2954,8 @@
       "Which Bulgarian grades count as a B+ average?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mcgill-mechanical-engineering",
@@ -3216,7 +3228,8 @@
       "Which Bulgarian grades count as a B+ average?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "monash-computer-science",
@@ -3380,7 +3393,8 @@
       "Does Monash accept the Bulgarian diploma directly, and which grades does it need?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "monash-business",
@@ -3544,7 +3558,8 @@
       "Does Monash accept the Bulgarian diploma directly, and which grades does it need?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "monash-nursing",
@@ -3718,7 +3733,8 @@
       "Does Monash accept the Bulgarian diploma directly, and which grades does it need?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unsw-computer-science",
@@ -3876,7 +3892,8 @@
       "Does UNSW accept the Bulgarian diploma directly, or ask for a pathway programme first?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unsw-commerce",
@@ -4034,7 +4051,8 @@
       "Does UNSW accept the Bulgarian diploma directly, or ask for a pathway programme first?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unsw-psychology",
@@ -4192,7 +4210,8 @@
       "Does UNSW accept the Bulgarian diploma directly, or ask for a pathway programme first?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "auckland-commerce",
@@ -4321,7 +4340,8 @@
       "There is also a start on 19 July 2027 with applications until 4 July 2027. Could you have your diploma and visa in time?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "auckland-engineering",
@@ -4473,7 +4493,8 @@
       "There is also a start on 19 July 2027 with applications until 4 July 2027. Could you have your diploma and visa in time?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "auckland-architecture",
@@ -4622,7 +4643,8 @@
       "When is the portfolio for the 2028 start due? Only 2027 dates are published."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "canterbury-commerce",
@@ -4814,7 +4836,8 @@
       "Does Canterbury treat the Bulgarian diploma as equivalent to University Entrance, and with which grades?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "canterbury-engineering",
@@ -5014,7 +5037,8 @@
       "Does Canterbury treat the Bulgarian diploma as equivalent to University Entrance, and with which grades?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "canterbury-law",
@@ -5201,7 +5225,8 @@
       "Does Canterbury treat the Bulgarian diploma as equivalent to University Entrance, and with which grades?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "aus-finance",
@@ -5432,7 +5457,8 @@
       "How does AUS turn Bulgarian grades into a percentage?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "aus-computer-engineering",
@@ -5664,7 +5690,8 @@
       "How does AUS turn Bulgarian grades into a percentage?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "aus-architecture",
@@ -5916,7 +5943,8 @@
       "How does AUS turn Bulgarian grades into a percentage?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "khalifa-aerospace-engineering",
@@ -6114,7 +6142,8 @@
       "Does Khalifa University offer scholarships to students from the EU? We didn't check this."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "khalifa-biomedical-engineering",
@@ -6312,7 +6341,8 @@
       "Does Khalifa University offer scholarships to students from the EU? We didn't check this."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "sabanci-computer-science",
@@ -6537,7 +6567,8 @@
       "Does your diploma count as finished if you apply before your matura results are out?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "sabanci-psychology",
@@ -6762,7 +6793,8 @@
       "Does your diploma count as finished if you apply before your matura results are out?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "sabanci-management",
@@ -6987,7 +7019,8 @@
       "Does your diploma count as finished if you apply before your matura results are out?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "metu-computer-engineering",
@@ -7172,7 +7205,8 @@
       "METU's list of minimum requirements was last updated in January 2024. Will it change for 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "metu-architecture",
@@ -7377,7 +7411,8 @@
       "METU's list of minimum requirements was last updated in January 2024. Will it change for 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "metu-psychology",
@@ -7562,6 +7597,7 @@
       "METU's list of minimum requirements was last updated in January 2024. Will it change for 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   }
 ]

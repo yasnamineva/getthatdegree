@@ -344,7 +344,8 @@
       "Which grades from the Bulgarian diploma does Tartu count, the matura or the yearly grades? The page does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tartu-business-administration",
@@ -660,7 +661,8 @@
       "Does the tuition fee on the programme page apply to 2027/28? The page does not give a year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tartu-medicine",
@@ -1007,7 +1009,8 @@
       "Does the tuition fee on the programme page apply to 2027/28? The page does not give a year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tartu-computer-science",
@@ -1290,7 +1293,8 @@
       "Does the free tuition for EU citizens shown on the programme page apply to 2027/28? The page does not give a year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "taltech-cyber-security",
@@ -1564,7 +1568,8 @@
       "How does TalTech turn the Bulgarian 2–6 grades into a percentage for the 60% rule? The page does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "taltech-integrated-engineering",
@@ -1831,7 +1836,8 @@
       "How does TalTech turn the Bulgarian 2–6 grades into a percentage for the 60% rule? The page does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "taltech-international-business",
@@ -2084,7 +2090,8 @@
       "How does TalTech turn the Bulgarian 2–6 grades into a percentage for the 60% rule? The page does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "taltech-law",
@@ -2352,7 +2359,8 @@
       "Does this law degree give access to legal practice in Bulgaria? The page does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tlu-audiovisual-media",
@@ -2632,7 +2640,8 @@
       "How does Tallinn University turn the Bulgarian 2–6 grades into a percentage for the 60% rule? The page does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tlu-crossmedia",
@@ -2932,7 +2941,8 @@
       "How does Tallinn University turn the Bulgarian 2–6 grades into a percentage for the 60% rule? The page does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tlu-law",
@@ -3222,7 +3232,8 @@
       "How does Tallinn University turn the Bulgarian 2–6 grades into a percentage for the 60% rule? The page does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tlu-politics-governance",
@@ -3511,7 +3522,8 @@
       "How does Tallinn University turn the Bulgarian 2–6 grades into a percentage for the 60% rule? The page does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ebs-international-business",
@@ -3759,7 +3771,8 @@
       "Which Mathematics grade does EBS count as sufficient for a Bulgarian diploma?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ebs-impactful-entrepreneurship",
@@ -3984,7 +3997,8 @@
       "Does the tuition fee on the programme page apply to 2027/28? The page does not give a year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ebs-product-technology",
@@ -4209,7 +4223,8 @@
       "Does the tuition fee on the programme page apply to 2027/28? The page does not give a year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "rsu-medicine",
@@ -4553,7 +4568,8 @@
       "How does RSU turn Bulgarian grades into the percentages it asks for?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "rsu-dentistry",
@@ -4904,7 +4920,8 @@
       "How does RSU turn Bulgarian grades into the percentages it asks for?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "rsu-international-business",
@@ -5217,7 +5234,8 @@
       "Will the minimum grade for the Bulgarian diploma stay the same in the 2027/28 rules?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "lu-computer-science",
@@ -5424,7 +5442,8 @@
       "Does the tuition fee on the programme page apply to 2027/28? The page does not give a year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "lu-business-administration",
@@ -5629,7 +5648,8 @@
       "How does the University of Latvia turn Bulgarian grades into its 10-point scale?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "lu-medicine",
@@ -5835,7 +5855,8 @@
       "How does the University of Latvia turn Bulgarian grades into its 10-point scale?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "lu-dentistry",
@@ -6041,7 +6062,8 @@
       "How does the University of Latvia turn Bulgarian grades into its 10-point scale?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "lu-international-economics",
@@ -6246,7 +6268,8 @@
       "How does the University of Latvia turn Bulgarian grades into its 10-point scale?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "lu-biotechnology",
@@ -6505,7 +6528,8 @@
       "How does the University of Latvia turn Bulgarian grades into its 10-point scale?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bi-business-administration",
@@ -6755,7 +6779,8 @@
       "Is the priority deadline for autumn 2027 again 1 March? The page gives no year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bi-data-science",
@@ -7036,7 +7061,8 @@
       "Does BI accept school Mathematics from a Bulgarian diploma, or do Bulgarians need the OMPT-F test?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bi-digital-business",
@@ -7286,7 +7312,8 @@
       "Is the priority deadline for autumn 2027 again 1 March? The page gives no year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nhh-business-economics-data-science",
@@ -7623,7 +7650,8 @@
       "Do schools in Bulgaria issue the official predicted grades NHH wants, and in what form will NHH accept them?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "nhh-economics-business",
@@ -7845,7 +7873,8 @@
       "NHH is still updating its master's admission page. Do the test scores and the 15 February deadline stay the same for autumn 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nhh-business-data-science",
@@ -8074,7 +8103,8 @@
       "NHH is still updating its master's admission page. Do the test scores and the 15 February deadline stay the same for autumn 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "kristiania-computer-arts",
@@ -8251,7 +8281,8 @@
       "Does Computer Arts ask for a portfolio? The page does not mention one."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "kristiania-cyber-security",
@@ -8448,6 +8479,7 @@
       "Does English on the Bulgarian school diploma also cover the English requirement for Kristiania's master's programmes?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   }
 ]

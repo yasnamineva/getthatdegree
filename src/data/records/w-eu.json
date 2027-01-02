@@ -247,7 +247,8 @@
       "Do you need a separate English certificate? The pages read only mention the English part of the test."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "fhwien-tourism",
@@ -497,7 +498,8 @@
       "Which German certificate and level do you need? The pages read do not state one."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "fhwien-journalism",
@@ -746,7 +748,8 @@
       "Which German certificate and level do you need? The pages read do not state one."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mci-business-management",
@@ -1057,7 +1060,8 @@
       "Do you need an English certificate, and at what level? The pages read do not state one."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mci-mechatronics",
@@ -1351,7 +1355,8 @@
       "Which German certificate and level do you need? The pages read do not state one."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mci-tourism",
@@ -1646,7 +1651,8 @@
       "There are two majors: one mostly in German, one in English. Which language certificate does each need?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uibk-psychology",
@@ -1957,7 +1963,8 @@
       "By when must you finish the admission with your diploma and German B2 after the test?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uibk-computer-science",
@@ -2152,7 +2159,8 @@
       "When are the application dates for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uibk-international-business",
@@ -2372,7 +2380,8 @@
       "When are the application dates for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mannheim-psychology",
@@ -2642,7 +2651,8 @@
       "When is the BaPsy-DGPs test in 2027, and when does registration close?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mannheim-economics",
@@ -2893,7 +2903,8 @@
       "Does the English part of the degree need an English certificate?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mannheim-law",
@@ -3143,7 +3154,8 @@
       "The LLB takes three years. The state examination takes two more years. How is a German law degree recognised in Bulgaria?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "fu-berlin-psychology",
@@ -3358,7 +3370,8 @@
       "Will the number of places be limited in 2027/28? The university decides this every semester."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "fu-berlin-law",
@@ -3547,7 +3560,8 @@
       "How is a German law degree recognised in Bulgaria?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "fu-berlin-veterinary",
@@ -3746,7 +3760,8 @@
       "When is the TMSnat test in 2027, and when does registration close?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tu-berlin-computer-science",
@@ -3930,7 +3945,8 @@
       "Does a Bulgarian diploma with Matura give direct entry to this programme? uni-assist decides this when it checks your certificate."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tu-berlin-architecture",
@@ -4115,7 +4131,8 @@
       "Do you need a portfolio or work experience before the degree?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tu-berlin-industrial-engineering",
@@ -4300,7 +4317,8 @@
       "The programme also starts in summer. When are the dates for each start?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "stuttgart-aerospace",
@@ -4494,7 +4512,8 @@
       "How many weeks of internship do you need, and in what kind of company?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "stuttgart-ai-data-science",
@@ -4688,7 +4707,8 @@
       "Which English certificates does the university accept?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "stuttgart-architecture",
@@ -4865,7 +4885,8 @@
       "Is there an extra selection step, such as a test or portfolio?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "hsrw-business",
@@ -5052,7 +5073,8 @@
       "For which semester’s re-registration must the eight-week internship be ready?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "hsrw-international-relations",
@@ -5238,7 +5260,8 @@
       "Which English certificates does the university accept?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "hsrw-infotronics",
@@ -5407,7 +5430,8 @@
       "Which English certificates does the university accept?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "hsrw-design",
@@ -5567,7 +5591,8 @@
       "When is the portfolio registration for 2027? The page names 29 January to 15 March without a year."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "kuleuven-engineering-technology",
@@ -5863,7 +5888,8 @@
       "What is the exact day of the starting test in July 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uantwerpen-social-economic",
@@ -6043,7 +6069,8 @@
       "By when must you enrol?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uantwerpen-urban-sustainability",
@@ -6244,7 +6271,8 @@
       "What are the living costs for the two semesters abroad?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uc3m-economics",
@@ -6634,7 +6662,8 @@
       "Check that the degree still has Early Admission places before you pay the application fee."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uc3m-data-science",
@@ -7015,6 +7044,7 @@
       "Check that the degree still has Early Admission places before you pay the application fee."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   }
 ]

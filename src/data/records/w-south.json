@@ -316,7 +316,8 @@
       "The page still has a line about \"2026 intakes\" above the deadlines, but the dates and the fee are for the 2027 intake."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "polytechnique-maths-economics",
@@ -642,7 +643,8 @@
       "The page still has a line about \"2026 intakes\" above the deadlines, but the dates and the fee are for the 2027 intake."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tse-economics",
@@ -881,7 +883,8 @@
       "This is a new degree: the first students start in September 2027, so there are no results from graduates yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tse-quantitative-social-sciences",
@@ -1120,7 +1123,8 @@
       "This is a new degree: the first students start in September 2027, so there are no results from graduates yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tse-mathematics",
@@ -1359,7 +1363,8 @@
       "This is a new degree: the first students start in September 2027, so there are no results from graduates yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ieseg-international-business",
@@ -1654,7 +1659,8 @@
       "Must a Bulgarian diploma or transcript be translated by a sworn translator, or is a school translation enough?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ieseg-grande-ecole",
@@ -1907,7 +1913,8 @@
       "The first-year curriculum changes in autumn 2027. How much of the first year is in English and how much in French?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "hunimed-medicine",
@@ -2179,7 +2186,8 @@
       "How does a family with income in Bulgaria prove it to get a lower fee band?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "hunimed-medtec",
@@ -2468,7 +2476,8 @@
       "How does a family with income in Bulgaria prove it to get a lower fee band?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unicatt-economics-management",
@@ -2751,7 +2760,8 @@
       "What exactly must be translated or legalised for a Bulgarian diploma, and by when? Ask the admissions office."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unicatt-irga",
@@ -3006,7 +3016,8 @@
       "What exactly must be translated or legalised for a Bulgarian diploma, and by when? Ask the admissions office."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unicatt-psychology",
@@ -3247,7 +3258,8 @@
       "What exactly must be translated or legalised for a Bulgarian diploma, and by when? Ask the admissions office."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unicatt-medicine",
@@ -3521,7 +3533,8 @@
       "What exactly must be translated or legalised for a Bulgarian diploma, and by when? Ask the admissions office."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "luiss-business-administration",
@@ -3872,7 +3885,8 @@
       "How many places does each degree have for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "luiss-management-ai",
@@ -4240,7 +4254,8 @@
       "How many places does each degree have for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "luiss-ppe",
@@ -4591,7 +4606,8 @@
       "How many places does each degree have for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "luiss-global-law",
@@ -4943,7 +4959,8 @@
       "How many places does each degree have for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "unipd-psychological-science",
@@ -5183,7 +5200,8 @@
       "How does a Bulgarian family prove its income to pay less than the maximum?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unipd-information-engineering",
@@ -5407,7 +5425,8 @@
       "How does a Bulgarian family prove its income to pay less than the maximum?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unipd-medicine",
@@ -5541,7 +5560,8 @@
       "How does a Bulgarian family prove its income to pay less than the maximum?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uam-economics-finance",
@@ -5819,7 +5839,8 @@
       "Which school subjects count for the extra 4 points in this degree?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uam-business-analytics",
@@ -6097,7 +6118,8 @@
       "Which school subjects count for the extra 4 points in this degree?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uam-tourism",
@@ -6357,7 +6379,8 @@
       "Which school subjects count for the extra 4 points in this degree?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bocconi-ai",
@@ -6744,7 +6767,8 @@
       "The English certificate page does not show which academic year it covers."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bocconi-politics",
@@ -7132,7 +7156,8 @@
       "The English certificate page does not show which academic year it covers."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ie-computer-science-ai",
@@ -7609,7 +7634,8 @@
       "The Early Round and Round 1 for 2027-2028 are already closed."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ie-laws",
@@ -8087,7 +8113,8 @@
       "The Early Round and Round 1 for 2027-2028 are already closed."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "polimi-engineering-science",
@@ -8388,6 +8415,7 @@
       "How does a Bulgarian family prove its income to pay less than the maximum?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   }
 ]

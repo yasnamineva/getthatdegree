@@ -43,6 +43,8 @@ export type Scholarship = {
   /** Study year of the next round we follow, e.g. "2027/28". */
   round?: string;
   checkedAt?: string;
+  /** The day a fact last changed, not the day we last looked. The sitemap shows it. */
+  changedAt?: string;
   requirements: RequirementRecord[];
   awards: Award[];
   dates: ScholarshipDate[];

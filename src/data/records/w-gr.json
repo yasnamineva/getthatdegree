@@ -164,7 +164,8 @@
       "What exactly must be translated or legalised for a Bulgarian diploma, and by when?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "auth-dentistry",
@@ -304,7 +305,8 @@
       "What exactly must be translated or legalised for a Bulgarian diploma, and by when?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "auth-law",
@@ -446,7 +448,8 @@
       "When do applications for 2027 close?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "auth-sport-science",
@@ -635,7 +638,8 @@
       "Places are given as applications arrive. When will the 40 places for 2027 be filled?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "auth-clean-energy",
@@ -820,7 +824,8 @@
       "Is a 70% school average a minimum? One page of the university says so, but the programme says it is optional."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "auth-environmental-engineering",
@@ -992,7 +997,8 @@
       "What exactly must be translated or legalised for a Bulgarian diploma, and by when?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nkua-medicine",
@@ -1264,7 +1270,8 @@
       "What minimum UCAT or MCAT score is needed?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nkua-archaeology",
@@ -1423,7 +1430,8 @@
       "What is the fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unic-computer-science",
@@ -1563,7 +1571,8 @@
       "What is the fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unic-psychology",
@@ -1705,7 +1714,8 @@
       "Can you take the whole degree in English?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unic-hospitality",
@@ -1845,7 +1855,8 @@
       "What is the fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unic-business-marketing",
@@ -1985,7 +1996,8 @@
       "What is the fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unic-medicine",
@@ -2137,7 +2149,8 @@
       "What is the fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "euc-computer-science",
@@ -2345,7 +2358,8 @@
       "Can a Bulgarian student get a reduced fee?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "euc-economics-finance",
@@ -2553,7 +2567,8 @@
       "Can a Bulgarian student get a reduced fee?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "euc-hospitality-tourism",
@@ -2761,7 +2776,8 @@
       "Can a Bulgarian student get a reduced fee?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "euc-medicine",
@@ -2957,7 +2973,8 @@
       "How is a Bulgarian diploma grade converted?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "euc-dentistry",
@@ -3135,7 +3152,8 @@
       "How is a Bulgarian diploma grade converted?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "umf-iasi-medicine",
@@ -3518,7 +3536,8 @@
       "How is a Bulgarian diploma grade converted?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "umf-iasi-dentistry",
@@ -3901,7 +3920,8 @@
       "How is a Bulgarian diploma grade converted?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "umf-iasi-physiotherapy",
@@ -4286,7 +4306,8 @@
       "Will this three-year degree be recognised if you want to work as a physiotherapist in Bulgaria?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "umf-cluj-medicine",
@@ -4509,7 +4530,8 @@
       "How much is the application fee?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "umf-cluj-dentistry",
@@ -4732,7 +4754,8 @@
       "How much is the application fee?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "umf-cluj-nursing",
@@ -4955,7 +4978,8 @@
       "How much is the application fee?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "umfcd-medicine",
@@ -5152,7 +5176,8 @@
       "What is the fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "umfcd-dentistry",
@@ -5349,7 +5374,8 @@
       "What is the fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "ubb-computer-science",
@@ -5597,7 +5623,8 @@
       "How long does recognition of a Bulgarian diploma in Romania take?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "ubb-artificial-intelligence",
@@ -5845,7 +5872,8 @@
       "How long does recognition of a Bulgarian diploma in Romania take?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "ubb-psychology",
@@ -6091,7 +6119,8 @@
       "How is a Bulgarian diploma grade converted?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "ubb-business",
@@ -6333,7 +6362,8 @@
       "How is a Bulgarian diploma grade converted?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "ubb-hospitality",
@@ -6575,6 +6605,7 @@
       "How is a Bulgarian diploma grade converted?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   }
 ]

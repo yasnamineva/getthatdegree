@@ -337,7 +337,8 @@
       "The 2027/28 tuition was not found."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nyu-film-tv",
@@ -643,7 +644,8 @@
       "Which Bulgarian documents and grades does NYU ask for?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-23",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "toronto-life-sci",
@@ -962,7 +964,8 @@
       "Which application form do you need? If you live outside Canada, have never studied there and apply only to U of T, the bulletin sends you to U of T's own International Application, not OUAC 105."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-23",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ubc-natural-resources",
@@ -1049,7 +1052,8 @@
       "For that record: UBC's student fee pages refused automated access, and Bulgaria could not be read in the international high school selector."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mcgill-psychology",
@@ -1302,7 +1306,8 @@
       "Which Bulgarian grades count as a B+ average, and how much higher does Arts go?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "melbourne-commerce",
@@ -1435,7 +1440,8 @@
       "Does Melbourne accept the Bulgarian diploma directly, or ask for a foundation year first?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unsw-media",
@@ -1598,6 +1604,7 @@
       "Does UNSW accept the Bulgarian diploma directly, or ask for a pathway programme first?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   }
 ]

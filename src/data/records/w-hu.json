@@ -298,6 +298,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "Semmelweis does not publish a pass mark for the entrance exam on the page we read. What score do you need?"
     ]
@@ -584,6 +585,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "Semmelweis does not publish a pass mark for the entrance exam on the page we read. What score do you need?"
     ]
@@ -869,6 +871,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "Which school subjects does Semmelweis expect for physiotherapy? The page read does not list any."
     ]
@@ -1175,6 +1178,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "Is the mathematics grade Corvinus asks for the yearly grade or the matura grade? The page does not say."
     ]
@@ -1481,6 +1485,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "Is the mathematics grade Corvinus asks for the yearly grade or the matura grade? The page does not say."
     ]
@@ -1785,6 +1790,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "How does Corvinus score the interview for International Relations? The page read does not say."
     ]
@@ -2030,6 +2036,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "Which grade in mathematics does ELTE count as good enough for Computer Science? The page gives no number."
     ]
@@ -2263,6 +2270,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "What is the new TOEFL score for ELTE Psychology? The page still gives only the old scale."
     ]
@@ -2486,6 +2494,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "How are school grades and the oral exam weighted for International Relations at ELTE?"
     ]
@@ -2769,6 +2778,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "How are school grades and the oral exam weighted for English and American Studies at ELTE?"
     ]
@@ -3029,6 +3039,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "What score do you need to pass the entrance exam in Pécs? The page read does not say."
     ]
@@ -3283,6 +3294,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "What average on the Bulgarian 2–6 scale does Pécs accept as “good” for Psychology?",
       "Which English scores does Pécs accept for Psychology? The list is in a separate document we have not read."
@@ -3530,6 +3542,7 @@
     "confidence": "medium",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "Is the application fee €100 or €150? The programme page gives both amounts."
     ]
@@ -3821,6 +3834,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "Is the Debrecen fee the same for EU citizens? The page gives one amount and does not mention nationality."
     ]
@@ -4104,6 +4118,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "Is the Debrecen fee the same for EU citizens? The page gives one amount and does not mention nationality."
     ]
@@ -4388,6 +4403,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29",
     "unresolvedQuestions": [
       "Is the Debrecen fee the same for EU citizens? The page gives one amount and does not mention nationality."
     ]
@@ -4640,6 +4656,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "Which subjects and how many questions are in the Bratislava entrance exam? The details are in a separate document we have not read."
     ]
@@ -4892,6 +4909,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "Which subjects and how many questions are in the Bratislava entrance exam? The details are in a separate document we have not read."
     ]
@@ -5117,6 +5135,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "Does the Jessenius Faculty ask for an English certificate? The application page does not mention one."
     ]
@@ -5365,6 +5384,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "What will the Košice medical programmes in English cost in 2027/28?"
     ]
@@ -5613,6 +5633,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "What will the Košice medical programmes in English cost in 2027/28?"
     ]
@@ -5862,6 +5883,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "What is the exact date of the July 2027 entrance exam in Zagreb?"
     ]
@@ -6121,6 +6143,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "Will the June 2027 dentistry exam in Zagreb take place? Later exams are held only if places are left."
     ]
@@ -6386,6 +6409,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "On which day is the summer 2027 entrance exam in Rijeka?"
     ]
@@ -6529,6 +6553,7 @@
     "confidence": "medium",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "What level of English does Hospitality Management in Opatija require?",
       "When does the 2027 application period open for this programme?"
@@ -6721,6 +6746,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "How does the Ljubljana ranking count Bulgarian school and matura grades if places run out?"
     ]
@@ -6899,6 +6925,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "Do you have to show a Slovenian certificate for Computer Science in Ljubljana, and at what level?"
     ]
@@ -7064,6 +7091,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "When are the application periods for the University of Primorska in 2027? The call is expected on 31 January 2027."
     ]
@@ -7229,6 +7257,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "When are the application periods for the University of Primorska in 2027? The call is expected on 31 January 2027."
     ]
@@ -7375,6 +7404,7 @@
     "confidence": "high",
     "status": "needs_review",
     "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25",
     "unresolvedQuestions": [
       "When are the application periods for the University of Primorska in 2027? The call is expected on 31 January 2027."
     ]

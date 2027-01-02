@@ -289,7 +289,8 @@
       "On which day is the 2027 entrance exam?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "jagiellonian-dentistry",
@@ -581,7 +582,8 @@
       "On which day is the 2027 entrance exam?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "jagiellonian-mathematics-computer-science",
@@ -840,7 +842,8 @@
       "How much is tuition for EU citizens in 2027/28? The university says it will publish it later."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "jagiellonian-entrepreneurship-management",
@@ -1092,7 +1095,8 @@
       "How much is tuition for EU citizens in 2027/28? The university says it will publish it later."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "jagiellonian-european-studies",
@@ -1344,7 +1348,8 @@
       "How much is tuition for EU citizens in 2027/28? The university says it will publish it later."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "wroclaw-medical-medicine",
@@ -1619,7 +1624,8 @@
       "How does the university convert Bulgarian grades on the 2–6 scale? The table does not name Bulgaria."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "wroclaw-medical-dentistry",
@@ -1894,7 +1900,8 @@
       "How does the university convert Bulgarian grades on the 2–6 scale? The table does not name Bulgaria."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "wroclaw-medical-nursing",
@@ -2140,7 +2147,8 @@
       "How does the university convert Bulgarian grades on the 2–6 scale? The table does not name Bulgaria."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "agh-computer-science",
@@ -2356,7 +2364,8 @@
       "When does the 2027 application period close? The exact schedule is not published yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "agh-mechatronic-engineering",
@@ -2572,7 +2581,8 @@
       "When does the 2027 application period close? The exact schedule is not published yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "agh-mechanical-engineering",
@@ -2788,7 +2798,8 @@
       "When does the 2027 application period close? The exact schedule is not published yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "wroclaw-tech-applied-computer-science",
@@ -3055,7 +3066,8 @@
       "Will EU citizens still study free in English-taught programmes in 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "wroclaw-tech-management",
@@ -3322,7 +3334,8 @@
       "Will EU citizens still study free in English-taught programmes in 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "wroclaw-tech-medical-informatics",
@@ -3591,7 +3604,8 @@
       "Will EU citizens still study free in English-taught programmes in 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "warsaw-tech-computer-science",
@@ -3894,7 +3908,8 @@
       "When does the 2027 application period close? The exact schedule is not published yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "warsaw-tech-aerospace-engineering",
@@ -4197,7 +4212,8 @@
       "When does the 2027 application period close? The exact schedule is not published yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "warsaw-tech-mechatronics",
@@ -4500,7 +4516,8 @@
       "When does the 2027 application period close? The exact schedule is not published yet."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "sgh-global-business",
@@ -4729,7 +4746,8 @@
       "By which day must you finish the 2027 entrance exam?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "sgh-management",
@@ -4958,7 +4976,8 @@
       "By which day must you finish the 2027 entrance exam?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "sgh-quantitative-methods",
@@ -5209,7 +5228,8 @@
       "By which day must you finish the 2027 entrance exam?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vilnius-medicine",
@@ -5500,7 +5520,8 @@
       "When are the entrance exams in May, June and July 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vilnius-international-business",
@@ -5712,7 +5733,8 @@
       "For which academic year is the fee on the programme page?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vilnius-economics-finance",
@@ -5930,7 +5952,8 @@
       "For which academic year is the fee on the programme page?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vilnius-cyber-security",
@@ -6131,7 +6154,8 @@
       "Do the Bulgarian State Matura exams (DZI) count as national university entrance exams?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vilnius-tech-business-management",
@@ -6393,7 +6417,8 @@
       "Are there state-funded places for the group taught in English in 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vilnius-tech-artificial-intelligence",
@@ -6655,7 +6680,8 @@
       "Are there state-funded places for the group taught in English in 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vilnius-tech-architecture",
@@ -6944,7 +6970,8 @@
       "Are there state-funded places for the group taught in English in 2027?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ktu-artificial-intelligence",
@@ -7166,7 +7193,8 @@
       "Is the deadline 31 May or 1 June 2027? The admissions news says 31 May, while the application system shows 1 June for some programmes."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ktu-aviation-engineering",
@@ -7373,7 +7401,8 @@
       "Is the deadline 31 May or 1 June 2027? The admissions news says 31 May, while the application system shows 1 June for some programmes."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ktu-economics",
@@ -7580,7 +7609,8 @@
       "Is the deadline 31 May or 1 June 2027? The admissions news says 31 May, while the application system shows 1 June for some programmes."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "lsmu-medicine",
@@ -7840,7 +7870,8 @@
       "What is the tuition fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "lsmu-odontology",
@@ -8100,7 +8131,8 @@
       "What is the tuition fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "lsmu-physiotherapy",
@@ -8360,7 +8392,8 @@
       "What is the tuition fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "lsmu-health-psychology",
@@ -8620,6 +8653,7 @@
       "What is the tuition fee for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   }
 ]

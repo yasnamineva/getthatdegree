@@ -266,7 +266,8 @@
       "Which exact grade in the Bulgarian diploma will this course ask for? The university publishes a range, not one minimum."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-23",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "manchester-mechanical",
@@ -453,7 +454,8 @@
       "Which exact grade in the Bulgarian diploma will this course ask for? The university publishes a range, not one minimum."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "glasgow-english-literature",
@@ -641,7 +643,8 @@
       "Does the 30 June deadline for international students cover a Bulgarian applicant?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "kcl-law",
@@ -903,7 +906,8 @@
       "What are the 2027/28 tuition fee and deposit? The figures found (GBP 35,900 and GBP 2,000) had no year next to them."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ucl-architecture",
@@ -982,7 +986,8 @@
       "We couldn't open UCL's website. Still to check: title, degree, start month, length, portfolio, grades, Bulgarian diploma equivalent, English level and fee."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "tcd-computer-science",
@@ -1397,7 +1402,8 @@
       "CAO's guidelines say diplomas from professional schools are only accepted with Matriculation; Trinity's page says this without naming a school type."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "ucd-agricultural-science",
@@ -1750,7 +1756,8 @@
       "CAO's 2027 guidelines give 25 bonus points for a grade of at least 5 in the profiled maths matura; confirm that UCD applies this."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "oxford-ppe",
@@ -1839,6 +1846,7 @@
       "The 2027 entry deadline has passed; dates for 2028 entry are still needed."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-23",
+    "changedAt": "2026-12-25"
   }
 ]

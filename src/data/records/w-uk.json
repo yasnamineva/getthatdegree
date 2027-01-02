@@ -308,7 +308,8 @@
       "Warwick's page on the Bulgarian diploma names no entry year; confirm that these grades apply for 2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "warwick-business-management",
@@ -578,7 +579,8 @@
       "Which grades in the Bulgarian diploma does Warwick accept in place of GCSE Mathematics and English?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "warwick-law",
@@ -847,7 +849,8 @@
       "An English law degree does not by itself let you practise law in Bulgaria; check recognition before you apply."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bristol-computer-science",
@@ -1075,7 +1078,8 @@
       "Does the 5.85 in Mathematics have to come from the state exam, or is the diploma grade enough?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bristol-psychology",
@@ -1309,7 +1313,8 @@
       "Which exact grades in the Bulgarian diploma match A*AA? Bristol publishes 5.3 as the lowest average and 5.5 for AAA, but nothing for A*AA."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bristol-aerospace-engineering",
@@ -1548,7 +1553,8 @@
       "Which exact grades in the Bulgarian diploma match A*AA? Bristol publishes 5.3 as the lowest average and 5.5 for AAA, but nothing for A*AA."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "birmingham-pharmacy",
@@ -1843,7 +1849,8 @@
       "Birmingham's Bulgaria page names no entry year; confirm the grades for 2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "birmingham-nursing",
@@ -2158,7 +2165,8 @@
       "Which subjects and grades in the Bulgarian diploma count as the five GCSEs that Nursing asks for?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "birmingham-mechanical-engineering",
@@ -2437,7 +2445,8 @@
       "Birmingham's Bulgaria page names no entry year; confirm the grades for 2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "york-computer-science",
@@ -2681,7 +2690,8 @@
       "Where between 5.3 and 5.8 does this course fall? York publishes one range for all its courses."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "york-business-management",
@@ -2903,7 +2913,8 @@
       "Where between 5.3 and 5.8 does this course fall? York publishes one range for all its courses."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "york-education",
@@ -3126,7 +3137,8 @@
       "York says this course does not qualify you as a teacher. Which teacher training would you need after it, in the UK or in Bulgaria?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "aberdeen-law",
@@ -3349,7 +3361,8 @@
       "This is a Scottish law degree, accredited by the Law Society of Scotland; check what it lets you do in Bulgaria."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "aberdeen-computing-science",
@@ -3571,7 +3584,8 @@
       "Is every self-funded EU student eligible for Aberdeen's £6,000 Global Scholarship?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "aberdeen-business-management",
@@ -3795,7 +3809,8 @@
       "Is Business Management judged under the arts and social sciences rule for the Bulgarian diploma? The page groups grades by area and does not name the degree."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "st-andrews-computer-science",
@@ -4016,7 +4031,8 @@
       "The Bulgaria page also has an older line that puts the EU under the home fee; the course page's EU and overseas fee is newer. Confirm your fee status."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "st-andrews-international-relations",
@@ -4232,7 +4248,8 @@
       "The Bulgaria page also has an older line that puts the EU under the home fee; the course page's EU and overseas fee is newer. Confirm your fee status."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "st-andrews-psychology",
@@ -4431,7 +4448,8 @@
       "The Bulgaria page also has an older line that puts the EU under the home fee; the course page's EU and overseas fee is newer. Confirm your fee status."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "galway-computer-science",
@@ -4860,7 +4878,8 @@
       "How does Galway treat the Irish and third-language subjects for applicants educated in Bulgaria?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2027-01-01"
   },
   {
     "programmeId": "galway-commerce",
@@ -5261,7 +5280,8 @@
       "The course lasts 3 years, with a 4-year option that adds a year of study abroad or work placement."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2027-01-01"
   },
   {
     "programmeId": "galway-nursing",
@@ -5695,7 +5715,8 @@
       "How does Galway treat the Irish and third-language subjects for applicants educated in Bulgaria?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2027-01-01"
   },
   {
     "programmeId": "ucc-computer-science",
@@ -6153,7 +6174,8 @@
       "CAO lists 5 subjects for the Bulgarian diploma and UCC lists 6; ask which rule applies to you."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2027-01-01"
   },
   {
     "programmeId": "ucc-business-information-systems",
@@ -6605,7 +6627,8 @@
       "CAO lists 5 subjects for the Bulgarian diploma and UCC lists 6; ask which rule applies to you."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2027-01-01"
   },
   {
     "programmeId": "ucc-film-screen-media",
@@ -7057,6 +7080,7 @@
       "The course lasts 3 years, or 4 with a year at a partner university abroad."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2027-01-01"
   }
 ]

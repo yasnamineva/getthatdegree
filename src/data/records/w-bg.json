@@ -334,7 +334,8 @@
       "The admission page shows 2027 dates, but the full rules it links to are still for 2026/2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "shu-digital-technologies-ai",
@@ -671,7 +672,8 @@
       "The admission page shows 2027 dates, but the full rules it links to are still for 2026/2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "shu-primary-education",
@@ -1007,7 +1009,8 @@
       "The admission page shows 2027 dates, but the full rules it links to are still for 2026/2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "shu-english-philology",
@@ -1359,7 +1362,8 @@
       "The admission page shows 2027 dates, but the full rules it links to are still for 2026/2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "au-plant-protection",
@@ -1754,7 +1758,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "au-ecology",
@@ -2149,7 +2154,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "au-agritourism",
@@ -2543,7 +2549,8 @@
       "The page with the paid-place fee does not say which citizens it applies to. Ask the university before you count on it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vfu-psychology",
@@ -2843,7 +2850,8 @@
       "We found no official list of the lowest admitted scores for this programme."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vfu-law",
@@ -3149,7 +3157,8 @@
       "We found no official list of the lowest admitted scores for this programme."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vfu-architecture",
@@ -3445,7 +3454,8 @@
       "We found no official list of the lowest admitted scores for this programme."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vfu-computer-science-en",
@@ -3745,7 +3755,8 @@
       "We found no official list of the lowest admitted scores for this programme."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "vfu-graphic-design",
@@ -4033,7 +4044,8 @@
       "We found no official list of the lowest admitted scores for this programme."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bfu-law",
@@ -4300,7 +4312,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bfu-psychology",
@@ -4569,7 +4582,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bfu-computer-science-ai",
@@ -4838,7 +4852,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "bfu-marketing",
@@ -5107,7 +5122,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nsa-physiotherapy",
@@ -5350,7 +5366,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nsa-nursing",
@@ -5601,7 +5618,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nsa-sports-management",
@@ -5861,7 +5879,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nvna-navigation",
@@ -6162,7 +6181,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nvna-cybersecurity",
@@ -6463,7 +6483,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nvna-mechatronics",
@@ -6764,7 +6785,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uif-finance-international-business",
@@ -7040,7 +7062,8 @@
       "The 2027/2028 tuition fees were not published when we checked. The fees shown are for 2026/2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uif-business-psychology-hr",
@@ -7316,7 +7339,8 @@
       "The 2027/2028 tuition fees were not published when we checked. The fees shown are for 2026/2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "uif-business-management-marketing-en",
@@ -7594,7 +7618,8 @@
       "Will the first year open in 2027? The programme page shows no first-year timetable for 2026/2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nha-industrial-design",
@@ -7824,7 +7849,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nha-fashion-design",
@@ -8054,7 +8080,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "nha-advertising-design",
@@ -8284,6 +8311,7 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-25"
+    "checkedAt": "2026-12-25",
+    "changedAt": "2026-12-25"
   }
 ]

@@ -390,7 +390,8 @@
       "The English certificate page does not show which academic year it covers."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unibo-business-economics",
@@ -694,7 +695,8 @@
       "Which income documents does a Bulgarian family have to provide, and by when, for 2027/28?"
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "cbs-ibp",
@@ -1109,7 +1111,8 @@
       "Two CBS news pages about the deadlines returned an error (403) and were not read."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "lund-development-studies",
@@ -1548,7 +1551,8 @@
       "Which Bulgarian school subject covers the Swedish Social Studies requirement? The Bulgaria page does not say."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "helsinki-science",
@@ -1940,7 +1944,8 @@
       "Results date for admission group 1: 14 April (Studyinfo) or 16 April 2027 (university website)?"
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-23",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "kuleuven-philosophy",
@@ -2224,7 +2229,8 @@
       "The fee and deadline come from the data behind KU Leuven's official tools. Check both in the tools themselves."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-23",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "sciences-po-undergraduate",
@@ -2607,7 +2613,8 @@
       "Which scholarships can a Bulgarian (EU) student get? Not checked."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "charles-general-medicine",
@@ -3015,6 +3022,7 @@
       "The official conditions in the university system (is.cuni.cz) could not be opened, so we haven't read them."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   }
 ]

@@ -25,6 +25,7 @@
     "url": "https://www.mon.bg/dokumentatsiya/konkursi/studenti/",
     "round": "2027/28",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "citizen",
@@ -266,6 +267,7 @@
     "url": "https://mu-sofia.bg/ktayski-stipedii-za-uchebnata-2027-2028-godina/",
     "round": "2027/28",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "places",
@@ -433,6 +435,7 @@
     "url": "https://institutfrancais.bg/stipendii-na-frenskoto-pravitelstvo/",
     "round": "2027/28",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "level",
@@ -677,6 +680,7 @@
     "url": "https://www.fonds-katzarov.ch/bourses/?lang=bg",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "citizen",
@@ -859,6 +863,7 @@
     "url": "https://www.fulbright.bg/magistratura-doktorantura-sasht/",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "citizen",
@@ -1025,6 +1030,7 @@
     "url": "https://www.fulbright.bg/konkurs-opportunity-funds-bulgaria/",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "grade",
@@ -1188,6 +1194,7 @@
     "url": "https://www.evrika.org/bg/scholarships",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "who",
@@ -1363,6 +1370,7 @@
     "url": "https://www.unwe.bg/bg/events/79738/from-rss.html",
     "round": "2026/27",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "subject",
@@ -1551,6 +1559,7 @@
     "url": "https://www.kas.de/bg/web/bulgarien/einzeltitel/-/content/stipendii-za-b-lgarski-studenti",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "student",
@@ -1748,6 +1757,7 @@
     "url": "https://www.uni-sofia.bg/index.php/bul/studenti/administrativno_obsluzhvane/stipendii",
     "round": "2027/28",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "register",
@@ -1824,6 +1834,7 @@
     "url": "https://kik-info.com/normativna-baza/zakoni/0X2135594912/",
     "round": "2026/27",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "age",
@@ -1958,6 +1969,7 @@
     "url": "https://www.aubg.edu/admissions/bachelors/cost-aid/scholarships/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "auto",
@@ -2093,6 +2105,7 @@
     "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/erasmus-mundus-joint-masters",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "degree",
@@ -2208,6 +2221,7 @@
     "url": "https://erasmus-plus.ec.europa.eu/opportunities/opportunities-for-individuals/students/studying-abroad",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "enrolled",
@@ -2325,6 +2339,7 @@
     "url": "https://www.deutschlandstipendium.de/deutschlandstipendium/en/home/home_node.html",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "who",
@@ -2439,6 +2454,7 @@
     "url": "https://www2.daad.de/deutschland/stipendium/datenbank/en/21148-scholarship-database/",
     "round": "2027/28",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "offline",
@@ -2505,6 +2521,7 @@
     "url": "https://duo.nl/particulier/student-finance/tuition-fee-loan.jsp",
     "round": "2026/27",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "age",
@@ -2638,6 +2655,7 @@
     "url": "https://duo.nl/particulier/student-finance-citizens-eu-eer-switzerland-or-uk/eligibility.jsp",
     "round": "2026/27",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "work",
@@ -2743,6 +2761,7 @@
     "url": "https://su.dk/foreign-citizen/gb-foreign-citizen/eu-rules/you-work-in-denmark",
     "round": "2026/27",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "work",
@@ -2864,6 +2883,7 @@
     "url": "https://www.tudelft.nl/en/education/practical-matters/scholarships",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "top",
@@ -3057,6 +3077,7 @@
     "url": "https://ethz.ch/en/studies/financial/scholarships/excellencescholarship.html",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "top",
@@ -3212,6 +3233,7 @@
     "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "who",
@@ -3330,6 +3352,7 @@
     "url": "https://www.unibocconi.it/en/applying-bocconi/bachelor-and-law-programs/funding/100-full-tuition-waivers-ay-2027-28",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "who",
@@ -3473,6 +3496,7 @@
     "url": "https://www.unibocconi.it/en/applying-bocconi/master-science-and-ma-programs/funding/bocconi-graduate-merit-awards-ay-2027-28",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "auto",
@@ -3593,6 +3617,7 @@
     "url": "https://www.polimi.it/en/international-prospective-students/laurea-magistrale-programmes-equivalent-to-master-of-science/scholarships",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "who",
@@ -3753,6 +3778,7 @@
     "url": "https://www.er-go.it/international-students/benefits/focus-on-scholarship",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "income",
@@ -3900,6 +3926,7 @@
     "url": "https://www.unipd.it/en/padua-excellence",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "diploma",
@@ -4044,6 +4071,7 @@
     "url": "https://www.luiss.it/en/orientation-and-admissions/incentives-and-support/scholarship-exemptions/aa-2026-2027/three-year-periods-2026-2027/scholarships-students-who-are-eu-or-schengen-area-citizens",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "who",
@@ -4128,6 +4156,7 @@
     "url": "https://www.campusfrance.org/en/eiffel-scholarship-program-of-excellence",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "age",
@@ -4225,6 +4254,7 @@
     "url": "https://www.universite-paris-saclay.fr/en/admission/bourses-et-aides-financieres/international-masters-scholarships-program-idex",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "age",
@@ -4367,6 +4397,7 @@
     "url": "https://www.studyinflanders.be/scholarships/master-mind-scholarships",
     "round": "2027/28",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "amount",
@@ -4497,6 +4528,7 @@
     "url": "https://www.ox.ac.uk/clarendon",
     "round": "2027/28",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "auto",
@@ -4612,6 +4644,7 @@
     "url": "https://www.gatescambridge.org/programme/the-scholarship/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "places",
@@ -4770,6 +4803,7 @@
     "url": "https://www.rhodeshouse.ox.ac.uk/scholarships/the-rhodes-scholarship/",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "reopen",
@@ -4889,6 +4923,7 @@
     "url": "https://www.ucl.ac.uk/scholarships/ucl-global-undergraduate-scholarship",
     "round": "2027/28",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "income",
@@ -5049,6 +5084,7 @@
     "url": "https://www.stir.ac.uk/scholarships/general/undergraduate/europe-undergraduate-scholarship/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "auto",
@@ -5171,6 +5207,7 @@
     "url": "https://www.susi.ie/eligibility-criteria/residency-criteria",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "residence",
@@ -5247,6 +5284,7 @@
     "url": "https://future.utoronto.ca/pearson/about/",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "international",
@@ -5407,6 +5445,7 @@
     "url": "https://you.ubc.ca/financial-planning/scholarships-awards-international-students/international-scholars/",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "permit",
@@ -5516,6 +5555,7 @@
     "url": "https://knight-hennessy.stanford.edu/admission/before-you-apply/eligibility",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "admission",
@@ -5660,6 +5700,7 @@
     "url": "https://college.harvard.edu/financial-aid/how-aid-works",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "international",
@@ -5781,6 +5822,7 @@
     "url": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "blind",
@@ -5879,6 +5921,7 @@
     "url": "https://www.coventry.ac.uk/international-students-hub/apply-for-a-scholarship/eu-support-bursary/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -6052,6 +6095,7 @@
     "url": "https://www.worc.ac.uk/study/fees-and-finance",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -6171,6 +6215,7 @@
     "url": "https://www.uca.ac.uk/study-at-uca/fees-finance/undergraduate/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -6269,6 +6314,7 @@
     "url": "https://www.bournemouth.ac.uk/study/undergraduate/fees-funding/scholarships/european-access-scholarship",
     "round": "2027/28",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -6401,6 +6447,7 @@
     "url": "https://www.port.ac.uk/study/international-students/tuition-fees/tuition-fees-for-eu-students",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -6534,6 +6581,7 @@
     "url": "https://www.strath.ac.uk/studywithus/scholarships/euengagementscholarshipsundergraduatestudy/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -6708,6 +6756,7 @@
     "url": "https://www.gla.ac.uk/scholarships/euwelcomeawardug/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -6812,6 +6861,7 @@
     "url": "https://www.brunel.ac.uk/scholarships/eu-undergraduate-discount",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -6950,6 +7000,7 @@
     "url": "https://www.lancaster.ac.uk/study/fees-and-funding/scholarships-and-bursaries/undergraduate-eu-scholarship/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -7099,6 +7150,7 @@
     "url": "https://www.gre.ac.uk/bursaries/eu-bursary",
     "round": "2027/28",
     "checkedAt": "2026-12-26",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -7231,6 +7283,7 @@
     "url": "https://www.sunderland.ac.uk/how-do-i-pay-my-tuition-fees",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "eu",
@@ -7328,6 +7381,7 @@
     "url": "https://www.westminster.ac.uk/study/fees-and-funding/fees/brexit-and-tuition-fees-for-eu-students/eu-qualifications-welcome-awards",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-26",
     "requirements": [
       {
         "id": "diploma",
@@ -7566,6 +7620,7 @@
     "url": "https://www.ceu.edu/admissions/financial-aid",
     "round": "2027/28",
     "checkedAt": "2026-12-31",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "any-country",
@@ -7827,6 +7882,7 @@
     "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "applied",
@@ -8083,6 +8139,7 @@
     "url": "https://www.studienstiftung.de/infos-fuer-studierende-und-vorschlagende/bewerbung-und-auswahl/selbstbewerbung-um-ein-stipendium-der-studienstiftung",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "eu",
@@ -8304,6 +8361,7 @@
     "url": "https://berlin.bard.edu/admissions/finances/financial-aid/index.php",
     "round": "2027/28",
     "checkedAt": "2026-12-31",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "any-country",
@@ -8563,6 +8621,7 @@
     "url": "https://admission.kaist.ac.kr/intl-undergraduate/support/scholarships/kaist",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "automatic",
@@ -8797,6 +8856,7 @@
     "url": "https://constructor.university/scholarships",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "automatic",
@@ -9007,6 +9067,7 @@
     "url": "https://www.turkiyeburslari.gov.tr/scholarshipsprograms",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "any-country",
@@ -9220,6 +9281,7 @@
     "url": "https://nyuad.nyu.edu/en/admissions/undergraduate/financial-support.html",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "any-country",
@@ -9433,6 +9495,7 @@
     "url": "https://www.amherst.edu/offices/financialaid/international_students",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "blind",
@@ -9627,6 +9690,7 @@
     "url": "https://admissions.yale.edu/financial-aid",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "full-need",
@@ -9839,6 +9903,7 @@
     "url": "https://www.ie.edu/financial-aid/undergraduate/awardsandscholarships/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "both",
@@ -10005,6 +10070,7 @@
     "url": "https://www.freiheit.org/de/stipendien-fuer-eu-studierende-1",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "bafog",
@@ -10199,6 +10265,7 @@
     "url": "https://www.fes.de/studienfoerderung/stipendium/grundfoerderung-fuer-auslaender-innen",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "in-germany",
@@ -10382,6 +10449,7 @@
     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214?lang=fr",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "link",
@@ -10559,6 +10627,7 @@
     "url": "https://www.stipendium.at/stipendien/studienbeihilfe",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "link",
@@ -10758,6 +10827,7 @@
     "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
     "round": "2027/28",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "eu",
@@ -10930,6 +11000,7 @@
     "url": "https://www.fulbright.bg/thanks-to-scandinavia/",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "citizen",
@@ -11160,6 +11231,7 @@
     "url": "https://www.ens.psl.eu/en/academics/admissions/international-selection",
     "round": "2028/29",
     "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-31",
     "requirements": [
       {
         "id": "age",

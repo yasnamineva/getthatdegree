@@ -10,14 +10,14 @@ import { programmeIsForSearch, searchPages, siteUrl, universityIsForSearch } fro
 import { scholarshipIsForSearch, scholarships } from "@/lib/scholarships";
 import { prepTests } from "@/lib/test-prep";
 
-/** Exactly the pages that allow indexing, in both languages. `lastModified` only where we know the real date. */
+/** Exactly the pages that allow indexing, in both languages. `lastModified` only where we know the real date of a change, never the date of a check. */
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages: { path: string; lastModified?: string }[] = [
     ...Object.keys(searchPages).map((path) => ({ path })),
-    ...programmes.filter(programmeIsForSearch).map((p) => ({ path: `/programmes/${p.id}`, lastModified: p.record!.checkedAt })),
+    ...programmes.filter(programmeIsForSearch).map((p) => ({ path: `/programmes/${p.id}`, lastModified: p.record!.changedAt ?? p.record!.checkedAt })),
     ...universities.filter((u) => universityIsForSearch(u.id)).map((u) => ({ path: `/universities/${u.id}` })),
     ...countryFacts.map((c) => ({ path: `/countries/${c.id}`, lastModified: c.lastVerified })),
-    ...scholarships.filter(scholarshipIsForSearch).map((s) => ({ path: `/scholarships/${s.id}`, lastModified: s.checkedAt })),
+    ...scholarships.filter(scholarshipIsForSearch).map((s) => ({ path: `/scholarships/${s.id}`, lastModified: s.changedAt ?? s.checkedAt })),
     ...fields.map((f) => ({ path: `/discover/fields/${f.id}` })),
     ...careers.map((c) => ({ path: `/careers/${c.id}` })),
     ...prepTests.map((p) => ({ path: `/tests/${p.id}` })),

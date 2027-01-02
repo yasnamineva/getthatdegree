@@ -332,7 +332,8 @@
       "The programme is also offered part-time; this record covers the full-time form."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "su-psychology",
@@ -860,7 +861,8 @@
       "Has the number of places for 2027/28 been announced? We didn't find it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "su-medicine",
@@ -1385,7 +1387,8 @@
       "Has the number of places for 2027/28 been announced? We didn't find it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "su-pharmacy",
@@ -1889,7 +1892,8 @@
       "Has the number of places for 2027/28 been announced? We didn't find it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "su-software-engineering",
@@ -2349,7 +2353,8 @@
       "Has the number of places for 2027/28 been announced? We didn't find it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "su-informatics",
@@ -2809,7 +2814,8 @@
       "Has the number of places for 2027/28 been announced? We didn't find it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "su-business-administration",
@@ -3322,7 +3328,8 @@
       "The teaching languages are for the English track. German and French tracks also exist."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "su-journalism",
@@ -3662,7 +3669,8 @@
       "The programme is also offered part-time; this record covers the full-time form."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "su-english-philology",
@@ -4082,7 +4090,8 @@
       "Has the number of places for 2027/28 been announced? We didn't find it."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unwe-finance",
@@ -4286,7 +4295,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "unwe-business-administration",
@@ -4491,7 +4501,8 @@
       "This record covers the programme taught in Sofia full-time. A distance form also exists."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "unwe-international-relations",
@@ -4712,7 +4723,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "unwe-law",
@@ -4919,7 +4931,8 @@
       "The teaching language is not stated on the programme page."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "nbu-psychology",
@@ -5253,7 +5266,8 @@
       "Is there a lowest test result you need? We didn't find one on the pages we read."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "nbu-informatics",
@@ -5587,7 +5601,8 @@
       "Is there a lowest test result you need? We didn't find one on the pages we read."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "nbu-business",
@@ -5921,7 +5936,8 @@
       "Is there a lowest test result you need? We didn't find one on the pages we read."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "nbu-law",
@@ -6248,7 +6264,8 @@
       "Is there a lowest test result you need? We didn't find one on the pages we read."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "unibit-information-technologies",
@@ -6435,7 +6452,8 @@
       "The length of the programme is not stated on the pages we read."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unibit-national-security",
@@ -6622,6 +6640,7 @@
       "The length of the programme is not stated on the pages we read."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-24"
+    "checkedAt": "2026-12-24",
+    "changedAt": "2026-12-25"
   }
 ]

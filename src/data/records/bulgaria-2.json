@@ -76,7 +76,8 @@
       "The faculty website also shows Computer Science and Engineering as a bachelor in English, open to foreign and EU citizens, but the 2027/2028 regulation does not list it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mup-medicine-en",
@@ -416,7 +417,8 @@
       "The university website does not state whether the 2027/2028 intake will run; it was running for 2026/2027."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "mus-dental-medicine",
@@ -871,7 +873,8 @@
       "2027/28 tuition and exam fees are not published."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-25"
   },
   {
     "programmeId": "unwe-economics",
@@ -1075,7 +1078,8 @@
       "The programme page does not state the teaching language. A separate programme, Economics taught in English, is listed next to it."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "unwe-tourism",
@@ -1229,7 +1233,8 @@
       "Tuition was not read because www.unwe.bg refuses automated access."
     ],
     "status": "needs_review",
-    "checkedAt": "2027-01-01"
+    "checkedAt": "2027-01-01",
+    "changedAt": "2026-12-29"
   },
   {
     "programmeId": "su-primary-pedagogy",
@@ -1579,6 +1584,7 @@
       "The faculty also offers this programme part-time; this record covers the full-time form."
     ],
     "status": "needs_review",
-    "checkedAt": "2026-12-23"
+    "checkedAt": "2026-12-23",
+    "changedAt": "2026-12-29"
   }
 ]

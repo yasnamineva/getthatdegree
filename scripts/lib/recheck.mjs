@@ -216,6 +216,18 @@ export function refreshRecordDates(records, today) {
   }
 }
 
+/** What a visitor reads, without the quotes behind it and the days we looked. */
+export const factsOf = (entry) => JSON.stringify(entry, (key, value) => (["evidence", "checkedAt", "changedAt"].includes(key) ? undefined : value));
+
+/** Search engines stop trusting dates that move without a change, so only a changed fact gets today's date. */
+export function markChanges(entries, before, today) {
+  entries.forEach((entry, i) => {
+    if (factsOf(entry) !== before[i].facts) entry.changedAt = today;
+    else entry.changedAt ??= before[i].checkedAt;
+    if (entry.changedAt === undefined) delete entry.changedAt;
+  });
+}
+
 /**
  * Scholarships come round every year. Once every closing date of a round has
  * passed, the record moves to the next round and its dates wait for the page to

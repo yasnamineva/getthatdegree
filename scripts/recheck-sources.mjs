@@ -17,7 +17,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { aiClient, stopsTheRun } from "./lib/ai-client.mjs";
 import { checkExamDates, examPages } from "./lib/exam-dates.mjs";
 import { readPages } from "./lib/pages.mjs";
-import { applyAnswer, compareQuotes, DAY, GRACE_DAYS, MAX_LOST_SHARE, questionsByPage, refreshRecordDates, rollOver, scholarshipRecords, withdraw } from "./lib/recheck.mjs";
+import { applyAnswer, compareQuotes, DAY, factsOf, GRACE_DAYS, markChanges, MAX_LOST_SHARE, questionsByPage, refreshRecordDates, rollOver, scholarshipRecords, withdraw } from "./lib/recheck.mjs";
 import { readRecordFiles, writeRecordFile } from "./lib/records-files.mjs";
 
 const MODEL = "claude-opus-5-6";
@@ -219,6 +219,8 @@ async function main() {
   const examDates = await json(examDatesFile);
   const state = await json(stateFile);
   const today = new Date().toISOString().slice(0, 10);
+  const shown = [...Object.values(files).flat(), ...scholarships];
+  const before = shown.map((entry) => ({ facts: factsOf(entry), checkedAt: entry.checkedAt }));
   rollOver(scholarships, today);
   const funding = scholarshipRecords(scholarships);
   const records = [...Object.values(files).flat(), ...funding];
@@ -233,8 +235,9 @@ async function main() {
   if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `${text}\n`);
   if (result.report.stopped) process.exitCode = 1;
   if (dry || result.report.stopped) return;
-  await Promise.all(Object.entries(files).map(([name, list]) => writeRecordFile(name, list)));
   for (const view of funding) scholarships.find((s) => `scholarship:${s.id}` === view.programmeId).checkedAt = view.checkedAt;
+  markChanges(shown, before, today);
+  await Promise.all(Object.entries(files).map(([name, list]) => writeRecordFile(name, list)));
   await writeFile(scholarshipsFile, `${JSON.stringify(scholarships, null, 2)}\n`);
   await writeFile(examDatesFile, `${JSON.stringify(examDates, null, 1)}\n`);
   await writeFile(stateFile, `${JSON.stringify(result.state, null, 1)}\n`);

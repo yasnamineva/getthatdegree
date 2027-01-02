@@ -967,3 +967,16 @@ export function programmeRegion(programme: Programme): Region {
 export function programmesInCountry(country: string) {
   return programmes.filter((p) => getUniversity(p.universityId).country === country);
 }
+
+type FeeRanges = { tuitionEu: [number, number]; tuitionNonEu: [number, number] };
+
+/** The country's usual fees, widened to hold every fee we list there, so a page can't contradict its own programmes. */
+export function withListedFees<C extends FeeRanges & { name: string }>(country: C): C {
+  const listed = programmesInCountry(country.name).flatMap((p) => p.tuitionEurPerYear ?? []);
+  const rounded = (n: number, to: typeof Math.floor) => (n < 1000 ? n : to(n / 100) * 100);
+  const low = Math.min(country.tuitionEu[0], ...listed.map((n) => rounded(n, Math.floor)));
+  const high = Math.max(country.tuitionEu[1], ...listed.map((n) => rounded(n, Math.ceil)));
+  // Nobody from outside the EU pays less than an EU citizen; in some countries everyone pays the same.
+  const samePrice = String(country.tuitionEu) === String(country.tuitionNonEu);
+  return { ...country, tuitionEu: [low, high], tuitionNonEu: [samePrice ? low : country.tuitionNonEu[0], Math.max(high, country.tuitionNonEu[1])] };
+}

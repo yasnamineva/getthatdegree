@@ -5,7 +5,7 @@ import { PhotoHero } from "@/components/photo-hero";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
 import { Button, Container, VerificationBadge } from "@/components/ui";
-import { getUniversity, programmesInCountry } from "@/lib/catalog";
+import { getUniversity, programmesInCountry, withListedFees } from "@/lib/catalog";
 import { countryFacts, getCountryById } from "@/lib/countries";
 import { getField } from "@/lib/fields";
 import { tuitionText } from "@/lib/budget";
@@ -46,9 +46,10 @@ export default async function CountryPage({ params }: PageProps<"/[lang]/countri
   const programmes = programmesInCountry(country.name);
   const funding = scholarshipsIn(country.name).filter((s) => country.name !== "United Kingdom" || s.basis !== "automatic");
   const competition = t(country.difficulty);
+  const fees = withListedFees(country);
   const facts: [string, string][] = [
-    [t("Tuition, EU/EEA citizens"), t("{range} per year", { range: formatRange(country.tuitionEu, locale) })],
-    [t("Tuition, non-EU citizens"), t("{range} per year", { range: formatRange(country.tuitionNonEu, locale) })],
+    [t("Tuition, EU/EEA citizens"), t("{range} per year", { range: formatRange(fees.tuitionEu, locale) })],
+    [t("Tuition, non-EU citizens"), t("{range} per year", { range: formatRange(fees.tuitionNonEu, locale) })],
     [t("Living costs"), t("{range} per month", { range: formatRange(country.livingCostMonthly, locale) })],
     [t("Teaching languages"), country.instructionLanguages.map((l) => t(l)).join(", ")],
     [t("English-taught bachelor's"), t(englishLabels[country.englishTaughtBachelors])],

@@ -83,13 +83,16 @@ function initialAnswers(state: StudentState, params: URLSearchParams): WizardAns
   return answers;
 }
 
-export function Wizard() {
+/** Each country's fee ranges, widened on the server to hold the programmes we list. */
+type Fees = { fees: Record<string, Pick<Country, "tuitionEu" | "tuitionNonEu">> };
+
+export function Wizard({ fees }: Fees) {
   const hydrated = useHydrated();
   if (!hydrated) return <div className="h-[560px] animate-pulse rounded-[18px] bg-white/60" />;
-  return <WizardForm />;
+  return <WizardForm fees={fees} />;
 }
 
-function WizardForm() {
+function WizardForm({ fees }: Fees) {
   const router = useRouter();
   const localHref = useHref();
   const params = useSearchParams();
@@ -103,7 +106,8 @@ function WizardForm() {
 
   const update = <K extends keyof WizardAnswers>(key: K, value: WizardAnswers[K]) => setAnswers((a) => ({ ...a, [key]: value }));
   const current = steps[step];
-  const visibleCountries = answers.regions.flatMap((r) => countriesByRegion[r]);
+  const withFees = (c: Country): Country => ({ ...c, ...fees[c.name] });
+  const visibleCountries = answers.regions.flatMap((r) => countriesByRegion[r]).map(withFees);
   const last = step === steps.length - 1;
 
   function go(to: number) {
@@ -200,7 +204,7 @@ function WizardForm() {
                 answers={answers}
                 update={update}
                 euCitizen={euCitizen}
-                countries={answers.countries.length ? countryFacts.filter((c) => answers.countries.includes(c.name)) : visibleCountries}
+                countries={answers.countries.length ? countryFacts.filter((c) => answers.countries.includes(c.name)).map(withFees) : visibleCountries}
               />
             )}
             {current.id === "academics" && <AcademicsStep answers={answers} update={update} euCitizen={euCitizen} setEuCitizen={setEuCitizen} />}

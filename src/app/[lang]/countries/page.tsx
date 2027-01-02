@@ -6,7 +6,7 @@ import { Photo } from "@/components/photo";
 import { AppHero } from "@/components/hero";
 import { Container, Notice, SectionHeading } from "@/components/ui";
 import { motion } from "@/lib/motion";
-import { programmesInCountry } from "@/lib/catalog";
+import { programmesInCountry, withListedFees } from "@/lib/catalog";
 import { countriesByRegion } from "@/lib/countries";
 import { englishLabels, formatRange } from "./format-range";
 
@@ -52,7 +52,7 @@ export default async function CountriesPage() {
                       <dl className="mt-5 space-y-2 text-sm">
                         <div className="flex justify-between gap-4">
                           <dt className="text-muted">{t("Tuition (EU)")}</dt>
-                          <dd>{t("{range}/yr", { range: formatRange(c.tuitionEu, locale) })}</dd>
+                          <dd>{t("{range}/yr", { range: formatRange(withListedFees(c).tuitionEu, locale) })}</dd>
                         </div>
                         <div className="flex justify-between gap-4">
                           <dt className="text-muted">{t("Living")}</dt>
